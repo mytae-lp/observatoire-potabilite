@@ -1,5 +1,70 @@
 # Reprise — état au 8 août 2026
 
+> **24 septembre 2026 — CHANTIER OUVERT : RAFRAÎCHISSEMENT MENSUEL DU CORPUS,
+> CODE ÉCRIT ET VALIDÉ EN LOCAL, PAS ENCORE DÉPLOYÉ.** Yannick a demandé un
+> moyen de retrouver, chaque mois, les nouveaux bulletins complets publiés par
+> Hub'Eau sur les 96 départements déjà collectés — déclenchement **manuel**
+> pour l'instant, le temps de voir ce que ça donne en vrai (pas de minuteur
+> systemd tant que le processus n'a pas tourné une fois).
+>
+> **Un défaut de conception a été trouvé et corrigé avant toute exécution en
+> production.** Le réflexe naturel — `moisson.py --reprendre-a-zero --depuis
+> <année en cours>` pour rester léger — aurait fait régresser silencieusement
+> des communes déjà documentées : `--depuis <année>` borne au 1er janvier, et
+> une commune dont le dernier bulletin complet date d'avant cette borne, pas
+> encore réanalysée cette année, voit son inventaire revenir VIDE dans cette
+> fenêtre. `ingerer.py → figer_departements → figer_commune` écrivait alors
+> `non_documentee` sans comparer au statut déjà en base — une commune
+> publiquement « analysée » serait repassée invisible sur la carte, exactement
+> le défaut que le §8bis interdit. Trouvé en relisant le code, pas en
+> production.
+>
+> **Trois fichiers modifiés, testés, non commités** (`src/hubeau.py`,
+> `src/moisson.py`, `src/figer.py`, plus `src/ingerer.py` pour le rapport de
+> fin de lot et `tests/test_figer.py` pour le contrôle) :
+> 1. `hubeau._date_min()` — `depuis` accepte désormais une date complète, pas
+>    seulement une année ;
+> 2. `moisson.py --mois-glissants [N]` (défaut 14 mois) — fenêtre glissante
+>    depuis AUJOURD'HUI au lieu du 1er janvier civil, implique
+>    `--reprendre-a-zero`. Choisi pour couvrir l'intervalle réel entre deux
+>    bulletins complets d'un même point d'eau (~annuel) sans redemander tout
+>    l'historique. **14 mois est une marge, pas une mesure** — à confronter à
+>    l'écart réel observé sur `analyses_figees` avant un grand lot ;
+> 3. `figer.figer_commune(..., permettre_regression=False)` — refuse d'écrire
+>    `non_documentee` sur une commune qui a déjà mieux sous la même version,
+>    sauf demande explicite. C'est la garde qui rend le point 2 sûr même si la
+>    fenêtre s'avère un jour trop courte pour un point d'eau au rythme plus
+>    lent.
+>
+> **Validé sur le département 09 (Ariège), en local, 3 communes, réseau réel :**
+> les trois cas se sont produits dans ce seul essai. 09003 a retrouvé
+> exactement le même bulletin (rien de neuf, statut inchangé). 09002 a trouvé
+> un bulletin **plus récent que celui connu**, sur le même réseau mais prélevé
+> dans une autre commune (`rattachee_reseau`, 2025-09-23 au lieu de l'ancien) —
+> c'est exactement ce que « trouver les nouveaux bulletins complets » doit
+> faire. 09001 est tombé hors fenêtre (dernier bulletin complet antérieur à
+> 2025-07-24, pas réanalysé depuis) : sans la garde du point 3, il serait
+> repassé « non documentée » à tort ; la garde est vérifiée par
+> `tests/test_figer.py` §6bis (unitaire, DB jetable — le passage réel n'a pas
+> été rejoué contre la base locale, qui est une sauvegarde et ne doit pas être
+> figée en local, cf. CLAUDE.md §0).
+>
+> `tests/test_figer.py`, `tests/test_verdict.py`, `tests/test_sorties.py`
+> passent — les 3 échecs de `test_sorties.py` (référentiel figé / vitrine /
+> fiche autonome) préexistent sur la branche propre, sans rapport avec ce
+> chantier (vérifié par `git stash`).
+>
+> **Reste à faire avant un premier passage réel**, dans l'ordre : (a) mesurer
+> l'écart réel entre bulletins complets successifs par point d'eau pour
+> confirmer ou ajuster les 14 mois ; (b) écrire la suite de commandes du
+> passage mensuel — `moisson.py --mois-glissants` sur les 96 départements
+> publiés, puis `ingerer.py --tous` (verse et fige), puis la rédaction des
+> points d'eau nouvellement complets par `rediger_lot.py` (qui trouve déjà
+> tout seul ce qui n'est pas encore rédigé — rien à construire de ce côté),
+> puis construction et publication ; (c) un premier passage réel sur 1 ou 2
+> départements, montré à Yannick, avant le lot des 96. **Rien de tout cela
+> n'a encore tourné sur le VPS ni touché la production.**
+
 > **14 septembre 2026 — CORRECTIF DES COMPTEURS « ANALYSES COMPLÈTES »,
 > DÉPLOIEMENT EN COURS.** Quatre agrégats de `site/build_site.py`
 > (`page_accueil` l.2043, `comptes_departements` l.2256, `chiffres_dossiers`

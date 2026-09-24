@@ -61,6 +61,7 @@ Ce fichier n'importe pas `duckdb`, et cela doit le rester.
 """
 import argparse
 import collections
+import datetime
 import queue
 import sys
 import threading
@@ -88,6 +89,41 @@ from console import dire, dire_brut, etiqueter
 # un retard.
 OUVRIERS = 4
 PAR_SECONDE = 3.0
+
+# Rafraîchissement mensuel — fenêtre glissante, pas année civile
+# ---------------------------------------------------------------------------
+# Ajouté le 24 septembre 2026. Le besoin : retrouver, chaque mois, les
+# bulletins complets publiés depuis la dernière moisson, sans redemander
+# l'historique entier de chaque commune ni se comporter en charge abusive
+# (§3.2) — et sans faire régresser une commune déjà documentée.
+#
+# `--depuis <année>` borne au 1er janvier, ce qui viderait la fenêtre pour
+# toute commune dont le dernier bulletin complet date d'avant le 1er janvier
+# et qui n'a pas encore été réanalysée cette année — la majorité, le rythme
+# étant ~annuel par point d'eau. `--mois-glissants` borne à N mois avant
+# AUJOURD'HUI : tant que N couvre l'intervalle réel entre deux bulletins
+# complets d'un même point d'eau, le dernier bulletin connu reste DANS la
+# fenêtre et ressort identique s'il n'y a rien de plus récent — l'inventaire
+# ne peut donc pas revenir vide pour une commune déjà documentée.
+#
+# 14 mois est une marge, pas une mesure : un an plus deux mois de battement
+# sur un rythme annuel. **À valider sur le corpus réel avant le premier grand
+# lot** (écart effectif entre deux bulletins complets successifs d'un même
+# `code_installation_amont`, sur `analyses_figees`) — ce n'est pas encore
+# fait, d'où la garde indépendante de `figer.figer_commune` : même si cette
+# fenêtre s'avérait trop courte pour un point d'eau au rythme plus lent, la
+# commune concernée resterait à son ancien statut au lieu de passer à tort en
+# « non documentée ».
+FENETRE_GLISSANTE_DEFAUT = 14
+
+
+def fenetre_glissante(mois):
+    """Date ISO, `mois` mois avant aujourd'hui — la valeur de `--depuis`."""
+    aujourd_hui = datetime.date.today()
+    total = aujourd_hui.year * 12 + (aujourd_hui.month - 1) - mois
+    annee, mois_cible = divmod(total, 12)
+    jour = min(aujourd_hui.day, 28)  # pas de 30/31 fév. à gérer
+    return datetime.date(annee, mois_cible + 1, jour).isoformat()
 
 # Combien de temps on attend, après un Ctrl-C, que les communes en cours
 # finissent proprement. Large parce qu'une pagination profonde dure : le
@@ -361,6 +397,11 @@ def main():
     p.add_argument("--limite", type=int,
                    help="ne traiter que les N premières communes de chaque département")
     p.add_argument("--depuis", help="année minimale de prélèvement (ex. 2020)")
+    p.add_argument("--mois-glissants", type=int, nargs="?",
+                   const=FENETRE_GLISSANTE_DEFAUT, default=None,
+                   help=f"rafraîchissement mensuel : ne réinterroge que les N "
+                        f"derniers mois (défaut {FENETRE_GLISSANTE_DEFAUT}), "
+                        f"implique --reprendre-a-zero. Incompatible avec --depuis")
     p.add_argument("--tous", action="store_true",
                    help="tous les bulletins complets de chaque point d'eau, "
                         "pas seulement le dernier")
@@ -403,10 +444,22 @@ def main():
     if a.ouvriers < 1:
         p.error("--ouvriers doit valoir au moins 1")
 
+    depuis, reprendre = a.depuis, not a.reprendre_a_zero
+    if a.mois_glissants is not None:
+        if a.depuis:
+            p.error("--mois-glissants et --depuis sont incompatibles")
+        depuis = fenetre_glissante(a.mois_glissants)
+        reprendre = False  # sinon le journal saute justement les communes à réexaminer
+        dire_brut(f"rafraîchissement mensuel : fenêtre glissante de "
+                  f"{a.mois_glissants} mois, depuis {depuis}")
+        dire_brut("  chaque commune déjà moissonnée est réinterrogée sur cette "
+                  "fenêtre seule (léger) ; une commune déjà « analysée » ou "
+                  "« rattachée réseau » ne peut pas régresser (figer.figer_commune)")
+
     moissonner(journal.lire_depts(a.depts), ouvriers=a.ouvriers, par_seconde=a.par_seconde,
-               limite=a.limite, depuis=a.depuis, tous=a.tous,
+               limite=a.limite, depuis=depuis, tous=a.tous,
                repli=not a.sans_repli, cache=not a.sans_cache,
-               reprendre=not a.reprendre_a_zero)
+               reprendre=reprendre)
 
 
 if __name__ == "__main__":

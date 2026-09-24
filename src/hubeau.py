@@ -144,6 +144,23 @@ SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
 
 
+def _date_min(depuis):
+    """
+    `depuis` accepte soit une année seule (`'2020'`, borne au 1er janvier),
+    soit une date complète (`'2026-07-24'`, pour une fenêtre glissante).
+
+    Ajouté le 24 septembre 2026 pour le rafraîchissement mensuel
+    (`moisson.py --mois-glissants`) : un `depuis` à l'année tronque
+    silencieusement au 1er janvier, ce qui viderait la fenêtre pour toute
+    commune non réanalysée depuis le 1er janvier — cf. la garde de
+    `figer.figer_commune`. Une date complète est prise telle quelle.
+    """
+    d = str(depuis)
+    if len(d) == 10 and d.count("-") == 2:
+        return d
+    return f"{d}-01-01"
+
+
 class PaginationTronquee(RuntimeError):
     """
     L'API a cessé de servir avant d'avoir rendu le nombre de lignes annoncé.
@@ -575,7 +592,7 @@ def inventaire_prelevements(insee, depuis=None):
     """
     params = {"code_commune": insee, "fields": CHAMPS_INVENTAIRE}
     if depuis:
-        params["date_min_prelevement"] = f"{depuis}-01-01"
+        params["date_min_prelevement"] = _date_min(depuis)
 
     inv = {}
     for data in _pages(BASE, params):
@@ -673,7 +690,7 @@ def reseaux_de_la_commune(insee, depuis=None):
     """
     params = {"code_commune": insee, "fields": "date_prelevement,reseaux"}
     if depuis:
-        params["date_min_prelevement"] = f"{depuis}-01-01"
+        params["date_min_prelevement"] = _date_min(depuis)
     vus = {}
     for data in _pages(BASE, params):
         for row in data:
@@ -781,7 +798,7 @@ def _inventorier_reseau(code_reseau, depuis, arret_au_premier_complet, seuil):
     params = {"code_reseau": code_reseau,
               "fields": CHAMPS_INVENTAIRE + ",code_commune,nom_commune"}
     if depuis:
-        params["date_min_prelevement"] = f"{depuis}-01-01"
+        params["date_min_prelevement"] = _date_min(depuis)
     inv = {}
     for data in _pages(BASE, params, tri="desc"):
         for row in data:

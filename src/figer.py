@@ -960,7 +960,8 @@ def figer_couverture_implicite(con, version, calcule_le=None):
 
 
 def figer_commune(con, commune, statut, version, calcule_le=None,
-                  code_prelevement=None, commune_prelevement=None):
+                  code_prelevement=None, commune_prelevement=None,
+                  permettre_regression=False):
     """
     Inscrit le statut de couverture d'une commune.
 
@@ -971,6 +972,21 @@ def figer_commune(con, commune, statut, version, calcule_le=None,
                               ni « non conforme » : c'est une absence de
                               donnée, et elle doit rester visible comme telle
                               (CLAUDE.md §2.4, transposé à la commune).
+
+    **Ne régresse jamais une commune déjà documentée vers `non_documentee`
+    dans la même version, sauf demande explicite (`permettre_regression`).**
+    Le rafraîchissement mensuel (`moisson.py --mois-glissants`) réinterroge
+    chaque commune sur une fenêtre de date étroite, pour rester léger envers
+    Hub'Eau (§3.2). Si le point d'eau n'a rien de neuf dans cette fenêtre,
+    l'inventaire y revient vide — ce qui NE VEUT PAS DIRE que son dernier
+    bulletin complet a disparu, seulement qu'il est hors fenêtre. Sans cette
+    garde, `ingerer.py` réécrirait alors la commune en « non documentée » sur
+    la seule foi d'un passage étroit, et une commune publiquement
+    « analysée » depuis des mois redeviendrait invisible sur la carte — un
+    faux négatif que rien ne signalerait (défaut trouvé en revue de code,
+    24 septembre 2026, avant toute mise en production). Une commune qui n'a
+    encore aucune ligne sous cette version n'est pas concernée : c'est le cas
+    normal d'une collecte qui l'aborde pour la première fois.
     """
     assurer_schema(con, verbeux=False)
     jour = calcule_le or datetime.date.today().isoformat()
@@ -980,6 +996,15 @@ def figer_commune(con, commune, statut, version, calcule_le=None,
     # n'a aucun prélèvement à elle et n'y figure donc pas. La chercher là
     # produirait une ligne anonyme sur la carte.
     code_insee = commune["code_insee"]
+
+    if statut == "non_documentee" and not permettre_regression:
+        deja = con.execute(
+            "SELECT statut FROM couverture_communes "
+            "WHERE code_insee = ? AND version_referentiel = ?",
+            [code_insee, version]).fetchone()
+        if deja and deja[0] != "non_documentee":
+            return False
+
     infos = (commune.get("nom"), commune.get("dept") or code_insee[:2],
              commune.get("codes_postaux"), commune.get("lon"), commune.get("lat"))
     detail = (None, None, None)
@@ -995,6 +1020,7 @@ def figer_commune(con, commune, statut, version, calcule_le=None,
                 [code_insee, version, jour, infos[0], infos[1], infos[2], infos[3], infos[4],
                  statut, code_prelevement, commune_prelevement,
                  str(detail[0]) if detail[0] else None, detail[1], detail[2]])
+    return True
 
 
 def statut(con):

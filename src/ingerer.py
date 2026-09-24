@@ -226,7 +226,7 @@ def figer_departements(con, depts, complet=False):
         if not vu:
             dire_brut(f"  {dept} : aucun journal — aucune couverture inscrite")
             continue
-        inscrites = 0
+        inscrites, protegees = 0, 0
         for e in vu.values():
             if e.get("etat") == "erreur":
                 continue
@@ -234,12 +234,17 @@ def figer_departements(con, depts, complet=False):
                        "dept": dept, "codes_postaux": e.get("codes_postaux"),
                        "lon": e.get("lon"), "lat": e.get("lat")}
             prels = e.get("prelevements") or []
-            figer.figer_commune(con, commune, e.get("statut", "non_documentee"),
+            ecrite = figer.figer_commune(con, commune, e.get("statut", "non_documentee"),
                                 version,
                                 code_prelevement=prels[0] if prels else None,
                                 commune_prelevement=e.get("commune_prelevement"))
-            inscrites += 1
-        dire_brut(f"  {dept} : couverture de {inscrites} commune(s)")
+            if ecrite:
+                inscrites += 1
+            else:
+                protegees += 1
+        dire_brut(f"  {dept} : couverture de {inscrites} commune(s)"
+                  + (f", {protegees} déjà documentée(s) gardée(s) telle(s) "
+                     f"(passage étroit sans rien de neuf)" if protegees else ""))
 
     # `figer()` l'a déjà appelée, mais AVANT la boucle ci-dessus. On repasse
     # pour attraper les communes qui n'ont de bulletin que par le repli — celui-ci
