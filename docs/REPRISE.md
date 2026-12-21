@@ -28,6 +28,20 @@
 > décide du feu vert : reculs = 0, nouveaux bulletins tous figés, nombre et
 > dates des nouveaux, durée et nombre d'appels de la moisson (pour extrapoler
 > aux 96). Rien n'est construit ni publié par l'essai.
+>
+> **RÉSULTAT DE L'ESSAI, 21 décembre 13 h 31 → 13 h 46 (15 min)** :
+> moisson 11 min, 1 813 appels Hub'Eau à 2,83/s (plafond 3,0), 304 bulletins
+> relus au cache ; ingestion + figeage 4,6 min. **44 bulletins complets
+> nouveaux** (09 : 19, dernier 2026-10-12 ; 23 : 25, dernier 2026-10-20),
+> **44 figés** — corpus 175 511 → 175 555 sous `982f3e6ea21d`. **Reculs : 0** ;
+> 288 communes protégées par la garde (187 + 101) ; 15 progrès rattachée →
+> analysée (10 + 5) ; 124 communes au même statut avec un bulletin plus récent.
+> Le cas sans journal (09) s'est passé comme l'autre.
+> **Extrapolation aux 96** (33 583 communes en couverture, ×58) : ~105 000
+> appels, **~10 h de moisson**, ~2 500 bulletins neufs, ~2 h d'ingestion et
+> figeage — **~12 h**, puis construction (~2 h) et publication, gestes séparés.
+> **Attend le feu vert de Yannick.** Les 44 bulletins ne sont pas encore en
+> ligne (pas de construction).
 
 > **24 septembre 2026 — CHANTIER OUVERT : RAFRAÎCHISSEMENT MENSUEL DU CORPUS,
 > CODE ÉCRIT ET VALIDÉ EN LOCAL, PAS ENCORE DÉPLOYÉ.** Yannick a demandé un
