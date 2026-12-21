@@ -40,8 +40,22 @@
 > **Extrapolation aux 96** (33 583 communes en couverture, ×58) : ~105 000
 > appels, **~10 h de moisson**, ~2 500 bulletins neufs, ~2 h d'ingestion et
 > figeage — **~12 h**, puis construction (~2 h) et publication, gestes séparés.
-> **Attend le feu vert de Yannick.** Les 44 bulletins ne sont pas encore en
-> ligne (pas de construction).
+> **Feu vert donné le 21 décembre à 14 h.** Les 44 bulletins ne sont pas encore
+> en ligne (pas de construction).
+>
+> **PASSAGE DES 96 LANCÉ le 21 décembre à 14 h 18** (PID 209824), sur consigne
+> de Yannick : **1 cœur jusqu'à 23 h** (`taskset -c 0`, `nice 10`, `ionice`
+> best-effort 7, lancé par `~/lancer96.sh`), puis toutes les ressources —
+> `~/pleine_puissance_a_23h.sh` (PID 208509) élargit l'affinité et rétablit la
+> priorité de toute la session à 23 h, trace dans
+> `data/journal/pleine-puissance-2026-12-21.log`. Le gain sera faible : la
+> moisson est bornée par notre plafond Hub'Eau (3 appels/s), pas par le
+> processeur, et l'ingestion est mono-cœur. Journal :
+> `data/journal/rafraichissement-96-departements-2026-12-21_14h18.log`.
+> Fin attendue ~12 h plus tard ; ensuite construction et publication, **après
+> accord**. Trois défauts de lancement corrigés en route (nom de journal > 255
+> caractères, droit d'exécution perdu au commit depuis Windows, ligne de
+> lancement chaînée) — aucun n'avait touché la base.
 
 > **24 septembre 2026 — CHANTIER OUVERT : RAFRAÎCHISSEMENT MENSUEL DU CORPUS,
 > CODE ÉCRIT ET VALIDÉ EN LOCAL, PAS ENCORE DÉPLOYÉ.** Yannick a demandé un
