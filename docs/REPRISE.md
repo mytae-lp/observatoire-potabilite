@@ -1,5 +1,23 @@
 # Reprise — état au 8 août 2026
 
+> **21 décembre 2026, 21 h 50 — 7 DEMANDES CADA ENVOYÉES aux ARS.**
+> TED (API de recherche, depuis Chrome) ne comble aucun trou : pas d'avis
+> d'attribution pour PACA 2016/2020/2024, BFC 2017, ARA/HdF/NA 2024, rien pour
+> CVL après 2019, index vide avant fin 2016 (`data/etudes/marches_ars/TED_recherche_2026-12-21.md`).
+> Procédure lue sur service-public F2467 : demande par mail, gratuite, sans
+> motif ; CADA dans les 2 mois après refus ou silence d'un mois.
+> Demandes (CCTP + annexes, BPU prix occultables, acte d'engagement, avenants,
+> listes de pesticides ARS 2015-2026) envoyées le **21/12/2026 à 19 h 46-47**
+> depuis yannick.mytae@protonmail.com par l'AIOS de Yannick, à **HdF, IdF, CVL,
+> PdL, Bretagne, Grand Est, BFC**. Corps exacts vérifiés mot à mot contre la
+> consigne (seul écart : ponctuation de l'objet et de la ligne PRADA, validé
+> par Yannick) : `data/etudes/marches_ars/demandes/` (`ENVOI_7_ARS_resultat.md`,
+> `envoyes_2026-12-21/`). **Échéance de réponse : 21/01/2027.**
+> **Reste** : adresses fiables pour NA, PACA, Normandie, ARA, Occitanie
+> (`PRADA_ARS.md`) ; régime « série de 5 demandes ou plus » à lire avant toute
+> saisine CADA ; puis les 22 retraits avec dépassement figé (cœur du 01).
+> `data/etudes/` reste hors git — non sauvegardé par le dépôt.
+
 > **21 décembre 2026, 17 h 30 — DOSSIER 01 ROUVERT : il n'est pas fini.**
 > Décision de Yannick : aller au bout, seul. Le 01 publie des chiffres, pas
 > encore une enquête ; il manque la confrontation aux **marchés d'analyses des
