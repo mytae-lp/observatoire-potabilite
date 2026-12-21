@@ -13,10 +13,17 @@ lu tel que figé, version de référentiel de production), on écrit :
 
 - `retraits_depassement.csv` — une ligne par (département, paramètre) :
   période de recherche, nb de bulletins, quantifications, dépassements, date
-  du dernier dépassement, et surtout **ce qui se passe après** : le
-  paramètre est-il encore mesuré dans le département hors bulletins
-  complets (contrôle de routine) ? Si oui, « on a cessé de mesurer » est
-  faux pour ce cas et le dire serait un faux positif (§2.13) ;
+  du dernier dépassement, puis trois questions qui séparent un retrait anodin
+  d'un retrait qui compte :
+    * ce qui a été mesuré **après le dernier dépassement**, dans les communes
+      où il a eu lieu (combien de mesures, combien quantifiées) ;
+    * le même code est-il encore cherché **dans d'autres départements** après
+      la date du retrait ? (retrait local ou national) ;
+    * quels paramètres **entrent** au programme du département à ± 2 mois
+      (un code remplacé par un autre n'est pas un retrait).
+  ATTENTION : la base ne contient que des bulletins complets (> 200
+  paramètres). Qu'un paramètre soit encore mesuré en contrôle de routine
+  après son retrait ne se lit PAS ici : il faut interroger Hub'Eau ;
 - `retraits_depassement_mesures.csv` — chaque mesure en dépassement : commune,
   installation amont, date, valeur, seuil applicable, unité ; puis, pour la
   même commune, la dernière date à laquelle le paramètre y a été mesuré, quel
@@ -125,11 +132,28 @@ def main():
                    (SELECT MAX(seuil_applicable) FROM t_dmes x
                      WHERE x.dept=r.dept AND x.cle_param=r.cle_param) AS seuil_max,
                    (SELECT COUNT(*) FROM t_tout t WHERE t.dept=r.dept AND t.cle_param=r.cle_param
-                      AND NOT t.est_complet AND t.d > r.derniere) AS nb_routine_apres,
+                      AND t.code_insee IN (SELECT code_insee FROM t_dmes x
+                          WHERE x.dept=r.dept AND x.cle_param=r.cle_param)
+                      AND t.d > (SELECT MAX(date_prelevement) FROM t_dmes x
+                          WHERE x.dept=r.dept AND x.cle_param=r.cle_param)) AS mes_apres_dernier_depass,
                    (SELECT COUNT(*) FROM t_tout t WHERE t.dept=r.dept AND t.cle_param=r.cle_param
-                      AND NOT t.est_complet AND t.d > r.derniere AND t.est_quantifie) AS nb_routine_apres_quantif,
-                   (SELECT MAX(t.d) FROM t_tout t WHERE t.dept=r.dept AND t.cle_param=r.cle_param)
-                      AS derniere_mesure_tous_bulletins,
+                      AND t.est_quantifie
+                      AND t.code_insee IN (SELECT code_insee FROM t_dmes x
+                          WHERE x.dept=r.dept AND x.cle_param=r.cle_param)
+                      AND t.d > (SELECT MAX(date_prelevement) FROM t_dmes x
+                          WHERE x.dept=r.dept AND x.cle_param=r.cle_param)) AS dont_quantifiees,
+                   (SELECT COUNT(DISTINCT b.dept) FROM mesures m2
+                      JOIN t_bull b ON b.code_prelevement = m2.code_prelevement
+                      WHERE m2.code_parametre = r.cle_param AND b.dept <> r.dept
+                        AND b.d > r.derniere) AS autres_depts_cherchant_apres,
+                   (SELECT STRING_AGG(DISTINCT COALESCE(a2.libelle_norm, p2.cle_param), ' | ')
+                      FROM t_prog p2
+                      LEFT JOIN (SELECT code_parametre, ANY_VALUE(libelle_norm) AS libelle_norm
+                                 FROM mesures GROUP BY 1) a2 ON a2.code_parametre = p2.cle_param
+                      WHERE p2.dept = r.dept
+                        AND p2.premiere BETWEEN r.derniere - INTERVAL 2 MONTH
+                                            AND r.derniere + INTERVAL 2 MONTH
+                        AND p2.premiere >= p2.dmin + INTERVAL 12 MONTH) AS entrees_a_2_mois,
                    (SELECT COUNT(*) FROM t_bull b WHERE b.dept=r.dept AND b.d > r.derniere)
                       AS bull_complets_apres
             FROM t_ret r ORDER BY r.dept, r.cle_param
@@ -153,14 +177,15 @@ def main():
             "fin_corpus_dept", "nb_quantif_complets", "nb_depassements",
             "nb_communes_depassement", "dernier_depassement", "unite",
             "max_depassement", "seuil_applicable_min", "seuil_applicable_max",
-            "nb_mesures_routine_apres_retrait", "dont_quantifiees",
-            "derniere_mesure_tous_bulletins", "bulletins_complets_apres_retrait"],
+            "mesures_apres_dernier_depass_memes_communes", "dont_quantifiees",
+            "autres_depts_cherchant_apres", "entrees_meme_dept_a_2_mois",
+            "bulletins_complets_apres_retrait"],
            par)
     ecrire(os.path.join(a.sortie, "retraits_depassement_mesures.csv"),
            ["dept", "code_parametre", "libelle", "commune", "code_insee",
             "installation_amont", "uge", "date_prelevement", "resultat",
             "seuil_applicable", "unite", "grille_applicable", "attribution",
-            "code_prelevement", "derniere_mesure_commune_tous_bulletins"],
+            "code_prelevement", "derniere_mesure_commune"],
            mes)
     print(f"version {version} — {len(par)} retraits avec dépassement, "
           f"{len(mes)} mesures en dépassement — {time.time() - t0:.0f} s")
