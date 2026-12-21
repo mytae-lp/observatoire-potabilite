@@ -15,6 +15,20 @@
 > rapprocher de la durée des accords-cadres, **non lue, `a_verifier`**.
 > Anomalies (vagues des bords, petites vagues, Tarn 278 vs 298) : triées à la
 > fin, décision de Yannick. Étape suivante : les marchés.
+>
+> **21 décembre, soir — étape 2 (marchés ARS) faite** sur les 12 ARS
+> métropolitaines du corpus (Corse et DOM hors corpus). `data/etudes/marches_ars/`
+> (**ignoré par git** — `data/etudes/*`) : `marches.csv` (297 lots, BOAMP API +
+> DECP + TED), `confrontation.csv`, `confront.py`, `NOTE_2026-12-21.md`, et
+> **`A_RECUPERER_A_LA_MAIN.md`**, le guide de Yannick. 132 vagues ≥ 50 :
+> **42 concomitantes** d'un début de marché (± 3 mois), 17 non, 71 indéterminées
+> (début non publié), 2 sans marché. Cas nets : BFC 2017 (lots démarrant au
+> 01/08/2017 contre 01/01/2018, chaque département suit son lot), 76 sur trois
+> cycles, 53, 57. **Contre-cas : PACA**, grosses vagues fin 2021 en plein
+> marché (début 01/01/2021). Concomitance ≠ cause. Légifrance en 403 : textes
+> du CCP et du CSP `a_verifier`. Montants et dates à relire à la main.
+> **Suite, décision de Yannick** : il récupère lui-même ce qui est public (guide),
+> puis on décide des demandes CADA au cas par cas.
 
 > **21 décembre 2026 — RAFRAÎCHISSEMENT MENSUEL : (a) et (b) FAITS, ESSAI SUR
 > 09 + 23 LANCÉ SUR LE VPS.** Les 96 départements attendent le feu vert de
