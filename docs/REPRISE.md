@@ -1,5 +1,21 @@
 # Reprise — état au 8 août 2026
 
+> **21 décembre 2026, 23 h — DOSSIER 01 : les retraits après dépassement, vérifiés un par un.**
+> `src/etude_retraits_depassement.py` (VPS, 83 s) : **31** couples dépt ×
+> paramètre retirés du programme après un dépassement figé (les « 22 » étaient
+> ceux des vagues). `src/verif_routine_hubeau.py` : 46 couples commune ×
+> paramètre vérifiés sur Hub'Eau, **tous bulletins** (la base ne tient que les
+> complets). Aucun n'est re-mesuré après le retrait ; mais 38 sur 46 avaient été
+> recontrôlés sans quantification avant — règle du Tarn, pas une perte
+> d'information démontrée. **Cas qui tiennent** : fenbutatin (24 Groléjac),
+> acide hydroxybenzoïque (58 Gâcogne), choline (03 Durdat-Larequille), et
+> surtout **bromates de l'Aube : ~130 mesures/an 2016-2024, zéro en 2025-2026**
+> pour tout le département (ex-Champagne-Ardenne à zéro en 2025, reprise en
+> 2026 sauf l'Aube ; Moselle à 4/an de 2017 à 2020). Détail :
+> `data/etudes/retraits_depassement_vps/LECTURE_2026-12-21.md`. À instruire :
+> texte sur l'obligation de mesure des bromates (non lu), CCTP Grand Est 2025
+> (couvert par la demande CADA envoyée).
+
 > **21 décembre 2026, 21 h 50 — 7 DEMANDES CADA ENVOYÉES aux ARS.**
 > TED (API de recherche, depuis Chrome) ne comble aucun trou : pas d'avis
 > d'attribution pour PACA 2016/2020/2024, BFC 2017, ARA/HdF/NA 2024, rien pour
