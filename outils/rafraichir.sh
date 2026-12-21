@@ -79,8 +79,20 @@ echo "  dans $S"
 
 dire "2/4 — MOISSON sur fenêtre glissante, base libre"
 t=$(date +%s)
-$P -X utf8 src/moisson.py --depts "$DEPTS" --tous --mois-glissants || { echo "  ECHEC de la moisson"; exit 1; }
-$P -X utf8 src/moisson.py --depts "$DEPTS" --termine || { echo "  ARRÊT : moisson incomplète (communes restantes ou en erreur) — relancer ce script"; exit 1; }
+$P -X utf8 src/moisson.py --depts "$DEPTS" --tous --mois-glissants || echo "  la moisson a rendu une erreur — on tente la reprise"
+# Reprise des seules communes en erreur (coupure réseau) : même fenêtre, mais
+# AVEC le journal, qui saute tout ce que ce passage a déjà fait. Relancer
+# --mois-glissants referait les 33 000 communes depuis zéro.
+FEN=$($P -X utf8 -c "import sys; sys.path.insert(0,'src'); import moisson; print(moisson.fenetre_glissante(moisson.FENETRE_GLISSANTE_DEFAUT))")
+for essai in 1 2 3; do
+  $P -X utf8 src/moisson.py --depts "$DEPTS" --termine >/dev/null 2>&1 && break
+  echo "  reprise $essai/3 des communes restantes ou en erreur (fenêtre depuis $FEN)"
+  sleep 300
+  $P -X utf8 src/moisson.py --depts "$DEPTS" --tous --depuis "$FEN"
+done
+$P -X utf8 src/moisson.py --depts "$DEPTS" --termine >/dev/null 2>&1 \
+  || { echo "  ARRÊT : moisson incomplète après 3 reprises — rien n'est ingéré :"
+       $P -X utf8 src/moisson.py --depts "$DEPTS" --termine; exit 1; }
 chrono "moisson $DEPTS" $t
 
 dire "3/4 — INGESTION et FIGEAGE"
