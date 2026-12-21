@@ -1,5 +1,21 @@
 # Reprise — état au 8 août 2026
 
+> **21 décembre 2026, 17 h 30 — DOSSIER 01 ROUVERT : il n'est pas fini.**
+> Décision de Yannick : aller au bout, seul. Le 01 publie des chiffres, pas
+> encore une enquête ; il manque la confrontation aux **marchés d'analyses des
+> ARS** (DECP, BOAMP, TED, puis CADA pour les CCTP / bordereaux de prix).
+> **Étape 1 faite** : `src/etude_rythme_panel.py` (commit `5269e81`), lancé sur
+> le VPS en lecture seule (116 s, 95 dépts, 175 355 complets) ; résultats
+> copiés dans `data/etudes/rythme_panel_vps/`. Constat brut : 388 vagues
+> (≥ 10 mouvements) ; **sur les grosses vagues (≥ 50), intervalle médian
+> 48 mois, quartiles 34 / 48**, et **70 sur 132 commencent en décembre**
+> (bascule au 1er janvier). Années : 2016-17, 2019-21, 2024. 13 516 sorties,
+> dont 654 de paramètres déjà quantifiés et **22 avec dépassement figé** —
+> le cœur du 01. Le « 3 ans » de l'hypothèse se lit plutôt **4 ans** : à
+> rapprocher de la durée des accords-cadres, **non lue, `a_verifier`**.
+> Anomalies (vagues des bords, petites vagues, Tarn 278 vs 298) : triées à la
+> fin, décision de Yannick. Étape suivante : les marchés.
+
 > **21 décembre 2026 — RAFRAÎCHISSEMENT MENSUEL : (a) et (b) FAITS, ESSAI SUR
 > 09 + 23 LANCÉ SUR LE VPS.** Les 96 départements attendent le feu vert de
 > Yannick sur le bilan de l'essai.
