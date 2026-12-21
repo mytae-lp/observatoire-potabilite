@@ -153,7 +153,7 @@ def _date_min(depuis):
     (`moisson.py --mois-glissants`) : un `depuis` à l'année tronque
     silencieusement au 1er janvier, ce qui viderait la fenêtre pour toute
     commune non réanalysée depuis le 1er janvier — cf. la garde de
-    `figer.figer_commune`. Une date complète est prise telle quelle.
+    `ingerer.serait_un_recul`. Une date complète est prise telle quelle.
     """
     d = str(depuis)
     if len(d) == 10 and d.count("-") == 2:

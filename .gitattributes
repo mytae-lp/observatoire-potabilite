@@ -26,3 +26,6 @@ referentiel/*.csv text eol=lf
 # common.py. Une copie de travail en CRLF y produirait la même divergence, et
 # celle-là ferait refuser un figeage au lieu d'en réclamer un.
 *.py text eol=lf
+
+# Les scripts shell exécutés sur le VPS : un CRLF y casserait bash.
+*.sh text eol=lf

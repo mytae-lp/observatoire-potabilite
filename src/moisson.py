@@ -106,14 +106,17 @@ PAR_SECONDE = 3.0
 # fenêtre et ressort identique s'il n'y a rien de plus récent — l'inventaire
 # ne peut donc pas revenir vide pour une commune déjà documentée.
 #
-# 14 mois est une marge, pas une mesure : un an plus deux mois de battement
-# sur un rythme annuel. **À valider sur le corpus réel avant le premier grand
-# lot** (écart effectif entre deux bulletins complets successifs d'un même
-# `code_installation_amont`, sur `analyses_figees`) — ce n'est pas encore
-# fait, d'où la garde indépendante de `figer.figer_commune` : même si cette
-# fenêtre s'avérait trop courte pour un point d'eau au rythme plus lent, la
-# commune concernée resterait à son ancien statut au lieu de passer à tort en
-# « non documentée ».
+# 14 mois était une marge, pas une mesure. **Mesuré le 21 décembre 2026** sur
+# la base de production (175 311 bulletins complets, 2016-01-04 → 2026-06-30) :
+# l'écart entre deux bulletins complets successifs d'un même
+# `code_installation_amont` a pour médiane 178 jours, p90 515, p95 727 ; 85,8 %
+# des écarts tiennent dans 14 mois (91,6 % depuis 2023). **La prémisse
+# ci-dessus est donc fausse pour une commune sur deux** : 7 209 des 14 467
+# communes « analysées » ont leur bulletin retenu hors d'une fenêtre de 14 mois
+# comptée depuis le 21 décembre. Pour elles l'inventaire revient vide, et c'est
+# la garde de `ingerer.serait_un_recul` — pas la fenêtre — qui les tient à leur
+# statut. La fenêtre ne sert qu'à une chose : contenir tout ce qui a pu être
+# publié depuis la moisson précédente, retards de publication compris.
 FENETRE_GLISSANTE_DEFAUT = 14
 
 
@@ -454,7 +457,7 @@ def main():
                   f"{a.mois_glissants} mois, depuis {depuis}")
         dire_brut("  chaque commune déjà moissonnée est réinterrogée sur cette "
                   "fenêtre seule (léger) ; une commune déjà « analysée » ou "
-                  "« rattachée réseau » ne peut pas régresser (figer.figer_commune)")
+                  "« rattachée réseau » ne peut pas reculer (ingerer.serait_un_recul)")
 
     moissonner(journal.lire_depts(a.depts), ouvriers=a.ouvriers, par_seconde=a.par_seconde,
                limite=a.limite, depuis=depuis, tous=a.tous,

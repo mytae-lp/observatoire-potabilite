@@ -190,7 +190,44 @@ def ingerer_departement(con, dept, connus, tout=False, verbeux=True):
     return n, ignores
 
 
-def figer_departements(con, depts, complet=False):
+# Rang des statuts de couverture : ce qu'on sait d'une commune, du plus au moins.
+RANG_STATUT = {"analysee": 2, "rattachee_reseau": 1, "non_documentee": 0}
+
+
+def serait_un_recul(con, code_insee, statut, version):
+    """
+    Vrai si inscrire `statut` ferait reculer une commune déjà mieux documentée
+    sous la même version.
+
+    **Pourquoi la garde vit ici et non dans `figer.figer_commune`** (décidé le
+    21 décembre 2026). La première version, du 24 septembre, l'avait mise dans
+    `figer.py` — fichier haché par `figer.version_moteur()`. Déployée, elle
+    aurait changé l'empreinte du moteur et fait REFUSER tout figeage en
+    production jusqu'à un refigeage complet des 175 511 bulletins (~37 h),
+    pour une règle qui ne touche aucun verdict. `ingerer.py` n'est pas haché.
+
+    **Pourquoi tout recul de rang, et pas le seul passage à `non_documentee`.**
+    Le rafraîchissement mensuel (`moisson.py --mois-glissants`) réinterroge
+    chaque commune sur une fenêtre étroite. Une commune « analysée » par un
+    bulletin propre plus ancien que la fenêtre n'y trouve rien à elle, passe au
+    repli réseau et revient « rattachée au réseau » — un recul dû à la fenêtre,
+    pas aux données : sur l'historique entier, son bulletin propre la garderait
+    « analysée ». Mesuré le 21 décembre 2026 : 7 209 des 14 467 communes
+    analysées ont leur bulletin retenu hors d'une fenêtre de 14 mois.
+
+    À rang égal, l'écriture a lieu : c'est ainsi qu'un bulletin plus récent
+    remplace l'ancien.
+    """
+    deja = con.execute(
+        "SELECT statut FROM couverture_communes "
+        "WHERE code_insee = ? AND version_referentiel = ?",
+        [code_insee, version]).fetchone()
+    if not deja:
+        return False
+    return RANG_STATUT.get(statut, 0) < RANG_STATUT.get(deja[0], 0)
+
+
+def figer_departements(con, depts, complet=False, permettre_recul=False):
     """
     Fige une fois pour tous les départements, puis inscrit leur couverture.
 
@@ -234,17 +271,17 @@ def figer_departements(con, depts, complet=False):
                        "dept": dept, "codes_postaux": e.get("codes_postaux"),
                        "lon": e.get("lon"), "lat": e.get("lat")}
             prels = e.get("prelevements") or []
-            ecrite = figer.figer_commune(con, commune, e.get("statut", "non_documentee"),
-                                version,
+            statut = e.get("statut", "non_documentee")
+            if not permettre_recul and serait_un_recul(con, e["code_insee"], statut, version):
+                protegees += 1
+                continue
+            figer.figer_commune(con, commune, statut, version,
                                 code_prelevement=prels[0] if prels else None,
                                 commune_prelevement=e.get("commune_prelevement"))
-            if ecrite:
-                inscrites += 1
-            else:
-                protegees += 1
+            inscrites += 1
         dire_brut(f"  {dept} : couverture de {inscrites} commune(s)"
-                  + (f", {protegees} déjà documentée(s) gardée(s) telle(s) "
-                     f"(passage étroit sans rien de neuf)" if protegees else ""))
+                  + (f", {protegees} gardée(s) à leur statut antérieur, meilleur "
+                     f"(fenêtre étroite sans rien de neuf pour elles)" if protegees else ""))
 
     # `figer()` l'a déjà appelée, mais AVANT la boucle ci-dessus. On repasse
     # pour attraper les communes qui n'ont de bulletin que par le repli — celui-ci

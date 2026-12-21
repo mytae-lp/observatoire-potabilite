@@ -428,43 +428,29 @@ def main():
         # rend « non_documentee » — pas parce que le bulletin a disparu, mais
         # parce qu'il est hors fenêtre. Sans garde, ce faux « rien à voir »
         # écraserait une commune publiquement documentée.
-        saintes = {"code_insee": "17415", "nom": "Saintes", "lon": -0.63,
-                   "lat": 45.74, "codes_postaux": "17100"}
-        ecrite = figer.figer_commune(con, saintes, "non_documentee", v1)
-        verifie(ecrite is False,
-                "la régression est refusée (figer_commune renvoie False)")
-        encore = con.execute("""
-            SELECT statut, code_prelevement FROM couverture_communes
-            WHERE code_insee = '17415' AND version_referentiel = ?
-        """, [v1]).fetchone()
-        verifie(encore[0] == "analysee",
-                f"Saintes reste « analysée » ({encore[0]})")
-        verifie(encore[1] == code_prel,
-                "et garde son prélèvement d'origine")
-
-        # Une commune non documentée le reste : ce n'est pas la même transition.
-        aucamville = {"code_insee": "31035", "nom": "Aucamville", "lon": 1.43,
-                      "lat": 43.66, "codes_postaux": "31140"}
-        ecrite2 = figer.figer_commune(con, aucamville, "non_documentee", v1)
-        verifie(ecrite2 is True,
-                "réaffirmer « non documentée » sur une commune déjà "
-                "« non documentée » n'est pas une régression, ça s'écrit")
-
-        # L'échappatoire explicite reste ouverte pour un refigeage complet
-        # volontaire (le seul cas où un statut peut légitimement reculer).
-        ecrite3 = figer.figer_commune(con, saintes, "non_documentee", v1,
-                                      permettre_regression=True)
-        verifie(ecrite3 is True,
-                "`permettre_regression=True` autorise le recul, sur demande explicite")
-        remis = con.execute("""
-            SELECT statut FROM couverture_communes
-            WHERE code_insee = '17415' AND version_referentiel = ?
-        """, [v1]).fetchone()[0]
-        verifie(remis == "non_documentee", "et l'écriture a bien eu lieu")
-        # On remet Saintes dans son état correct pour ne pas fausser un test
-        # qui relirait cette base plus tard dans ce même processus.
-        figer.figer_commune(con, saintes, "analysee", v1,
-                            code_prelevement=code_prel, permettre_regression=True)
+        #
+        # La garde vit dans `ingerer.serait_un_recul` et non dans `figer.py`
+        # (21 décembre 2026) : `figer.py` est haché par `version_moteur()`, et
+        # l'y mettre aurait bloqué tout figeage en production jusqu'à un
+        # refigeage complet. Elle couvre TOUT recul de rang, pas seulement le
+        # passage à « non documentée ».
+        import ingerer  # noqa: E402
+        # Saintes est « analysée », Brax « rattachée », Aucamville « non documentée ».
+        for insee, nouveau, attendu, quoi in [
+            ("17415", "non_documentee", True, "analysée → non documentée est un recul"),
+            ("17415", "rattachee_reseau", True,
+             "analysée → rattachée est un recul (bulletin propre hors fenêtre, "
+             "repli réseau dans la fenêtre)"),
+            ("17415", "analysee", False,
+             "analysée → analysée s'écrit : c'est ainsi qu'un bulletin plus récent entre"),
+            ("31088", "non_documentee", True, "rattachée → non documentée est un recul"),
+            ("31088", "analysee", False, "rattachée → analysée est un progrès, ça s'écrit"),
+            ("31035", "non_documentee", False,
+             "non documentée → non documentée n'est pas un recul, ça s'écrit"),
+            ("99999", "non_documentee", False,
+             "une commune sans ligne sous cette version n'est pas concernée"),
+        ]:
+            verifie(ingerer.serait_un_recul(con, insee, nouveau, v1) is attendu, quoi)
 
         con.close()
     finally:

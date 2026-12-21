@@ -1,5 +1,34 @@
 # Reprise — état au 8 août 2026
 
+> **21 décembre 2026 — RAFRAÎCHISSEMENT MENSUEL : (a) et (b) FAITS, ESSAI SUR
+> 09 + 23 LANCÉ SUR LE VPS.** Les 96 départements attendent le feu vert de
+> Yannick sur le bilan de l'essai.
+>
+> **(a) mesuré** sur la base de production (175 311 complets, 2016-01-04 →
+> 2026-06-30) : écart entre bulletins complets successifs d'une même
+> installation, médiane 178 j, p90 515, p95 727 ; 85,8 % ≤ 14 mois (91,6 %
+> depuis 2023). Mais **7 209 des 14 467 communes analysées ont leur bulletin
+> retenu hors d'une fenêtre de 14 mois** : la fenêtre ne protège rien, c'est la
+> garde qui protège. 14 mois est gardé pour contenir les retards de publication
+> depuis la dernière moisson (août).
+>
+> **Deux défauts du code du 24 septembre corrigés avant tout passage réel** :
+> la garde était dans `figer.py` (haché → aurait bloqué tout figeage jusqu'à un
+> refigeage de ~37 h) et ne visait que `non_documentee` (le recul analysée →
+> rattachée passait). Elle vit dans `ingerer.serait_un_recul`, couvre tout recul
+> de rang ; `figer.py` est revenu à l'empreinte de production `1e4e2898dbac`.
+>
+> **(b)** : `outils/rafraichir.sh` + `outils/bilan_rafraichissement.py`, suite
+> des gestes dans `docs/EXPLOITATION.md` §5bis. 24 départements sans journal de
+> moisson sur le VPS (liste au §5bis) — 09 en fait partie, 23 non : l'essai
+> couvre les deux cas.
+>
+> **Pour lire l'essai** : `ssh observatoire 'tail -60
+> ~/observatoire-potabilite/data/journal/rafraichissement-09-23-*.log'`. Ce qui
+> décide du feu vert : reculs = 0, nouveaux bulletins tous figés, nombre et
+> dates des nouveaux, durée et nombre d'appels de la moisson (pour extrapoler
+> aux 96). Rien n'est construit ni publié par l'essai.
+
 > **24 septembre 2026 — CHANTIER OUVERT : RAFRAÎCHISSEMENT MENSUEL DU CORPUS,
 > CODE ÉCRIT ET VALIDÉ EN LOCAL, PAS ENCORE DÉPLOYÉ.** Yannick a demandé un
 > moyen de retrouver, chaque mois, les nouveaux bulletins complets publiés par
