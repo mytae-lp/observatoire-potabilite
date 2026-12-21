@@ -32,6 +32,10 @@ DEPTS="$1"
 cd ~/observatoire-potabilite || exit 1
 H=$(date +%F_%Hh%M)
 ETIQ=$(echo "$DEPTS" | tr ',' '-')
+# 96 codes accolés dépassent les 255 caractères d'un nom de fichier : le
+# journal ne s'ouvrait pas et le script mourait sans trace (21 décembre 2026).
+N=$(echo "$DEPTS" | tr ',' '\n' | wc -l)
+[ "$N" -gt 6 ] && ETIQ="${N}-departements"
 L=data/journal/rafraichissement-$ETIQ-$H.log
 S=~/sauvegardes/rafraichissement-$ETIQ-$H
 exec > >(tee -a "$L") 2>&1
