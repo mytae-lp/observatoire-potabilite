@@ -4734,3 +4734,19 @@ par lots de 5, au signal de Yannick (coût mesuré : 160 000 à 230 000 tokens
 l'unité, avant la passe de sourçage). Extraits lus sur des pages web à recontrôler
 sur l'original avant publication. Identités du flufénacet et du S-métolachlore à
 revoir (statut européen), après lecture des règlements.
+
+### Lot 1 validé — 22 décembre 2026, au soir
+
+Nitrates, glyphosate, atrazine, plomb, PFOA : validés par Yannick, à publier avec
+les trois pilotes. **Lot suivant : le 23 décembre, à son signal.** Restent 110
+substances (`data/etudes/substances_enrichies/liste_lot1.csv`, hors git), environ
+220 000 tokens l'unité. Consigne : `sortie/CONSIGNE_FICHE_SUBSTANCE.md`. Un fichier
+neuf porte `"brouillon": true` jusqu'à la relecture de Yannick.
+
+À reprendre :
+- nitrates : arrêt CJUE du 17/12/2026, C-154/25, retiré de la page. Lu seulement
+  dans une copie de cabinet d'avocats, à remettre une fois le texte officiel lu ;
+- plomb : la ligne du référentiel (5 µg/L au 01/01/2036) ne dit pas que cette
+  limite vaut en amont des installations privées, le robinet restant à 10 (arrêté
+  du 30/12/2022). Décision de Yannick, car la modifier force un refigeage ;
+- glyphosate : arrêts du Tribunal de l'UE de novembre et décembre 2026, pourvois à suivre.

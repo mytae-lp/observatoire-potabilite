@@ -1,5 +1,4 @@
 {
- "brouillon": true,
  "libelles": [
   "Nitrates (en NO3)"
  ],
@@ -222,17 +221,6 @@
    "url": "https://boe.es/doue/2026/288/L00001-00006.pdf",
    "citation": "hasta un límite adicional separado de 80 kg de nitrógeno por hectárea y año",
    "fiabilite": "verifie"
-  },
-  {
-   "rubrique": "statut",
-   "cle": "Union européenne",
-   "date": "2026-12-17",
-   "date_fin": "",
-   "texte": "La Cour de justice de l'Union européenne juge que la France a manqué à la directive sur l'eau potable à propos des nitrates. L'eau n'était pas conforme dans 102 unités de distribution, sur 107 examinées.",
-   "source": "CJUE, 17 décembre 2026, Commission c/ France, C-154/25 (texte recopié par un cabinet d'avocats)",
-   "url": "https://kohenavocats.com/jurisprudences/arret-de-la-cour-neuvieme-chambre-du-17-decembre-2026-commission-europeenne-contre-republique-francaise-c-154-25/",
-   "citation": "La République française a manqué aux obligations qui lui incombent en vertu de l’article 4, paragraphe 1, de la directive (UE) 2020/2184",
-   "fiabilite": "a_verifier"
   },
   {
    "rubrique": "statut",
