@@ -1,5 +1,15 @@
 # Reprise — état au 8 août 2026
 
+> **22 décembre 2026, 19 h — DOSSIER 01 : étude des retraits et de la LQ,
+> outillage en place, rien de publié.** Trois scripts d'étude, lecture seule :
+> `src/etude_retraits_quantifies.py` (lancé sur le VPS à 17 h 10),
+> `src/verif_retraits_quantifies_hubeau.py` (contrôle Hub'Eau tous bulletins),
+> `src/etude_aveuglement.py` (LQ qui remonte au-dessus de la limite : on
+> continue de mesurer sans pouvoir conclure, §2.4 — testé en local, **à lancer
+> sur le VPS** quand la base est libre). Les résultats, les cas et la file
+> d'attente de l'enquête sont dans la reprise PRIVÉE
+> `data/etudes/REPRISE_ENQUETE_01.md` (hors dépôt, sauvegardée sur le VPS).
+
 > **22 décembre 2026, 12 h 13 — RAFRAÎCHISSEMENT DES 96 DÉPARTEMENTS TERMINÉ,
 > base LIBRE, RIEN DE CONSTRUIT NI PUBLIÉ.** `outils/rafraichir.sh` sorti en
 > 0 après 1 314 min (lancé le 21/12 à 14 h 18). Moisson 573 min, 96 035 appels
