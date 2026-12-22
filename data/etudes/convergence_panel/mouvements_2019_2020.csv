@@ -1,0 +1,1766 @@
+dept;sens;parametre;libelle;famille;mesures;quantifiees;depassements;communes_quantifiees
+09;sort;2009;Fipronil;pesticide;496;1;0;1
+09;sort;1112;Benfluraline;pesticide;496;0;0;0
+09;sort;1134;Chlorméphos;pesticide;496;0;0;0
+09;sort;1280;Triadimenol;pesticide;496;0;0;0
+09;sort;1474;Chlorprophame;pesticide;496;0;0;0
+09;sort;1535;Propoxur;pesticide;496;0;0;0
+09;sort;1584;Biphényle;organique;496;0;0;0
+09;sort;1751;Bromates;sous-produit desinfection;252;0;0;0
+09;sort;1859;Bromadiolone;pesticide;496;0;0;0
+09;sort;1891;Quinalphos;pesticide;496;0;0;0
+09;sort;2023;Flumioxazine;pesticide;496;0;0;0
+09;sort;2029;Roténone;pesticide;496;0;0;0
+09;sort;2095;Clodinafop-propargyl;pesticide;485;0;0;0
+09;sort;2097;Chloroméquat chlorure (utiliser CLMQ);pesticide;496;0;0;0
+09;sort;5416;Pymétrozine;pesticide;496;0;0;0
+09;sort;5499;Pyriproxyfen;pesticide;485;0;0;0
+09;sort;5567;Cyazofamide;pesticide;496;0;0;0
+09;sort;6393;Flonicamide;pesticide;496;0;0;0
+09;sort;6394;Penoxsulam;pesticide;485;0;0;0
+09;sort;7460;Benthiavalicarbe-isopropyl;pesticide;485;0;0;0
+09;entre;6488;pH d'équilibre à la t° échantillon;mineral;683;683;0;155
+09;entre;6374;Nitrates/50 + Nitrites/3;;683;671;0;154
+09;entre;1327;Hydrogénocarbonates;mineral;683;603;0;146
+09;entre;5478;Diphenylamine;pesticide;693;7;0;7
+09;entre;1763;Ethidimuron;pesticide;693;5;0;3
+09;entre;1713;Thiabendazole;pesticide;693;4;0;3
+09;entre;1523;Perméthrine;pesticide;693;3;0;3
+09;entre;1500;Fénuron;pesticide;693;1;0;1
+09;entre;1176;Dinoterbe;pesticide;693;0;0;0
+09;entre;1185;Fénarimol;pesticide;693;0;0;0
+09;entre;1211;Mancozèbe;pesticide;203;0;0;0
+09;entre;1230;Ométhoate;pesticide;693;0;0;0
+09;entre;1235;Pentachlorophénol;pesticide;693;0;0;0
+09;entre;1328;Carbonates;mineral;683;0;0;0
+09;entre;1490;Dinitrocrésol;pesticide;693;0;0;0
+09;entre;1503;Flutriafol;pesticide;693;0;0;0
+09;entre;1655;Dichloropropane-1,2;organique;108;0;0;0
+09;entre;1687;Bénalaxyl;pesticide;693;0;0;0
+09;entre;1695;Imazaméthabenz;pesticide;687;0;0;0
+09;entre;1708;Piclorame;pesticide;693;0;0;0
+09;entre;1718;Thirame;pesticide;203;0;0;0
+09;entre;1748;Heptachlore époxyde cis;pesticide;693;0;0;0
+09;entre;1749;Heptachlore époxyde trans;pesticide;693;0;0;0
+09;entre;1871;Diniconazole;pesticide;693;0;0;0
+09;entre;1966;Dithianon;pesticide;693;0;0;0
+09;entre;1970;Acifluorfen;pesticide;693;0;0;0
+09;entre;2750;Mecoprop-1-octyl ester;pesticide;693;0;0;0
+09;entre;2924;Benfuracarbe;pesticide;693;0;0;0
+09;entre;2974;S-Métolachlore;pesticide;108;0;0;0
+09;entre;5554;Chlormequat;pesticide;693;0;0;0
+09;entre;5645;Hydrazide maleïque;pesticide;693;0;0;0
+09;entre;5806;Paraoxon;pesticide;693;0;0;0
+09;entre;6284;Terbuméton et ses métabolites;;108;0;0;0
+11;sort;CO2 libre calculé;CO2 libre calculé;mineral;599;599;0;201
+11;sort;1309;Coloration;organoleptique;826;21;12;14
+11;sort;1584;Biphényle;organique;833;11;0;8
+11;sort;1042;Bact. et spores sulfito-rédu./100ml;;832;7;0;6
+11;sort;1780;Xylènes (ortho+para+méta);organique;598;4;0;4
+11;sort;1292;Xylène ortho;organique;598;3;0;3
+11;sort;1195;Trichlorofluorométhane;organique;598;2;0;1
+11;sort;1294;Xylène para;organique;598;2;0;2
+11;sort;1847;Phosphate de tributyle;organique;830;2;0;2
+11;sort;1166;Dichlorobenzène-1,4;organique;598;1;0;1
+11;sort;1168;Dichlorométhane;organique;598;1;0;1
+11;sort;1276;Tétrachlorure de carbone;organique;598;1;0;1
+11;sort;1474;Chlorprophame;pesticide;833;1;0;1
+11;sort;5723;Chlorthiophos;pesticide;827;1;0;1
+11;sort;1093;Thiodicarbe;pesticide;830;0;0;0
+11;sort;1100;Acéphate;pesticide;830;0;0;0
+11;sort;1102;Aldicarbe;pesticide;830;0;0;0
+11;sort;1110;Azinphos éthyl;pesticide;830;0;0;0
+11;sort;1111;Azinphos méthyl;pesticide;830;0;0;0
+11;sort;1112;Benfluraline;pesticide;833;0;0;0
+11;sort;1121;Bromochlorométhane;organique;598;0;0;0
+11;sort;1123;Bromophos éthyl;pesticide;830;0;0;0
+11;sort;1124;Bromophos méthyl;pesticide;830;0;0;0
+11;sort;1131;Carbophénotion;pesticide;830;0;0;0
+11;sort;1132;Chlordane;pesticide;830;0;0;0
+11;sort;1134;Chlorméphos;pesticide;833;0;0;0
+11;sort;1142;2,4-DB;pesticide;830;0;0;0
+11;sort;1153;Demeton S méthyl;pesticide;830;0;0;0
+11;sort;1154;Deméton S méthyl sulfoné;pesticide;830;0;0;0
+11;sort;1156;Diallate;pesticide;830;0;0;0
+11;sort;1159;Dichlofenthion;pesticide;830;0;0;0
+11;sort;1160;Dichloroéthane-1,1;organique;598;0;0;0
+11;sort;1162;Dichloroéthylène-1,1;organique;598;0;0;0
+11;sort;1163;Dichloroéthylène-1,2 total;organique;598;0;0;0
+11;sort;1164;Dichlorobenzène-1,3;organique;598;0;0;0
+11;sort;1165;Dichlorobenzène-1,2;organique;598;0;0;0
+11;sort;1182;EPTC;pesticide;830;0;0;0
+11;sort;1183;Ethion;pesticide;830;0;0;0
+11;sort;1186;Fenchlorphos;pesticide;830;0;0;0
+11;sort;1193;Fluvalinate-tau;pesticide;830;0;0;0
+11;sort;1196;Fréon 113;organique;598;0;0;0
+11;sort;1213;2,4-MCPB;pesticide;830;0;0;0
+11;sort;1226;Mévinphos;pesticide;830;0;0;0
+11;sort;1228;Monuron;pesticide;830;0;0;0
+11;sort;1229;Nitrofène;pesticide;830;0;0;0
+11;sort;1236;Phenmédiphame;pesticide;830;0;0;0
+11;sort;1237;Phosalone;pesticide;830;0;0;0
+11;sort;1238;Phosphamidon;pesticide;830;0;0;0
+11;sort;1239;PCB 28;organique;830;0;0;0
+11;sort;1240;PCB 35;organique;830;0;0;0
+11;sort;1241;PCB 52;organique;830;0;0;0
+11;sort;1242;PCB 101;organique;830;0;0;0
+11;sort;1243;PCB 118;organique;830;0;0;0
+11;sort;1244;PCB 138;organique;830;0;0;0
+11;sort;1245;PCB 153;organique;830;0;0;0
+11;sort;1246;PCB 180;organique;830;0;0;0
+11;sort;1258;Pyrazophos;pesticide;830;0;0;0
+11;sort;1259;Pyridate;pesticide;825;0;0;0
+11;sort;1260;Pyrimiphos éthyl;pesticide;830;0;0;0
+11;sort;1261;Pyrimiphos méthyl;pesticide;830;0;0;0
+11;sort;1270;Tétrachloroéthane-1,1,1,2;organique;598;0;0;0
+11;sort;1271;Tétrachloroéthane-1,1,2,2;organique;598;0;0;0
+11;sort;1277;Tétrachlorvinphos;pesticide;830;0;0;0
+11;sort;1278;Toluène;organique;598;0;0;0
+11;sort;1280;Triadimenol;pesticide;833;0;0;0
+11;sort;1281;Triallate;pesticide;830;0;0;0
+11;sort;1283;Trichloro-1,2,4-benzène;organique;598;0;0;0
+11;sort;1284;Trichloroéthane-1,1,1;organique;598;0;0;0
+11;sort;1285;Trichloroéthane-1,1,2;organique;598;0;0;0
+11;sort;1293;Xylène méta;organique;598;0;0;0
+11;sort;1308;Amitraze;pesticide;825;0;0;0
+11;sort;1310;Acrinathrine;pesticide;830;0;0;0
+11;sort;1329;Bendiocarbe;pesticide;830;0;0;0
+11;sort;1336;Chlorbufame;pesticide;825;0;0;0
+11;sort;1341;Chloroneb;organique;830;0;0;0
+11;sort;1353;Chlorsulfuron;pesticide;830;0;0;0
+11;sort;1360;Dichlofluanide;pesticide;825;0;0;0
+11;sort;1402;Diethofencarbe;pesticide;830;0;0;0
+11;sort;1456;Dichloroéthylène-1,2 cis;organique;598;0;0;0
+11;sort;1467;Chlorobenzène;organique;598;0;0;0
+11;sort;1479;Dibromo-1,2-chloro-3propane;pesticide;598;0;0;0
+11;sort;1485;Dichlorodifluorométhane;organique;598;0;0;0
+11;sort;1488;Diflubenzuron;pesticide;830;0;0;0
+11;sort;1491;Dinoseb;pesticide;830;0;0;0
+11;sort;1492;Disyston;pesticide;830;0;0;0
+11;sort;1497;Ethylbenzène;organique;598;0;0;0
+11;sort;1498;Dibromoéthane-1,2;organique;598;0;0;0
+11;sort;1499;Phénamiphos;pesticide;830;0;0;0
+11;sort;1501;Fluométuron;pesticide;830;0;0;0
+11;sort;1502;Bioresmethrine;pesticide;830;0;0;0
+11;sort;1509;Mésitylène;organique;598;0;0;0
+11;sort;1511;Méthoxychlore;pesticide;830;0;0;0
+11;sort;1512;Méthyl tert-buthyl Ether;organique;598;0;0;0
+11;sort;1513;Dibromométhane;organique;598;0;0;0
+11;sort;1516;Naled;pesticide;830;0;0;0
+11;sort;1520;Néburon;pesticide;830;0;0;0
+11;sort;1525;Phorate;pesticide;830;0;0;0
+11;sort;1530;Bromométhane;organique;598;0;0;0
+11;sort;1531;Buturon;pesticide;830;0;0;0
+11;sort;1532;Propanil;pesticide;830;0;0;0
+11;sort;1533;Propétamphos;pesticide;830;0;0;0
+11;sort;1535;Propoxur;pesticide;833;0;0;0
+11;sort;1538;Quintozène;pesticide;830;0;0;0
+11;sort;1539;Fénoprop;pesticide;830;0;0;0
+11;sort;1541;Styrène;organique;598;0;0;0
+11;sort;1542;Thébuthiuron;pesticide;830;0;0;0
+11;sort;1550;Déméton;pesticide;825;0;0;0
+11;sort;1600;Chloro-4-toluène;organique;598;0;0;0
+11;sort;1601;Chloro-3-toluène;organique;598;0;0;0
+11;sort;1602;Chloro-2-toluène;organique;598;0;0;0
+11;sort;1609;Pseudocumène;organique;598;0;0;0
+11;sort;1610;Butyl benzène sec;organique;598;0;0;0
+11;sort;1611;tert-butylbenzene;organique;598;0;0;0
+11;sort;1624;PCB 209;organique;830;0;0;0
+11;sort;1625;PCB 194;organique;830;0;0;0
+11;sort;1626;PCB 170;organique;830;0;0;0
+11;sort;1627;PCB 105;organique;830;0;0;0
+11;sort;1628;PCB 44;organique;830;0;0;0
+11;sort;1629;Trichloro-1,3,5-benzène;organique;598;0;0;0
+11;sort;1630;Trichloro-1,2,3-benzène;organique;598;0;0;0
+11;sort;1632;Bromobenzène;organique;598;0;0;0
+11;sort;1633;Cumène;organique;598;0;0;0
+11;sort;1652;Hexachlorobutadiène (pesticide);organique;598;0;0;0
+11;sort;1653;Dichloropropène-2,3;organique;598;0;0;0
+11;sort;1654;Dichloropropane-1,3;pesticide;598;0;0;0
+11;sort;1656;Hexachloroéthane (pesticide);organique;598;0;0;0
+11;sort;1657;Triazophos;pesticide;830;0;0;0
+11;sort;1659;Terbacile;pesticide;830;0;0;0
+11;sort;1671;Méthamidophos;pesticide;830;0;0;0
+11;sort;1674;Fonofos;pesticide;830;0;0;0
+11;sort;1682;Coumaphos;pesticide;830;0;0;0
+11;sort;1683;Chloroxuron;pesticide;830;0;0;0
+11;sort;1684;Chlorophacinone;pesticide;830;0;0;0
+11;sort;1685;Bromopropylate;pesticide;830;0;0;0
+11;sort;1696;Cycluron;pesticide;830;0;0;0
+11;sort;1698;Dimétilan;pesticide;830;0;0;0
+11;sort;1701;Fenvalérate;pesticide;830;0;0;0
+11;sort;1704;Imazalile;pesticide;830;0;0;0
+11;sort;1710;Promécarbe;pesticide;830;0;0;0
+11;sort;1714;Thiazfluron;pesticide;830;0;0;0
+11;sort;1727;Dichloroéthylène-1,2 trans;organique;598;0;0;0
+11;sort;1736;Chlorométhane;organique;598;0;0;0
+11;sort;1748;Heptachlore époxyde cis;pesticide;830;0;0;0
+11;sort;1749;Heptachlore époxyde trans;pesticide;830;0;0;0
+11;sort;1758;Chlordane gamma;pesticide;830;0;0;0
+11;sort;1764;Thiobencarde;pesticide;830;0;0;0
+11;sort;1774;Trichlorobenzènes (Total);organique;598;0;0;0
+11;sort;1802;Triforine;pesticide;830;0;0;0
+11;sort;1804;Methiocarb sulfoxyde;pesticide;827;0;0;0
+11;sort;1806;Aldicarbe sulfoxyde;pesticide;830;0;0;0
+11;sort;1807;Aldicarbe sulfoné;pesticide;830;0;0;0
+11;sort;1808;Sethoxydim;pesticide;827;0;0;0
+11;sort;1809;Esfenvalérate;pesticide;830;0;0;0
+11;sort;1829;Isofenvos;pesticide;830;0;0;0
+11;sort;1833;Haloxyfop éthoxyéthyl;pesticide;830;0;0;0
+11;sort;1834;Dichloropropylène-1,3 cis;pesticide;598;0;0;0
+11;sort;1835;Dichloropropylène-1,3 trans;pesticide;598;0;0;0
+11;sort;1836;Isobutylbenzène;organique;598;0;0;0
+11;sort;1837;Propylbenzène-n;organique;598;0;0;0
+11;sort;1840;Flamprop-isopropyl;pesticide;830;0;0;0
+11;sort;1850;Oxamyl;pesticide;830;0;0;0
+11;sort;1853;Chloroéthane;organique;598;0;0;0
+11;sort;1855;Butyl benzène-n;organique;598;0;0;0
+11;sort;1856;Cymène-p;organique;598;0;0;0
+11;sort;1857;Triméthylbenzène-1,2,3;organique;598;0;0;0
+11;sort;1859;Bromadiolone;pesticide;833;0;0;0
+11;sort;1861;Bupirimate;pesticide;830;0;0;0
+11;sort;1862;Buprofézine;pesticide;830;0;0;0
+11;sort;1864;Carbosulfan;pesticide;830;0;0;0
+11;sort;1865;Chinométhionate;pesticide;830;0;0;0
+11;sort;1868;Clofentézine;pesticide;830;0;0;0
+11;sort;1870;Diméfuron;pesticide;830;0;0;0
+11;sort;1873;EPN;pesticide;830;0;0;0
+11;sort;1874;Ethiophencarbe;pesticide;830;0;0;0
+11;sort;1875;Hexaflumuron;pesticide;830;0;0;0
+11;sort;1876;Hexythiazox;pesticide;830;0;0;0
+11;sort;1878;Mépronil;pesticide;830;0;0;0
+11;sort;1880;Monocrotophos;pesticide;830;0;0;0
+11;sort;1883;Nuarimol;pesticide;830;0;0;0
+11;sort;1885;PCB 149;organique;830;0;0;0
+11;sort;1886;PCB 31;organique;830;0;0;0
+11;sort;1887;Pencycuron;pesticide;830;0;0;0
+11;sort;1889;Profénofos;pesticide;830;0;0;0
+11;sort;1890;Pyridabène;pesticide;830;0;0;0
+11;sort;1891;Quinalphos;pesticide;833;0;0;0
+11;sort;1893;Siduron;pesticide;830;0;0;0
+11;sort;1894;Sulfotepp;pesticide;830;0;0;0
+11;sort;1896;Tébufenpyrad;pesticide;830;0;0;0
+11;sort;1897;Teflubenzuron;pesticide;830;0;0;0
+11;sort;1900;Tetradifon;pesticide;830;0;0;0
+11;sort;1902;Triflumuron;pesticide;830;0;0;0
+11;sort;1908;Furalaxyl;pesticide;830;0;0;0
+11;sort;1909;Haloxyfop-méthyl (R);pesticide;830;0;0;0
+11;sort;1910;Hepténophos;pesticide;830;0;0;0
+11;sort;1912;Métosulam;pesticide;830;0;0;0
+11;sort;1914;Triasulfuron;pesticide;830;0;0;0
+11;sort;1949;Pretilachlore;pesticide;830;0;0;0
+11;sort;1968;Mefenacet;pesticide;830;0;0;0
+11;sort;1972;Propaquizafop;pesticide;830;0;0;0
+11;sort;1974;Fluridone;pesticide;830;0;0;0
+11;sort;1976;Isazophos;pesticide;830;0;0;0
+11;sort;2009;Fipronil;pesticide;833;0;0;0
+11;sort;2014;Azaconazole;pesticide;830;0;0;0
+11;sort;2015;Azamétiphos;pesticide;830;0;0;0
+11;sort;2016;Chlorbromuron;pesticide;830;0;0;0
+11;sort;2019;Coumatétralyl;pesticide;830;0;0;0
+11;sort;2023;Flumioxazine;pesticide;833;0;0;0
+11;sort;2024;Flurprimidol;pesticide;830;0;0;0
+11;sort;2025;Iodofenphos;pesticide;830;0;0;0
+11;sort;2027;Ofurace;pesticide;830;0;0;0
+11;sort;2029;Roténone;pesticide;833;0;0;0
+11;sort;2046;HCH epsilon;pesticide;830;0;0;0
+11;sort;2047;Haloxyfop;pesticide;830;0;0;0
+11;sort;2065;3-Chloropropène;organique;598;0;0;0
+11;sort;2069;Quizalofop;pesticide;830;0;0;0
+11;sort;2070;Quizalofop éthyle;pesticide;830;0;0;0
+11;sort;2071;Thiométon;pesticide;830;0;0;0
+11;sort;2090;Imazapyr;pesticide;830;0;0;0
+11;sort;2096;Trinéxapac-éthyl;pesticide;830;0;0;0
+11;sort;2534;Prosulfuron;pesticide;830;0;0;0
+11;sort;2545;Paclobutrazole;pesticide;830;0;0;0
+11;sort;2565;Flupyrsulfuron-méthyle;pesticide;830;0;0;0
+11;sort;2567;Furathiocarbe;pesticide;830;0;0;0
+11;sort;2568;Méfluidide;pesticide;830;0;0;0
+11;sort;2611;Chloroprène;organique;598;0;0;0
+11;sort;2673;Ethyl tert-buthyl ether;organique;598;0;0;0
+11;sort;2741;Iodocarb;pesticide;827;0;0;0
+11;sort;2742;Fénazaquin;pesticide;830;0;0;0
+11;sort;2744;Fosthiazate;pesticide;830;0;0;0
+11;sort;2745;MCPA-1-butyl ester;pesticide;827;0;0;0
+11;sort;2748;MCPA-ethyl ester;pesticide;827;0;0;0
+11;sort;2749;MCPA-methyl ester;pesticide;827;0;0;0
+11;sort;2751;MCPP-2,4,4-trimethylpentyl ester;pesticide;827;0;0;0
+11;sort;2752;MCPP-2-butoxyethyl ester;pesticide;827;0;0;0
+11;sort;2753;MCPP- 2-ethylhexyl ester;pesticide;827;0;0;0
+11;sort;2754;MCPP-2 otyl ester;pesticide;827;0;0;0
+11;sort;2755;MCPP-methyl ester;pesticide;827;0;0;0
+11;sort;2806;Foramsulfuron;pesticide;830;0;0;0
+11;sort;2807;Isoxadifen-éthyle;pesticide;830;0;0;0
+11;sort;2810;Florasulam;pesticide;830;0;0;0
+11;sort;2847;1-(4-isopropylphenyl)-urée;pesticide;830;0;0;0
+11;sort;2858;Zoxamide;pesticide;830;0;0;0
+11;sort;2860;Imizaquine;pesticide;830;0;0;0
+11;sort;2870;Mecoprop-n/iso-butyl ester (mélange);pesticide;827;0;0;0
+11;sort;2871;Ioxynil-méthyl;pesticide;830;0;0;0
+11;sort;2872;2,4-D-isopropyl ester;pesticide;827;0;0;0
+11;sort;2873;2,4-D-methyl ester;pesticide;827;0;0;0
+11;sort;2898;Tricyclazole;pesticide;830;0;0;0
+11;sort;2925;Xylenes (méta + para);organique;375;0;0;0
+11;sort;2930;Mefenpyr diethyl;pesticide;830;0;0;0
+11;sort;2937;Azimsulfuron;pesticide;830;0;0;0
+11;sort;2941;Endrine aldéhyde;pesticide;830;0;0;0
+11;sort;2966;Chlorthal-diméthyl;pesticide;830;0;0;0
+11;sort;2972;Coumafène;pesticide;830;0;0;0
+11;sort;2975;Carboxine;pesticide;830;0;0;0
+11;sort;2980;Desmediphame;pesticide;830;0;0;0
+11;sort;2981;Dichorophène;pesticide;830;0;0;0
+11;sort;2982;Difenacoum;pesticide;830;0;0;0
+11;sort;2983;Difethialone;pesticide;830;0;0;0
+11;sort;2984;Fluazinam;pesticide;830;0;0;0
+11;sort;2985;Flutolanil;pesticide;830;0;0;0
+11;sort;2991;Triflusulfuron-methyl;pesticide;830;0;0;0
+11;sort;2992;Triticonazole;pesticide;830;0;0;0
+11;sort;3164;PCB 18;organique;830;0;0;0
+11;sort;3209;Betacyfluthrine;pesticide;830;0;0;0
+11;sort;3268;DDT somme;pesticide;830;0;0;0
+11;sort;5413;Tecnazene;pesticide;827;0;0;0
+11;sort;5416;Pymétrozine;pesticide;833;0;0;0
+11;sort;5475;Thiofanox sulfoxyde;pesticide;827;0;0;0
+11;sort;5476;Thiofanox sulfone;pesticide;827;0;0;0
+11;sort;5481;Cinosulfuron;pesticide;830;0;0;0
+11;sort;5483;Indoxacarbe;pesticide;830;0;0;0
+11;sort;5499;Pyriproxyfen;pesticide;833;0;0;0
+11;sort;5507;Sulfomethuron-methyl;pesticide;830;0;0;0
+11;sort;5508;Halosulfuron-methyl;pesticide;830;0;0;0
+11;sort;5509;Pyraflufen éthyl;pesticide;827;0;0;0
+11;sort;5510;Oxasulfuron;pesticide;830;0;0;0
+11;sort;5512;Bensulfuron-methyl;pesticide;830;0;0;0
+11;sort;5522;Chlorimuron-ethyl;pesticide;830;0;0;0
+11;sort;5523;Aminocarbe;pesticide;827;0;0;0
+11;sort;5524;Difenoxuron;pesticide;830;0;0;0
+11;sort;5525;Dicrotophos;pesticide;827;0;0;0
+11;sort;5527;Ethoxysulfuron;pesticide;830;0;0;0
+11;sort;5528;Ethiofencarb sulfone;pesticide;827;0;0;0
+11;sort;5529;Ethametsulfuron-methyl;pesticide;830;0;0;0
+11;sort;5531;Desmethyl-pirimicarb;pesticide;827;0;0;0
+11;sort;5532;Pirimicarb formamido desméthyl;pesticide;827;0;0;0
+11;sort;5533;Mépanipyrim;pesticide;830;0;0;0
+11;sort;5553;Chlorfenson;pesticide;827;0;0;0
+11;sort;5568;Cycloate;pesticide;827;0;0;0
+11;sort;5569;Cyhalofop butyl;pesticide;827;0;0;0
+11;sort;5581;Acibenzolar s méthyl;pesticide;827;0;0;0
+11;sort;5602;Propoxycarbazone-sodium;pesticide;830;0;0;0
+11;sort;5606;Pyridaphenthion;pesticide;827;0;0;0
+11;sort;5609;Silthiofam;pesticide;827;0;0;0
+11;sort;5625;Etoxazole;pesticide;822;0;0;0
+11;sort;5627;Fenizon;pesticide;827;0;0;0
+11;sort;5654;Metrafenone;pesticide;827;0;0;0
+11;sort;5665;Picolinafen;pesticide;827;0;0;0
+11;sort;5675;Tolclofos-methyl;pesticide;827;0;0;0
+11;sort;5695;Trimethacarbe;pesticide;827;0;0;0
+11;sort;5697;Amidithion;pesticide;827;0;0;0
+11;sort;5710;Butamifos;pesticide;827;0;0;0
+11;sort;5724;Crotoxyphos;pesticide;827;0;0;0
+11;sort;5725;Crufomate;pesticide;827;0;0;0
+11;sort;5726;Cyanofenphos;pesticide;827;0;0;0
+11;sort;5743;Dioxacarbe;pesticide;827;0;0;0
+11;sort;5745;Ditalimfos;pesticide;827;0;0;0
+11;sort;5751;Edifenphos;pesticide;827;0;0;0
+11;sort;5760;Etrimfos;pesticide;830;0;0;0
+11;sort;5761;Famphur;pesticide;827;0;0;0
+11;sort;5763;Fenobucarbe;pesticide;827;0;0;0
+11;sort;5777;Iprobenfos (IBP);pesticide;827;0;0;0
+11;sort;5781;Isoprocarb;pesticide;827;0;0;0
+11;sort;5784;Isoxathion;pesticide;827;0;0;0
+11;sort;5787;Malaoxon;pesticide;827;0;0;0
+11;sort;5789;Mecarbam;pesticide;827;0;0;0
+11;sort;5791;Mephosfolan;pesticide;827;0;0;0
+11;sort;5792;Méthacrifos;pesticide;830;0;0;0
+11;sort;5796;Metolcarb;pesticide;827;0;0;0
+11;sort;5813;Phentoate;pesticide;830;0;0;0
+11;sort;5819;Piperophos;pesticide;827;0;0;0
+11;sort;5826;Pyributicarb;pesticide;827;0;0;0
+11;sort;5831;Sulprofos;pesticide;827;0;0;0
+11;sort;5837;Tetrasul;pesticide;827;0;0;0
+11;sort;5840;Merphos;pesticide;827;0;0;0
+11;sort;5922;Tiocarbazil;pesticide;827;0;0;0
+11;sort;5930;Daimuron;pesticide;830;0;0;0
+11;sort;5969;Forchlorfenuron;pesticide;830;0;0;0
+11;sort;5970;Fenothiocarbe;pesticide;827;0;0;0
+11;sort;6386;Pyrazosulfuron éthyl;pesticide;830;0;0;0
+11;sort;6393;Flonicamide;pesticide;830;0;0;0
+11;sort;6394;Penoxsulam;pesticide;830;0;0;0
+11;sort;6398;Propamocarbe;pesticide;830;0;0;0
+11;sort;6497;Somme  DDT, DDD, DDE;pesticide;830;0;0;0
+11;sort;6530;Pyrazoxyfen;pesticide;830;0;0;0
+11;sort;6534;Ethiofencarb sulfoxyde;pesticide;827;0;0;0
+11;sort;6539;Flamprop-méthyl;pesticide;827;0;0;0
+11;sort;6545;Fluazifop;pesticide;827;0;0;0
+11;sort;6552;2,4-D-butotyl;pesticide;827;0;0;0
+11;sort;6594;Anilophos;pesticide;827;0;0;0
+11;sort;6595;Bensulide;pesticide;827;0;0;0
+11;sort;6611;Pyraclofos;pesticide;827;0;0;0
+11;sort;6942;2,4-D 2-Ethylhexyl;pesticide;827;0;0;0
+11;sort;6947;Parathions (éthyl+méthyl);pesticide;830;0;0;0
+11;sort;6964;Propaphos;pesticide;827;0;0;0
+11;sort;6972;Diméthylvinphos;pesticide;822;0;0;0
+11;sort;7038;Butilate;pesticide;827;0;0;0
+11;sort;7142;Dimépipérate;pesticide;827;0;0;0
+11;sort;7143;Mexacarbate;pesticide;827;0;0;0
+11;sort;7422;Proquinazid;pesticide;827;0;0;0
+11;sort;7431;Polychlorobiphéniles indicateurs;organique;830;0;0;0
+11;sort;7441;Furilazole;pesticide;830;0;0;0
+11;sort;7442;Proximphan;pesticide;827;0;0;0
+11;sort;7460;Benthiavalicarbe-isopropyl;pesticide;830;0;0;0
+11;sort;7482;Uniconazole;pesticide;830;0;0;0
+11;sort;7501;Allyxycarbe;pesticide;827;0;0;0
+11;sort;7502;Bufencarbe;pesticide;822;0;0;0
+11;sort;7503;Cythioate;pesticide;827;0;0;0
+11;sort;7505;Karbutilate;pesticide;827;0;0;0
+11;sort;7508;Ipconazole;pesticide;827;0;0;0
+11;sort;7510;Imibenconazole;pesticide;830;0;0;0
+11;sort;7511;Tebupirimfos;pesticide;827;0;0;0
+11;sort;7512;Thiocyclam hydrogen oxalate;pesticide;825;0;0;0
+11;sort;7513;Fenchlorazole ethyl;pesticide;830;0;0;0
+11;sort;7514;Thiophanate ethyl;pesticide;830;0;0;0
+11;sort;7516;Amiprofos-methyl;pesticide;827;0;0;0
+11;sort;7583;CMPU;organique;830;0;0;0
+11;entre;6374;Nitrates/50 + Nitrites/3;;1308;1260;1;268
+11;entre;6283;Terbuthylazin et ses métabolites;;1823;260;0;28
+11;entre;6284;Terbuméton et ses métabolites;;383;49;0;23
+11;entre;6864;Flufenacet ESA;metabolite;1824;4;1;4
+11;entre;1754;Bioxyde de chlore mg/L ClO2;desinfection;1115;3;0;1
+11;entre;1660;Tétraconazole;pesticide;2005;2;0;2
+11;entre;6863;Flufénacet OXA;pesticide;1823;2;1;2
+11;entre;7801;Cyprosulfamide;pesticide;2005;2;0;1
+11;entre;5484;Ethyluree (pesticide);organique;370;1;1;1
+11;entre;1718;Thirame;pesticide;1996;0;0;0
+11;entre;1966;Dithianon;pesticide;2005;0;0;0
+11;entre;2990;Triazoxide;pesticide;1823;0;0;0
+11;entre;5478;Diphenylamine;pesticide;2002;0;0;0
+11;entre;5526;Boscalid;pesticide;2005;0;0;0
+11;entre;5554;Chlormequat;pesticide;2005;0;0;0
+11;entre;5645;Hydrazide maleïque;pesticide;2005;0;0;0
+11;entre;5648;Ethylenethiouree;pesticide;2000;0;0;0
+11;entre;5698;Atraton;pesticide;1823;0;0;0
+11;entre;5699;Aziprotryne;pesticide;1823;0;0;0
+11;entre;5780;Isomethiozin;pesticide;1823;0;0;0
+11;entre;6390;Thiamethoxam;pesticide;2005;0;0;0
+11;entre;7423;Benalaxyl-M;pesticide;372;0;0;0
+11;entre;7517;Thiencarbazone-methyl;pesticide;2005;0;0;0
+12;sort;1584;Biphényle;organique;306;0;0;0
+12;entre;1327;Hydrogénocarbonates;mineral;702;693;0;100
+12;entre;6374;Nitrates/50 + Nitrites/3;;702;690;1;100
+12;entre;6488;pH d'équilibre à la t° échantillon;mineral;702;672;0;99
+12;entre;2013;Anthraquinone (pesticide);pesticide;747;17;0;10
+12;entre;1176;Dinoterbe;pesticide;747;2;0;2
+12;entre;1128;Captane;pesticide;169;0;0;0
+12;entre;1139;Cymoxanil;pesticide;747;0;0;0
+12;entre;1185;Fénarimol;pesticide;747;0;0;0
+12;entre;1206;Iprodione;pesticide;747;0;0;0
+12;entre;1211;Mancozèbe;pesticide;227;0;0;0
+12;entre;1230;Ométhoate;pesticide;747;0;0;0
+12;entre;1235;Pentachlorophénol;pesticide;747;0;0;0
+12;entre;1328;Carbonates;mineral;702;0;0;0
+12;entre;1490;Dinitrocrésol;pesticide;747;0;0;0
+12;entre;1500;Fénuron;pesticide;747;0;0;0
+12;entre;1503;Flutriafol;pesticide;747;0;0;0
+12;entre;1522;Paraquat;pesticide;747;0;0;0
+12;entre;1523;Perméthrine;pesticide;747;0;0;0
+12;entre;1655;Dichloropropane-1,2;organique;169;0;0;0
+12;entre;1687;Bénalaxyl;pesticide;747;0;0;0
+12;entre;1695;Imazaméthabenz;pesticide;747;0;0;0
+12;entre;1699;Diquat;pesticide;747;0;0;0
+12;entre;1708;Piclorame;pesticide;747;0;0;0
+12;entre;1709;Piperonil butoxide;pesticide;747;0;0;0
+12;entre;1713;Thiabendazole;pesticide;747;0;0;0
+12;entre;1718;Thirame;pesticide;241;0;0;0
+12;entre;1742;Endosulfan sulfate;pesticide;747;0;0;0
+12;entre;1763;Ethidimuron;pesticide;747;0;0;0
+12;entre;1805;Hydroxycarbofuran-3;pesticide;747;0;0;0
+12;entre;1871;Diniconazole;pesticide;747;0;0;0
+12;entre;1898;Téméphos;pesticide;747;0;0;0
+12;entre;1966;Dithianon;pesticide;747;0;0;0
+12;entre;1969;Mepiquat;pesticide;747;0;0;0
+12;entre;1970;Acifluorfen;pesticide;747;0;0;0
+12;entre;1975;Fosetyl-aluminium;pesticide;747;0;0;0
+12;entre;2020;Famoxadone;pesticide;747;0;0;0
+12;entre;2057;Fénamidone;pesticide;747;0;0;0
+12;entre;2084;Mécoprop-p;pesticide;169;0;0;0
+12;entre;2085;Sulfosulfuron;pesticide;747;0;0;0
+12;entre;2544;Dichlorprop-P;pesticide;169;0;0;0
+12;entre;2729;Cycloxydime;pesticide;747;0;0;0
+12;entre;2750;Mecoprop-1-octyl ester;pesticide;747;0;0;0
+12;entre;2924;Benfuracarbe;pesticide;747;0;0;0
+12;entre;2951;Iprovalicarb;pesticide;747;0;0;0
+12;entre;2974;S-Métolachlore;pesticide;169;0;0;0
+12;entre;2976;Carfentrazone éthyle;pesticide;747;0;0;0
+12;entre;5478;Diphenylamine;pesticide;747;0;0;0
+12;entre;5554;Chlormequat;pesticide;747;0;0;0
+12;entre;5619;Dinocap;pesticide;747;0;0;0
+12;entre;5645;Hydrazide maleïque;pesticide;747;0;0;0
+12;entre;5806;Paraoxon;pesticide;747;0;0;0
+12;entre;6284;Terbuméton et ses métabolites;;169;0;0;0
+12;entre;7423;Benalaxyl-M;pesticide;169;0;0;0
+30;sort;1042;Bact. et spores sulfito-rédu./100ml;;1018;14;0;10
+30;sort;1309;Coloration;organoleptique;984;3;0;3
+30;sort;2058;Microcystine-LR dans la biomasse;;1017;3;0;3
+30;sort;5490;Microcystine-RR dans la biomasse;;1017;3;0;3
+30;sort;1346;Titre alcalimétrique;mineral;1017;1;0;1
+30;sort;5489;Microcystine-YR dans la biomasse;;1017;0;0;0
+30;sort;6278;Somme des microcystines analysées;;1017;0;0;0
+30;entre;6374;Nitrates/50 + Nitrites/3;;1675;1608;4;234
+30;entre;6283;Terbuthylazin et ses métabolites;;2146;462;0;58
+30;entre;7150;Terbuthylazin déséthyl-2-hydroxy;pesticide;2269;141;0;23
+30;entre;6854;ESA metolachlore;metabolite;2268;108;1;24
+30;entre;6284;Terbuméton et ses métabolites;;344;82;0;32
+30;entre;1763;Ethidimuron;pesticide;2269;44;0;5
+30;entre;1276;Tétrachlorure de carbone;organique;1535;32;0;27
+30;entre;6853;OXA metolachlore;metabolite;2266;15;0;6
+30;entre;6895;ESA metazachlore;metabolite;2266;9;0;5
+30;entre;1414;Propyzamide;pesticide;2269;8;0;4
+30;entre;1796;Métaldéhyde;pesticide;2267;7;0;4
+30;entre;5526;Boscalid;pesticide;2269;6;0;3
+30;entre;6864;Flufenacet ESA;metabolite;2147;6;0;3
+30;entre;1168;Dichlorométhane;organique;1535;5;0;5
+30;entre;1257;Propiconazole;pesticide;2269;4;0;4
+30;entre;1713;Thiabendazole;pesticide;2269;4;0;4
+30;entre;6894;OXA metazachlore;metabolite;2266;4;0;3
+30;entre;1092;Prosulfocarbe;pesticide;2269;3;0;3
+30;entre;1285;Trichloroéthane-1,1,2;organique;1535;3;0;3
+30;entre;1503;Flutriafol;pesticide;2264;3;0;1
+30;entre;2087;Quimerac;pesticide;2269;3;0;3
+30;entre;1172;Dicofol;pesticide;2267;2;0;2
+30;entre;1660;Tétraconazole;pesticide;2266;2;0;2
+30;entre;1754;Bioxyde de chlore mg/L ClO2;desinfection;489;2;0;2
+30;entre;1940;Flufenacet;pesticide;2269;2;0;1
+30;entre;5968;Propazine 2-hydroxy;pesticide;2146;2;0;1
+30;entre;6863;Flufénacet OXA;pesticide;2145;2;0;2
+30;entre;7801;Cyprosulfamide;pesticide;2265;2;0;2
+30;entre;1143;DDD-2,4';pesticide;2266;1;0;1
+30;entre;1144;DDD-4,4';pesticide;2266;1;0;1
+30;entre;1145;DDE-2,4';pesticide;2266;1;0;1
+30;entre;1166;Dichlorobenzène-1,4;organique;1535;1;0;1
+30;entre;1176;Dinoterbe;pesticide;2269;1;0;1
+30;entre;1456;Dichloroéthylène-1,2 cis;organique;1535;1;0;1
+30;entre;1757;Chlordane béta;pesticide;2264;1;0;1
+30;entre;1832;Atrazine-2-hydroxy;pesticide;2269;1;0;1
+30;entre;1941;Bromoxynil octanoate;pesticide;2264;1;0;1
+30;entre;2729;Cycloxydime;pesticide;2269;1;0;1
+30;entre;2986;Imazamox;pesticide;2269;1;0;1
+30;entre;1094;Lambda Cyhalothrine;pesticide;2264;0;0;0
+30;entre;1119;Bifenox;pesticide;2266;0;0;0
+30;entre;1120;Bifenthrine;pesticide;2269;0;0;0
+30;entre;1126;Butraline;pesticide;2264;0;0;0
+30;entre;1133;Chloridazone;pesticide;2268;0;0;0
+30;entre;1146;DDE-4,4';pesticide;2266;0;0;0
+30;entre;1147;DDT-2,4';pesticide;2266;0;0;0
+30;entre;1148;DDT-4,4';pesticide;2266;0;0;0
+30;entre;1155;Desmétryne;pesticide;2145;0;0;0
+30;entre;1160;Dichloroéthane-1,1;organique;1535;0;0;0
+30;entre;1162;Dichloroéthylène-1,1;organique;1535;0;0;0
+30;entre;1164;Dichlorobenzène-1,3;organique;1535;0;0;0
+30;entre;1165;Dichlorobenzène-1,2;organique;1535;0;0;0
+30;entre;1171;Diclofop méthyl;pesticide;2264;0;0;0
+30;entre;1175;Diméthoate;pesticide;2264;0;0;0
+30;entre;1184;Ethofumésate;pesticide;2269;0;0;0
+30;entre;1188;Fenpropathrine;pesticide;2264;0;0;0
+30;entre;1190;Fenthion;pesticide;2264;0;0;0
+30;entre;1200;HCH alpha;pesticide;2269;0;0;0
+30;entre;1201;HCH béta;pesticide;2269;0;0;0
+30;entre;1202;HCH delta;pesticide;2269;0;0;0
+30;entre;1207;Isodrine;pesticide;2264;0;0;0
+30;entre;1211;Mancozèbe;pesticide;284;0;0;0
+30;entre;1215;Métamitrone;pesticide;2269;0;0;0
+30;entre;1225;Métribuzine;pesticide;2269;0;0;0
+30;entre;1230;Ométhoate;pesticide;2264;0;0;0
+30;entre;1235;Pentachlorophénol;pesticide;2269;0;0;0
+30;entre;1254;Prométhrine;pesticide;2266;0;0;0
+30;entre;1255;Propargite;pesticide;2264;0;0;0
+30;entre;1262;Secbuméton;pesticide;2146;0;0;0
+30;entre;1264;2,4,5-T;pesticide;2264;0;0;0
+30;entre;1267;Terbuphos;pesticide;2264;0;0;0
+30;entre;1271;Tétrachloroéthane-1,1,2,2;organique;1535;0;0;0
+30;entre;1284;Trichloroéthane-1,1,1;organique;1535;0;0;0
+30;entre;1287;Trichlorfon;pesticide;2264;0;0;0
+30;entre;1290;Vamidothion;pesticide;2264;0;0;0
+30;entre;1291;Vinchlozoline;pesticide;2264;0;0;0
+30;entre;1333;Carbétamide;pesticide;2267;0;0;0
+30;entre;1406;Lenacile;pesticide;2269;0;0;0
+30;entre;1432;Pyriméthanil;pesticide;2269;0;0;0
+30;entre;1463;Carbaryl;pesticide;2264;0;0;0
+30;entre;1490;Dinitrocrésol;pesticide;2269;0;0;0
+30;entre;1495;Ethoprophos;pesticide;2267;0;0;0
+30;entre;1510;Méthiocarb;pesticide;2264;0;0;0
+30;entre;1523;Perméthrine;pesticide;2269;0;0;0
+30;entre;1528;Pyrimicarbe;pesticide;2269;0;0;0
+30;entre;1529;Bitertanol;pesticide;2267;0;0;0
+30;entre;1540;Chlorpyriphos méthyl;pesticide;2269;0;0;0
+30;entre;1544;Triadiméfon;pesticide;2264;0;0;0
+30;entre;1655;Dichloropropane-1,2;organique;344;0;0;0
+30;entre;1663;Pyrifénox;pesticide;2264;0;0;0
+30;entre;1672;Isoxaben;pesticide;2269;0;0;0
+30;entre;1675;Flurochloridone;pesticide;2269;0;0;0
+30;entre;1680;Cyproconazol;pesticide;2269;0;0;0
+30;entre;1681;Cyfluthrine;pesticide;2264;0;0;0
+30;entre;1687;Bénalaxyl;pesticide;2264;0;0;0
+30;entre;1695;Imazaméthabenz;pesticide;2264;0;0;0
+30;entre;1707;Molinate;pesticide;2266;0;0;0
+30;entre;1711;Prométon;pesticide;2146;0;0;0
+30;entre;1712;Propachlore;pesticide;2264;0;0;0
+30;entre;1717;Thiophanate méthyl;pesticide;2267;0;0;0
+30;entre;1718;Thirame;pesticide;2256;0;0;0
+30;entre;1719;Tolylfluanide;pesticide;2263;0;0;0
+30;entre;1727;Dichloroéthylène-1,2 trans;organique;1535;0;0;0
+30;entre;1744;Epoxyconazole;pesticide;2269;0;0;0
+30;entre;1810;Clopyralid;pesticide;2266;0;0;0
+30;entre;1812;Alphaméthrine;pesticide;2269;0;0;0
+30;entre;1825;Fluazifop butyl;pesticide;2264;0;0;0
+30;entre;1860;Bromuconazole;pesticide;2264;0;0;0
+30;entre;1863;Cadusafos;pesticide;2264;0;0;0
+30;entre;1871;Diniconazole;pesticide;2264;0;0;0
+30;entre;1879;Metconazol;pesticide;2269;0;0;0
+30;entre;1895;Tébufénozide;pesticide;2267;0;0;0
+30;entre;1901;Triazamate;pesticide;2264;0;0;0
+30;entre;1906;Fenbuconazole;pesticide;2264;0;0;0
+30;entre;1911;Imazaméthabenz-méthyl;pesticide;2264;0;0;0
+30;entre;1913;Thifensulfuron méthyl;pesticide;2269;0;0;0
+30;entre;1930;1-(3,4-dichlorophényl)-urée;pesticide;2264;0;0;0
+30;entre;1935;Cybutryne;pesticide;2145;0;0;0
+30;entre;1953;Tefluthrine;pesticide;2264;0;0;0
+30;entre;1965;Asulame;pesticide;2266;0;0;0
+30;entre;1966;Dithianon;pesticide;2264;0;0;0
+30;entre;1967;Fenoxycarbe;pesticide;2266;0;0;0
+30;entre;1970;Acifluorfen;pesticide;2266;0;0;0
+30;entre;1973;Fénoxaprop-éthyl;pesticide;2264;0;0;0
+30;entre;2008;Flurtamone;pesticide;2266;0;0;0
+30;entre;2012;Amidosulfuron;pesticide;2266;0;0;0
+30;entre;2017;Clomazone;pesticide;2269;0;0;0
+30;entre;2018;Cloquintocet-mexyl;pesticide;2264;0;0;0
+30;entre;2022;Fludioxonil;pesticide;2269;0;0;0
+30;entre;2056;Fluquinconazole;pesticide;2264;0;0;0
+30;entre;2064;Tribenuron-méthyle;pesticide;2266;0;0;0
+30;entre;2076;Mésotrione;pesticide;2266;0;0;0
+30;entre;2576;Pyraclostrobine;pesticide;2267;0;0;0
+30;entre;2578;Mésosulfuron-méthyl;pesticide;2264;0;0;0
+30;entre;2669;Picoxystrobine;pesticide;2264;0;0;0
+30;entre;2743;Fenhexamid;pesticide;2265;0;0;0
+30;entre;2750;Mecoprop-1-octyl ester;pesticide;2264;0;0;0
+30;entre;2897;Cyromazine;pesticide;2143;0;0;0
+30;entre;2929;Dichlormide;pesticide;2264;0;0;0
+30;entre;2933;Dodine;pesticide;2264;0;0;0
+30;entre;2978;Clethodime;pesticide;2267;0;0;0
+30;entre;2990;Triazoxide;pesticide;2143;0;0;0
+30;entre;3159;Atrazine déséthyl-2-hydroxy;pesticide;2269;0;0;0
+30;entre;3160;Atrazine déisopropyl-2-hydroxy;pesticide;2267;0;0;0
+30;entre;5477;Simétryne;pesticide;2143;0;0;0
+30;entre;5478;Diphenylamine;pesticide;2262;0;0;0
+30;entre;5484;Ethyluree (pesticide);organique;350;0;0;0
+30;entre;5537;HCH alpha+beta+delta+gamma;pesticide;2269;0;0;0
+30;entre;5579;Acétamiprid;pesticide;2267;0;0;0
+30;entre;5603;Prothioconazole;pesticide;2264;0;0;0
+30;entre;5638;Fluoxastrobine;pesticide;2264;0;0;0
+30;entre;5645;Hydrazide maleïque;pesticide;2266;0;0;0
+30;entre;5671;Thiaclopride;pesticide;2264;0;0;0
+30;entre;5698;Atraton;pesticide;2142;0;0;0
+30;entre;5699;Aziprotryne;pesticide;2142;0;0;0
+30;entre;5737;Dimethametryn;pesticide;2143;0;0;0
+30;entre;5780;Isomethiozin;pesticide;2142;0;0;0
+30;entre;5806;Paraoxon;pesticide;2264;0;0;0
+30;entre;5842;Trietazine;pesticide;2143;0;0;0
+30;entre;5934;Thidiazuron;pesticide;2143;0;0;0
+30;entre;5971;Trietazine desethyl;pesticide;2143;0;0;0
+30;entre;5981;Sebuthylazine déséthyl;pesticide;2143;0;0;0
+30;entre;6101;Sebuthylazine 2-hydroxy;pesticide;2143;0;0;0
+30;entre;6102;Trietazine 2-hydroxy;pesticide;2143;0;0;0
+30;entre;6389;Clothianidine;pesticide;2269;0;0;0
+30;entre;6390;Thiamethoxam;pesticide;2269;0;0;0
+30;entre;6483;Iodosulfuron-methyl-sodium;pesticide;2266;0;0;0
+30;entre;6800;ESA alachlore;metabolite;2266;0;0;0
+30;entre;6855;OXA alachlore;metabolite;2265;0;0;0
+30;entre;6856;ESA acetochlore;metabolite;2263;0;0;0
+30;entre;6862;OXA acetochlore;metabolite;2263;0;0;0
+30;entre;7010;Chlordane alpha;pesticide;2264;0;0;0
+30;entre;7340;Pyroxsulame;pesticide;2266;0;0;0
+30;entre;7423;Benalaxyl-M;pesticide;343;0;0;0
+30;entre;7517;Thiencarbazone-methyl;pesticide;2266;0;0;0
+31;sort;1584;Biphényle;organique;394;0;0;0
+31;entre;1327;Hydrogénocarbonates;mineral;829;828;0;137
+31;entre;6374;Nitrates/50 + Nitrites/3;;829;782;0;125
+31;entre;2013;Anthraquinone (pesticide);pesticide;842;24;0;15
+31;entre;1328;Carbonates;mineral;829;6;0;5
+31;entre;1346;Titre alcalimétrique;mineral;559;4;0;3
+31;entre;1176;Dinoterbe;pesticide;842;1;0;1
+31;entre;1523;Perméthrine;pesticide;842;1;0;1
+31;entre;2924;Benfuracarbe;pesticide;842;1;0;1
+31;entre;1128;Captane;pesticide;132;0;0;0
+31;entre;1139;Cymoxanil;pesticide;842;0;0;0
+31;entre;1185;Fénarimol;pesticide;842;0;0;0
+31;entre;1206;Iprodione;pesticide;842;0;0;0
+31;entre;1211;Mancozèbe;pesticide;214;0;0;0
+31;entre;1230;Ométhoate;pesticide;842;0;0;0
+31;entre;1235;Pentachlorophénol;pesticide;842;0;0;0
+31;entre;1490;Dinitrocrésol;pesticide;842;0;0;0
+31;entre;1500;Fénuron;pesticide;842;0;0;0
+31;entre;1503;Flutriafol;pesticide;842;0;0;0
+31;entre;1522;Paraquat;pesticide;842;0;0;0
+31;entre;1655;Dichloropropane-1,2;organique;132;0;0;0
+31;entre;1687;Bénalaxyl;pesticide;842;0;0;0
+31;entre;1695;Imazaméthabenz;pesticide;842;0;0;0
+31;entre;1699;Diquat;pesticide;842;0;0;0
+31;entre;1708;Piclorame;pesticide;842;0;0;0
+31;entre;1709;Piperonil butoxide;pesticide;842;0;0;0
+31;entre;1713;Thiabendazole;pesticide;842;0;0;0
+31;entre;1718;Thirame;pesticide;206;0;0;0
+31;entre;1742;Endosulfan sulfate;pesticide;842;0;0;0
+31;entre;1748;Heptachlore époxyde cis;pesticide;842;0;0;0
+31;entre;1749;Heptachlore époxyde trans;pesticide;842;0;0;0
+31;entre;1763;Ethidimuron;pesticide;842;0;0;0
+31;entre;1805;Hydroxycarbofuran-3;pesticide;842;0;0;0
+31;entre;1871;Diniconazole;pesticide;842;0;0;0
+31;entre;1898;Téméphos;pesticide;842;0;0;0
+31;entre;1966;Dithianon;pesticide;842;0;0;0
+31;entre;1969;Mepiquat;pesticide;842;0;0;0
+31;entre;1970;Acifluorfen;pesticide;842;0;0;0
+31;entre;1975;Fosetyl-aluminium;pesticide;842;0;0;0
+31;entre;2020;Famoxadone;pesticide;842;0;0;0
+31;entre;2057;Fénamidone;pesticide;842;0;0;0
+31;entre;2084;Mécoprop-p;pesticide;124;0;0;0
+31;entre;2085;Sulfosulfuron;pesticide;842;0;0;0
+31;entre;2544;Dichlorprop-P;pesticide;124;0;0;0
+31;entre;2729;Cycloxydime;pesticide;842;0;0;0
+31;entre;2750;Mecoprop-1-octyl ester;pesticide;842;0;0;0
+31;entre;2951;Iprovalicarb;pesticide;842;0;0;0
+31;entre;2974;S-Métolachlore;pesticide;124;0;0;0
+31;entre;2976;Carfentrazone éthyle;pesticide;842;0;0;0
+31;entre;5478;Diphenylamine;pesticide;842;0;0;0
+31;entre;5554;Chlormequat;pesticide;840;0;0;0
+31;entre;5619;Dinocap;pesticide;842;0;0;0
+31;entre;5645;Hydrazide maleïque;pesticide;842;0;0;0
+31;entre;5806;Paraoxon;pesticide;842;0;0;0
+31;entre;6284;Terbuméton et ses métabolites;;124;0;0;0
+31;entre;7423;Benalaxyl-M;pesticide;124;0;0;0
+32;sort;1584;Biphényle;organique;307;0;0;0
+32;sort;Prélèvement sous acréditation;Prélèvement sous acréditation;;174;0;0;0
+32;entre;1327;Hydrogénocarbonates;mineral;395;395;0;44
+32;entre;6374;Nitrates/50 + Nitrites/3;;395;371;1;44
+32;entre;2013;Anthraquinone (pesticide);pesticide;590;29;0;11
+32;entre;1975;Fosetyl-aluminium;pesticide;590;7;1;6
+32;entre;1328;Carbonates;mineral;395;3;0;3
+32;entre;1346;Titre alcalimétrique;mineral;395;3;0;3
+32;entre;1176;Dinoterbe;pesticide;590;2;0;2
+32;entre;1500;Fénuron;pesticide;590;2;0;1
+32;entre;1713;Thiabendazole;pesticide;590;1;0;1
+32;entre;1128;Captane;pesticide;84;0;0;0
+32;entre;1139;Cymoxanil;pesticide;590;0;0;0
+32;entre;1185;Fénarimol;pesticide;590;0;0;0
+32;entre;1206;Iprodione;pesticide;590;0;0;0
+32;entre;1211;Mancozèbe;pesticide;148;0;0;0
+32;entre;1230;Ométhoate;pesticide;590;0;0;0
+32;entre;1235;Pentachlorophénol;pesticide;590;0;0;0
+32;entre;1490;Dinitrocrésol;pesticide;590;0;0;0
+32;entre;1503;Flutriafol;pesticide;590;0;0;0
+32;entre;1522;Paraquat;pesticide;590;0;0;0
+32;entre;1523;Perméthrine;pesticide;590;0;0;0
+32;entre;1655;Dichloropropane-1,2;organique;84;0;0;0
+32;entre;1687;Bénalaxyl;pesticide;590;0;0;0
+32;entre;1695;Imazaméthabenz;pesticide;590;0;0;0
+32;entre;1699;Diquat;pesticide;590;0;0;0
+32;entre;1708;Piclorame;pesticide;590;0;0;0
+32;entre;1709;Piperonil butoxide;pesticide;590;0;0;0
+32;entre;1718;Thirame;pesticide;294;0;0;0
+32;entre;1742;Endosulfan sulfate;pesticide;590;0;0;0
+32;entre;1748;Heptachlore époxyde cis;pesticide;370;0;0;0
+32;entre;1749;Heptachlore époxyde trans;pesticide;370;0;0;0
+32;entre;1763;Ethidimuron;pesticide;590;0;0;0
+32;entre;1805;Hydroxycarbofuran-3;pesticide;590;0;0;0
+32;entre;1871;Diniconazole;pesticide;590;0;0;0
+32;entre;1898;Téméphos;pesticide;590;0;0;0
+32;entre;1966;Dithianon;pesticide;590;0;0;0
+32;entre;1969;Mepiquat;pesticide;590;0;0;0
+32;entre;1970;Acifluorfen;pesticide;590;0;0;0
+32;entre;2020;Famoxadone;pesticide;590;0;0;0
+32;entre;2057;Fénamidone;pesticide;590;0;0;0
+32;entre;2084;Mécoprop-p;pesticide;77;0;0;0
+32;entre;2085;Sulfosulfuron;pesticide;590;0;0;0
+32;entre;2544;Dichlorprop-P;pesticide;77;0;0;0
+32;entre;2729;Cycloxydime;pesticide;590;0;0;0
+32;entre;2750;Mecoprop-1-octyl ester;pesticide;590;0;0;0
+32;entre;2924;Benfuracarbe;pesticide;590;0;0;0
+32;entre;2951;Iprovalicarb;pesticide;590;0;0;0
+32;entre;2974;S-Métolachlore;pesticide;77;0;0;0
+32;entre;2976;Carfentrazone éthyle;pesticide;590;0;0;0
+32;entre;5478;Diphenylamine;pesticide;589;0;0;0
+32;entre;5554;Chlormequat;pesticide;590;0;0;0
+32;entre;5619;Dinocap;pesticide;590;0;0;0
+32;entre;5645;Hydrazide maleïque;pesticide;590;0;0;0
+32;entre;5806;Paraoxon;pesticide;590;0;0;0
+32;entre;6284;Terbuméton et ses métabolites;;77;0;0;0
+32;entre;7423;Benalaxyl-M;pesticide;77;0;0;0
+34;sort;CO2 libre calculé;CO2 libre calculé;mineral;912;912;0;171
+34;sort;1304;Conductivité à 20°C;;912;910;0;171
+34;sort;1309;Coloration;organoleptique;912;1;0;1
+34;sort;2037;Saveur par dilution à 25°c;;912;0;0;0
+34;sort;2038;Odeur (dilution à 25°c);organoleptique;912;0;0;0
+34;sort;2097;Chloroméquat chlorure (utiliser CLMQ);pesticide;893;0;0;0
+34;entre;6374;Nitrates/50 + Nitrites/3;;1593;1551;0;185
+34;entre;7150;Terbuthylazin déséthyl-2-hydroxy;pesticide;1599;27;0;10
+34;entre;6854;ESA metolachlore;metabolite;1599;25;3;10
+34;entre;1754;Bioxyde de chlore mg/L ClO2;desinfection;1585;20;0;4
+34;entre;6284;Terbuméton et ses métabolites;;245;18;0;14
+34;entre;6894;OXA metazachlore;metabolite;1599;7;0;4
+34;entre;1713;Thiabendazole;pesticide;1599;6;0;6
+34;entre;2986;Imazamox;pesticide;1599;5;0;1
+34;entre;5526;Boscalid;pesticide;1599;5;0;1
+34;entre;6853;OXA metolachlore;metabolite;1599;4;0;2
+34;entre;6895;ESA metazachlore;metabolite;1599;3;0;3
+34;entre;1328;Carbonates;mineral;1593;2;0;2
+34;entre;1414;Propyzamide;pesticide;1599;2;0;2
+34;entre;1660;Tétraconazole;pesticide;1599;2;0;2
+34;entre;1695;Imazaméthabenz;pesticide;1599;2;0;2
+34;entre;1092;Prosulfocarbe;pesticide;1599;1;0;1
+34;entre;1094;Lambda Cyhalothrine;pesticide;1599;1;0;1
+34;entre;1257;Propiconazole;pesticide;1599;1;0;1
+34;entre;1528;Pyrimicarbe;pesticide;1599;1;0;1
+34;entre;1680;Cyproconazol;pesticide;1599;1;0;1
+34;entre;1796;Métaldéhyde;pesticide;1599;1;0;1
+34;entre;1812;Alphaméthrine;pesticide;1599;1;0;1
+34;entre;1930;1-(3,4-dichlorophényl)-urée;pesticide;1599;1;0;1
+34;entre;2578;Mésosulfuron-méthyl;pesticide;1599;1;0;1
+34;entre;1119;Bifenox;pesticide;1599;0;0;0
+34;entre;1120;Bifenthrine;pesticide;1599;0;0;0
+34;entre;1126;Butraline;pesticide;1599;0;0;0
+34;entre;1133;Chloridazone;pesticide;1599;0;0;0
+34;entre;1143;DDD-2,4';pesticide;1599;0;0;0
+34;entre;1144;DDD-4,4';pesticide;1599;0;0;0
+34;entre;1145;DDE-2,4';pesticide;1599;0;0;0
+34;entre;1146;DDE-4,4';pesticide;1599;0;0;0
+34;entre;1147;DDT-2,4';pesticide;1599;0;0;0
+34;entre;1148;DDT-4,4';pesticide;1599;0;0;0
+34;entre;1171;Diclofop méthyl;pesticide;1599;0;0;0
+34;entre;1172;Dicofol;pesticide;1599;0;0;0
+34;entre;1175;Diméthoate;pesticide;1599;0;0;0
+34;entre;1176;Dinoterbe;pesticide;1599;0;0;0
+34;entre;1184;Ethofumésate;pesticide;1599;0;0;0
+34;entre;1188;Fenpropathrine;pesticide;1599;0;0;0
+34;entre;1190;Fenthion;pesticide;1599;0;0;0
+34;entre;1200;HCH alpha;pesticide;1599;0;0;0
+34;entre;1201;HCH béta;pesticide;1599;0;0;0
+34;entre;1202;HCH delta;pesticide;1599;0;0;0
+34;entre;1207;Isodrine;pesticide;1599;0;0;0
+34;entre;1211;Mancozèbe;pesticide;1002;0;0;0
+34;entre;1215;Métamitrone;pesticide;1599;0;0;0
+34;entre;1225;Métribuzine;pesticide;1599;0;0;0
+34;entre;1230;Ométhoate;pesticide;1599;0;0;0
+34;entre;1235;Pentachlorophénol;pesticide;1599;0;0;0
+34;entre;1254;Prométhrine;pesticide;1599;0;0;0
+34;entre;1255;Propargite;pesticide;1599;0;0;0
+34;entre;1264;2,4,5-T;pesticide;1599;0;0;0
+34;entre;1267;Terbuphos;pesticide;1599;0;0;0
+34;entre;1287;Trichlorfon;pesticide;1599;0;0;0
+34;entre;1290;Vamidothion;pesticide;1599;0;0;0
+34;entre;1291;Vinchlozoline;pesticide;1599;0;0;0
+34;entre;1333;Carbétamide;pesticide;1599;0;0;0
+34;entre;1406;Lenacile;pesticide;1599;0;0;0
+34;entre;1432;Pyriméthanil;pesticide;1599;0;0;0
+34;entre;1463;Carbaryl;pesticide;1599;0;0;0
+34;entre;1490;Dinitrocrésol;pesticide;1599;0;0;0
+34;entre;1495;Ethoprophos;pesticide;1599;0;0;0
+34;entre;1503;Flutriafol;pesticide;1599;0;0;0
+34;entre;1510;Méthiocarb;pesticide;1599;0;0;0
+34;entre;1523;Perméthrine;pesticide;1599;0;0;0
+34;entre;1529;Bitertanol;pesticide;1599;0;0;0
+34;entre;1540;Chlorpyriphos méthyl;pesticide;1599;0;0;0
+34;entre;1544;Triadiméfon;pesticide;1599;0;0;0
+34;entre;1655;Dichloropropane-1,2;organique;245;0;0;0
+34;entre;1663;Pyrifénox;pesticide;1599;0;0;0
+34;entre;1672;Isoxaben;pesticide;1599;0;0;0
+34;entre;1675;Flurochloridone;pesticide;1599;0;0;0
+34;entre;1681;Cyfluthrine;pesticide;1599;0;0;0
+34;entre;1687;Bénalaxyl;pesticide;1599;0;0;0
+34;entre;1707;Molinate;pesticide;1599;0;0;0
+34;entre;1712;Propachlore;pesticide;1599;0;0;0
+34;entre;1717;Thiophanate méthyl;pesticide;1599;0;0;0
+34;entre;1718;Thirame;pesticide;1596;0;0;0
+34;entre;1719;Tolylfluanide;pesticide;1599;0;0;0
+34;entre;1744;Epoxyconazole;pesticide;1599;0;0;0
+34;entre;1757;Chlordane béta;pesticide;1599;0;0;0
+34;entre;1763;Ethidimuron;pesticide;1599;0;0;0
+34;entre;1810;Clopyralid;pesticide;1599;0;0;0
+34;entre;1825;Fluazifop butyl;pesticide;1599;0;0;0
+34;entre;1832;Atrazine-2-hydroxy;pesticide;1599;0;0;0
+34;entre;1860;Bromuconazole;pesticide;1599;0;0;0
+34;entre;1863;Cadusafos;pesticide;1599;0;0;0
+34;entre;1871;Diniconazole;pesticide;1599;0;0;0
+34;entre;1879;Metconazol;pesticide;1599;0;0;0
+34;entre;1895;Tébufénozide;pesticide;1599;0;0;0
+34;entre;1901;Triazamate;pesticide;1599;0;0;0
+34;entre;1906;Fenbuconazole;pesticide;1599;0;0;0
+34;entre;1911;Imazaméthabenz-méthyl;pesticide;1599;0;0;0
+34;entre;1913;Thifensulfuron méthyl;pesticide;1599;0;0;0
+34;entre;1940;Flufenacet;pesticide;1599;0;0;0
+34;entre;1941;Bromoxynil octanoate;pesticide;1599;0;0;0
+34;entre;1953;Tefluthrine;pesticide;1599;0;0;0
+34;entre;1965;Asulame;pesticide;1599;0;0;0
+34;entre;1966;Dithianon;pesticide;1599;0;0;0
+34;entre;1967;Fenoxycarbe;pesticide;1599;0;0;0
+34;entre;1970;Acifluorfen;pesticide;1599;0;0;0
+34;entre;1973;Fénoxaprop-éthyl;pesticide;1599;0;0;0
+34;entre;2008;Flurtamone;pesticide;1599;0;0;0
+34;entre;2012;Amidosulfuron;pesticide;1599;0;0;0
+34;entre;2017;Clomazone;pesticide;1599;0;0;0
+34;entre;2018;Cloquintocet-mexyl;pesticide;1599;0;0;0
+34;entre;2022;Fludioxonil;pesticide;1599;0;0;0
+34;entre;2056;Fluquinconazole;pesticide;1599;0;0;0
+34;entre;2064;Tribenuron-méthyle;pesticide;1599;0;0;0
+34;entre;2076;Mésotrione;pesticide;1599;0;0;0
+34;entre;2087;Quinmerac;pesticide;1599;0;0;0
+34;entre;2576;Pyraclostrobine;pesticide;1599;0;0;0
+34;entre;2669;Picoxystrobine;pesticide;1599;0;0;0
+34;entre;2729;Cycloxydime;pesticide;1599;0;0;0
+34;entre;2743;Fenhexamid;pesticide;1599;0;0;0
+34;entre;2750;Mecoprop-1-octyl ester;pesticide;1599;0;0;0
+34;entre;2929;Dichlormide;pesticide;1599;0;0;0
+34;entre;2933;Dodine;pesticide;1599;0;0;0
+34;entre;2978;Clethodime;pesticide;1599;0;0;0
+34;entre;3159;Atrazine déséthyl-2-hydroxy;pesticide;1599;0;0;0
+34;entre;3160;Atrazine déisopropyl-2-hydroxy;pesticide;1599;0;0;0
+34;entre;5478;Diphenylamine;pesticide;1599;0;0;0
+34;entre;5484;Ethyluree (pesticide);organique;476;0;0;0
+34;entre;5537;HCH alpha+beta+delta+gamma;pesticide;1599;0;0;0
+34;entre;5579;Acétamiprid;pesticide;1599;0;0;0
+34;entre;5603;Prothioconazole;pesticide;1599;0;0;0
+34;entre;5638;Fluoxastrobine;pesticide;1599;0;0;0
+34;entre;5645;Hydrazide maleïque;pesticide;1599;0;0;0
+34;entre;5648;Ethylenethiouree;pesticide;1599;0;0;0
+34;entre;5671;Thiaclopride;pesticide;1599;0;0;0
+34;entre;5806;Paraoxon;pesticide;1599;0;0;0
+34;entre;6389;Clothianidine;pesticide;1599;0;0;0
+34;entre;6390;Thiamethoxam;pesticide;1599;0;0;0
+34;entre;6483;Iodosulfuron-methyl-sodium;pesticide;1599;0;0;0
+34;entre;6489;Aspect (qualitatif);organoleptique;1593;0;0;0
+34;entre;6800;ESA alachlore;metabolite;1599;0;0;0
+34;entre;6855;OXA alachlore;metabolite;1599;0;0;0
+34;entre;6856;ESA acetochlore;metabolite;1599;0;0;0
+34;entre;6862;OXA acetochlore;metabolite;1599;0;0;0
+34;entre;7010;Chlordane alpha;pesticide;1599;0;0;0
+34;entre;7340;Pyroxsulame;pesticide;1599;0;0;0
+34;entre;7423;Benalaxyl-M;pesticide;245;0;0;0
+34;entre;7517;Thiencarbazone-methyl;pesticide;1599;0;0;0
+34;entre;7801;Cyprosulfamide;pesticide;1599;0;0;0
+46;sort;1584;Biphényle;organique;404;0;0;0
+46;sort;1812;Alphaméthrine;pesticide;402;0;0;0
+46;entre;6374;Nitrates/50 + Nitrites/3;;568;568;0;104
+46;entre;1327;Hydrogénocarbonates;mineral;571;567;0;104
+46;entre;2013;Anthraquinone (pesticide);pesticide;572;46;1;21
+46;entre;1176;Dinoterbe;pesticide;572;3;0;3
+46;entre;1763;Ethidimuron;pesticide;572;2;0;1
+46;entre;1709;Piperonil butoxide;pesticide;572;1;0;1
+46;entre;2729;Cycloxydime;pesticide;572;1;0;1
+46;entre;1128;Captane;pesticide;122;0;0;0
+46;entre;1139;Cymoxanil;pesticide;572;0;0;0
+46;entre;1185;Fénarimol;pesticide;563;0;0;0
+46;entre;1206;Iprodione;pesticide;572;0;0;0
+46;entre;1211;Mancozèbe;pesticide;181;0;0;0
+46;entre;1230;Ométhoate;pesticide;564;0;0;0
+46;entre;1235;Pentachlorophénol;pesticide;571;0;0;0
+46;entre;1328;Carbonates;mineral;571;0;0;0
+46;entre;1490;Dinitrocrésol;pesticide;563;0;0;0
+46;entre;1500;Fénuron;pesticide;572;0;0;0
+46;entre;1503;Flutriafol;pesticide;570;0;0;0
+46;entre;1522;Paraquat;pesticide;563;0;0;0
+46;entre;1523;Perméthrine;pesticide;572;0;0;0
+46;entre;1655;Dichloropropane-1,2;organique;118;0;0;0
+46;entre;1687;Bénalaxyl;pesticide;570;0;0;0
+46;entre;1695;Imazaméthabenz;pesticide;563;0;0;0
+46;entre;1699;Diquat;pesticide;570;0;0;0
+46;entre;1708;Piclorame;pesticide;563;0;0;0
+46;entre;1713;Thiabendazole;pesticide;564;0;0;0
+46;entre;1742;Endosulfan sulfate;pesticide;563;0;0;0
+46;entre;1748;Heptachlore époxyde cis;pesticide;441;0;0;0
+46;entre;1749;Heptachlore époxyde trans;pesticide;441;0;0;0
+46;entre;1805;Hydroxycarbofuran-3;pesticide;563;0;0;0
+46;entre;1871;Diniconazole;pesticide;563;0;0;0
+46;entre;1898;Téméphos;pesticide;563;0;0;0
+46;entre;1966;Dithianon;pesticide;570;0;0;0
+46;entre;1969;Mepiquat;pesticide;571;0;0;0
+46;entre;1970;Acifluorfen;pesticide;564;0;0;0
+46;entre;1975;Fosetyl-aluminium;pesticide;570;0;0;0
+46;entre;2020;Famoxadone;pesticide;563;0;0;0
+46;entre;2057;Fénamidone;pesticide;563;0;0;0
+46;entre;2085;Sulfosulfuron;pesticide;564;0;0;0
+46;entre;2750;Mecoprop-1-octyl ester;pesticide;563;0;0;0
+46;entre;2924;Benfuracarbe;pesticide;564;0;0;0
+46;entre;2951;Iprovalicarb;pesticide;571;0;0;0
+46;entre;2976;Carfentrazone éthyle;pesticide;571;0;0;0
+46;entre;5478;Diphenylamine;pesticide;562;0;0;0
+46;entre;5554;Chlormequat;pesticide;567;0;0;0
+46;entre;5619;Dinocap;pesticide;564;0;0;0
+46;entre;5645;Hydrazide maleïque;pesticide;563;0;0;0
+46;entre;5806;Paraoxon;pesticide;563;0;0;0
+48;sort;1344;Anhydride carbonique libre;mineral;74;73;0;37
+48;sort;1135;Chloroforme;;73;62;0;34
+48;sort;2036;Trihalométhanes (4 substances);sous-produit desinfection;73;60;0;34
+48;sort;1167;Dichloromonobromométhane;;73;52;0;31
+48;sort;1158;Chlorodibromométhane;;73;28;0;19
+48;sort;1751;Bromates;sous-produit desinfection;73;9;4;8
+48;sort;1122;Bromoforme;;73;8;0;6
+48;sort;1457;Acrylamide;organique;74;0;0;0
+48;sort;1494;Epichlorohydrine;pesticide;74;0;0;0
+48;entre;6374;Nitrates/50 + Nitrites/3;;370;331;0;101
+48;entre;1092;Prosulfocarbe;pesticide;372;2;0;2
+48;entre;1176;Dinoterbe;pesticide;372;2;0;2
+48;entre;5478;Diphenylamine;pesticide;372;1;1;1
+48;entre;6853;OXA metolachlore;metabolite;372;1;0;1
+48;entre;6854;ESA metolachlore;metabolite;372;1;0;1
+48;entre;7150;Terbuthylazin déséthyl-2-hydroxy;pesticide;372;1;0;1
+48;entre;1094;Lambda Cyhalothrine;pesticide;372;0;0;0
+48;entre;1119;Bifenox;pesticide;372;0;0;0
+48;entre;1120;Bifenthrine;pesticide;372;0;0;0
+48;entre;1126;Butraline;pesticide;372;0;0;0
+48;entre;1133;Chloridazone;pesticide;372;0;0;0
+48;entre;1143;DDD-2,4';pesticide;372;0;0;0
+48;entre;1144;DDD-4,4';pesticide;372;0;0;0
+48;entre;1145;DDE-2,4';pesticide;372;0;0;0
+48;entre;1146;DDE-4,4';pesticide;372;0;0;0
+48;entre;1147;DDT-2,4';pesticide;372;0;0;0
+48;entre;1148;DDT-4,4';pesticide;372;0;0;0
+48;entre;1161;Dichloroéthane-1,2;;372;0;0;0
+48;entre;1171;Diclofop méthyl;pesticide;372;0;0;0
+48;entre;1172;Dicofol;pesticide;372;0;0;0
+48;entre;1175;Diméthoate;pesticide;372;0;0;0
+48;entre;1184;Ethofumésate;pesticide;372;0;0;0
+48;entre;1188;Fenpropathrine;pesticide;372;0;0;0
+48;entre;1190;Fenthion;pesticide;372;0;0;0
+48;entre;1200;HCH alpha;pesticide;372;0;0;0
+48;entre;1201;HCH béta;pesticide;372;0;0;0
+48;entre;1202;HCH delta;pesticide;372;0;0;0
+48;entre;1207;Isodrine;pesticide;372;0;0;0
+48;entre;1211;Mancozèbe;pesticide;145;0;0;0
+48;entre;1215;Métamitrone;pesticide;372;0;0;0
+48;entre;1225;Métribuzine;pesticide;372;0;0;0
+48;entre;1230;Ométhoate;pesticide;372;0;0;0
+48;entre;1235;Pentachlorophénol;pesticide;372;0;0;0
+48;entre;1254;Prométhrine;pesticide;372;0;0;0
+48;entre;1255;Propargite;pesticide;372;0;0;0
+48;entre;1257;Propiconazole;pesticide;372;0;0;0
+48;entre;1264;2,4,5-T;pesticide;372;0;0;0
+48;entre;1267;Terbuphos;pesticide;372;0;0;0
+48;entre;1287;Trichlorfon;pesticide;372;0;0;0
+48;entre;1290;Vamidothion;pesticide;372;0;0;0
+48;entre;1291;Vinchlozoline;pesticide;372;0;0;0
+48;entre;1333;Carbétamide;pesticide;372;0;0;0
+48;entre;1406;Lenacile;pesticide;372;0;0;0
+48;entre;1414;Propyzamide;pesticide;372;0;0;0
+48;entre;1432;Pyriméthanil;pesticide;372;0;0;0
+48;entre;1463;Carbaryl;pesticide;372;0;0;0
+48;entre;1490;Dinitrocrésol;pesticide;372;0;0;0
+48;entre;1495;Ethoprophos;pesticide;372;0;0;0
+48;entre;1503;Flutriafol;pesticide;372;0;0;0
+48;entre;1510;Méthiocarb;pesticide;372;0;0;0
+48;entre;1523;Perméthrine;pesticide;372;0;0;0
+48;entre;1528;Pyrimicarbe;pesticide;372;0;0;0
+48;entre;1529;Bitertanol;pesticide;372;0;0;0
+48;entre;1540;Chlorpyriphos méthyl;pesticide;372;0;0;0
+48;entre;1544;Triadiméfon;pesticide;372;0;0;0
+48;entre;1655;Dichloropropane-1,2;organique;84;0;0;0
+48;entre;1660;Tétraconazole;pesticide;372;0;0;0
+48;entre;1663;Pyrifénox;pesticide;372;0;0;0
+48;entre;1672;Isoxaben;pesticide;372;0;0;0
+48;entre;1675;Flurochloridone;pesticide;372;0;0;0
+48;entre;1680;Cyproconazol;pesticide;372;0;0;0
+48;entre;1681;Cyfluthrine;pesticide;372;0;0;0
+48;entre;1687;Bénalaxyl;pesticide;372;0;0;0
+48;entre;1695;Imazaméthabenz;pesticide;371;0;0;0
+48;entre;1707;Molinate;pesticide;372;0;0;0
+48;entre;1708;Piclorame;pesticide;372;0;0;0
+48;entre;1712;Propachlore;pesticide;372;0;0;0
+48;entre;1713;Thiabendazole;pesticide;372;0;0;0
+48;entre;1717;Thiophanate méthyl;pesticide;372;0;0;0
+48;entre;1718;Thirame;pesticide;145;0;0;0
+48;entre;1719;Tolylfluanide;pesticide;372;0;0;0
+48;entre;1744;Epoxyconazole;pesticide;372;0;0;0
+48;entre;1757;Chlordane béta;pesticide;372;0;0;0
+48;entre;1763;Ethidimuron;pesticide;372;0;0;0
+48;entre;1796;Métaldéhyde;pesticide;372;0;0;0
+48;entre;1810;Clopyralid;pesticide;372;0;0;0
+48;entre;1812;Alphaméthrine;pesticide;305;0;0;0
+48;entre;1825;Fluazifop butyl;pesticide;372;0;0;0
+48;entre;1832;Atrazine-2-hydroxy;pesticide;372;0;0;0
+48;entre;1860;Bromuconazole;pesticide;372;0;0;0
+48;entre;1863;Cadusafos;pesticide;372;0;0;0
+48;entre;1871;Diniconazole;pesticide;372;0;0;0
+48;entre;1879;Metconazol;pesticide;372;0;0;0
+48;entre;1895;Tébufénozide;pesticide;372;0;0;0
+48;entre;1901;Triazamate;pesticide;372;0;0;0
+48;entre;1906;Fenbuconazole;pesticide;372;0;0;0
+48;entre;1911;Imazaméthabenz-méthyl;pesticide;372;0;0;0
+48;entre;1913;Thifensulfuron méthyl;pesticide;372;0;0;0
+48;entre;1930;1-(3,4-dichlorophényl)-urée;pesticide;372;0;0;0
+48;entre;1940;Flufenacet;pesticide;372;0;0;0
+48;entre;1941;Bromoxynil octanoate;pesticide;372;0;0;0
+48;entre;1953;Tefluthrine;pesticide;372;0;0;0
+48;entre;1965;Asulame;pesticide;372;0;0;0
+48;entre;1966;Dithianon;pesticide;372;0;0;0
+48;entre;1967;Fenoxycarbe;pesticide;372;0;0;0
+48;entre;1970;Acifluorfen;pesticide;372;0;0;0
+48;entre;1973;Fénoxaprop-éthyl;pesticide;372;0;0;0
+48;entre;2008;Flurtamone;pesticide;372;0;0;0
+48;entre;2012;Amidosulfuron;pesticide;372;0;0;0
+48;entre;2017;Clomazone;pesticide;372;0;0;0
+48;entre;2018;Cloquintocet-mexyl;pesticide;372;0;0;0
+48;entre;2022;Fludioxonil;pesticide;372;0;0;0
+48;entre;2056;Fluquinconazole;pesticide;372;0;0;0
+48;entre;2064;Tribenuron-méthyle;pesticide;372;0;0;0
+48;entre;2076;Mésotrione;pesticide;372;0;0;0
+48;entre;2084;Mécoprop-p;pesticide;84;0;0;0
+48;entre;2087;Quinmerac;pesticide;372;0;0;0
+48;entre;2544;Dichlorprop-P;pesticide;84;0;0;0
+48;entre;2576;Pyraclostrobine;pesticide;372;0;0;0
+48;entre;2578;Mésosulfuron-méthyl;pesticide;372;0;0;0
+48;entre;2669;Picoxystrobine;pesticide;372;0;0;0
+48;entre;2729;Cycloxydime;pesticide;371;0;0;0
+48;entre;2743;Fenhexamid;pesticide;372;0;0;0
+48;entre;2750;Mecoprop-1-octyl ester;pesticide;372;0;0;0
+48;entre;2929;Dichlormide;pesticide;372;0;0;0
+48;entre;2933;Dodine;pesticide;372;0;0;0
+48;entre;2974;S-Métolachlore;pesticide;84;0;0;0
+48;entre;2978;Clethodime;pesticide;372;0;0;0
+48;entre;2986;Imazamox;pesticide;372;0;0;0
+48;entre;3159;Atrazine déséthyl-2-hydroxy;pesticide;372;0;0;0
+48;entre;3160;Atrazine déisopropyl-2-hydroxy;pesticide;372;0;0;0
+48;entre;5526;Boscalid;pesticide;372;0;0;0
+48;entre;5537;HCH alpha+beta+delta+gamma;pesticide;372;0;0;0
+48;entre;5579;Acétamiprid;pesticide;372;0;0;0
+48;entre;5603;Prothioconazole;pesticide;372;0;0;0
+48;entre;5638;Fluoxastrobine;pesticide;372;0;0;0
+48;entre;5645;Hydrazide maleïque;pesticide;372;0;0;0
+48;entre;5671;Thiaclopride;pesticide;372;0;0;0
+48;entre;5806;Paraoxon;pesticide;372;0;0;0
+48;entre;5901;Odeur (qualitatif);organoleptique;369;0;0;0
+48;entre;5907;Equilibre calcocarbonique 0/1/2/3/4;;370;0;0;0
+48;entre;6284;Terbuméton et ses métabolites;;84;0;0;0
+48;entre;6389;Clothianidine;pesticide;372;0;0;0
+48;entre;6390;Thiamethoxam;pesticide;372;0;0;0
+48;entre;6483;Iodosulfuron-methyl-sodium;pesticide;372;0;0;0
+48;entre;6489;Aspect (qualitatif);organoleptique;369;0;0;0
+48;entre;6800;ESA alachlore;metabolite;372;0;0;0
+48;entre;6855;OXA alachlore;metabolite;372;0;0;0
+48;entre;6856;ESA acetochlore;metabolite;372;0;0;0
+48;entre;6862;OXA acetochlore;metabolite;372;0;0;0
+48;entre;6894;OXA metazachlore;metabolite;372;0;0;0
+48;entre;6895;ESA metazachlore;metabolite;372;0;0;0
+48;entre;7010;Chlordane alpha;pesticide;372;0;0;0
+48;entre;7340;Pyroxsulame;pesticide;372;0;0;0
+48;entre;7423;Benalaxyl-M;pesticide;84;0;0;0
+48;entre;7517;Thiencarbazone-methyl;pesticide;372;0;0;0
+48;entre;7801;Cyprosulfamide;pesticide;372;0;0;0
+65;sort;1584;Biphényle;organique;258;0;0;0
+65;sort;1751;Bromates;sous-produit desinfection;256;0;0;0
+65;sort;6496;Somme DDD44' et DDT24';pesticide;164;0;0;0
+65;entre;1327;Hydrogénocarbonates;mineral;318;318;0;46
+65;entre;6488;pH d'équilibre à la t° échantillon;mineral;318;318;0;46
+65;entre;6374;Nitrates/50 + Nitrites/3;;318;274;2;46
+65;entre;2013;Anthraquinone (pesticide);pesticide;318;29;1;11
+65;entre;1523;Perméthrine;pesticide;318;1;0;1
+65;entre;1709;Piperonil butoxide;pesticide;318;1;0;1
+65;entre;1975;Fosetyl-aluminium;pesticide;318;1;0;1
+65;entre;5478;Diphenylamine;pesticide;318;1;0;1
+65;entre;1128;Captane;pesticide;50;0;0;0
+65;entre;1139;Cymoxanil;pesticide;318;0;0;0
+65;entre;1144;DDD-4,4';pesticide;318;0;0;0
+65;entre;1147;DDT-2,4';pesticide;318;0;0;0
+65;entre;1176;Dinoterbe;pesticide;318;0;0;0
+65;entre;1185;Fénarimol;pesticide;318;0;0;0
+65;entre;1206;Iprodione;pesticide;318;0;0;0
+65;entre;1211;Mancozèbe;pesticide;86;0;0;0
+65;entre;1230;Ométhoate;pesticide;318;0;0;0
+65;entre;1235;Pentachlorophénol;pesticide;318;0;0;0
+65;entre;1328;Carbonates;mineral;318;0;0;0
+65;entre;1490;Dinitrocrésol;pesticide;318;0;0;0
+65;entre;1500;Fénuron;pesticide;318;0;0;0
+65;entre;1503;Flutriafol;pesticide;318;0;0;0
+65;entre;1522;Paraquat;pesticide;317;0;0;0
+65;entre;1655;Dichloropropane-1,2;organique;50;0;0;0
+65;entre;1687;Bénalaxyl;pesticide;318;0;0;0
+65;entre;1695;Imazaméthabenz;pesticide;318;0;0;0
+65;entre;1699;Diquat;pesticide;317;0;0;0
+65;entre;1708;Piclorame;pesticide;318;0;0;0
+65;entre;1713;Thiabendazole;pesticide;318;0;0;0
+65;entre;1718;Thirame;pesticide;86;0;0;0
+65;entre;1742;Endosulfan sulfate;pesticide;318;0;0;0
+65;entre;1748;Heptachlore époxyde cis;pesticide;197;0;0;0
+65;entre;1749;Heptachlore époxyde trans;pesticide;197;0;0;0
+65;entre;1763;Ethidimuron;pesticide;318;0;0;0
+65;entre;1805;Hydroxycarbofuran-3;pesticide;318;0;0;0
+65;entre;1871;Diniconazole;pesticide;318;0;0;0
+65;entre;1898;Téméphos;pesticide;318;0;0;0
+65;entre;1966;Dithianon;pesticide;318;0;0;0
+65;entre;1969;Mepiquat;pesticide;317;0;0;0
+65;entre;1970;Acifluorfen;pesticide;318;0;0;0
+65;entre;2020;Famoxadone;pesticide;318;0;0;0
+65;entre;2057;Fénamidone;pesticide;318;0;0;0
+65;entre;2085;Sulfosulfuron;pesticide;318;0;0;0
+65;entre;2729;Cycloxydime;pesticide;318;0;0;0
+65;entre;2750;Mecoprop-1-octyl ester;pesticide;318;0;0;0
+65;entre;2924;Benfuracarbe;pesticide;318;0;0;0
+65;entre;2951;Iprovalicarb;pesticide;318;0;0;0
+65;entre;2976;Carfentrazone éthyle;pesticide;318;0;0;0
+65;entre;5554;Chlormequat;pesticide;317;0;0;0
+65;entre;5619;Dinocap;pesticide;318;0;0;0
+65;entre;5645;Hydrazide maleïque;pesticide;318;0;0;0
+65;entre;5806;Paraoxon;pesticide;318;0;0;0
+65;entre;6284;Terbuméton et ses métabolites;;48;0;0;0
+66;sort;1409;Température de l'air;;746;743;0;153
+66;sort;1755;Chlore combiné;desinfection;744;469;0;111
+66;sort;6279;Chlore libre actif;;477;457;0;105
+66;sort;1042;Bact. et spores sulfito-rédu./100ml;;746;28;0;21
+66;sort;1309;Coloration;organoleptique;746;11;5;10
+66;sort;1239;PCB 28;organique;544;0;0;0
+66;sort;1241;PCB 52;organique;544;0;0;0
+66;sort;1242;PCB 101;organique;544;0;0;0
+66;sort;1243;PCB 118;organique;544;0;0;0
+66;sort;1244;PCB 138;organique;544;0;0;0
+66;sort;1245;PCB 153;organique;544;0;0;0
+66;sort;1246;PCB 180;organique;544;0;0;0
+66;sort;1280;Triadimenol;pesticide;544;0;0;0
+66;sort;1488;Diflubenzuron;pesticide;746;0;0;0
+66;sort;2023;Flumioxazine;pesticide;746;0;0;0
+66;sort;2089;Mepiquat chlorure (utiliser MEPIQUA);pesticide;543;0;0;0
+66;sort;2097;Chloroméquat chlorure (utiliser CLMQ);pesticide;745;0;0;0
+66;sort;2810;Florasulam;pesticide;746;0;0;0
+66;sort;2858;Zoxamide;pesticide;746;0;0;0
+66;sort;5483;Indoxacarbe;pesticide;544;0;0;0
+66;sort;5654;Metrafenone;pesticide;544;0;0;0
+66;sort;7422;Proquinazid;pesticide;544;0;0;0
+66;entre;6374;Nitrates/50 + Nitrites/3;;1395;1285;0;173
+66;entre;1035;Activité béta globale en Bq/L;radiologique;536;432;0;157
+66;entre;1034;Activité alpha globale en Bq/L;radiologique;536;369;0;142
+66;entre;1272;Tétrachloroéthylène-1,1,2,2;;1398;51;0;9
+66;entre;7150;Terbuthylazin déséthyl-2-hydroxy;pesticide;1582;18;0;7
+66;entre;5478;Diphenylamine;pesticide;1582;15;0;12
+66;entre;6284;Terbuméton et ses métabolites;;278;14;0;9
+66;entre;1286;Trichloroéthylène;;1398;5;0;3
+66;entre;1523;Perméthrine;pesticide;1582;5;0;5
+66;entre;1660;Tétraconazole;pesticide;1582;5;0;1
+66;entre;6390;Thiamethoxam;pesticide;1582;5;1;1
+66;entre;6389;Clothianidine;pesticide;1582;4;0;1
+66;entre;1713;Thiabendazole;pesticide;1582;2;0;2
+66;entre;2098;Activité Tritium (3H);radiologique;536;2;0;2
+66;entre;6854;ESA metolachlore;metabolite;1578;2;0;1
+66;entre;1257;Propiconazole;pesticide;1582;1;0;1
+66;entre;1717;Thiophanate méthyl;pesticide;1582;1;0;1
+66;entre;1718;Thirame;pesticide;432;1;1;1
+66;entre;1940;Flufenacet;pesticide;1582;1;0;1
+66;entre;2008;Flurtamone;pesticide;1582;1;0;1
+66;entre;2022;Fludioxonil;pesticide;1582;1;0;1
+66;entre;3159;Atrazine déséthyl-2-hydroxy;pesticide;1582;1;0;1
+66;entre;5579;Acétamiprid;pesticide;1582;1;0;1
+66;entre;1092;Prosulfocarbe;pesticide;1582;0;0;0
+66;entre;1094;Lambda Cyhalothrine;pesticide;1582;0;0;0
+66;entre;1126;Butraline;pesticide;1582;0;0;0
+66;entre;1133;Chloridazone;pesticide;1582;0;0;0
+66;entre;1143;DDD-2,4';pesticide;1582;0;0;0
+66;entre;1144;DDD-4,4';pesticide;1582;0;0;0
+66;entre;1145;DDE-2,4';pesticide;1582;0;0;0
+66;entre;1146;DDE-4,4';pesticide;1582;0;0;0
+66;entre;1147;DDT-2,4';pesticide;1582;0;0;0
+66;entre;1148;DDT-4,4';pesticide;1582;0;0;0
+66;entre;1171;Diclofop méthyl;pesticide;1582;0;0;0
+66;entre;1175;Diméthoate;pesticide;1582;0;0;0
+66;entre;1176;Dinoterbe;pesticide;1582;0;0;0
+66;entre;1184;Ethofumésate;pesticide;1582;0;0;0
+66;entre;1188;Fenpropathrine;pesticide;1582;0;0;0
+66;entre;1190;Fenthion;pesticide;1582;0;0;0
+66;entre;1200;HCH alpha;pesticide;1582;0;0;0
+66;entre;1201;HCH béta;pesticide;1582;0;0;0
+66;entre;1202;HCH delta;pesticide;1582;0;0;0
+66;entre;1207;Isodrine;pesticide;1582;0;0;0
+66;entre;1215;Métamitrone;pesticide;1582;0;0;0
+66;entre;1225;Métribuzine;pesticide;1582;0;0;0
+66;entre;1230;Ométhoate;pesticide;1582;0;0;0
+66;entre;1235;Pentachlorophénol;pesticide;1582;0;0;0
+66;entre;1254;Prométhrine;pesticide;1582;0;0;0
+66;entre;1255;Propargite;pesticide;1582;0;0;0
+66;entre;1264;2,4,5-T;pesticide;1582;0;0;0
+66;entre;1267;Terbuphos;pesticide;1582;0;0;0
+66;entre;1287;Trichlorfon;pesticide;1582;0;0;0
+66;entre;1290;Vamidothion;pesticide;1582;0;0;0
+66;entre;1291;Vinchlozoline;pesticide;1582;0;0;0
+66;entre;1333;Carbétamide;pesticide;1582;0;0;0
+66;entre;1406;Lenacile;pesticide;1582;0;0;0
+66;entre;1432;Pyriméthanil;pesticide;1582;0;0;0
+66;entre;1463;Carbaryl;pesticide;1582;0;0;0
+66;entre;1490;Dinitrocrésol;pesticide;1582;0;0;0
+66;entre;1495;Ethoprophos;pesticide;1582;0;0;0
+66;entre;1503;Flutriafol;pesticide;1582;0;0;0
+66;entre;1510;Méthiocarb;pesticide;1582;0;0;0
+66;entre;1528;Pyrimicarbe;pesticide;1582;0;0;0
+66;entre;1529;Bitertanol;pesticide;1582;0;0;0
+66;entre;1540;Chlorpyriphos méthyl;pesticide;1582;0;0;0
+66;entre;1544;Triadiméfon;pesticide;1582;0;0;0
+66;entre;1655;Dichloropropane-1,2;organique;278;0;0;0
+66;entre;1663;Pyrifénox;pesticide;1582;0;0;0
+66;entre;1675;Flurochloridone;pesticide;1582;0;0;0
+66;entre;1680;Cyproconazol;pesticide;1582;0;0;0
+66;entre;1681;Cyfluthrine;pesticide;1582;0;0;0
+66;entre;1695;Imazaméthabenz;pesticide;1582;0;0;0
+66;entre;1707;Molinate;pesticide;1582;0;0;0
+66;entre;1712;Propachlore;pesticide;1582;0;0;0
+66;entre;1719;Tolylfluanide;pesticide;1582;0;0;0
+66;entre;1744;Epoxyconazole;pesticide;1582;0;0;0
+66;entre;1748;Heptachlore époxyde cis;pesticide;1582;0;0;0
+66;entre;1749;Heptachlore époxyde trans;pesticide;1582;0;0;0
+66;entre;1757;Chlordane béta;pesticide;1582;0;0;0
+66;entre;1763;Ethidimuron;pesticide;1582;0;0;0
+66;entre;1810;Clopyralid;pesticide;1582;0;0;0
+66;entre;1812;Alphaméthrine;pesticide;987;0;0;0
+66;entre;1825;Fluazifop butyl;pesticide;1582;0;0;0
+66;entre;1860;Bromuconazole;pesticide;1582;0;0;0
+66;entre;1863;Cadusafos;pesticide;1582;0;0;0
+66;entre;1871;Diniconazole;pesticide;1582;0;0;0
+66;entre;1879;Metconazol;pesticide;1582;0;0;0
+66;entre;1895;Tébufénozide;pesticide;1582;0;0;0
+66;entre;1901;Triazamate;pesticide;1582;0;0;0
+66;entre;1906;Fenbuconazole;pesticide;1582;0;0;0
+66;entre;1911;Imazaméthabenz-méthyl;pesticide;1582;0;0;0
+66;entre;1913;Thifensulfuron méthyl;pesticide;1582;0;0;0
+66;entre;1941;Bromoxynil octanoate;pesticide;1582;0;0;0
+66;entre;1953;Tefluthrine;pesticide;1582;0;0;0
+66;entre;1965;Asulame;pesticide;1582;0;0;0
+66;entre;1966;Dithianon;pesticide;1582;0;0;0
+66;entre;1967;Fenoxycarbe;pesticide;1582;0;0;0
+66;entre;1970;Acifluorfen;pesticide;1582;0;0;0
+66;entre;1973;Fénoxaprop-éthyl;pesticide;1582;0;0;0
+66;entre;2017;Clomazone;pesticide;1582;0;0;0
+66;entre;2018;Cloquintocet-mexyl;pesticide;1582;0;0;0
+66;entre;2056;Fluquinconazole;pesticide;1582;0;0;0
+66;entre;2059;Dose indicative;radiologique;524;0;0;0
+66;entre;2064;Tribenuron-méthyle;pesticide;1582;0;0;0
+66;entre;2076;Mésotrione;pesticide;1582;0;0;0
+66;entre;2087;Quinmerac;pesticide;1582;0;0;0
+66;entre;2576;Pyraclostrobine;pesticide;1582;0;0;0
+66;entre;2578;Mésosulfuron-méthyl;pesticide;1582;0;0;0
+66;entre;2669;Picoxystrobine;pesticide;1582;0;0;0
+66;entre;2729;Cycloxydime;pesticide;1582;0;0;0
+66;entre;2743;Fenhexamid;pesticide;1582;0;0;0
+66;entre;2750;Mecoprop-1-octyl ester;pesticide;1582;0;0;0
+66;entre;2929;Dichlormide;pesticide;1582;0;0;0
+66;entre;2933;Dodine;pesticide;1582;0;0;0
+66;entre;2978;Clethodime;pesticide;1582;0;0;0
+66;entre;2986;Imazamox;pesticide;1582;0;0;0
+66;entre;5537;HCH alpha+beta+delta+gamma;pesticide;1582;0;0;0
+66;entre;5554;Chlormequat;pesticide;1582;0;0;0
+66;entre;5603;Prothioconazole;pesticide;1582;0;0;0
+66;entre;5638;Fluoxastrobine;pesticide;1582;0;0;0
+66;entre;5645;Hydrazide maleïque;pesticide;1582;0;0;0
+66;entre;5671;Thiaclopride;pesticide;1582;0;0;0
+66;entre;5806;Paraoxon;pesticide;1582;0;0;0
+66;entre;5900;Couleur (qualitatif);organoleptique;1539;0;0;0
+66;entre;6483;Iodosulfuron-methyl-sodium;pesticide;1582;0;0;0
+66;entre;6489;Aspect (qualitatif);organoleptique;1539;0;0;0
+66;entre;6800;ESA alachlore;metabolite;1582;0;0;0
+66;entre;6853;OXA metolachlore;metabolite;1582;0;0;0
+66;entre;6855;OXA alachlore;metabolite;1582;0;0;0
+66;entre;6856;ESA acetochlore;metabolite;1582;0;0;0
+66;entre;6862;OXA acetochlore;metabolite;1582;0;0;0
+66;entre;6894;OXA metazachlore;metabolite;1582;0;0;0
+66;entre;6895;ESA metazachlore;metabolite;1582;0;0;0
+66;entre;7010;Chlordane alpha;pesticide;1582;0;0;0
+66;entre;7340;Pyroxsulame;pesticide;1582;0;0;0
+66;entre;7423;Benalaxyl-M;pesticide;278;0;0;0
+66;entre;7517;Thiencarbazone-methyl;pesticide;1582;0;0;0
+66;entre;7801;Cyprosulfamide;pesticide;1582;0;0;0
+81;sort;1584;Biphényle;organique;476;3;0;2
+81;sort;1847;Phosphate de tributyle;organique;451;3;0;3
+81;sort;1093;Thiodicarbe;pesticide;451;0;0;0
+81;sort;1100;Acéphate;pesticide;451;0;0;0
+81;sort;1102;Aldicarbe;pesticide;451;0;0;0
+81;sort;1110;Azinphos éthyl;pesticide;451;0;0;0
+81;sort;1111;Azinphos méthyl;pesticide;451;0;0;0
+81;sort;1112;Benfluraline;pesticide;451;0;0;0
+81;sort;1123;Bromophos éthyl;pesticide;451;0;0;0
+81;sort;1124;Bromophos méthyl;pesticide;451;0;0;0
+81;sort;1131;Carbophénotion;pesticide;451;0;0;0
+81;sort;1132;Chlordane;pesticide;451;0;0;0
+81;sort;1134;Chlorméphos;pesticide;451;0;0;0
+81;sort;1142;2,4-DB;pesticide;451;0;0;0
+81;sort;1153;Demeton S méthyl;pesticide;451;0;0;0
+81;sort;1154;Deméton S méthyl sulfoné;pesticide;451;0;0;0
+81;sort;1155;Desmétryne;pesticide;451;0;0;0
+81;sort;1156;Diallate;pesticide;451;0;0;0
+81;sort;1159;Dichlofenthion;pesticide;451;0;0;0
+81;sort;1182;EPTC;pesticide;451;0;0;0
+81;sort;1183;Ethion;pesticide;451;0;0;0
+81;sort;1186;Fenchlorphos;pesticide;451;0;0;0
+81;sort;1193;Fluvalinate-tau;pesticide;451;0;0;0
+81;sort;1213;2,4-MCPB;pesticide;451;0;0;0
+81;sort;1226;Mévinphos;pesticide;451;0;0;0
+81;sort;1228;Monuron;pesticide;451;0;0;0
+81;sort;1229;Nitrofène;pesticide;451;0;0;0
+81;sort;1236;Phenmédiphame;pesticide;451;0;0;0
+81;sort;1237;Phosalone;pesticide;451;0;0;0
+81;sort;1238;Phosphamidon;pesticide;451;0;0;0
+81;sort;1239;PCB 28;organique;451;0;0;0
+81;sort;1240;PCB 35;organique;451;0;0;0
+81;sort;1241;PCB 52;organique;451;0;0;0
+81;sort;1242;PCB 101;organique;451;0;0;0
+81;sort;1243;PCB 118;organique;451;0;0;0
+81;sort;1244;PCB 138;organique;451;0;0;0
+81;sort;1245;PCB 153;organique;451;0;0;0
+81;sort;1246;PCB 180;organique;451;0;0;0
+81;sort;1258;Pyrazophos;pesticide;451;0;0;0
+81;sort;1260;Pyrimiphos éthyl;pesticide;451;0;0;0
+81;sort;1261;Pyrimiphos méthyl;pesticide;451;0;0;0
+81;sort;1262;Secbuméton;pesticide;451;0;0;0
+81;sort;1277;Tétrachlorvinphos;pesticide;451;0;0;0
+81;sort;1280;Triadimenol;pesticide;451;0;0;0
+81;sort;1281;Triallate;pesticide;451;0;0;0
+81;sort;1310;Acrinathrine;pesticide;451;0;0;0
+81;sort;1329;Bendiocarbe;pesticide;451;0;0;0
+81;sort;1341;Chloroneb;organique;451;0;0;0
+81;sort;1353;Chlorsulfuron;pesticide;451;0;0;0
+81;sort;1402;Diethofencarbe;pesticide;451;0;0;0
+81;sort;1474;Chlorprophame;pesticide;451;0;0;0
+81;sort;1488;Diflubenzuron;pesticide;451;0;0;0
+81;sort;1491;Dinoseb;pesticide;451;0;0;0
+81;sort;1492;Disyston;pesticide;451;0;0;0
+81;sort;1499;Phénamiphos;pesticide;451;0;0;0
+81;sort;1501;Fluométuron;pesticide;451;0;0;0
+81;sort;1502;Bioresmethrine;pesticide;451;0;0;0
+81;sort;1511;Méthoxychlore;pesticide;451;0;0;0
+81;sort;1516;Naled;pesticide;451;0;0;0
+81;sort;1520;Néburon;pesticide;451;0;0;0
+81;sort;1525;Phorate;pesticide;451;0;0;0
+81;sort;1531;Buturon;pesticide;451;0;0;0
+81;sort;1532;Propanil;pesticide;451;0;0;0
+81;sort;1533;Propétamphos;pesticide;451;0;0;0
+81;sort;1535;Propoxur;pesticide;451;0;0;0
+81;sort;1538;Quintozène;pesticide;451;0;0;0
+81;sort;1539;Fénoprop;pesticide;451;0;0;0
+81;sort;1542;Thébuthiuron;pesticide;451;0;0;0
+81;sort;1624;PCB 209;organique;451;0;0;0
+81;sort;1625;PCB 194;organique;451;0;0;0
+81;sort;1626;PCB 170;organique;451;0;0;0
+81;sort;1627;PCB 105;organique;451;0;0;0
+81;sort;1628;PCB 44;organique;451;0;0;0
+81;sort;1657;Triazophos;pesticide;451;0;0;0
+81;sort;1659;Terbacile;pesticide;451;0;0;0
+81;sort;1671;Méthamidophos;pesticide;451;0;0;0
+81;sort;1674;Fonofos;pesticide;451;0;0;0
+81;sort;1682;Coumaphos;pesticide;451;0;0;0
+81;sort;1683;Chloroxuron;pesticide;451;0;0;0
+81;sort;1684;Chlorophacinone;pesticide;451;0;0;0
+81;sort;1685;Bromopropylate;pesticide;451;0;0;0
+81;sort;1696;Cycluron;pesticide;451;0;0;0
+81;sort;1698;Dimétilan;pesticide;451;0;0;0
+81;sort;1701;Fenvalérate;pesticide;451;0;0;0
+81;sort;1704;Imazalile;pesticide;451;0;0;0
+81;sort;1710;Promécarbe;pesticide;451;0;0;0
+81;sort;1711;Prométon;pesticide;451;0;0;0
+81;sort;1714;Thiazfluron;pesticide;451;0;0;0
+81;sort;1748;Heptachlore époxyde cis;pesticide;451;0;0;0
+81;sort;1749;Heptachlore époxyde trans;pesticide;451;0;0;0
+81;sort;1758;Chlordane gamma;pesticide;451;0;0;0
+81;sort;1764;Thiobencarde;pesticide;451;0;0;0
+81;sort;1802;Triforine;pesticide;451;0;0;0
+81;sort;1804;Methiocarb sulfoxyde;pesticide;451;0;0;0
+81;sort;1806;Aldicarbe sulfoxyde;pesticide;451;0;0;0
+81;sort;1807;Aldicarbe sulfoné;pesticide;451;0;0;0
+81;sort;1808;Sethoxydim;pesticide;451;0;0;0
+81;sort;1809;Esfenvalérate;pesticide;451;0;0;0
+81;sort;1829;Isofenvos;pesticide;451;0;0;0
+81;sort;1833;Haloxyfop éthoxyéthyl;pesticide;451;0;0;0
+81;sort;1840;Flamprop-isopropyl;pesticide;451;0;0;0
+81;sort;1850;Oxamyl;pesticide;451;0;0;0
+81;sort;1859;Bromadiolone;pesticide;451;0;0;0
+81;sort;1861;Bupirimate;pesticide;451;0;0;0
+81;sort;1862;Buprofézine;pesticide;451;0;0;0
+81;sort;1864;Carbosulfan;pesticide;451;0;0;0
+81;sort;1865;Chinométhionate;pesticide;451;0;0;0
+81;sort;1868;Clofentézine;pesticide;451;0;0;0
+81;sort;1870;Diméfuron;pesticide;451;0;0;0
+81;sort;1873;EPN;pesticide;451;0;0;0
+81;sort;1874;Ethiophencarbe;pesticide;451;0;0;0
+81;sort;1875;Hexaflumuron;pesticide;451;0;0;0
+81;sort;1876;Hexythiazox;pesticide;451;0;0;0
+81;sort;1878;Mépronil;pesticide;451;0;0;0
+81;sort;1880;Monocrotophos;pesticide;451;0;0;0
+81;sort;1883;Nuarimol;pesticide;451;0;0;0
+81;sort;1885;PCB 149;organique;451;0;0;0
+81;sort;1886;PCB 31;organique;451;0;0;0
+81;sort;1887;Pencycuron;pesticide;451;0;0;0
+81;sort;1889;Profénofos;pesticide;451;0;0;0
+81;sort;1890;Pyridabène;pesticide;451;0;0;0
+81;sort;1891;Quinalphos;pesticide;451;0;0;0
+81;sort;1893;Siduron;pesticide;451;0;0;0
+81;sort;1894;Sulfotepp;pesticide;451;0;0;0
+81;sort;1896;Tébufenpyrad;pesticide;451;0;0;0
+81;sort;1897;Teflubenzuron;pesticide;451;0;0;0
+81;sort;1900;Tetradifon;pesticide;451;0;0;0
+81;sort;1902;Triflumuron;pesticide;451;0;0;0
+81;sort;1908;Furalaxyl;pesticide;451;0;0;0
+81;sort;1909;Haloxyfop-méthyl (R);pesticide;451;0;0;0
+81;sort;1910;Hepténophos;pesticide;451;0;0;0
+81;sort;1912;Métosulam;pesticide;451;0;0;0
+81;sort;1914;Triasulfuron;pesticide;451;0;0;0
+81;sort;1935;Cybutryne;pesticide;451;0;0;0
+81;sort;1949;Pretilachlore;pesticide;451;0;0;0
+81;sort;1968;Mefenacet;pesticide;451;0;0;0
+81;sort;1972;Propaquizafop;pesticide;451;0;0;0
+81;sort;1974;Fluridone;pesticide;451;0;0;0
+81;sort;1976;Isazophos;pesticide;451;0;0;0
+81;sort;2009;Fipronil;pesticide;451;0;0;0
+81;sort;2014;Azaconazole;pesticide;451;0;0;0
+81;sort;2015;Azamétiphos;pesticide;451;0;0;0
+81;sort;2016;Chlorbromuron;pesticide;451;0;0;0
+81;sort;2019;Coumatétralyl;pesticide;451;0;0;0
+81;sort;2023;Flumioxazine;pesticide;451;0;0;0
+81;sort;2024;Flurprimidol;pesticide;451;0;0;0
+81;sort;2025;Iodofenphos;pesticide;451;0;0;0
+81;sort;2027;Ofurace;pesticide;451;0;0;0
+81;sort;2029;Roténone;pesticide;447;0;0;0
+81;sort;2046;HCH epsilon;pesticide;451;0;0;0
+81;sort;2047;Haloxyfop;pesticide;451;0;0;0
+81;sort;2069;Quizalofop;pesticide;451;0;0;0
+81;sort;2070;Quizalofop éthyle;pesticide;451;0;0;0
+81;sort;2071;Thiométon;pesticide;451;0;0;0
+81;sort;2090;Imazapyr;pesticide;451;0;0;0
+81;sort;2095;Clodinafop-propargyl;pesticide;451;0;0;0
+81;sort;2096;Trinéxapac-éthyl;pesticide;451;0;0;0
+81;sort;2534;Prosulfuron;pesticide;451;0;0;0
+81;sort;2545;Paclobutrazole;pesticide;451;0;0;0
+81;sort;2565;Flupyrsulfuron-méthyle;pesticide;451;0;0;0
+81;sort;2567;Furathiocarbe;pesticide;451;0;0;0
+81;sort;2568;Méfluidide;pesticide;451;0;0;0
+81;sort;2741;Iodocarb;pesticide;451;0;0;0
+81;sort;2742;Fénazaquin;pesticide;451;0;0;0
+81;sort;2744;Fosthiazate;pesticide;451;0;0;0
+81;sort;2745;MCPA-1-butyl ester;pesticide;451;0;0;0
+81;sort;2748;MCPA-ethyl ester;pesticide;451;0;0;0
+81;sort;2749;MCPA-methyl ester;pesticide;451;0;0;0
+81;sort;2751;MCPP-2,4,4-trimethylpentyl ester;pesticide;451;0;0;0
+81;sort;2752;MCPP-2-butoxyethyl ester;pesticide;451;0;0;0
+81;sort;2753;MCPP- 2-ethylhexyl ester;pesticide;451;0;0;0
+81;sort;2754;MCPP-2 otyl ester;pesticide;451;0;0;0
+81;sort;2755;MCPP-methyl ester;pesticide;451;0;0;0
+81;sort;2806;Foramsulfuron;pesticide;451;0;0;0
+81;sort;2807;Isoxadifen-éthyle;pesticide;451;0;0;0
+81;sort;2810;Florasulam;pesticide;451;0;0;0
+81;sort;2847;1-(4-isopropylphenyl)-urée;pesticide;451;0;0;0
+81;sort;2858;Zoxamide;pesticide;451;0;0;0
+81;sort;2860;Imizaquine;pesticide;451;0;0;0
+81;sort;2870;Mecoprop-n/iso-butyl ester (mélange);pesticide;451;0;0;0
+81;sort;2871;Ioxynil-méthyl;pesticide;451;0;0;0
+81;sort;2872;2,4-D-isopropyl ester;pesticide;451;0;0;0
+81;sort;2873;2,4-D-methyl ester;pesticide;451;0;0;0
+81;sort;2897;Cyromazine;pesticide;451;0;0;0
+81;sort;2898;Tricyclazole;pesticide;451;0;0;0
+81;sort;2930;Mefenpyr diethyl;pesticide;451;0;0;0
+81;sort;2937;Azimsulfuron;pesticide;451;0;0;0
+81;sort;2941;Endrine aldéhyde;pesticide;451;0;0;0
+81;sort;2966;Chlorthal-diméthyl;pesticide;451;0;0;0
+81;sort;2972;Coumafène;pesticide;451;0;0;0
+81;sort;2975;Carboxine;pesticide;451;0;0;0
+81;sort;2980;Desmediphame;pesticide;451;0;0;0
+81;sort;2981;Dichorophène;pesticide;451;0;0;0
+81;sort;2982;Difenacoum;pesticide;451;0;0;0
+81;sort;2983;Difethialone;pesticide;451;0;0;0
+81;sort;2984;Fluazinam;pesticide;451;0;0;0
+81;sort;2985;Flutolanil;pesticide;451;0;0;0
+81;sort;2991;Triflusulfuron-methyl;pesticide;451;0;0;0
+81;sort;2992;Triticonazole;pesticide;451;0;0;0
+81;sort;3164;PCB 18;organique;451;0;0;0
+81;sort;3209;Betacyfluthrine;pesticide;451;0;0;0
+81;sort;3268;DDT somme;pesticide;451;0;0;0
+81;sort;5413;Tecnazene;pesticide;451;0;0;0
+81;sort;5416;Pymétrozine;pesticide;451;0;0;0
+81;sort;5475;Thiofanox sulfoxyde;pesticide;451;0;0;0
+81;sort;5476;Thiofanox sulfone;pesticide;451;0;0;0
+81;sort;5477;Simétryne;pesticide;451;0;0;0
+81;sort;5481;Cinosulfuron;pesticide;451;0;0;0
+81;sort;5483;Indoxacarbe;pesticide;451;0;0;0
+81;sort;5499;Pyriproxyfen;pesticide;451;0;0;0
+81;sort;5507;Sulfomethuron-methyl;pesticide;451;0;0;0
+81;sort;5508;Halosulfuron-methyl;pesticide;451;0;0;0
+81;sort;5509;Pyraflufen éthyl;pesticide;451;0;0;0
+81;sort;5510;Oxasulfuron;pesticide;451;0;0;0
+81;sort;5512;Bensulfuron-methyl;pesticide;451;0;0;0
+81;sort;5522;Chlorimuron-ethyl;pesticide;451;0;0;0
+81;sort;5523;Aminocarbe;pesticide;451;0;0;0
+81;sort;5524;Difenoxuron;pesticide;451;0;0;0
+81;sort;5525;Dicrotophos;pesticide;451;0;0;0
+81;sort;5527;Ethoxysulfuron;pesticide;451;0;0;0
+81;sort;5528;Ethiofencarb sulfone;pesticide;451;0;0;0
+81;sort;5529;Ethametsulfuron-methyl;pesticide;451;0;0;0
+81;sort;5531;Desmethyl-pirimicarb;pesticide;451;0;0;0
+81;sort;5532;Pirimicarb formamido desméthyl;pesticide;451;0;0;0
+81;sort;5533;Mépanipyrim;pesticide;451;0;0;0
+81;sort;5553;Chlorfenson;pesticide;451;0;0;0
+81;sort;5568;Cycloate;pesticide;451;0;0;0
+81;sort;5569;Cyhalofop butyl;pesticide;451;0;0;0
+81;sort;5581;Acibenzolar s méthyl;pesticide;451;0;0;0
+81;sort;5602;Propoxycarbazone-sodium;pesticide;451;0;0;0
+81;sort;5606;Pyridaphenthion;pesticide;451;0;0;0
+81;sort;5609;Silthiofam;pesticide;451;0;0;0
+81;sort;5627;Fenizon;pesticide;451;0;0;0
+81;sort;5654;Metrafenone;pesticide;451;0;0;0
+81;sort;5665;Picolinafen;pesticide;451;0;0;0
+81;sort;5675;Tolclofos-methyl;pesticide;451;0;0;0
+81;sort;5695;Trimethacarbe;pesticide;451;0;0;0
+81;sort;5697;Amidithion;pesticide;451;0;0;0
+81;sort;5710;Butamifos;pesticide;451;0;0;0
+81;sort;5723;Chlorthiophos;pesticide;451;0;0;0
+81;sort;5724;Crotoxyphos;pesticide;451;0;0;0
+81;sort;5725;Crufomate;pesticide;451;0;0;0
+81;sort;5726;Cyanofenphos;pesticide;451;0;0;0
+81;sort;5737;Dimethametryn;pesticide;451;0;0;0
+81;sort;5743;Dioxacarbe;pesticide;451;0;0;0
+81;sort;5745;Ditalimfos;pesticide;451;0;0;0
+81;sort;5751;Edifenphos;pesticide;451;0;0;0
+81;sort;5760;Etrimfos;pesticide;451;0;0;0
+81;sort;5761;Famphur;pesticide;451;0;0;0
+81;sort;5763;Fenobucarbe;pesticide;451;0;0;0
+81;sort;5777;Iprobenfos (IBP);pesticide;451;0;0;0
+81;sort;5781;Isoprocarb;pesticide;451;0;0;0
+81;sort;5784;Isoxathion;pesticide;451;0;0;0
+81;sort;5787;Malaoxon;pesticide;451;0;0;0
+81;sort;5789;Mecarbam;pesticide;451;0;0;0
+81;sort;5791;Mephosfolan;pesticide;451;0;0;0
+81;sort;5792;Méthacrifos;pesticide;451;0;0;0
+81;sort;5796;Metolcarb;pesticide;451;0;0;0
+81;sort;5813;Phentoate;pesticide;451;0;0;0
+81;sort;5819;Piperophos;pesticide;451;0;0;0
+81;sort;5826;Pyributicarb;pesticide;451;0;0;0
+81;sort;5831;Sulprofos;pesticide;451;0;0;0
+81;sort;5837;Tetrasul;pesticide;451;0;0;0
+81;sort;5840;Merphos;pesticide;451;0;0;0
+81;sort;5842;Trietazine;pesticide;451;0;0;0
+81;sort;5922;Tiocarbazil;pesticide;451;0;0;0
+81;sort;5930;Daimuron;pesticide;451;0;0;0
+81;sort;5934;Thidiazuron;pesticide;451;0;0;0
+81;sort;5968;Propazine 2-hydroxy;pesticide;451;0;0;0
+81;sort;5969;Forchlorfenuron;pesticide;451;0;0;0
+81;sort;5970;Fenothiocarbe;pesticide;451;0;0;0
+81;sort;5971;Trietazine desethyl;pesticide;451;0;0;0
+81;sort;5981;Sebuthylazine déséthyl;pesticide;451;0;0;0
+81;sort;6101;Sebuthylazine 2-hydroxy;pesticide;451;0;0;0
+81;sort;6102;Trietazine 2-hydroxy;pesticide;451;0;0;0
+81;sort;6386;Pyrazosulfuron éthyl;pesticide;451;0;0;0
+81;sort;6393;Flonicamide;pesticide;451;0;0;0
+81;sort;6394;Penoxsulam;pesticide;451;0;0;0
+81;sort;6398;Propamocarbe;pesticide;451;0;0;0
+81;sort;6497;Somme  DDT, DDD, DDE;pesticide;451;0;0;0
+81;sort;6530;Pyrazoxyfen;pesticide;451;0;0;0
+81;sort;6534;Ethiofencarb sulfoxyde;pesticide;451;0;0;0
+81;sort;6539;Flamprop-méthyl;pesticide;451;0;0;0
+81;sort;6545;Fluazifop;pesticide;451;0;0;0
+81;sort;6552;2,4-D-butotyl;pesticide;451;0;0;0
+81;sort;6594;Anilophos;pesticide;451;0;0;0
+81;sort;6595;Bensulide;pesticide;451;0;0;0
+81;sort;6611;Pyraclofos;pesticide;451;0;0;0
+81;sort;6942;2,4-D 2-Ethylhexyl;pesticide;451;0;0;0
+81;sort;6947;Parathions (éthyl+méthyl);pesticide;451;0;0;0
+81;sort;6964;Propaphos;pesticide;451;0;0;0
+81;sort;6972;Diméthylvinphos;pesticide;451;0;0;0
+81;sort;7038;Butilate;pesticide;451;0;0;0
+81;sort;7142;Dimépipérate;pesticide;451;0;0;0
+81;sort;7143;Mexacarbate;pesticide;451;0;0;0
+81;sort;7422;Proquinazid;pesticide;451;0;0;0
+81;sort;7431;Polychlorobiphéniles indicateurs;organique;451;0;0;0
+81;sort;7441;Furilazole;pesticide;451;0;0;0
+81;sort;7442;Proximphan;pesticide;451;0;0;0
+81;sort;7460;Benthiavalicarbe-isopropyl;pesticide;451;0;0;0
+81;sort;7482;Uniconazole;pesticide;451;0;0;0
+81;sort;7501;Allyxycarbe;pesticide;451;0;0;0
+81;sort;7502;Bufencarbe;pesticide;451;0;0;0
+81;sort;7503;Cythioate;pesticide;451;0;0;0
+81;sort;7505;Karbutilate;pesticide;451;0;0;0
+81;sort;7508;Ipconazole;pesticide;451;0;0;0
+81;sort;7510;Imibenconazole;pesticide;451;0;0;0
+81;sort;7511;Tebupirimfos;pesticide;451;0;0;0
+81;sort;7513;Fenchlorazole ethyl;pesticide;451;0;0;0
+81;sort;7514;Thiophanate ethyl;pesticide;451;0;0;0
+81;sort;7516;Amiprofos-methyl;pesticide;451;0;0;0
+81;sort;7583;CMPU;organique;451;0;0;0
+81;entre;6374;Nitrates/50 + Nitrites/3;;824;819;0;102
+81;entre;1327;Hydrogénocarbonates;mineral;824;809;0;102
+81;entre;1036;Activité bêta attribuable au K40;radiologique;775;768;0;98
+81;entre;2955;Activité béta glob. résiduelle Bq/L;radiologique;775;170;0;59
+81;entre;1328;Carbonates;mineral;824;34;0;13
+81;entre;6284;Terbuméton et ses métabolites;;121;1;0;1
+81;entre;1128;Captane;pesticide;121;0;0;0
+81;entre;1192;Folpel;pesticide;121;0;0;0
+81;entre;1206;Iprodione;pesticide;1098;0;0;0
+81;entre;1522;Paraquat;pesticide;1099;0;0;0
+81;entre;1655;Dichloropropane-1,2;organique;121;0;0;0
+81;entre;1699;Diquat;pesticide;1099;0;0;0
+81;entre;1708;Piclorame;pesticide;1099;0;0;0
+81;entre;1718;Thirame;pesticide;1050;0;0;0
+81;entre;1898;Téméphos;pesticide;1099;0;0;0
+81;entre;1966;Dithianon;pesticide;1099;0;0;0
+81;entre;1969;Mepiquat;pesticide;1098;0;0;0
+81;entre;1975;Fosetyl-aluminium;pesticide;1099;0;0;0
+81;entre;2020;Famoxadone;pesticide;1099;0;0;0
+81;entre;2084;Mécoprop-p;pesticide;121;0;0;0
+81;entre;2544;Dichlorprop-P;pesticide;121;0;0;0
+81;entre;2924;Benfuracarbe;pesticide;1099;0;0;0
+81;entre;2974;S-Métolachlore;pesticide;120;0;0;0
+81;entre;5478;Diphenylamine;pesticide;1099;0;0;0
+81;entre;5484;Ethyluree (pesticide);organique;110;0;0;0
+81;entre;5554;Chlormequat;pesticide;1098;0;0;0
+81;entre;5619;Dinocap;pesticide;1099;0;0;0
+81;entre;5645;Hydrazide maleïque;pesticide;1099;0;0;0
+81;entre;5648;Ethylenethiouree;pesticide;1051;0;0;0
+81;entre;7423;Benalaxyl-M;pesticide;115;0;0;0
+82;sort;1584;Biphényle;organique;280;0;0;0
+82;entre;1327;Hydrogénocarbonates;mineral;434;434;0;39
+82;entre;6374;Nitrates/50 + Nitrites/3;;438;417;1;40
+82;entre;1328;Carbonates;mineral;434;261;0;31
+82;entre;1975;Fosetyl-aluminium;pesticide;438;5;0;3
+82;entre;1346;Titre alcalimétrique;mineral;282;2;0;2
+82;entre;2013;Anthraquinone (pesticide);pesticide;442;2;0;2
+82;entre;1176;Dinoterbe;pesticide;442;1;0;1
+82;entre;1128;Captane;pesticide;73;0;0;0
+82;entre;1139;Cymoxanil;pesticide;442;0;0;0
+82;entre;1185;Fénarimol;pesticide;437;0;0;0
+82;entre;1206;Iprodione;pesticide;442;0;0;0
+82;entre;1211;Mancozèbe;pesticide;119;0;0;0
+82;entre;1230;Ométhoate;pesticide;437;0;0;0
+82;entre;1235;Pentachlorophénol;pesticide;442;0;0;0
+82;entre;1490;Dinitrocrésol;pesticide;437;0;0;0
+82;entre;1500;Fénuron;pesticide;442;0;0;0
+82;entre;1503;Flutriafol;pesticide;442;0;0;0
+82;entre;1522;Paraquat;pesticide;437;0;0;0
+82;entre;1523;Perméthrine;pesticide;442;0;0;0
+82;entre;1655;Dichloropropane-1,2;organique;68;0;0;0
+82;entre;1687;Bénalaxyl;pesticide;442;0;0;0
+82;entre;1695;Imazaméthabenz;pesticide;442;0;0;0
+82;entre;1699;Diquat;pesticide;442;0;0;0
+82;entre;1708;Piclorame;pesticide;442;0;0;0
+82;entre;1709;Piperonil butoxide;pesticide;442;0;0;0
+82;entre;1713;Thiabendazole;pesticide;437;0;0;0
+82;entre;1718;Thirame;pesticide;120;0;0;0
+82;entre;1742;Endosulfan sulfate;pesticide;442;0;0;0
+82;entre;1748;Heptachlore époxyde cis;pesticide;417;0;0;0
+82;entre;1749;Heptachlore époxyde trans;pesticide;417;0;0;0
+82;entre;1763;Ethidimuron;pesticide;442;0;0;0
+82;entre;1805;Hydroxycarbofuran-3;pesticide;437;0;0;0
+82;entre;1871;Diniconazole;pesticide;437;0;0;0
+82;entre;1898;Téméphos;pesticide;437;0;0;0
+82;entre;1966;Dithianon;pesticide;437;0;0;0
+82;entre;1969;Mepiquat;pesticide;437;0;0;0
+82;entre;1970;Acifluorfen;pesticide;437;0;0;0
+82;entre;2020;Famoxadone;pesticide;442;0;0;0
+82;entre;2057;Fénamidone;pesticide;437;0;0;0
+82;entre;2084;Mécoprop-p;pesticide;68;0;0;0
+82;entre;2085;Sulfosulfuron;pesticide;437;0;0;0
+82;entre;2544;Dichlorprop-P;pesticide;68;0;0;0
+82;entre;2729;Cycloxydime;pesticide;442;0;0;0
+82;entre;2750;Mecoprop-1-octyl ester;pesticide;437;0;0;0
+82;entre;2924;Benfuracarbe;pesticide;437;0;0;0
+82;entre;2951;Iprovalicarb;pesticide;442;0;0;0
+82;entre;2974;S-Métolachlore;pesticide;68;0;0;0
+82;entre;2976;Carfentrazone éthyle;pesticide;442;0;0;0
+82;entre;5478;Diphenylamine;pesticide;437;0;0;0
+82;entre;5554;Chlormequat;pesticide;439;0;0;0
+82;entre;5619;Dinocap;pesticide;437;0;0;0
+82;entre;5645;Hydrazide maleïque;pesticide;437;0;0;0
+82;entre;5806;Paraoxon;pesticide;437;0;0;0
+82;entre;6284;Terbuméton et ses métabolites;;68;0;0;0
+82;entre;7423;Benalaxyl-M;pesticide;68;0;0;0

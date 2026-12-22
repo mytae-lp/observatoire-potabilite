@@ -21,6 +21,8 @@ data/etudes/*
 # etaient exclus avec le reste, donc jamais versionnes.
 !data/etudes/sourcage_C/
 !data/etudes/conformite_sur_panel_reduit/
+# Les chiffres du dossier 04 : petits, et preuve de ce que la page affiche.
+!data/etudes/convergence_panel/
 # Les REPONSES aux demandes exterieures : elles nomment une commune, elles
 # sortent du projet et elles engagent sa signature. Un document remis a un
 # tiers doit etre date, retrouvable et opposable a ce qu'on en fera ensuite.

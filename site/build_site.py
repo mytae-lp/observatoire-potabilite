@@ -59,6 +59,7 @@ from common import DB_PATH, SEUIL_COMPLET, departements_publies  # noqa: E402
 import build_fiche as BF  # noqa: E402
 import dossier_page as DP  # noqa: E402
 import dossier_panel_reduit as DPR  # noqa: E402
+import dossier_liste_change as DLC  # noqa: E402
 import identite as ID_SUB  # noqa: E402
 import indicateurs as IND  # noqa: E402
 
@@ -1288,7 +1289,8 @@ DOSSIERS = [
      "pied": 'La règle est dans <a href="methode.html">la méthode</a>',
      "tag_accueil": "effort de recherche"},
 
-    {"cl": "dossier--gris", "num": "04", "etat": "attente",
+    {"cl": "dossier--gris", "num": "04", "etat": "publie",
+     "lien": "dossier-liste-change.html",
      "chiffre": ("627", "→", "344"),
      "titre": "La liste change, pas l'eau",
      "corps":
@@ -1301,7 +1303,8 @@ DOSSIERS = [
          "Dans le Tarn, la liste des substances recherchées fond de près de moitié en "
          "dix-huit jours. Le même hiver, onze départements voisins allongent la "
          "leur&nbsp;: les treize listes d'Occitanie deviennent presque identiques.",
-     "pied": "Rupture de panel 2019-2020",
+     "pied": 'Lire le dossier <span aria-hidden="true">→</span>',
+     "tag": "Étude du 22 décembre 2026 · 13 départements d'Occitanie",
      "tag_accueil": "rupture du panel 2019-2020"},
 
     {"cl": "dossier--gris", "num": "05", "etat": "attente",
@@ -4028,7 +4031,12 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
             fil=[("Accueil", "index.html"), ("Les dossiers", "dossiers.html"),
                  ("Conformité sur panel réduit", None)],
             scripts=f'<script src="assets/{empreinte("tri.js")}"></script>'))
-        dossiers_publies = {"dossier-panel-reduit.html"}
+        # LE DOSSIER 04, relu et validé par Yannick le 22 décembre 2026. Il
+        # décrit un événement clos : ses nombres ne suivent pas le corpus.
+        ecrire(os.path.join(public, "dossier-liste-change.html"),
+               DLC.page_complete(page))
+        dossiers_publies = {"dossier-panel-reduit.html",
+                            "dossier-liste-change.html"}
         # --- à propos, et le texte légal ----------------------------------
         ecrire(os.path.join(public, "a-propos.html"), page(
             "Pourquoi ce site existe",
