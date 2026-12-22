@@ -269,13 +269,17 @@ que le modèle ne sait pas encore exprimer.
 
 ### 4.7 Six enquêtes de sourçage réglementaire déjà rendues
 
-Sur six substances, la question posée était : *existe-t-il quelque part au
-monde une valeur opposable à laquelle comparer cette mesure ?* **Réponse « non »
-six fois sur six** — et le projet a refusé de verser un seuil dans chaque cas,
-parce que choisir une valeur aurait produit le verdict au lieu de le constater.
+Sur six substances, la question posée était : *une limite française ou
+européenne de l'eau du robinet nomme-t-elle cette substance ?* **Réponse « non »
+six fois sur six** — et le projet a refusé d'emprunter un seuil ailleurs, parce
+que choisir une valeur aurait produit le verdict au lieu de le constater.
 
-C'est un résultat en soi : sur des substances réellement présentes dans l'eau
-distribuée, **il n'existe aucune règle**.
+> **Corrigé le 22 décembre 2026.** Ce paragraphe disait « nulle part au monde »
+> et « il n'existe aucune règle ». C'est faux : les enquêtes elles-mêmes citent
+> des limites californiennes (fréon 11, fréon 113, dalapon, tétrachlorure de
+> carbone) et une somme suisse. Le dalapon peut en outre relever de la limite
+> générique des pesticides, qui ne le nomme pas. Voir
+> `data/etudes/sourcage_C/` et `docs/REPRISE.md` §18.2 et §18.4.
 
 ### 4.8 Ce qui n'a pas de corpus du tout
 

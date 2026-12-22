@@ -47,6 +47,9 @@ sortie/*.html
 !sortie/_template.html
 sortie/*.pdf
 
+# Aperçus de pages en brouillon, jamais publiés.
+site/apercu/
+
 # La vitrine est entièrement dérivée de la base et des gabarits : c'est un
 # produit, pas une source. On versionne site/gabarits/, jamais site/public/.
 #

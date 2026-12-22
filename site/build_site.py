@@ -1292,15 +1292,15 @@ DOSSIERS = [
      "chiffre": ("627", "→", "344"),
      "titre": "La liste change, pas l'eau",
      "corps":
-         "Dans le Tarn, 298 substances disparaissent de la liste en trois semaines. "
-         "Mais la lecture naïve est fausse, et le projet l'a écartée lui-même : à "
-         "liste constante, le Tarn est plat sur onze ans. Le mécanisme est "
-         "administratif — la liste est régionale, et figée par les marchés "
-         "pluriannuels d'analyses.",
+         "Dans le Tarn, la liste des substances recherchées fond de près de moitié en "
+         "dix-huit jours. Mais le même hiver, onze départements voisins allongent la "
+         "leur : les treize listes d'Occitanie deviennent presque identiques. Le "
+         "changement coïncide avec un nouveau marché régional d'analyses ; que l'un "
+         "ait causé l'autre n'est pas établi.",
      "corps_index":
-         "Dans le Tarn, 298 substances disparaissent de la liste en trois semaines. "
-         "La lecture naïve est fausse et le projet l'a écartée lui-même&nbsp;: à "
-         "liste constante, le Tarn est plat sur onze ans.",
+         "Dans le Tarn, la liste des substances recherchées fond de près de moitié en "
+         "dix-huit jours. Le même hiver, onze départements voisins allongent la "
+         "leur&nbsp;: les treize listes d'Occitanie deviennent presque identiques.",
      "pied": "Rupture de panel 2019-2020",
      "tag_accueil": "rupture du panel 2019-2020"},
 
@@ -1338,16 +1338,20 @@ DOSSIERS = [
 
     {"cl": "dossier--eau", "num": "07", "etat": "attente",
      "chiffre": ("6", "/", "6"),
-     "titre": "Des substances sans aucune règle au monde",
+     "titre": "Des substances qu'aucune limite ne nomme",
      "corps":
-         "Six enquêtes de sourçage, six fois la même réponse : il n'existe nulle "
-         "part de valeur opposable à laquelle comparer cette mesure. Le projet a "
-         "refusé d'en choisir une — choisir une valeur, c'est produire le verdict "
-         "au lieu de le constater.",
+         "Six enquêtes de sourçage, six fois la même réponse : pour l'eau du "
+         "robinet, aucune limite française ou européenne ne nomme la substance "
+         "mesurée. Une valeur existe "
+         "parfois ailleurs, en Californie par exemple, mais elle ne s'applique pas "
+         "ici. Le projet a refusé d'en emprunter une — choisir une valeur, c'est "
+         "produire le verdict au lieu de le constater.",
      "corps_index":
-         "Six enquêtes de sourçage, six fois la même réponse&nbsp;: il n'existe nulle "
-         "part de valeur opposable. Le projet a refusé d'en choisir une — choisir "
-         "une valeur, c'est produire le verdict au lieu de le constater.",
+         "Six enquêtes de sourçage, six fois la même réponse&nbsp;: pour l'eau "
+         "du robinet, aucune limite française ou européenne ne nomme la substance. Une valeur existe parfois "
+         "ailleurs, mais elle ne s'applique pas ici. Le projet a refusé d'en "
+         "emprunter une — choisir une valeur, c'est produire le verdict au lieu de "
+         "le constater.",
      "pied": "Enquêtes rendues",
      "tag_accueil": "enquêtes rendues"},
 

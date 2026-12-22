@@ -1,5 +1,13 @@
 # Reprise — état au 8 août 2026
 
+> **22 décembre 2026, matin — DOSSIER 04 : étude faite, page en brouillon.**
+> Notes, matériel d'article et brouillon sont privés, hors dépôt :
+> `data/etudes/dossier_04/`, `data/etudes/convergence_panel/` et
+> `site/dossier_liste_change.py` (non branché à `build_site.py`, ignoré par
+> `.git/info/exclude`). **Reste** : relecture de Yannick, puis versionner,
+> brancher et publier. Ces fichiers ne sont pas encore sauvegardés sur le VPS.
+> **Cartes 04 et 07 corrigées dans le code, pas en ligne.**
+
 > **21 décembre 2026, 23 h — DOSSIER 01 : les retraits après dépassement, vérifiés un par un.**
 > `src/etude_retraits_depassement.py` (VPS, 83 s) : **31** couples dépt ×
 > paramètre retirés du programme après un dépassement figé (les « 22 » étaient
