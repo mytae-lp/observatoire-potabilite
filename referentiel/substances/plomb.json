@@ -1,0 +1,483 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Plomb"
+ ],
+ "nom": "Plomb",
+ "autres_noms": [
+  "Pb"
+ ],
+ "le": "le plomb",
+ "du": "du plomb",
+ "question_droit": "Les canalisations en plomb sont-elles interdites ?",
+ "titre": "Plomb dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Origine, usages, limite",
+ "note_futur": "Cette valeur s'applique en amont des installations privées. Au robinet, la limite reste à 10 µg/L et 5 µg/L devient une valeur à viser.",
+ "voisines": [
+  [
+   "cuivre",
+   "Cuivre"
+  ],
+  [
+   "nickel",
+   "Nickel"
+  ],
+  [
+   "arsenic",
+   "Arsenic"
+  ],
+  [
+   "cadmium",
+   "Cadmium"
+  ],
+  [
+   "selenium",
+   "Sélénium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-22",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le plomb est un métal gris-bleu, mou, présent naturellement dans la croûte terrestre. Son usage a été réglementé en raison de sa toxicité.",
+   "source": "Santé.fr (service public), « Sources d'exposition au plomb », consulté le 22 décembre 2026",
+   "url": "https://www.sante.fr/node/135484",
+   "citation": "Le plomb est un métal naturellement présent, sous plusieurs formes, dans la croûte terrestre et le sol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il vient surtout des tuyaux. L'eau n'en contient généralement pas au captage ni à la sortie de l'usine : elle s'en charge au contact des canalisations et branchements en plomb.",
+   "source": "Santé.fr (service public), « Sources d'exposition au plomb », consulté le 22 décembre 2026",
+   "url": "https://www.sante.fr/node/135484",
+   "citation": "C'est au contact de canalisations en plomb des réseaux de distribution que l'eau se charge progressivement en plomb",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Encadré, mais pas totalement interdit. L'Union européenne restreint le plomb dans les bijoux, le PVC et certaines munitions. D'autres usages, comme les batteries, continuent.",
+   "source": "Règlement (UE) 2026/2530, JO L du 17.11.2026 (version espagnole)",
+   "url": "https://www.boe.es/doue/2026/2530/L00001-00012.pdf",
+   "citation": "La entrada 63 de dicho anexo contiene restricciones con respecto al plomo (n.o CAS 7439-92-1, n.o CE 231-100-4) y los compuestos de plomo",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Poser des canalisations d'eau potable en plomb est interdit en France. Mais les règles n'imposent pas de remplacer systématiquement celles qui restent à l'intérieur des bâtiments.",
+   "source": "Ministère de la Santé, « Eau et plomb », page consultée le 22 décembre 2026",
+   "url": "https://sante.gouv.fr/eau-et-plomb",
+   "citation": "n’imposent pas le remplacement systématique des canalisations en plomb des réseaux intérieurs, tout en imposant le respect des valeurs limites",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Canalisations d'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le plomb a servi aux tuyaux d'eau potable de petit diamètre. Pour les branchements publics, son emploi a duré jusque dans les années 1960, puis de façon marginale jusqu'en 1995.",
+   "source": "Santé.fr (service public), « Sources d'exposition au plomb », consulté le 22 décembre 2026",
+   "url": "https://www.sante.fr/node/135484",
+   "citation": "jusque dans les années 1960 et de manière marginale, jusqu'en 1995",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Soudures et robinetterie",
+   "date": "",
+   "date_fin": "",
+   "texte": "D'autres pièces de plomberie peuvent en contenir, dont des laitons et d'anciennes soudures à l'étain. Un arrêté du 10 juin 1996 interdit les soudures au plomb sur les réseaux d'eau potable.",
+   "source": "Santé.fr (service public), « Sources d'exposition au plomb », consulté le 22 décembre 2026",
+   "url": "https://www.sante.fr/node/135484",
+   "citation": "l'arrêté du 10 juin 1996 a interdit l'emploi de soudures contenant du plomb",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Batteries",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est le premier usage du plomb. Les batteries d'automobile représentaient à elles seules 65 à 70 % des utilisations dans le monde occidental, selon l'INERIS.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Plomb et ses dérivés inorganiques, v4.1, 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7439-92-1%20--%20Plomb%20--%20FDTE.pdf",
+   "citation": "batteries pour l'automobile représentent à elles seules 65 à 70 % des utilisations du plomb dans le monde occidental",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Peintures",
+   "date": "",
+   "date_fin": "",
+   "texte": "La céruse, un pigment au plomb, était courante dans les peintures et enduits au XIXe siècle et jusqu'au milieu du XXe. Il en reste dans des logements construits avant 1949.",
+   "source": "Santé.fr (service public), « Sources d'exposition au plomb », consulté le 22 décembre 2026",
+   "url": "https://www.sante.fr/node/135484",
+   "citation": "il subsiste aujourd'hui des peintures au plomb dans les logements construits avant 1949",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Essence",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un composé du plomb, le plomb tétraéthyle, a longtemps été ajouté à l'essence. Son emploi est supprimé en France depuis le 1er janvier 2000.",
+   "source": "Santé.fr (service public), « Sources d'exposition au plomb », consulté le 22 décembre 2026",
+   "url": "https://www.sante.fr/node/135484",
+   "citation": "suppression de l'utilisation de plomb tétraéthyle dans les essences depuis le 1er janvier 2000",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le plomb arrête une partie des rayonnements. Il sert à s'en protéger en imagerie médicale et en radiothérapie.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Plomb et ses dérivés inorganiques, v4.1, 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7439-92-1%20--%20Plomb%20--%20FDTE.pdf",
+   "citation": "Protection contre l'exposition aux rayonnements dans le domaine de l'imagerie médicale, des techniques de radiothérapie",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chasse et pêche",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il entre dans la fabrication de munitions et de plombs de pêche. Ces usages sont de plus en plus restreints dans l'Union européenne.",
+   "source": "Santé.fr (service public), « Sources d'exposition au plomb », consulté le 22 décembre 2026",
+   "url": "https://www.sante.fr/node/135484",
+   "citation": "de divers produits destinés à des activités de loisirs (soldats de plomb, plomb de pêche, chasse…)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe la teneur maximale en plomb de l'eau destinée à la consommation humaine à 50 µg/L.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Plomb : 50 µg/l (Pb).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1995-04-07",
+   "date_fin": "",
+   "texte": "Le décret n° 95-363 du 5 avril 1995 interdit de poser des canalisations en plomb dans les installations de distribution d'eau, dès sa publication.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "la mise en place de canalisations en plomb dans les installations de distribution est interdite à partir de la date de publication du décret n° 95-363 du 5 avril 1995",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-12-25",
+   "date_fin": "",
+   "texte": "La limite de qualité dans l'eau du robinet passe de 25 à 10 µg/L.",
+   "source": "Ministère de la Santé, « Eau et plomb », page consultée le 22 décembre 2026",
+   "url": "https://sante.gouv.fr/eau-et-plomb",
+   "citation": "a été abaissée de 25 microgrammes par litre (µg/L) à 10 µg/L, le 25 décembre 2013",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-09",
+   "date_fin": "",
+   "texte": "Les bijoux mis en vente ne doivent plus contenir 0,05 % de plomb ou davantage, avec quelques exceptions (cristal, émaux, mécanismes de montre).",
+   "source": "Règlement (UE) n° 836/2012 du 18 septembre 2012 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eur/2012/836/data.html",
+   "citation": "in any individual part of jewellery articles if the concentration of lead (expressed as metal) in such a part is equal to or greater than 0,05 % by weight",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-02-15",
+   "date_fin": "",
+   "texte": "Il est interdit de tirer de la grenaille au plomb dans les zones humides et à moins de cent mètres de celles-ci.",
+   "source": "Règlement (UE) 2021/57 du 25 janvier 2021, JO L 24 du 26.1.2021 (version espagnole)",
+   "url": "https://www.boe.es/doue/2021/024/L00019-00024.pdf",
+   "citation": "después del 15 de febrero de 2023 en humedales o a menos de cien metros de estos",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2024-11-29",
+   "date_fin": "",
+   "texte": "Les articles en PVC ne doivent plus contenir 0,1 % de plomb ou davantage. Des exceptions temporaires ou limitées existent, surtout pour le PVC recyclé.",
+   "source": "Règlement (UE) 2023/923 du 3 mai 2023, JO L 123 du 8.5.2023 (version espagnole)",
+   "url": "https://boe.es/doue/2023/123/L00001-00006.pdf",
+   "citation": "si la concentración de plomo es igual o superior al 0,1 % en peso del material de PVC",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-03-03",
+   "date_fin": "",
+   "texte": "Certains fils et lests de pêche en plomb ne pourront plus être vendus à partir du 3 mars 2027. Les autres lests et les leurres suivront par étapes, selon leur poids.",
+   "source": "Règlement (UE) 2026/2501 du 12 novembre 2026, JO L du 13.11.2026 (version espagnole)",
+   "url": "https://www.boe.es/doue/2026/2501/L00001-00007.pdf",
+   "citation": "en cables de pesca y en plomadas drop shot, a partir del 3 de marzo de 2027",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2033-12-07",
+   "date_fin": "",
+   "texte": "La grenaille au plomb sera interdite à la vente et à la chasse, sur tous les terrains. Une exception encadrée reste possible pour le tir sportif.",
+   "source": "Règlement (UE) 2026/2530, JO L du 17.11.2026 (version espagnole)",
+   "url": "https://www.boe.es/doue/2026/2530/L00001-00012.pdf",
+   "citation": "No se comercializará la munición con una concentración de plomo (expresada en metal) igual o superior al 1 % en peso, a partir del 7 de diciembre de 2033.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2036-01-01",
+   "date_fin": "",
+   "texte": "En amont des installations privées, la limite est de 10 µg/L jusqu'au 31 décembre 2035. Elle passera ensuite à 5 µg/L.",
+   "source": "Arrêté du 11 janvier 2007 modifié par l'arrêté du 30 décembre 2022, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "La limite de qualité est fixée à 10 µg/ L jusqu'au 31 décembre 2035. Cette limite de qualité s'applique en amont des installations privées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Au robinet du consommateur, la limite reste fixée à 10 µg/L. Une valeur inférieure à 5 µg/L doit être visée d'ici au 1er janvier 2036 : c'est un objectif.",
+   "source": "Arrêté du 11 janvier 2007 modifié par l'arrêté du 30 décembre 2022, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "La limite de qualité au robinet du consommateur reste fixée à 10 µg/ L bien qu'une valeur inférieure à 5 µg/ L doit être visée d'ici au 1er janvier 2036.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2036-01-12",
+   "date_fin": "",
+   "texte": "La directive européenne sur l'eau potable demande de respecter 5 µg/L au plus tard le 12 janvier 2036, au moins à l'entrée du réseau intérieur des bâtiments. D'ici là, la valeur est de 10 µg/L.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, JO L 435 du 23.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "El valor paramétrico de 5 μg/l se cumplirá, a más tardar el 12 de enero de 2036. Hasta esa fecha, el valor paramétrico del plomo será de 10 μg/l.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS garde une valeur guide de 10 µg/L, dite provisoire. Elle repose sur ce que les techniques permettent d'atteindre et de mesurer, et non plus sur un seuil de santé.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Plomb",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/lead-fact-sheet-2022.pdf",
+   "citation": "guideline value is maintained at 10 µg/l but is designated as provisional on the basis of treatment performance",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pb",
+   "source": "PubChem (NIH), élément 82",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/82/JSON",
+   "citation": "\"Pb\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "82",
+   "source": "PubChem (NIH), élément 82",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/82/JSON",
+   "citation": "\"RecordNumber\": 82",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7439-92-1",
+   "source": "INRS, fiche toxicologique n° 59, Plomb et composés minéraux, édition janvier 2025",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_59-1.pdf",
+   "citation": "7439-92-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "207,2 g/mol",
+   "source": "INRS, fiche toxicologique n° 59, Plomb et composés minéraux, édition janvier 2025",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_59-1.pdf",
+   "citation": "207,2 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité du métal",
+   "date": "",
+   "date_fin": "",
+   "texte": "Insoluble dans l'eau, selon l'INRS. En pratique, une eau acide ou peu minéralisée peut en dissoudre au contact d'un tuyau.",
+   "source": "INRS, fiche toxicologique n° 59, Plomb et composés minéraux, édition janvier 2025",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_59-1.pdf",
+   "citation": "Insoluble dans l'eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité des sels",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très variable : le nitrate de plomb se dissout à 565 g/L à 20 °C, alors que le carbonate est presque insoluble.",
+   "source": "INRS, fiche toxicologique n° 59, Plomb et composés minéraux, édition janvier 2025",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_59-1.pdf",
+   "citation": "Soluble dans l’eau (565 g/L à 20 °C) et légèrement soluble dans l’éthanol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les rivières et les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le ministère de la Santé juge la quantité de plomb très négligeable dans les ressources en eau. L'OMS indique de le mesurer au robinet.",
+   "source": "Ministère de la Santé, « Eau et plomb », page consultée le 22 décembre 2026",
+   "url": "https://sante.gouv.fr/eau-et-plomb",
+   "citation": "Le plomb n’est présent qu’en quantité très négligeable dans les ressources en eau superficielle et souterraine.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Passage dans l'eau du robinet",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'eau dissout plus de plomb quand elle stagne longtemps dans les tuyaux, quand elle est acide ou peu minéralisée, et quand elle est chaude : deux fois plus à 25 °C qu'à 15 °C.",
+   "source": "Santé.fr (service public), « Sources d'exposition au plomb », consulté le 22 décembre 2026",
+   "url": "https://www.sante.fr/node/135484",
+   "citation": "la solubilité du plomb dans l'eau est deux fois plus importante à 25°C qu'à 15°C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les sols, le plomb se déplace très peu : il reste près de la surface, fixé à la matière organique et à l'argile. Dans l'eau, il tend à rejoindre les sédiments.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Plomb et ses dérivés inorganiques, v4.1, 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7439-92-1%20--%20Plomb%20--%20FDTE.pdf",
+   "citation": "La mobilité du plomb dans le sol est très faible, il a ainsi tendance à s'accumuler dans les horizons de surface",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le plomb est un élément chimique : il ne se dégrade pas, il change seulement de forme. Sa forme habituelle, dite +2, est stable dans presque tous les milieux.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Plomb et ses dérivés inorganiques, v4.1, 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7439-92-1%20--%20Plomb%20--%20FDTE.pdf",
+   "citation": "Le degré +2 est stable dans pratiquement toutes les conditions environnementales.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le corps humain, il se stocke surtout dans les os, qui contiennent environ 90 % du plomb total. Il lui faut 10 à 30 ans pour y diminuer de moitié.",
+   "source": "INRS, fiche toxicologique n° 59, Plomb et composés minéraux, édition janvier 2025",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_59-1.pdf",
+   "citation": "il contient environ 90 % du plomb total et la demi-vie est comprise entre 10 et 30 ans chez l'Homme",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2018-03-01",
+   "date_fin": "",
+   "texte": "Le plomb métal est classé toxique pour la reproduction, catégorie 1A (effet avéré chez l'humain) : il peut nuire à la fertilité et au fœtus. Il peut aussi être nocif pour les bébés allaités.",
+   "source": "Règlement (UE) 2016/1179 du 19 juillet 2016, modifiant l'annexe VI du règlement CLP, JO L 195 du 20.7.2016 (version espagnole)",
+   "url": "https://www.boe.es/doue/2016/195/L00011-00025.pdf",
+   "citation": "plomo masivo: 231-100-4 7439-92-1 Repr. 1A H360FD",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1987",
+   "date_fin": "",
+   "texte": "Le plomb métal est classé dans le groupe 2B : peut-être cancérogène pour l'homme.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123 (monographie vol. 87, 2006 ; supplément 7, 1987)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "007439-92-1 Lead 2B 23, Sup 7 1987",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Les composés du plomb ont deux classements différents. Les composés inorganiques sont dans le groupe 2A (probablement cancérogènes). Les composés organiques, comme l'ancien additif de l'essence, sont dans le groupe 3 (inclassables).",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123 (monographie vol. 87, 2006 ; supplément 7, 1987)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Lead compounds, inorganic 2A Sup 7, 87 2006 Lead compounds, organic 3 23, Sup 7, 87 2006",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS ne connaît aucun niveau d'exposition au plomb qui soit sans effet nocif.",
+   "source": "OMS, aide-mémoire « Lead poisoning », consulté le 22 décembre 2026",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+   "citation": "There is no level of exposure to lead that is known to be without harmful effects.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez l'enfant, le plomb peut affecter durablement le développement du cerveau, avec une baisse du quotient intellectuel.",
+   "source": "OMS, aide-mémoire « Lead poisoning », consulté le 22 décembre 2026",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+   "citation": "lead can permanently affect children’s brain development, resulting in reduced intelligence quotient (IQ)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez l'adulte, il augmente à long terme la probabilité d'hypertension, de maladies du cœur et de lésions des reins.",
+   "source": "OMS, aide-mémoire « Lead poisoning », consulté le 22 décembre 2026",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+   "citation": "Lead causes long-term harm in adults, including increased risk of high blood pressure, cardiovascular problems and kidney damage.",
+   "fiabilite": "verifie"
+  }
+ ]
+}

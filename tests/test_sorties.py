@@ -130,7 +130,7 @@ def prescrit(texte):
     t = texte.lower()
     trouves = []
     for mot in PRESCRIPTIONS:
-        for m in re.finditer(re.escape(mot), t):
+        for m in re.finditer(r"(?<!\w)" + re.escape(mot), t):
             contexte = t[max(0, m.start() - 120):m.end() + 60]
             if not any(n in contexte for n in NEGATIONS):
                 trouves.append((mot, texte[max(0, m.start() - 80):m.end() + 60].strip()))

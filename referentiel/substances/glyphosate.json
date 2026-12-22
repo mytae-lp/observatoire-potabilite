@@ -1,0 +1,507 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Glyphosate"
+ ],
+ "nom": "Glyphosate",
+ "autres_noms": [
+  "N-(phosphonométhyl)glycine"
+ ],
+ "le": "le glyphosate",
+ "du": "du glyphosate",
+ "question_droit": "Le glyphosate est-il interdit en France ?",
+ "titre": "Glyphosate dans l'eau du robinet : limite, statut, carte",
+ "accroche": "Usages, autorisation, limite",
+ "voisines": [
+  [
+   "ampa",
+   "AMPA"
+  ],
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "imidaclopride",
+   "Imidaclopride"
+  ],
+  [
+   "metaldehyde",
+   "Métaldéhyde"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ]
+ ],
+ "mis_a_jour": "2026-12-22",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le glyphosate est un herbicide qui agit sur presque toutes les plantes. Il est absorbé par les feuilles, puis circule dans toute la plante.",
+   "source": "OMS, Environmental Health Criteria 159, 1994",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc159.htm",
+   "citation": "Glyphosate is a post-emergent, systemic and non-selective herbicide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est une substance fabriquée, dérivée d'un acide aminé, la glycine. Sa présence dans l'environnement vient des traitements herbicides, par exemple par dérive de la pulvérisation, ou de rejets accidentels.",
+   "source": "OMS, Environmental Health Criteria 159, 1994",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc159.htm",
+   "citation": "Environmental exposure may occur because of deposition due to drift and accidental releases.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé comme herbicide dans l'Union européenne jusqu'au 15 décembre 2033, sous conditions.",
+   "source": "Commission européenne, page « Glyphosate », consultée le 22 décembre 2026",
+   "url": "https://food.ec.europa.eu/plants/pesticides/approval-active-substances-safeners-and-synergists/renewal-approval/glyphosate_en",
+   "citation": "Glyphosate is currently approved as an active substance in the EU until 15 December 2033 and its use is subject to certain conditions and restrictions.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, des herbicides au glyphosate restent autorisés au 15 décembre 2026, tous réservés aux professionnels. L'emploi par les particuliers est interdit depuis le 1er janvier 2019.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026 ; pour les particuliers : réponse ministérielle n° 16361, JO du 6 août 2019",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "glyphosate (Glyphosate) 360.0 g/L;Herbicide;Concentré soluble;AUTORISE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage, le plus souvent avant le semis, pour supprimer les plantes concurrentes de la culture. Il est aussi employé sous les arbres fruitiers et dans les vignes.",
+   "source": "Commission européenne, page « Glyphosate », consultée le 22 décembre 2026 ; EFSA, conclusions 2023, pour les vergers et les vignes",
+   "url": "https://food.ec.europa.eu/plants/pesticides/approval-active-substances-safeners-and-synergists/renewal-approval/glyphosate_en",
+   "citation": "are typically applied before crops are sown to control weeds",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Avant récolte",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'Union européenne, il est interdit de s'en servir pour dessécher la culture afin de choisir la date de récolte ou de faciliter le battage.",
+   "source": "Règlement d'exécution (UE) 2023/2660",
+   "url": "https://publications.europa.eu/resource/celex/32023R2660",
+   "citation": "Les utilisations à des fins de dessiccation pour contrôler le moment de la récolte ou pour optimiser le battage ne sont pas autorisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Forêt",
+   "date": "",
+   "date_fin": "",
+   "texte": "Élimination des plantes qui concurrencent les jeunes conifères et traitement des souches, selon une description mondiale de 1994.",
+   "source": "OMS, Environmental Health Criteria 159, 1994",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc159.htm",
+   "citation": "forestry includes the killing of fast growing competitors in conifer plantations or conservation areas, and the treatment of tree stumps.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Voies ferrées",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des voies, pour la sécurité de la circulation des trains.",
+   "source": "Commission européenne, page « Glyphosate », consultée le 22 décembre 2026",
+   "url": "https://food.ec.europa.eu/plants/pesticides/approval-active-substances-safeners-and-synergists/renewal-approval/glyphosate_en",
+   "citation": "may be used in non-cultivated areas such as railways to ensure the safety of the train traffic",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Parcs, routes et jardins",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS décrivait en 1994 un emploi dans les parcs, les bords de route, les jardins et certains milieux aquatiques. En France, ces usages ont été fortement restreints à partir de 2017.",
+   "source": "OMS, Environmental Health Criteria 159, 1994 ; réponse ministérielle n° 16361, JO du 6 août 2019",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc159.htm",
+   "citation": "areas such as water systems, including irrigation and temporarily drained waters, parks, road verges and gardens.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₃H₈NO₅P",
+   "source": "FAO, spécifications et évaluations : glyphosate, 2016",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/Specs/Glyphosate_2016_02_10.pdf",
+   "citation": "C3H8NO5P",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "169,1 g/mol",
+   "source": "FAO, spécifications et évaluations : glyphosate, 2016",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/Specs/Glyphosate_2016_02_10.pdf",
+   "citation": "169.1 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "10,5 g/L à 20 °C, à pH 2",
+   "source": "FAO, spécifications et évaluations : glyphosate, 2016",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/Specs/Glyphosate_2016_02_10.pdf",
+   "citation": "10.5 g/l at 20 °C in distilled water pH",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Inférieur à −3,2 à 25 °C : la substance va dans l'eau, très peu dans les graisses.",
+   "source": "FAO, spécifications et évaluations : glyphosate, 2016",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/Specs/Glyphosate_2016_02_10.pdf",
+   "citation": "log POW = < -3.2 at 25 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "1071-83-6",
+   "source": "FAO, spécifications et évaluations : glyphosate, 2016",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/Specs/Glyphosate_2016_02_10.pdf",
+   "citation": "1071-83-6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, sa persistance va de faible à élevée selon les essais de laboratoire, et de faible à modérée dans les essais en plein champ.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2023, 21(7):8164",
+   "url": "https://doi.org/10.2903/j.efsa.2023.8164",
+   "citation": "glyphosate exhibited low to moderate persistence",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se fixe aux particules du sol : l'EFSA le classe entre faiblement mobile et immobile.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2023, 21(7):8164",
+   "url": "https://doi.org/10.2903/j.efsa.2023.8164",
+   "citation": "Glyphosate and AMPA both exhibited characteristics between having low mobility and being immobile in soil.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le règlement de 2023 ne retient pas de préoccupation pour l'infiltration directe vers les nappes. Il signale une autre voie possible, par les berges des cours d'eau, pour laquelle les informations manquent.",
+   "source": "Règlement d'exécution (UE) 2023/2660, considérant 19",
+   "url": "https://publications.europa.eu/resource/celex/32023R2660",
+   "citation": "il a toutefois été constaté que les eaux souterraines pouvaient être exposées par l’infiltration des berges",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des bactéries le décomposent. Le principal produit de cette dégradation dans le sol et l'eau est l'AMPA, qui est une autre substance.",
+   "source": "OMS, Environmental Health Criteria 159, 1994",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc159.htm",
+   "citation": "The major metabolite in soil and water is AMPA.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule peu dans les organismes aquatiques, d'après des essais de laboratoire sur des invertébrés et des poissons.",
+   "source": "OMS, Environmental Health Criteria 159, 1994",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc159.htm",
+   "citation": "Bioconcentration factors are low in laboratory tests with invertebrates and fish.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-07-01",
+   "date_fin": "",
+   "texte": "Première inscription du glyphosate sur la liste européenne des substances autorisées dans les pesticides, par la directive 2001/99/CE du 20 novembre 2001.",
+   "source": "Directive 2001/99/CE, art. 3",
+   "url": "https://publications.europa.eu/resource/celex/32001L0099",
+   "citation": "La présente directive entre en vigueur le 1er juillet 2002.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2016-06-29",
+   "date_fin": "2017-12-31",
+   "texte": "L'autorisation devait expirer le 30 juin 2016. Elle est prolongée, au plus tard jusqu'au 31 décembre 2017, dans l'attente d'un avis de l'Agence européenne des produits chimiques.",
+   "source": "Règlement d'exécution (UE) 2016/1056, art. 1",
+   "url": "https://www.legislation.gov.uk/eur/2016/1056/pdfs/eur_20161056_adopted_en.pdf",
+   "citation": "the words ‘30 June 2016’ are replaced by the words ‘6 months from the date of receipt of the opinion of the Committee for Risk Assessment",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-12-16",
+   "date_fin": "2022-12-15",
+   "texte": "L'autorisation est renouvelée pour cinq ans, jusqu'au 15 décembre 2022, par le règlement d'exécution (UE) 2017/2324 du 12 décembre 2017.",
+   "source": "Règlement d'exécution (UE) 2017/2324, considérant 20 et annexe I",
+   "url": "https://www.legislation.gov.uk/eur/2017/2324/pdfs/eur_20172324_adopted_en.pdf",
+   "citation": "glyphosate for a period of five years ensuring a priority re-assessment of glyphosate over other active substances.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2022-12-02",
+   "date_fin": "2023-12-15",
+   "texte": "L'autorisation est prolongée d'un an, jusqu'au 15 décembre 2023, parce que l'évaluation scientifique n'est pas terminée.",
+   "source": "Règlement d'exécution (UE) 2022/2364, art. 1 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2022/312/L00099-00100.pdf",
+   "citation": "de la fila 118 (Glifosato), la fecha se sustituye por «15 de diciembre de 2023».",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-12-16",
+   "date_fin": "2033-12-15",
+   "texte": "L'autorisation est renouvelée pour dix ans, du 16 décembre 2023 au 15 décembre 2033, comme herbicide seulement. Le règlement fixe des doses annuelles à ne pas dépasser, sauf évaluation particulière : 1,44 kg par hectare en agriculture.",
+   "source": "Règlement d'exécution (UE) 2023/2660, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32023R2660",
+   "citation": "utilisation en agriculture: 1,44 kg de glyphosate par hectare et par an",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-11-19",
+   "date_fin": "",
+   "texte": "Le Tribunal de l'Union européenne annule le refus de la Commission de réexaminer la prolongation d'un an décidée en 2022. L'arrêt ne porte pas sur le renouvellement de 2023.",
+   "source": "Tribunal de l'UE, 19 novembre 2025, T-565/23, dispositif",
+   "url": "https://publications.europa.eu/resource/celex/62023TJ0565",
+   "citation": "en ce qui concerne la prolongation de la période d’approbation de la substance active glyphosate est annulée.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-11-04",
+   "date_fin": "",
+   "texte": "Le Tribunal de l'Union européenne rejette un premier recours, formé par une association, contre le renouvellement de 2023.",
+   "source": "Tribunal de l'UE, 4 novembre 2026, T-503/24, point 1 et dispositif (copie hébergée par Courthouse News)",
+   "url": "https://courthousenews.com/wp-content/uploads/2026/11/antidote-europe-v-european-commission-gc-judgment-fr.pdf",
+   "citation": "1) Le recours est rejeté.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-16",
+   "date_fin": "",
+   "texte": "Le Tribunal de l'Union européenne rejette le recours de trois associations contre le renouvellement de 2023. L'autorisation reste en vigueur.",
+   "source": "Tribunal de l'UE, 16 décembre 2026, T-399/24, point 1 et dispositif",
+   "url": "https://publications.europa.eu/resource/celex/62024TJ0399",
+   "citation": "1) Le recours est rejeté.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-03",
+   "date_fin": "",
+   "texte": "Un autre recours lié au renouvellement de 2023 a été plaidé devant le Tribunal de l'Union européenne (affaire T-578/24). Aucun arrêt n'a été trouvé au 22 décembre 2026.",
+   "source": "Insight EU Monitoring, annonce de l'audience du 3 décembre 2026, affaire T-578/24",
+   "url": "https://ieu-monitoring.com/event/renewal-of-glyphosate-approval-hearing-before-the-eu-general-court-in-case-t-578-24-deutsche-umwelthilfe-and-aurelia-stiftung-v-commission/",
+   "citation": "Hearing before the General Court in Case T-578/24",
+   "fiabilite": "a_verifier",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2017-01-01",
+   "date_fin": "",
+   "texte": "Les personnes publiques, comme l'État et les communes, n'ont plus le droit d'utiliser la plupart des pesticides dans les espaces publics. Des exceptions sont prévues par la loi.",
+   "source": "Ministère de l'agriculture, réponse à la question écrite n° 16361, JO du 6 août 2019 (art. L. 253-7 du code rural)",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE16361.pdf",
+   "citation": "l'interdiction entrée en vigueur le 1er janvier 2017 pour les personnes publiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-01-01",
+   "date_fin": "",
+   "texte": "La vente, l'utilisation et la détention de ces produits sont interdites pour un usage non professionnel, donc pour les particuliers. Les produits de biocontrôle, à faible risque ou autorisés en agriculture biologique font exception.",
+   "source": "Ministère de l'agriculture, réponse à la question écrite n° 16361, JO du 6 août 2019 (art. L. 253-7 du code rural)",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE16361.pdf",
+   "citation": "Depuis le 1er janvier 2019, la mise sur le marché, la délivrance, l'utilisation et la détention des produits",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-10-09",
+   "date_fin": "",
+   "texte": "L'Anses publie son évaluation des solutions de remplacement. L'usage du glyphosate est limité aux situations où il n'est pas remplaçable à court terme, au fil des autorisations délivrées.",
+   "source": "Ministère de l'agriculture, réponse à la question écrite n° 19247, JO du 3 novembre 2020",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE19247.pdf",
+   "citation": "L'usage de la substance est dorénavant restreint aux situations où le glyphosate n'est pas substituable à court terme.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-10-09",
+   "date_fin": "",
+   "texte": "Doses annuelles maximales issues de cette évaluation : 450 g par hectare en vigne, 900 g en vergers, 1 080 g en grandes cultures. Les vignes impossibles à désherber à la machine gardent 2 160 g.",
+   "source": "Pleinchamp, compte rendu des conclusions de l'Anses du 9 octobre 2020",
+   "url": "https://www.pleinchamp.com/actualite/le-glyphosate-reste-autorise-pour-les-usages-pour-lesquels-il-n-est-pas-substituable-a-court-terme",
+   "citation": "La dose maximale autorisée est donc désormais fixée à 450 g de glyphosate par hectare et par an",
+   "fiabilite": "a_verifier",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-07-01",
+   "date_fin": "",
+   "texte": "L'interdiction de la plupart des pesticides s'étend aux propriétés privées d'habitation, aux cimetières, aux campings et aux espaces verts des lieux de travail. Certains terrains de sport suivent le 1er janvier 2025.",
+   "source": "Arrêté du 15 janvier 2021 (TREL2020679A), art. 1 et 3, JO du 21 janvier 2021",
+   "url": "https://draaf.bourgogne-franche-comte.agriculture.gouv.fr/IMG/pdf/arr_extension_loi_labbe_210115_cle073162-1.pdf",
+   "citation": "Les dispositions du présent arrêté entrent en vigueur à compter du 1er juillet 2022",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-03-20",
+   "date_fin": "",
+   "texte": "La cour administrative d'appel de Versailles annule l'autorisation, renouvelée en 2020, d'un herbicide associant glyphosate et 2,4-D. Motif : les effets indirects sur la faune, par la chaîne alimentaire, n'avaient pas été examinés avec l'attention exigée.",
+   "source": "Cour administrative d'appel de Versailles, 20 mars 2026, n° 23VE02552, points 1 à 7 et art. 1er",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CAA/decision/2026-03-20/23VE02552",
+   "citation": "une attention particulière au risque pour la diversité et l'abondance des vertébrés et arthropodes terrestres non ciblés via les interactions trophiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2022-05-30",
+   "date_fin": "",
+   "texte": "Classement européen harmonisé : lésions oculaires graves (catégorie 1) et toxicité à long terme pour les milieux aquatiques (catégorie 2).",
+   "source": "ECHA, comité d'évaluation des risques, avis du 30 mai 2022 (copie hébergée par l'administration slovène)",
+   "url": "https://www.gov.si/assets/organi-v-sestavi/UVHVVR/FFS/clh_opinion_glyphosate_29721_en-1.cleaned1.pdf",
+   "citation": "Eye Dam. 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2022-05-30",
+   "date_fin": "",
+   "texte": "Cancer, avis de l'Agence européenne des produits chimiques (ECHA) : son comité conclut qu'un classement comme cancérogène n'est pas justifié. Cet avis porte sur le danger de la substance.",
+   "source": "ECHA, comité d'évaluation des risques, avis du 30 mai 2022 (copie hébergée par l'administration slovène)",
+   "url": "https://www.gov.si/assets/organi-v-sestavi/UVHVVR/FFS/clh_opinion_glyphosate_29721_en-1.cleaned1.pdf",
+   "citation": "taking a weight of evidence approach, no classification for carcinogenicity is warranted.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-07-06",
+   "date_fin": "",
+   "texte": "Évaluation de l'Autorité européenne de sécurité des aliments (EFSA) : aucun « domaine critique de préoccupation » pour les usages étudiés. Elle signale aussi des données manquantes et des points qu'elle n'a pas pu conclure.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2023, 21(7):8164",
+   "url": "https://doi.org/10.2903/j.efsa.2023.8164",
+   "citation": "Critical areas of concern were not identified.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-07-06",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : l'EFSA conclut que le glyphosate ne remplit pas les critères réglementaires européens.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2023, 21(7):8164",
+   "url": "https://doi.org/10.2903/j.efsa.2023.8164",
+   "citation": "glyphosate does not meet the criteria for endocrine disruption",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-09-08",
+   "date_fin": "",
+   "texte": "Après examen d'une étude sur des rats publiée en 2025, qui rapporte davantage de tumeurs, le comité de l'ECHA maintient sa conclusion de 2022. Son avis détaillé n'était pas encore publié en septembre 2026.",
+   "source": "La France agricole, septembre 2026, citant l'ECHA",
+   "url": "https://www.lafranceagricole.fr/glyphosate/article/903334/glyphosate-l-echa-maintient-l-absence-de-classification-cancerogene",
+   "citation": "cette étude ne modifie pas les conclusions de l’évaluation des dangers du glyphosate",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "La réunion d'experts FAO/OMS sur les résidus de pesticides juge improbable un risque de cancer par l'alimentation. Elle n'exclut pas un effet cancérogène chez la souris à très fortes doses.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), monographies toxicologiques 2016",
+   "url": "https://inchem.org/documents/jmpr/jmpmono/v2016pr01.pdf",
+   "citation": "the Meeting concluded that glyphosate is unlikely to pose a carcinogenic risk to humans via exposure from the diet.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2021",
+   "date_fin": "",
+   "texte": "L'expertise collective de l'Inserm retient une présomption moyenne de lien avec un cancer du système lymphatique, le lymphome non hodgkinien, d'après les études épidémiologiques. Ce lien concerne l'exposition professionnelle.",
+   "source": "Inserm, expertise collective « Pesticides et effets sur la santé », 2021, synthèse en anglais ; communiqué de l'Inserm pour l'exposition professionnelle",
+   "url": "https://www.inserm.fr/wp-content/uploads/inserm-collective-expert-report-pesticides2021-executive-summary.pdf",
+   "citation": "With regard to the herbicide glyphosate, the expert review found a moderate presumption of a link to an increased risk of NHL.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2015-03",
+   "date_fin": "",
+   "texte": "Le CIRC classe le glyphosate « probablement cancérogène pour l'être humain » (groupe 2A). Les preuves sont jugées limitées chez l'être humain et suffisantes chez l'animal. Ce classement décrit un danger, pas une probabilité selon la dose.",
+   "source": "CIRC, questions-réponses sur le glyphosate, 1er mars 2016",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2018/11/QA_Glyphosate.pdf",
+   "citation": "In March 2015, IARC classified glyphosate as “probably carcinogenic to humans” (Group 2A).",
+   "fiabilite": "verifie"
+  }
+ ]
+}

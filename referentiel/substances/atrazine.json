@@ -1,0 +1,459 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Atrazine"
+ ],
+ "nom": "Atrazine",
+ "autres_noms": [],
+ "le": "l'atrazine",
+ "du": "de l'atrazine",
+ "question_droit": "L'atrazine est-elle interdite ?",
+ "titre": "Atrazine dans l'eau du robinet : limite, statut, carte",
+ "accroche": "Usages, interdiction, limite",
+ "mis_a_jour": "2026-12-22",
+ "voisines": [
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ],
+  [
+   "simazine",
+   "Simazine"
+  ],
+  [
+   "glyphosate",
+   "Glyphosate"
+  ],
+  [
+   "imidaclopride",
+   "Imidaclopride"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ]
+ ],
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine est un désherbant de la famille des triazines. La plante l'absorbe et l'atrazine y bloque la photosynthèse, le mécanisme qui la nourrit de lumière.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "is a selective systemic herbicide of the",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine n'existe pas à l'état naturel. Elle atteint l'environnement surtout par la pulvérisation sur les cultures.",
+   "source": "ATSDR (États-Unis), ToxFAQs atrazine, 2003",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=854&toxid=59",
+   "citation": "Atrazine is an herbicide that does not occur naturally.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdite comme désherbant en France : l'usage des produits qui en contiennent a pris fin en 2003.",
+   "source": "Service des données et études statistiques (SDES), eaux superficielles et souterraines en France, état des connaissances en 2025, d'après BRGM/ADES",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025",
+   "citation": "C’est notamment le cas de la chlordécone (interdite en 1993), de l’atrazine (2003)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdite comme pesticide dans l'Union européenne, elle reste utilisée hors d'Europe, notamment aux États-Unis.",
+   "source": "Cattley et al., Lancet Oncology, 2025 : résumé du groupe de travail du CIRC, monographie vol. 140 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729129",
+   "citation": "It has been banned as a pesticide in the European Union and in several other countries but remains in heavy use elsewhere.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du maïs, du sorgho et de la canne à sucre, avant ou après la levée des mauvaises herbes. Cet usage n'est plus permis en France ni dans l'Union européenne.",
+   "source": "Cattley et al., Lancet Oncology, 2025 : résumé du groupe de travail du CIRC, monographie vol. 140 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729129",
+   "citation": "used primarily in corn, sorghum, and sugarcane cultivation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Forêt",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage en forêt. L'Irlande et le Royaume-Uni pouvaient maintenir cet usage par dérogation jusqu'au 30 juin 2007.",
+   "source": "OMS/IPCS, Health and Safety Guide n° 47 : atrazine, 1990 ; décision 2004/248/CE, annexe",
+   "url": "https://inchem.org/documents/hsg/hsg/hsg047.htm",
+   "citation": "It is also used in forestry",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Zones non agricoles",
+   "date": "",
+   "date_fin": "",
+   "texte": "À dose plus forte, désherbage total de terrains non cultivés. En France, cet usage a fait l'objet de mesures d'interdiction prises en 1990 et 1997.",
+   "source": "Conseil d'État, 4 février 2004, n° 242782 ; OMS/IPCS, Health and Safety Guide n° 47, 1990",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2004-02-04/242782",
+   "citation": "en vue notamment d'interdire l'emploi de l'atrazine et de la simazine dans les zones non agricoles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Gazons et pépinières",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, des produits à base d'atrazine sont homologués pour les gazons, les pépinières et les plantes d'ornement.",
+   "source": "EPA (États-Unis), page atrazine, mise à jour le 29 septembre 2026",
+   "url": "https://www.epa.gov/ingredients-used-pesticide-products/atrazine",
+   "citation": "as well as non-agricultural uses such as nursery/ornamental and turf",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-10-22",
+   "date_fin": "",
+   "texte": "Par des décisions des 22 et 24 octobre 2001, le ministre de l'agriculture abroge les autorisations de produits à base d'atrazine et d'autres triazines. Les stocks peuvent être distribués jusqu'au 30 septembre 2002 et utilisés jusqu'au 30 septembre 2003.",
+   "source": "Conseil d'État, 4 février 2004, n° 242782",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2004-02-04/242782",
+   "citation": "par plusieurs décisions en date des 22 et 24 octobre 2001, le ministre de l'agriculture et de la pêche a abrogé les autorisations de mise sur le marché",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-09-30",
+   "date_fin": "",
+   "texte": "Fin de l'utilisation en France : l'interdiction des produits contenant de l'atrazine devient effective.",
+   "source": "Assemblée nationale, question écrite n° 30450, réponse du ministère de l'écologie publiée le 10 février 2004",
+   "url": "https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE30450.pdf",
+   "citation": "de l'atrazine, dont l'interdiction est effective depuis le 30 septembre 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-02-04",
+   "date_fin": "",
+   "texte": "Le Conseil d'État rejette les recours contre ces retraits. Le ministre avait jugé le retrait nécessaire pour respecter la valeur de 0,1 µg/L dans l'eau.",
+   "source": "Conseil d'État, 4 février 2004, n° 242782",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2004-02-04/242782",
+   "citation": "le ministre de l'agriculture a estimé que le respect du paramètre de 0,1 µg/l mentionné ci-dessus rendait nécessaire l'abrogation des autorisations",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "La décision 2004/248/CE refuse d'inscrire l'atrazine parmi les substances autorisées. Motif : rien ne démontrait que l'atrazine et ses produits de dégradation resteraient sous 0,1 µg/L dans les eaux souterraines.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), considérant 9 et art. 1",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "concentrations of the active substance and its breakdown products will not exceed 0,1 µg/l in groundwater",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-09-10",
+   "date_fin": "2005-09-10",
+   "texte": "Date limite pour retirer les autorisations nationales. Les États pouvaient laisser écouler les stocks jusqu'au 10 septembre 2005 au plus tard.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), art. 2 et 3",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "authorisations for plant protection products containing atrazine are withdrawn by 10 September 2004",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-16",
+   "date_fin": "2007-06-30",
+   "texte": "Dérogation : l'Irlande, le Royaume-Uni, l'Espagne et le Portugal peuvent garder jusqu'au 30 juin 2007 certains usages, surtout sur le maïs. Les stocks devaient être écoulés au 31 décembre 2007. La France n'est pas dans cette liste.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), art. 2 et 3, annexe",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "may maintain in force authorisations for plant protection products containing atrazine until 30 June 2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2012-07-04",
+   "date_fin": "",
+   "texte": "Le règlement (UE) n° 649/2012 sur le commerce des produits chimiques dangereux classe l'atrazine parmi les substances qui remplissent les conditions d'une notification à la convention de Rotterdam. Il s'applique depuis le 1er mars 2014.",
+   "source": "Règlement (UE) n° 649/2012, annexe I, partie 2 (JO L 201, 27.7.2012)",
+   "url": "https://www.legislation.gov.uk/eur/2012/649/pdfs/eur_20120649_adopted_en.pdf",
+   "citation": "List of chemicals qualifying for PIC notification",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-08-12",
+   "date_fin": "",
+   "texte": "La directive 2013/39/UE maintient l'atrazine dans la liste des substances prioritaires pour les rivières et les lacs.",
+   "source": "Directive 2013/39/UE, annexe I, entrée 3 (JO L 226, 24.8.2013)",
+   "url": "https://www.legislation.gov.uk/eudr/2013/39/pdfs/eudr_20130039_adopted_en.pdf",
+   "citation": "LIST OF PRIORITY SUBSTANCES IN THE FIELD OF WATER POLICY",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "La directive (UE) 2026/805 retire l'atrazine de la liste européenne commune pour les eaux de surface et la place parmi les polluants suivis par bassin. Les États ont jusqu'au 21 décembre 2027 pour transposer.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026, annexe VI, note de l'entrée 3 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2026/805/L00001-00084.pdf",
+   "citation": "La sustancia atrazina se ha trasladado al anexo II, parte C.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2017-10",
+   "date_fin": "",
+   "texte": "Convention de Rotterdam, sur le commerce des produits dangereux : le comité d'experts ne tranche pas sur l'atrazine. Il ne la réexaminera que si les pays demandeurs apportent de nouvelles informations.",
+   "source": "Convention de Rotterdam, Comité d'étude des produits chimiques, 13e réunion, présentation des résultats",
+   "url": "https://www.pic.int/TheConvention/ChemicalReviewCommittee/Meetings/CRC13/Overview/tabid/5981/language/en-US/Default.aspx",
+   "citation": "The Committee decided that atrazine would only be considered at future CRC meetings if additional information was made available by the notifying Parties.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-09-29",
+   "date_fin": "",
+   "texte": "Aux États-Unis, l'atrazine est homologuée pour plusieurs cultures, surtout le maïs, le sorgho et la canne à sucre. Son homologation est en cours de réexamen.",
+   "source": "EPA (États-Unis), page atrazine, mise à jour le 29 septembre 2026",
+   "url": "https://www.epa.gov/ingredients-used-pesticide-products/atrazine",
+   "citation": "Pesticide products containing atrazine are registered for use on several agricultural crops, with the highest use on field corn, sweet corn, sorghum, and sugarcane.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "L'Organisation mondiale de la santé retient une valeur guide de 100 µg/L pour l'atrazine et trois de ses métabolites réunis. C'est un repère sanitaire, pas une limite légale.",
+   "source": "OMS, fiche chimique « Atrazine and its metabolites », 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/atrazine-fact-sheet-2022.pdf",
+   "citation": "Atrazine and its chloro-s-triazine metabolites: 0.1 mg/l (100 µg/l)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₈H₁₄ClN₅",
+   "source": "OMS/OIT, fiche internationale de sécurité chimique (ICSC) 0099",
+   "url": "https://inchem.org/documents/icsc/icsc/eics0099.htm",
+   "citation": "C8H14ClN5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "215,7 g/mol",
+   "source": "OMS/OIT, fiche internationale de sécurité chimique (ICSC) 0099",
+   "url": "https://inchem.org/documents/icsc/icsc/eics0099.htm",
+   "citation": "Molecular mass: 215.7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "30 mg/L à 20 °C",
+   "source": "OMS, document de référence « Atrazine and Its Metabolites in Drinking-water » (WHO/HSE/WSH/10.01/11/Rev/1)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/atrazine-background-document.pdf",
+   "citation": "30 mg/l at 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,3",
+   "source": "OMS, document de référence « Atrazine and Its Metabolites in Drinking-water » (WHO/HSE/WSH/10.01/11/Rev/1)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/atrazine-background-document.pdf",
+   "citation": "Log octanol–water partition coefficient 2.3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "1912-24-9",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "(CAS No. 1912-24-9)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, la moitié de l'atrazine disparaît en 20 à 50 jours au laboratoire, entre 20 et 25 °C, et plus lentement quand il fait plus froid.",
+   "source": "OMS, document de référence « Atrazine and Its Metabolites in Drinking-water » (WHO/HSE/WSH/10.01/11/Rev/1)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/atrazine-background-document.pdf",
+   "citation": "Half-lives of 20–50 days at 20–25 °C have been found under laboratory conditions, increasing at lower temperatures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un guide de l'OMS de 1990 donne une durée plus longue : 125 jours pour en perdre la moitié dans un sol sableux.",
+   "source": "OMS/IPCS, Health and Safety Guide n° 47 : atrazine, 1990",
+   "url": "https://inchem.org/documents/hsg/hsg/hsg047.htm",
+   "citation": "125 days in sandy soils",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine est moyennement à très mobile dans les sols sableux, limoneux et argileux : l'eau de pluie peut l'entraîner vers les nappes.",
+   "source": "OMS, document de référence « Atrazine and Its Metabolites in Drinking-water » (WHO/HSE/WSH/10.01/11/Rev/1)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/atrazine-background-document.pdf",
+   "citation": "Atrazine and its dealkylated metabolites are moderately to very mobile in sandy, silt and clay soils",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2021",
+   "date_fin": "2023",
+   "texte": "Sur 2021-2023, près de vingt ans après l'interdiction, l'atrazine ou ses métabolites comptent parmi les principales causes de dépassement des normes dans les eaux souterraines françaises.",
+   "source": "Service des données et études statistiques (SDES), eaux superficielles et souterraines en France, état des connaissances en 2025, d'après BRGM/ADES",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025",
+   "citation": "les principaux dépassements de normes sont le fait de substances interdites depuis plusieurs années ou de leurs métabolites",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sol peut stocker l'atrazine puis la relâcher peu à peu vers la nappe. En Alsace, le BRGM estime ce retard à plus de 5 ans, à titre indicatif.",
+   "source": "BRGM, rapport RP-68860-FR",
+   "url": "https://infoterre.brgm.fr/rapports/RP-68860-FR.pdf",
+   "citation": "ce phénomène de relargage ou de transfert retardé vers la nappe est estimé à plus de 5 ans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine a peu tendance à s'accumuler dans les êtres vivants.",
+   "source": "OMS/IPCS, Health and Safety Guide n° 47 : atrazine, 1990",
+   "url": "https://inchem.org/documents/hsg/hsg/hsg047.htm",
+   "citation": "herbicide is degradable and has little tendency to bioaccumulate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classement européen harmonisé : peut provoquer une allergie de la peau, effets possibles sur des organes en cas d'exposition répétée, très toxique pour les milieux aquatiques. Cette entrée de 2008 ne comporte aucune classe de cancérogénicité.",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, entrée 613-068-00-7, version d'origine (JO L 353, 31.12.2008)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "217-617-8 1912-24-9 STOT RE 2 (*)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : aucun statut réglementaire européen trouvé pour l'atrazine. Le refus d'inscription de 2004 est motivé par les eaux souterraines.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), considérant 9",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "would have an unacceptable effect on groundwater",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "Chez la rate, l'atrazine diminue le pic de l'hormone qui déclenche l'ovulation et perturbe le cycle. Des experts FAO/OMS ont fondé sur cet effet la dose journalière admissible : 0,02 mg par kilo de poids corporel au plus.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "The Meeting established a group ADI of 0–0.02 mg/kg bw based on the NOAEL for atrazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "En 2007, les mêmes experts FAO/OMS concluent que l'atrazine n'est probablement pas cancérogène pour l'être humain. Le CIRC a conclu autrement en 2025.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "The Meeting concluded that atrazine is not likely to pose a carcinogenic risk to humans.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "Premier classement du CIRC dans le volume 73 : groupe 3, inclassable quant à sa cancérogénicité pour l'être humain. Il a été remplacé en 2025.",
+   "source": "CIRC, monographies vol. 73, 1999, résumé et évaluation",
+   "url": "https://inchem.org/documents/iarc/vol73/73-03.html",
+   "citation": "Atrazine is not classifiable as to its carcinogenicity to humans (Group 3).",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-11-21",
+   "date_fin": "",
+   "texte": "Le CIRC classe l'atrazine « probablement cancérogène pour l'être humain » (groupe 2A). Ce classement décrit un danger, pas un risque à la dose présente dans l'eau.",
+   "source": "CIRC, communiqué du 21 novembre 2025, monographies vol. 140",
+   "url": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-the-carcinogenicity-of-atrazine-alachlor-and-vinclozolin/",
+   "citation": "The Working Group evaluated both atrazine and alachlor as probably carcinogenic to humans (Group 2A)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-11-21",
+   "date_fin": "",
+   "texte": "Chez l'être humain, les indices sont jugés limités. Ils portent sur un type de lymphome non hodgkinien, un cancer du système lymphatique. Le groupe de travail n'a pas pu exclure le hasard.",
+   "source": "Cattley et al., Lancet Oncology, 2025 : résumé du groupe de travail du CIRC, monographie vol. 140 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729129",
+   "citation": "bias and confounding could be ruled out with reasonable confidence but that the role of chance could not",
+   "fiabilite": "verifie"
+  }
+ ]
+}

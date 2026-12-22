@@ -254,6 +254,8 @@ def repertoire(con, version):
             statut=ref[3] if ref else None,
             sources=ref[4] if ref else None,
             circ=ref[8] if ref else None,
+            seuil_futur=ref[6] if ref else None,
+            date_futur=ref[7] if ref else None,
             corpus=corpus))
     return out
 

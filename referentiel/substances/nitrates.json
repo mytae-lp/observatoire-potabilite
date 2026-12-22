@@ -1,0 +1,447 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Nitrates (en NO3)"
+ ],
+ "nom": "Nitrates",
+ "autres_noms": [
+  "Ion nitrate",
+  "NO3"
+ ],
+ "le": "les nitrates",
+ "du": "des nitrates",
+ "question_droit": "Les nitrates sont-ils interdits ?",
+ "titre": "Nitrates dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Engrais, origine, limite",
+ "mis_a_jour": "2026-12-22",
+ "titre_molecule": "L'ion nitrate : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "voisines": [
+  [
+   "nitrites-en-no2",
+   "Nitrites"
+  ],
+  [
+   "nitrates-50-nitrites-3",
+   "Nitrates et nitrites ensemble"
+  ],
+  [
+   "ammonium-en-nh4",
+   "Ammonium"
+  ],
+  [
+   "orthophosphates-en-po4",
+   "Orthophosphates"
+  ]
+ ],
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrate est un ion naturel, fait d'azote et d'oxygène, dont les plantes se nourrissent. Ce n'est pas un produit à lui seul : on l'utilise sous forme de sels, comme le nitrate d'ammonium.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "is found naturally in the environment and is an important plant nutri- ent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se forme dans le sol à partir de l'azote. Dans l'eau, les sources les plus courantes de nitrates et de nitrites comprennent les engrais minéraux et le fumier, le traitement des eaux usées, les déjections humaines et des rejets industriels.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "The most common sources of both nitrate and nitrite in water include agricultural activities (inorganic fertilizers and manure), wastewater treatment",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-02-09",
+   "date_fin": "",
+   "texte": "Autorisés et encadrés. Ni interdits, ni un pesticide : l'Union européenne limite l'épandage d'azote des élevages, et la teneur en nitrates des charcuteries, des fromages et de certains légumes.",
+   "source": "Directive (UE) 2026/288 du 9 février 2026, JO L du 10.2.2026 (version espagnole, BOE)",
+   "url": "https://boe.es/doue/2026/288/L00001-00006.pdf",
+   "citation": "fijada en 170 kg de nitrógeno (N) al año",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les sels de nitrate sont très utilisés comme engrais. Entre 80 et 85 % du nitrate d'ammonium mondial servait à fabriquer des engrais azotés, selon une étude de 2004 citée par le CIRC.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "Between 80 and 85% of ammonium nitrate is used worldwide as material for nitrogen fertilizers",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Explosifs",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le reste du nitrate d'ammonium va surtout aux explosifs. Le nitrate de sodium sert aussi dans des explosifs de tir, et le nitrate de potassium dans les feux d'artifice.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "explosives account for most of the remainder",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Verre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrate de sodium entre dans la fabrication de verres de qualité, comme le verre optique, et de la fibre de verre. Le nitrate de potassium sert à des verres spéciaux.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "quality glass, such as optical and artistic glass, television and computer screens and fibreglass",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les nitrates de sodium (E 251) et de potassium (E 252) sont des conservateurs, utilisés dans des produits à base de viande, de poisson et de fromage.",
+   "source": "Règlement (UE) 2023/2108 du 6 octobre 2023, JO L du 9.10.2023 (version espagnole, BOE)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81396",
+   "citation": "Se utilizan desde hace muchas décadas como conservantes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Autres industries",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrate de sodium sert aussi à fabriquer des émaux et de la porcelaine, et entre dans des bains de sels pour le traitement thermique des métaux.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "Sodium nitrate is also used in the manufacture of enamels and porcelain",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au Canada, le nitrate de potassium à 5 % est un ingrédient admis dans des produits dentaires, pour réduire la sensibilité douloureuse des dents.",
+   "source": "Santé Canada, monographie des produits de santé buccodentaire, 25 septembre 2026",
+   "url": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/dbImages/mono_oral-health-products_english.pdf",
+   "citation": "Helps reduce (painful) sensitivity of the teeth",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1991-12-12",
+   "date_fin": "",
+   "texte": "La directive « nitrates » vise à réduire la pollution des eaux par les nitrates d'origine agricole. Les États désignent des zones vulnérables et y appliquent des programmes d'actions.",
+   "source": "Directive 91/676/CEE du 12 décembre 1991 (legislation.gov.uk, version du 10.12.2020)",
+   "url": "https://www.legislation.gov.uk/eudr/1991/676/data.html",
+   "citation": "reducing water pollution caused or induced by nitrates from agricultural sources",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1991-12-12",
+   "date_fin": "",
+   "texte": "La même directive limite l'épandage des effluents d'élevage, dans ces programmes, à une quantité contenant 170 kg d'azote par hectare et par an. Un État peut fixer une autre quantité s'il la justifie.",
+   "source": "Directive 91/676/CEE du 12 décembre 1991 (legislation.gov.uk, version du 10.12.2020)",
+   "url": "https://www.legislation.gov.uk/eudr/1991/676/data.html",
+   "citation": "The specified amount per hectare be the amount of manure containing 170 kg N",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-12-12",
+   "date_fin": "",
+   "texte": "La directive sur les eaux souterraines fixe une norme de qualité de 50 mg/L de nitrates. Elle sert à juger l'état d'une nappe, pas l'eau du robinet.",
+   "source": "Directive 2006/118/CE du 12 décembre 2006, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2006/118/data.html",
+   "citation": "Nitrates 50 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-02-01",
+   "date_fin": "",
+   "texte": "Le nitrate d'ammonium contenant plus de 16 % d'azote est un précurseur d'explosif : il ne doit pas être mis à la disposition des particuliers. Un usage professionnel, y compris agricole, reste possible.",
+   "source": "Règlement (UE) 2019/1148 du 20 juin 2019 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eur/2019/1148/data.html",
+   "citation": "Restricted explosives precursors shall not be made available to, or introduced, possessed or used by members of the general public.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-05-25",
+   "date_fin": "",
+   "texte": "Des teneurs maximales en nitrates s'appliquent à des aliments : 3 500 mg/kg pour les épinards frais, jusqu'à 7 000 mg/kg pour la roquette d'hiver, 200 mg/kg pour les aliments pour bébés. Ce règlement remplace un texte de 2006.",
+   "source": "Règlement (UE) 2023/915 du 25 avril 2023, annexe I, JO L 119 du 5.5.2023 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2023/119/L00103-00157.pdf",
+   "citation": "recolectada entre el 1 de octubre y el 31 de marzo 7 000",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-10-09",
+   "date_fin": "",
+   "texte": "Dans les produits de viande non cuits, l'ajout de nitrates (E 251, E 252) est limité à 90 mg/kg, exprimés en ion nitrate. La limite était de 150 mg/kg, exprimés en nitrate de sodium, soit environ 110 mg/kg en ion nitrate.",
+   "source": "Règlement (UE) 2023/2108 du 6 octobre 2023, JO L du 9.10.2023 (version espagnole, BOE)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81396",
+   "citation": "Período de aplicación: a partir del 9 de octubre de 2025",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-10-09",
+   "date_fin": "",
+   "texte": "Pour les fromages affinés à pâte dure, mi-dure ou mi-molle, l'ajout de nitrates est limité à 75 mg/kg, exprimés en ion nitrate. Trois fromages suédois gardent 110 mg/kg jusqu'au 9 octobre 2027.",
+   "source": "Règlement (UE) 2023/2108 du 6 octobre 2023, JO L du 9.10.2023 (version espagnole, BOE)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81396",
+   "citation": "Solo queso duro, semiduro y semiblando Período de aplicación: a partir del 9 de octubre de 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-02-09",
+   "date_fin": "",
+   "texte": "La directive (UE) 2026/288 permet aux États d'autoriser jusqu'à 80 kg d'azote de plus par hectare et par an, au-delà des 170 kg, pour certains engrais tirés d'effluents d'élevage transformés, sous conditions.",
+   "source": "Directive (UE) 2026/288 du 9 février 2026, JO L du 10.2.2026 (version espagnole, BOE)",
+   "url": "https://boe.es/doue/2026/288/L00001-00006.pdf",
+   "citation": "hasta un límite adicional separado de 80 kg de nitrógeno por hectárea y año",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-17",
+   "date_fin": "",
+   "texte": "La Cour de justice de l'Union européenne juge que la France a manqué à la directive sur l'eau potable à propos des nitrates. L'eau n'était pas conforme dans 102 unités de distribution, sur 107 examinées.",
+   "source": "CJUE, 17 décembre 2026, Commission c/ France, C-154/25 (texte recopié par un cabinet d'avocats)",
+   "url": "https://kohenavocats.com/jurisprudences/arret-de-la-cour-neuvieme-chambre-du-17-decembre-2026-commission-europeenne-contre-republique-francaise-c-154-25/",
+   "citation": "La République française a manqué aux obligations qui lui incombent en vertu de l’article 4, paragraphe 1, de la directive (UE) 2020/2184",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2011-12-19",
+   "date_fin": "",
+   "texte": "L'arrêté du 19 décembre 2011 fixe un programme d'actions national « nitrates » : périodes sans épandage, dose d'azote ajustée aux besoins des cultures, stockage des effluents. Il s'applique dans les zones vulnérables, pour l'essentiel depuis le 1er septembre 2012.",
+   "source": "Arrêté du 19 décembre 2011 modifié, programme d'actions national nitrates (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-191211-relatif-programme-dactions-national-a-mettre-oeuvre-zones-vulnerables",
+   "citation": "Les autres mesures s'appliquent à partir du 1er septembre 2012.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-30",
+   "date_fin": "",
+   "texte": "Le programme national est révisé par l'arrêté du 30 janvier 2023. Ses nouvelles annexes s'appliquent avec chaque nouveau programme régional, et au plus tard le 1er janvier 2024.",
+   "source": "Arrêté du 30 janvier 2023, JO du 9 février 2023 (copie DRAAF Centre-Val de Loire)",
+   "url": "https://draaf.centre-val-de-loire.agriculture.gouv.fr/IMG/pdf/arrete_pan7_du_30_janvier_2023_modifiant_l_arr_de_2011_.pdf",
+   "citation": "plus tard le 1er janvier 2024",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 50 mg/L d'ion nitrate dans l'eau de boisson, pour protéger les nourrissons nourris au biberon. Son évaluation date de 2016.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "Nitrate: 50 mg/l as nitrate ion, to be protective against",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "NO₃⁻ (ion nitrate)",
+   "source": "PubChem (NIH), fiche Nitrate, CID 943",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/943/JSON",
+   "citation": "\"String\": \"NO3-\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "62,005 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Nitrate, CID 943",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/943/JSON",
+   "citation": "\"String\": \"62.005\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "14797-55-8, pour l'ion nitrate. Ses sels ont chacun leur propre numéro.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "The Chemical Abstracts Service numbers for nitrate and nitrite are 14797-55-8 and 14797-68- 0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ion est très soluble dans l'eau, d'après l'OMS. Une valeur en g/L n'existe que pour un sel donné.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "Very soluble in water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Deux façons de compter",
+   "date": "",
+   "date_fin": "",
+   "texte": "1 mg/L de nitrate correspond à 0,226 mg/L d'azote. Une valeur « en NO3 » et une valeur « en azote » ne se comparent donc pas directement.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "1 mg/L as nitrate = 0.226 mg/L as nitrate-nitrogen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrate ne se fixe généralement pas aux particules du sol. Le surplus que les plantes n'absorbent pas suit facilement l'eau souterraine.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "it is assumed that nitrate will not adsorb to soil particles and will have a high potential for mobility",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les milieux sans oxygène, des microbes peuvent le transformer presque entièrement en azote gazeux. Dans le sol et les roches des nappes oxygénées, cette transformation reste faible.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "Under anaerobic conditions, nitrate may be denitrified or degraded almost completely to nitrogen.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans une étude citée par l'OMS, 12 à 15 % de l'azote d'un engrais se trouvait encore dans le sol plus de 25 ans après l'apport. Ses auteurs prévoient des fuites de nitrates vers l'eau pendant au moins 50 ans encore.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "12–15% was still residing in the soil organic matter more than 25 years after tracer application",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneur naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon le service statistique du ministère de l'environnement, une nappe naturelle, sans pollution humaine, contient au plus 10 mg/L de nitrates.",
+   "source": "Service statistique du ministère de l'environnement (SOeS), méthodologie nitrates eaux souterraines",
+   "url": "https://www.donnees.statistiques.developpement-durable.gouv.fr/lesessentiels/essentiels/documents/methodologie-nitrates-eaux-souterraines.pdf",
+   "citation": "10 mg/l est la teneur maximale en nitrates d’une nappe naturelle, sans pollution anthropique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'organisme ne le stocke pas durablement : la quantité absorbée diminue de moitié en environ 5 heures, et le nitrate est éliminé dans l'urine.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "the elimination half-life is approximately 5 hours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-10-06",
+   "date_fin": "",
+   "texte": "Le règlement (UE) 2023/2108 reconnaît que les nitrites et nitrates dans les aliments peuvent favoriser la formation de nitrosamines, dont certaines sont cancérogènes. C'est le motif de la baisse des quantités permises.",
+   "source": "Règlement (UE) 2023/2108 du 6 octobre 2023, JO L du 9.10.2023 (version espagnole, BOE)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81396",
+   "citation": "puede propiciar la formación de nitrosaminas, algunas de las cuales son carcinógenas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Chez le nourrisson, le nitrate transformé en nitrite peut empêcher le sang de transporter l'oxygène : c'est la méthémoglobinémie, ou « syndrome du bébé bleu ». Les nourrissons au biberon y sont les plus exposés, surtout en cas d'infection intestinale.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "to cyanosis, referred to as blue-baby syndrome",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-07-12",
+   "date_fin": "",
+   "texte": "L'Anses confirme une association entre cancer colorectal et exposition aux nitrites et/ou aux nitrates, par la viande transformée ou par l'eau de boisson.",
+   "source": "Anses, « Réduire l'exposition aux nitrites et aux nitrates dans l'alimentation », 12 juillet 2022, texte repris par Santé.fr",
+   "url": "https://www.sante.fr/node/5739555",
+   "citation": "via la consommation d’eau de boisson. Plus l’exposition à ces composés est élevée, plus le risque de cancer colorectal l’est également dans la population.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "L'OMS, dans son évaluation de 2016, juge que l'ensemble des données ne soutient pas un lien entre le cancer et l'exposition aux nitrates ou aux nitrites en eux-mêmes. L'avis de l'Anses, plus récent, va dans un autre sens.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "weight of evidence does not support an association between cancer and exposure to nitrate or nitrite per se",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Le CIRC classe « probablement cancérogène » (groupe 2A) le nitrate ou le nitrite ingéré « dans des conditions qui entraînent une nitrosation endogène », c'est-à-dire la formation de composés nitrosés dans le corps. Le nitrate seul n'est pas classé ainsi.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "Ingested nitrate or nitrite under conditions that result in endogenous nitrosation is probably carcinogenic to humans (Group 2A).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Dans la même monographie, le CIRC juge insuffisantes les preuves de cancer chez l'homme pour le nitrate de l'eau de boisson, comme pour celui des aliments.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "There is inadequate evidence in humans for the carcinogenicity of nitrate in drinking- water.",
+   "fiabilite": "verifie"
+  }
+ ]
+}

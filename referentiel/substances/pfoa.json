@@ -1,0 +1,488 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide perfluoro-octanoïque (PFOA)"
+ ],
+ "nom": "PFOA",
+ "autres_noms": [
+  "Acide perfluorooctanoïque",
+  "Acide pentadécafluorooctanoïque",
+  "APFO (sel d'ammonium)"
+ ],
+ "le": "le PFOA",
+ "du": "du PFOA",
+ "question_droit": "Le PFOA est-il interdit ?",
+ "titre": "PFOA dans l'eau du robinet : statut, communes et carte",
+ "accroche": "Usages, interdiction, santé",
+ "note_seuil": "Le PFOA compte dans la somme des 20 PFAS, qui a sa propre limite.",
+ "voisines": [
+  [
+   "acide-sulfonique-de-perfluorooctane-pfos",
+   "PFOS"
+  ],
+  [
+   "perfluorohexane-sulfonate-pfhxs",
+   "PFHxS"
+  ],
+  [
+   "acide-perfluorobutanoique-pfba",
+   "PFBA"
+  ],
+  [
+   "acide-perfluorohexanoique-pfhxa",
+   "PFHxA"
+  ],
+  [
+   "somme-de-20-substances-perfluoroalkylees-pfas",
+   "Somme des 20 PFAS"
+  ]
+ ],
+ "mis_a_jour": "2026-12-22",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFOA est un tensioactif fluoré de la famille des PFAS. Il n'a pas de source naturelle connue. Dans l'eau, il se trouve surtout sous sa forme ionisée, le perfluorooctanoate.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOA (UNEP/POPS/POPRC.12/11/Add.2), 2016",
+   "url": "https://www.env.go.jp/content/000179248.pdf",
+   "citation": "There are no known natural sources of PFOA or their related compounds",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des usines qui le produisent ou l'emploient, des produits traités et des déchets. Il se forme aussi quand d'autres PFAS se transforment dans l'environnement.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOA (UNEP/POPS/POPRC.12/11/Add.2), 2016",
+   "url": "https://www.env.go.jp/content/000179248.pdf",
+   "citation": "PFOA-related compounds are released to air and (waste) water and will degrade to PFOA in the environment and in organisms.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdit dans l'Union européenne, sauf à l'état de traces, dans des articles déjà en usage et pour une fabrication pharmaceutique. La dérogation pour les mousses anti-incendie a pris fin le 3 décembre 2025.",
+   "source": "Règlement délégué (UE) 2025/1399 (version espagnole du Journal officiel)",
+   "url": "https://www.boe.es/doue/2025/1399/L00001-00004.pdf",
+   "citation": "la exención específica debe prorrogarse hasta el 3 de diciembre de 2025, que es la máxima prórroga posible en virtud del Convenio.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a surtout servi, sous forme de sel d'ammonium, à fabriquer des plastiques fluorés comme le PTFE, employés dans des câbles, des joints et des revêtements.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOA (UNEP/POPS/POPRC.12/11/Add.2), 2016",
+   "url": "https://www.env.go.jp/content/000179248.pdf",
+   "citation": "PFOA is predominantly used in the form of APFO in aqueous solution as an emulsifier and processing aid in the manufacture of many fluoropolymers",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Ustensiles de cuisine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il aidait à fabriquer le PTFE des revêtements antiadhésifs. La cuisson du revêtement en usine en éliminait la plus grande part, mais un résidu pouvait rester.",
+   "source": "ATSDR (États-Unis), profil toxicologique des perfluoroalkylés, chapitre 5",
+   "url": "https://www.atsdr.cdc.gov/toxprofiles/tp200-c5.pdf",
+   "citation": "residual PFOA could be found in the final coatings",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Textile et papier",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFOA et ses sels ont servi à fabriquer des produits contre l'eau, les graisses et les taches, appliqués sur des tissus, des emballages, des tapis et des moquettes.",
+   "source": "INRS, fiche toxicologique n° 300, édition 2013",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_300-1.pdf",
+   "citation": "Ils servent également à la fabrication de substances hydrofuges, oléofuges, antitaches",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFOA et le PFOS ont été employés dans le traitement de surface de papiers et cartons, y compris des emballages alimentaires.",
+   "source": "CIRC, questions-réponses sur le volume 135 des Monographies, 2023",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2023/11/QA_Mono135.pdf",
+   "citation": "surface treatments for household products, textiles, leather, masonry, and paper and board, including food packaging",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mousses anti-incendie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a été employé dans certaines mousses contre les feux de liquides, notamment dans les aéroports et sur les sites militaires, mais beaucoup moins que le PFOS.",
+   "source": "CIRC, questions-réponses sur le volume 135 des Monographies, 2023",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2023/11/QA_Mono135.pdf",
+   "citation": "PFOA and, to a much larger extent, PFOS have been widely used in some firefighting foams",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Électronique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi de tensioactif et d'auxiliaire de fabrication pour les semi-conducteurs, dans la gravure par la lumière (photolithographie).",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOA (UNEP/POPS/POPRC.12/11/Add.2), 2016",
+   "url": "https://www.env.go.jp/content/000179248.pdf",
+   "citation": "PFOA is also used, as a surfactant and processing aid in the manufacture of semi-conductors",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des substances apparentées au PFOA, qui peuvent se transformer en PFOA, ont été employées dans des dispositifs médicaux et des vêtements médicaux non tissés.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOA (UNEP/POPS/POPRC.12/11/Add.2), 2016",
+   "url": "https://www.env.go.jp/content/000179248.pdf",
+   "citation": "non-woven medical garments, floor waxes and stone/wood sealants",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₈HF₁₅O₂ (forme acide)",
+   "source": "PubChem, CID 9554",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9554/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularFormula\": \"C8HF15O2\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "414,07 g/mol (forme acide)",
+   "source": "PubChem, CID 9554",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9554/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularWeight\": \"414.07\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau (forme acide)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Environ 3,4 g/L à 20 °C et 9,5 g/L à 25 °C",
+   "source": "INRS, fiche toxicologique n° 300, édition 2013",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_300-1.pdf",
+   "citation": "environ 9,5 g/L à 25 °C et 3,4 g/L à 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau (sel d'ammonium)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Plus de 500 g/L : ce sel, l'APFO, est beaucoup plus soluble que l'acide.",
+   "source": "ATSDR (États-Unis), profil toxicologique des perfluoroalkylés, chapitre 4, tableau 4-2",
+   "url": "https://www.atsdr.cdc.gov/toxprofiles/tp200-c4.pdf",
+   "citation": ">500 g/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "335-67-1 pour l'acide. Le sel d'ammonium a son propre numéro, 3825-26-1.",
+   "source": "Règlement (UE) n° 944/2013, annexe",
+   "url": "https://www.legislation.gov.uk/eur/2013/944/adopted",
+   "citation": "ammoniumpentadeca- fluorooctanoate 223-320-4 3825-26-1 […] perfluorooctanoic acid 206-397-9 335-67-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Code SANDRE",
+   "date": "",
+   "date_fin": "",
+   "texte": "5347 : formes linéaires et ramifiées",
+   "source": "Sandre, référentiel des paramètres",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5347.xml",
+   "citation": "Paramètre correspondant à l’ensemble des formes linéaires et ramifiées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFOA est très persistant : ni la lumière, ni l'eau, ni les microbes ne le dégradent dans les conditions naturelles.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOA (UNEP/POPS/POPRC.12/11/Add.2), 2016",
+   "url": "https://www.env.go.jp/content/000179248.pdf",
+   "citation": "PFOA is persistent and does not undergo any abiotic or biotic degradation under relevant environmental conditions.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, le temps nécessaire pour que la moitié disparaisse par réaction avec l'eau dépasse 92 ans. La valeur jugée la plus probable est de 235 ans.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOA (UNEP/POPS/POPRC.12/11/Add.2), 2016",
+   "url": "https://www.env.go.jp/content/000179248.pdf",
+   "citation": "PFOA has a half-life of greater than 92 years with the most likely value of 235 years",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se fixe peu aux sols, reste dissous et se déplace avec les eaux souterraines.",
+   "source": "ATSDR (États-Unis), profil toxicologique des perfluoroalkylés, chapitre 5",
+   "url": "https://www.atsdr.cdc.gov/toxprofiles/tp200-c5.pdf",
+   "citation": "it tends to remain in solution and migrate with groundwater",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est retrouvé dans l'eau, l'air, les sédiments et les animaux de régions éloignées, comme l'Arctique.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOA (UNEP/POPS/POPRC.12/11/Add.2), 2016",
+   "url": "https://www.env.go.jp/content/000179248.pdf",
+   "citation": "Worldwide monitoring of water, air, sediment and biota at remote locations all detect the presence of PFOA and related compounds.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule peu à modérément chez les poissons et autres espèces aquatiques, mais davantage chez les mammifères terrestres et marins.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOA (UNEP/POPS/POPRC.12/11/Add.2), 2016",
+   "url": "https://www.env.go.jp/content/000179248.pdf",
+   "citation": "PFOA has a low to moderate potential to accumulate in aquatic (i.e. water breathing) species",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le corps humain, il faut plusieurs années pour que sa quantité diminue de moitié : de 2,1 à 8,5 ans selon l'agence américaine ATSDR, de 2 à 4 ans selon le profil de risque de la convention de Stockholm.",
+   "source": "ATSDR (États-Unis), profil toxicologique des perfluoroalkylés, chapitre 3",
+   "url": "https://www.atsdr.cdc.gov/toxprofiles/tp200-c3.pdf",
+   "citation": "PFOA: 2.1–8.5 years",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2019-05-10",
+   "date_fin": "",
+   "texte": "Décision SC-9/12 : le PFOA, ses sels et les substances apparentées sont inscrits à l'annexe A de la convention de Stockholm, qui vise l'élimination, avec des dérogations.",
+   "source": "Nations unies, notification dépositaire C.N.588.2019",
+   "url": "https://treaties.un.org/doc/Publication/CN/2019/CN.588.2019-Eng.pdf",
+   "citation": "The production and use of perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds shall be eliminated except for Parties that have notified the Secretariat",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020-12-03",
+   "date_fin": "",
+   "texte": "L'inscription du PFOA à la convention de Stockholm entre en vigueur.",
+   "source": "Règlement délégué (UE) 2020/784",
+   "url": "https://www.legislation.gov.uk/eur/2020/784/adopted",
+   "citation": "until 3 December 2020, which is the date of entry into force of the amendment of Annex A to the Stockholm Convention concerning PFOA",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-06-02",
+   "date_fin": "2030-06-02",
+   "texte": "Mousses anti-incendie déjà en place : la dérogation de la République de Corée est prolongée de quatre ans, jusqu'au 2 juin 2030.",
+   "source": "Convention de Stockholm, demandes de prolongation, République de Corée",
+   "url": "https://www.pops.int/Implementation/Exemptions/Requestsforextensionofanexemption/RepublicofKorea/tabid/10356/Default.aspx",
+   "citation": "for the extension of entries in the register of specific exemptions for four years, until 2 June 2030",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-06-20",
+   "date_fin": "",
+   "texte": "Le PFOA est inscrit sur la liste européenne des substances extrêmement préoccupantes, car persistant, bioaccumulable et toxique.",
+   "source": "Règlement (UE) 2017/1000",
+   "url": "https://www.legislation.gov.uk/eur/2017/1000/adopted",
+   "citation": "On 20 June 2013, PFOA was included in the Candidate List of Substances of Very High Concern",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-07-04",
+   "date_fin": "",
+   "texte": "Règlement délégué (UE) 2020/784 : le PFOA, ses sels et les substances apparentées entrent dans le règlement européen sur les polluants organiques persistants. Fabrication, vente et usage sont interdits, avec des dérogations datées.",
+   "source": "Règlement délégué (UE) 2020/784",
+   "url": "https://www.legislation.gov.uk/eur/2020/784/adopted",
+   "citation": "It shall apply from 4 July 2020.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-07-04",
+   "date_fin": "2025-07-04",
+   "texte": "Dérogations pour la gravure des semi-conducteurs, les films photographiques et les dispositifs médicaux implantables.",
+   "source": "Règlement délégué (UE) 2020/784",
+   "url": "https://www.legislation.gov.uk/eur/2020/784/adopted",
+   "citation": "photolithography or etch processes in semiconductor manufacturing, until 4 July 2025",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-08-18",
+   "date_fin": "",
+   "texte": "Règlement délégué (UE) 2023/866 : la dérogation pour fabriquer les plastiques fluorés PTFE et PVDF est supprimée, le PFOA n'y étant plus utilisé dans l'Union.",
+   "source": "Règlement délégué (UE) 2023/866 (version espagnole du Journal officiel)",
+   "url": "https://www.boe.es/doue/2023/113/L00005-00008.pdf",
+   "citation": "Será aplicable a partir del 18 de agosto de 2023.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-07-04",
+   "date_fin": "2025-12-03",
+   "texte": "Mousses anti-incendie déjà en place : la dérogation devait finir le 4 juillet 2025. Le règlement délégué (UE) 2025/1399 l'a prolongée jusqu'au 3 décembre 2025.",
+   "source": "Règlement délégué (UE) 2025/1399 (version espagnole du Journal officiel)",
+   "url": "https://www.boe.es/doue/2025/1399/L00001-00004.pdf",
+   "citation": "la fecha de «4 de julio de 2025» se sustituye por la de «3 de diciembre de 2025»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-08-03",
+   "date_fin": "2028-08-03",
+   "texte": "Règlement délégué (UE) 2025/1399 : des traces de PFOA jusqu'à 1 mg/kg restent tolérées dans les mousses anti-incendie déjà en place, jusqu'au 3 août 2028.",
+   "source": "Règlement délégué (UE) 2025/1399 (version espagnole du Journal officiel)",
+   "url": "https://www.boe.es/doue/2025/1399/L00001-00004.pdf",
+   "citation": "Este valor límite se aplicará hasta el 3 de agosto de 2028.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-07-04",
+   "date_fin": "",
+   "texte": "Fabrication de certains médicaments : la dérogation reste ouverte. La Commission européenne doit la réexaminer au plus tard le 31 décembre 2026.",
+   "source": "Règlement délégué (UE) 2020/784",
+   "url": "https://www.legislation.gov.uk/eur/2020/784/adopted",
+   "citation": "subject to review and assessment by the Commission by 31 December 2026, every four years thereafter and by 31 December 2036",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-06-20",
+   "date_fin": "",
+   "texte": "Arrêté du 20 juin 2023 : certaines installations classées doivent rechercher des PFAS dans leurs rejets d'eau. Le PFOA figure nommément dans la liste.",
+   "source": "Arrêté du 20 juin 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-200623-relatif-a-lanalyse-substances-per-polyfluoroalkylees-rejets-aqueux",
+   "citation": "Acide perfluorooctanoïque PFOA 335-67-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-02-27",
+   "date_fin": "",
+   "texte": "Loi n° 2025-188 : elle vise les PFAS en général, sans nommer le PFOA. Dès 2026, elle interdit ceux-ci dans cosmétiques, farts, vêtements et chaussures, sauf exceptions.",
+   "source": "Loi n° 2025-188 du 27 février 2025 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/loi-ndeg-2025-188-270225-visant-a-proteger-population-risques-lies-substances",
+   "citation": "Sont interdites, à compter du 1er janvier 2026, la fabrication, l'importation, l'exportation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2015-01-01",
+   "date_fin": "",
+   "texte": "Classification harmonisée (CLP) de l'acide et de son sel d'ammonium : cancérogénicité suspectée, H351 ; effets sur le fœtus, H360D ; bébés allaités, H362 ; foie en cas d'exposition répétée, H372.",
+   "source": "Règlement (UE) n° 944/2013, annexe",
+   "url": "https://www.legislation.gov.uk/eur/2013/944/adopted",
+   "citation": "perfluorooctanoic acid 206-397-9 335-67-1 Carc. 2 H351 GHS08 H351 Repr. 1B H360D GHS07 H360D Lact. H362 GHS05 H362 Acute Tox. 4 H332 Dgr H332 Acute Tox. 4 H302 H302 STOT RE 1 H372 (liver)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-04-01",
+   "date_fin": "",
+   "texte": "Perturbateur endocrinien : le PFOA ne figure pas sur la liste des substances reconnues comme telles par l'Union européenne (liste consultée dans sa version d'avril 2026).",
+   "source": "edlists.org, liste I (autorités nationales de l'UE)",
+   "url": "https://edlists.org/the-ed-lists/list-i-substances-identified-as-endocrine-disruptors-by-the-eu",
+   "citation": "This list contains substances that have undergone an evaluation of endocrine disrupting properties, as regulated in the EU in PPPR, BPR or REACH",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020-09-17",
+   "date_fin": "",
+   "texte": "En 2020, l'EFSA a fixé une dose hebdomadaire tolérable de 4,4 ng par kg de poids corporel pour la somme de quatre PFAS, dont le PFOA. L'effet jugé le plus critique est une moindre réponse aux vaccins.",
+   "source": "EFSA, communiqué sur les PFAS dans l'alimentation, 17 septembre 2020",
+   "url": "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+   "citation": "of 4.4 nanograms per kilogram of body weight per week",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des études chez l'humain suggèrent un lien entre des niveaux élevés de PFOA et une réponse plus faible aux vaccins chez l'enfant, un cholestérol plus élevé ou des changements d'enzymes du foie.",
+   "source": "ATSDR, ToxFAQs Perfluoroalkyls (PFAS)",
+   "url": "https://www.atsdr.cdc.gov/toxfaqs/tfacts200.pdf",
+   "citation": "decreased vaccine response in children (PFOA, PFOS, PFHxS, PFDA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2023-11-14",
+   "date_fin": "",
+   "texte": "En novembre 2023, le CIRC a classé le PFOA dans le groupe 1, « cancérogène pour l'homme ». Il était classé 2B, « peut-être cancérogène », depuis 2014.",
+   "source": "CIRC, questions-réponses sur le volume 135 des Monographies, 2023",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2023/11/QA_Mono135.pdf",
+   "citation": "PFOA was previously evaluated in 2014 and was classified in Group 2B",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-02-14",
+   "date_fin": "",
+   "texte": "Ce classement repose sur des preuves suffisantes chez l'animal et des indices mécanistiques forts chez des personnes exposées. Chez l'humain, les indications sont limitées, pour le rein et le testicule.",
+   "source": "CIRC, publication du volume 135, 14 février 2025",
+   "url": "https://www.iarc.who.int/news-events/iarc-monographs-volume-135-perfluorooctanoic-acid-pfoa-and-perfluorooctanesulfonic-acid-pfos/",
+   "citation": "There was limited evidence in humans for cancer of the testis and for renal cell carcinoma.",
+   "fiabilite": "verifie"
+  }
+ ]
+}

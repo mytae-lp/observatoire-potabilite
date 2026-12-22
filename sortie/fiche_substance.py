@@ -65,17 +65,20 @@ CSS = """<style>
 </style>"""
 
 
-def charger(dossier=DOSSIER):
+def charger(dossier=DOSSIER, brouillons=False):
     """Les fiches rédigées : un fichier JSON par substance, versionné.
 
     `libelles` : les noms sous lesquels la source publie cette MÊME substance.
     Le premier donne l'adresse de la page ; les autres y renvoient.
+    `brouillon: true` : pas encore relue par Yannick, donc jamais construite.
     """
     out = []
     for n in sorted(os.listdir(dossier) if os.path.isdir(dossier) else []):
         if n.endswith(".json"):
             with open(os.path.join(dossier, n), encoding="utf-8") as fh:
-                out.append(json.load(fh))
+                m = json.load(fh)
+            if brouillons or not m.get("brouillon"):
+                out.append(m)
     return out
 
 
@@ -123,7 +126,7 @@ def pages(con, version, rep, h, depts=None, slugs=(), fiches=None):
             continue
         # La règle de famille se lit dans une vue de la base entière.
         f = dict(calc[lib], slug=par[lib]["slug"], origine_seuil=par[lib]["origine_seuil"],
-                 note_seuil=m.get("note_seuil"))
+                 note_seuil=m.get("note_seuil"), note_futur=m.get("note_futur"))
         if m.get("note_plus"):
             part = par.get(m.get("libelle_a_part"))
             f["note_plus"] = m["note_plus"].replace("{n}", _n(part["mesures"])) if part else None
@@ -236,6 +239,8 @@ def _seuils(f, h):
         quand = f' depuis le {BF._date_fr(f["date_applicabilite"])}' if f["date_applicabilite"] else " aujourd'hui"
         orig = ("Valeur commune à tous les pesticides, pas propre à cette substance." if f["origine_seuil"] == "regle" else "")
         b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_2026"])} {h(f["unite"])}</p><p>{h(n.capitalize())}{quand}. {orig}</p></div>')
+        if f.get("seuil_futur") is not None and f.get("date_futur"):
+            b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_futur"])} {h(f["unite"])}</p><p>À partir du {BF._date_fr(f["date_futur"])}. Déjà voté, <b>pas encore en vigueur</b>. {h(f.get("note_futur") or "")}</p></div>')
         b.append(f'<div class="bloc"><p class="grand">{_n(f["depassements"])}</p><p>dépassement{"s" if f["depassements"] > 1 else ""} à la date du prélèvement, sur {_n(f["mesures"])} mesures.</p></div>')
         if f["bascules"]:
             b.append(f'<div class="bloc"><p class="grand">{_n(f["bascules"])}</p><p>mesures au-dessus de l\'ancienne valeur et sous la nouvelle, dans {_n(f["communes_bascule"])} communes.</p></div>')
@@ -271,7 +276,7 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
             R.setdefault(x["rubrique"], []).append(x)
     lien = lambda u, t: f'<a href="{(prefixe if existe(u) else vitrine) + u}">{h(t)}</a>'
 
-    somm = [("bref", "En bref"), ("usages", "Usages"), ("droit", "Statut légal"), ("molecule", "Molécule" if f["famille"] != "metal" else "Élément"),
+    somm = [("bref", "En bref"), ("usages", "Usages"), ("droit", "Statut légal"), ("molecule", m.get("onglet_molecule") or ("Molécule" if f["famille"] != "metal" else "Élément")),
             ("nature", "Dans la nature"), ("sante", "Santé"), ("limite", "Limite"), ("carte", "Carte"),
             ("communes", "Communes"), ("sources", "Sources")]
     vides = {"usages": "usage", "droit": "statut", "nature": "nature", "sante": "sante"}
@@ -315,7 +320,7 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
             a(f'<details class="suite"><summary>L\'historique détaillé ({len(reste)} autres dates)</summary>{frise(reste)}</details>')
         a('</section>')
 
-    a(f'<section id="molecule"><h2>{"La molécule : formule, masse, solubilité" if f["famille"] != "metal" else "L’élément chimique"}</h2><dl class="mol">')
+    a(f'<section id="molecule"><h2>{h(m["titre_molecule"]) if m.get("titre_molecule") else "La molécule : formule, masse, solubilité" if f["famille"] != "metal" else "L’élément chimique"}</h2><dl class="mol">')
     for x in R.get("molecule", []):
         a(f'<dt>{h(x["cle"])}</dt><dd>{_fait(x, src, h)}</dd>')
     deja = {x["cle"] for x in R.get("molecule", [])}
