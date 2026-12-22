@@ -1,0 +1,364 @@
+# -*- coding: utf-8 -*-
+"""
+La page enrichie d'une substance : ce qu'elle est, d'abord ; nos chiffres, ensuite.
+
+Deux matières, jamais mélangées :
+  · les FAITS (usage, molécule, devenir, statut, santé) viennent d'une liste
+    sourcée fait par fait — un fait sans source ne s'affiche pas (§2.7) ;
+  · les CHIFFRES viennent des lignes figées, jamais recalculés (§8bis).
+
+Les départements se rangent par part de communes où la substance est trouvée
+PARMI celles où elle est cherchée, avec les deux termes et la LQ (§2.11). Les
+communes sont données par date de prélèvement, jamais par valeur.
+"""
+import json
+import math
+import os
+import sys
+import tempfile
+
+ICI = os.path.dirname(os.path.abspath(__file__))
+for _d in (ICI, os.path.join(ICI, "..", "src"), os.path.join(ICI, "..", "site")):
+    sys.path.insert(0, _d)
+
+import build_fiche as BF        # noqa: E402
+import build_site as B          # noqa: E402
+import dossier_page as DP       # noqa: E402
+import referencement as RF      # noqa: E402
+
+DOSSIER = os.path.join(ICI, "..", "referentiel", "substances")
+
+MIN_COMMUNES = 20   # en dessous, le département n'est ni classé ni colorié
+
+CSS = """<style>
+.fs{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--e-7)} .fs h2{font-size:var(--t-xl);margin:0 0 var(--e-4)}
+.fs p{max-width:var(--mesure)}
+.fs .grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:var(--e-4);align-items:start}
+.fs .grille+p{margin-top:var(--e-4)}
+.fs .u{text-transform:none;letter-spacing:0}
+.fs .bloc{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:var(--e-5)}
+.fs .bloc h3{font-size:var(--t-base);margin:0 0 var(--e-2)} .fs .bloc p{margin:0 0 var(--e-2);font-size:var(--t-sm)}
+.fs .bloc p:last-child{margin:0}
+.fs .bloc p.grand{font-family:var(--f-titre);font-size:var(--t-xl);font-weight:600;line-height:1.1;margin:0 0 var(--e-2)}
+.fs sup{line-height:0} .fs sup a{text-decoration:none;font-size:var(--t-xs);padding:0 2px}
+.fs .ast{text-decoration:none;font-weight:700;color:var(--ink-soft);padding:0 2px}
+.fs .frise{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.fs .frise li{position:relative;padding:0 0 var(--e-5) var(--e-5)} .fs .frise li:last-child{padding-bottom:0}
+.fs .frise li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--eau)}
+.fs .frise .fr::before{background:var(--bascule)} .fs .frise .int::before{background:var(--ink-faint)}
+.fs .frise b.d{display:block} .fs .frise .ou{font-size:var(--t-sm);color:var(--ink-soft)} .fs .frise p{margin:var(--e-1) 0 0}
+.fs dl.mol{display:grid;grid-template-columns:minmax(120px,220px) 1fr;margin:0}
+.fs dl.mol>*{padding:var(--e-3) 0;border-bottom:1px solid var(--line-soft);margin:0} .fs dl.mol dt{color:var(--ink-soft)}
+.fs .deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:var(--e-6);align-items:start}
+.fs .deux>*{min-width:0}
+.fs .carte-bloc path.nc{fill:var(--card-alt);stroke-dasharray:2 2}
+.fs .leg{display:flex;flex-wrap:wrap;gap:var(--e-2) var(--e-4);font-size:var(--t-sm);color:var(--ink-soft);margin-top:var(--e-3)}
+.fs .leg i{display:inline-block;width:16px;height:12px;border-radius:3px;margin-right:6px;border:1px solid var(--line)}
+.fs .suite{margin-top:var(--e-5)} .fs .suite .frise{margin-top:var(--e-4)}
+.fs .auj{background:var(--eau-bg);border-radius:var(--r-md);padding:var(--e-4) var(--e-5)} .fs .auj b{display:block}
+.fs .somm{display:flex;flex-wrap:wrap;gap:var(--e-2);max-width:none;margin:0} .fs .somm a{border:1px solid var(--line);background:var(--card);border-radius:var(--r-pastille);padding:var(--e-2) var(--e-4);font-size:var(--t-sm);text-decoration:none}
+.fs section{scroll-margin-top:90px}
+.fs td.n,.fs th.n{text-align:right;font-variant-numeric:tabular-nums}
+.fs ol.src{padding-left:var(--e-5);font-size:var(--t-sm)} .fs ol.src li{margin-bottom:var(--e-3);overflow-wrap:anywhere}
+.fs blockquote{margin:var(--e-1) 0 0;color:var(--ink-soft);font-style:italic}
+.fs summary{cursor:pointer;color:var(--eau);font-weight:600}
+</style>"""
+
+
+def charger(dossier=DOSSIER):
+    """Les fiches rédigées : un fichier JSON par substance, versionné.
+
+    `libelles` : les noms sous lesquels la source publie cette MÊME substance.
+    Le premier donne l'adresse de la page ; les autres y renvoient.
+    """
+    out = []
+    for n in sorted(os.listdir(dossier) if os.path.isdir(dossier) else []):
+        if n.endswith(".json"):
+            with open(os.path.join(dossier, n), encoding="utf-8") as fh:
+                out.append(json.load(fh))
+    return out
+
+
+def pages(con, version, rep, h, depts=None, slugs=(), fiches=None):
+    """{slug: html} des pages enrichies, y compris les adresses en double.
+
+    La base n'est balayée qu'UNE fois : les lignes utiles partent dans une base
+    en mémoire, où deux libellés d'une même substance n'en font plus qu'un. Les
+    comptes y sont refaits par `DP.repertoire`, la fonction des autres pages.
+    `depts` : départements publiés, pour ne lier aucune page inexistante.
+    """
+    import duckdb
+    par = {f["libelle"]: f for f in rep}
+    fiches = [m for m in (charger() if fiches is None else fiches) if m["libelles"][0] in par]
+    if not fiches:
+        return {}
+    principal = {l: m["libelles"][0] for m in fiches for l in m["libelles"]}
+    mem = duckdb.connect()
+    with tempfile.TemporaryDirectory() as d:
+        def copier(nom, sql, params=()):
+            p = os.path.join(d, nom + ".parquet").replace("\\", "/").replace("'", "''")
+            con.execute(f"COPY ({sql}) TO '{p}' (FORMAT parquet)", list(params))
+            mem.execute(f"CREATE TABLE {nom} AS SELECT * FROM read_parquet('{p}')")
+        copier("verdicts_figes", "SELECT * FROM verdicts_figes WHERE version_referentiel = ? AND libelle_parametre IN ("
+               + ",".join("?" * len(principal)) + ")", [version, *principal])
+        copier("analyses_figees", "SELECT * FROM analyses_figees WHERE version_referentiel = ?"
+               + (" AND dept IN (" + ",".join("?" * len(depts)) + ")" if depts else ""), [version, *(depts or ())])
+        copier("referentiel_seuils", "SELECT * FROM referentiel_seuils")
+        copier("alias_parametres", "SELECT * FROM alias_parametres")
+    for l, p in principal.items():
+        if l != p:
+            mem.execute("UPDATE verdicts_figes SET libelle_parametre = ? WHERE libelle_parametre = ?", [p, l])
+
+    def q(sql, lib):
+        r = mem.execute(sql.replace("DEPUIS", "FROM verdicts_figes v JOIN analyses_figees a USING "
+                                    "(code_prelevement, version_referentiel) WHERE v.libelle_parametre = ?"), [lib])
+        cols = [c[0] for c in r.description]
+        return [dict(zip(cols, x)) for x in r.fetchall()]
+
+    calc = {f["libelle"]: f for f in DP.repertoire(mem, version)}
+    out = {}
+    for m in fiches:
+        lib = m["libelles"][0]
+        if lib not in calc:
+            continue
+        # La règle de famille se lit dans une vue de la base entière.
+        f = dict(calc[lib], slug=par[lib]["slug"], origine_seuil=par[lib]["origine_seuil"],
+                 note_seuil=m.get("note_seuil"))
+        if m.get("note_plus"):
+            part = par.get(m.get("libelle_a_part"))
+            f["note_plus"] = m["note_plus"].replace("{n}", _n(part["mesures"])) if part else None
+        d = q("SELECT a.dept, COUNT(DISTINCT code_insee) cherchee, COUNT(DISTINCT code_insee) "
+              "FILTER (WHERE est_quantifie) trouvee, MEDIAN(lq) lq DEPUIS GROUP BY 1", lib)
+        com = q("SELECT commune, code_insee, a.dept, date_prelevement, resultat_num, depasse_applicable DEPUIS "
+                "AND est_quantifie QUALIFY ROW_NUMBER() OVER (PARTITION BY code_insee ORDER BY date_prelevement DESC, "
+                "code_prelevement) = 1 ORDER BY date_prelevement DESC, code_insee LIMIT 15", lib)
+        chemin = f'substance/{f["slug"]}.html'
+        titre, desc, chapo = textes(f, m)
+        fil = [("Accueil", "index.html"), ("Substances", "substances.html"), (m["nom"], None)]
+        seo = dict(titre=titre, chemin=chemin, jsonld=[
+            RF.substance_jsonld(m["nom"], m.get("autres_noms", []), f["cas"], titre, desc, chemin,
+                                m["mis_a_jour"], list(dict.fromkeys(x["url"] for x in m["faits"] if x.get("url")))),
+            RF.fil_jsonld([(n, c or chemin) for n, c in fil])])
+        html = B.page(
+            f'{m["nom"]} dans l\'eau du robinet',
+            corps(f, m["faits"], d, com, h, m, modifie=m["mis_a_jour"],
+                  voisines=[(s, n) for s, n in m.get("voisines", []) if s in slugs]),
+            "substances.html", desc, version, m["mis_a_jour"], prefixe="../", formule=False,
+            cle_bandeau="", sous_titre=h(chapo), fil=fil, seo=seo)
+        for defaut in RF.controler(html, chemin):
+            print(f"  RÉFÉRENCEMENT {chemin} : {defaut}")
+        for l in m["libelles"]:
+            if l in par:
+                out[par[l]["slug"]] = html
+    mem.close()
+    return out
+
+
+def _n(x):
+    return f"{x:,}".replace(",", "\u202f")
+
+
+def _pct(a, b):
+    p = 100 * a / b if b else 0
+    return "0 %" if not a else ("< 1 %" if p < 1 else f"{p:.0f} %")
+
+
+class Sources:
+    """Numérote les pages citées dans l'ordre d'apparition."""
+    def __init__(self):
+        self.ordre, self.cit = {}, {}
+
+    def ref(self, f):
+        cle = (f["source"], f["url"])
+        i = self.ordre.setdefault(cle, len(self.ordre) + 1)
+        if f.get("citation"):
+            self.cit.setdefault(cle, []).append(f["citation"])
+        return f'<sup><a href="#s{i}" aria-label="Source {i}">[{i}]</a></sup>'
+
+
+def _fait(f, src, h):
+    # Le signal du §2.7 reste, en discret : un astérisque, expliqué en bas de page.
+    # « non établi » n'en porte pas : le texte du fait le dit lui-même.
+    av = '<a class="ast" href="#ast" title="Fait non lu dans un texte officiel">*</a>' if f["fiabilite"] == "a_verifier" else ""
+    return h(f["texte"]) + src.ref(f) + av
+
+
+def carte(depts, h, prefixe):
+    """Part des communes où la substance est trouvée, par département."""
+    geo = B.geo_departements()
+    par = {d["dept"]: d for d in depts}
+    pts = [B.projeter(*p) for g in geo.values() for a in g["anneaux"] for p in a]
+    x0, y0 = min(p[0] for p in pts), min(p[1] for p in pts)
+    W = 640
+    e = (W - 16) / (max(p[0] for p in pts) - x0)
+    H = (max(p[1] for p in pts) - y0) * e + 16
+    # Paliers propres à la substance : une échelle commune écraserait les rares.
+    taux = [100 * d["trouvee"] / d["cherchee"] for d in depts if d["cherchee"] >= MIN_COMMUNES]
+    haut = max(taux or [1])
+    pas = next(p for p in (1, 2, 5, 10, 20) if p * 5 >= haut or p == 20)
+    o = []
+    for code, g in sorted(geo.items()):
+        d = par.get(code)
+        tr = ""
+        for a in g["anneaux"]:
+            l = []
+            for x, y in (B.projeter(*p) for p in a):
+                q = ((x - x0) * e + 8, (y - y0) * e + 8)
+                if not l or abs(q[0] - l[-1][0]) + abs(q[1] - l[-1][1]) >= 1.2:   # invisible à l'écran
+                    l.append(q)
+            if len(l) > 3:
+                tr += "M" + "L".join("%.1f,%.1f" % q for q in l) + "Z"
+        if not d or d["cherchee"] < MIN_COMMUNES:
+            cl, t = "nc", f'{g["nom"]} : {"non cherchée" if not d else str(d["cherchee"]) + " communes, trop peu pour un taux"}'
+        else:
+            p = 100 * d["trouvee"] / d["cherchee"]
+            cl = "c0" if not d["trouvee"] else f"c{min(5, max(1, math.ceil(p / pas)))}"
+            t = f'{g["nom"]} : trouvée dans {d["trouvee"]} communes sur {d["cherchee"]} où elle est cherchée ({_pct(d["trouvee"], d["cherchee"])})'
+        o.append(f'<path class="dept {cl}" d="{tr}"><title>{h(t)}</title></path>')
+    leg = '<span><i style="background:var(--pal-0)"></i>jamais quantifiée</span>'
+    for k in range(1, 6):
+        if (k - 1) * pas < haut:
+            leg += f'<span><i style="background:var(--pal-{k})"></i>{"plus de " + str(4 * pas) if k == 5 and haut > 5 * pas else str((k - 1) * pas) + " à " + str(k * pas)} %</span>'
+    leg += '<span><i style="border-style:dashed"></i>pas assez de communes</span>'
+    return (f'<div class="carte-bloc"><svg viewBox="0 0 {W} {H:.0f}" role="img" aria-label="Part des communes où la substance '
+            f'est trouvée, par département">{"".join(o)}</svg><div class="leg">{leg}</div></div>')
+
+
+def _seuils(f, h):
+    b = []
+    n = DP.NATURE_EN_CLAIR.get(f["nature"], "")
+    if f["seuil_2026"] is None:
+        b.append('<div class="bloc"><h3>Pas de limite propre</h3><p>Aucune valeur ne s\'applique à cette substance prise seule. '
+                 + (f.get("note_seuil") or "") + '</p></div>')
+    else:
+        if f["seuil_2016"] is not None and f["seuil_2016"] != f["seuil_2026"]:
+            b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_2016"])} {h(f["unite"])}</p><p>{h(n.capitalize())} <b>avant</b> le {BF._date_fr(f["date_applicabilite"])}.</p></div>')
+        quand = f' depuis le {BF._date_fr(f["date_applicabilite"])}' if f["date_applicabilite"] else " aujourd'hui"
+        orig = ("Valeur commune à tous les pesticides, pas propre à cette substance." if f["origine_seuil"] == "regle" else "")
+        b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_2026"])} {h(f["unite"])}</p><p>{h(n.capitalize())}{quand}. {orig}</p></div>')
+        b.append(f'<div class="bloc"><p class="grand">{_n(f["depassements"])}</p><p>dépassement{"s" if f["depassements"] > 1 else ""} à la date du prélèvement, sur {_n(f["mesures"])} mesures.</p></div>')
+        if f["bascules"]:
+            b.append(f'<div class="bloc"><p class="grand">{_n(f["bascules"])}</p><p>mesures au-dessus de l\'ancienne valeur et sous la nouvelle, dans {_n(f["communes_bascule"])} communes.</p></div>')
+    return '<div class="grille">' + "".join(b) + "</div>" + (f'<p>{h(f["note_plus"])}</p>' if f.get("note_plus") else "")
+
+
+def textes(f, m):
+    """Titre, description et chapô — dérivés des chiffres, bornés en longueur.
+
+    `m` : l'identité rédactionnelle de la substance (nom, le, du, titre…).
+    """
+    ans = f'{str(f["premiere"])[:4]}-{str(f["derniere"])[:4]}'
+    q, n = _n(f["communes_quantifiee"]), _n(f["communes"])
+    titre = m.get("titre") or f'{m["nom"]} dans l\'eau du robinet : limite, carte, communes'
+    desc = (f'{m.get("accroche") or "Usages, statut légal, limite"} : l\'essentiel sur {m["le"]}. '
+            f'On en trouve dans {q} communes sur {n} contrôlées ({ans}). Carte.')
+    chapo = (f'On a trouvé {m["du"]} dans l\'eau du robinet de {q} communes, sur {n} où la recherche '
+             f'a été faite entre {ans[:4]} et {ans[5:]}.')
+    return titre, desc, chapo
+
+
+def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True, vitrine="",
+          voisines=(), modifie=""):
+    """Le corps de la page. `f` : une entrée de DP.repertoire() ; `m` : cf. `textes`."""
+    Le = m["le"][0].upper() + m["le"][1:]
+    le, du = h(m["le"]), h(m["du"])
+    Le = h(Le)
+    src, o = Sources(), [CSS, '<div class="fs">']
+    a = o.append
+    R = {}
+    for x in faits:
+        if x.get("source") and x.get("url") and x.get("texte"):
+            R.setdefault(x["rubrique"], []).append(x)
+    lien = lambda u, t: f'<a href="{(prefixe if existe(u) else vitrine) + u}">{h(t)}</a>'
+
+    somm = [("bref", "En bref"), ("usages", "Usages"), ("droit", "Statut légal"), ("molecule", "Molécule" if f["famille"] != "metal" else "Élément"),
+            ("nature", "Dans la nature"), ("sante", "Santé"), ("limite", "Limite"), ("carte", "Carte"),
+            ("communes", "Communes"), ("sources", "Sources")]
+    vides = {"usages": "usage", "droit": "statut", "nature": "nature", "sante": "sante"}
+    a('<nav class="somm" aria-label="Sommaire">' + "".join(f'<a href="#{i}">{t}</a>' for i, t in somm if i not in vides or R.get(vides[i])) + '</nav>')
+    a(f'<section id="bref"><h2>{Le} en bref</h2>')
+    for x in R.get("bref", []):
+        a(f'<p>{_fait(x, src, h)}</p>')
+    if R.get("aujourdhui"):
+        a('<p class="auj"><b>Aujourd\'hui</b> ' + "<br>".join(_fait(x, src, h) for x in R["aujourdhui"]) + '</p>')
+    a('<div class="grille">'
+      f'<div class="bloc"><p class="grand">{_n(f["communes_quantifiee"])} communes</p><p>où la mesure en a trouvé au moins une fois, sur {_n(f["communes"])} où on en a cherché.</p></div>'
+      f'<div class="bloc"><p class="grand">{_pct(f["quantifiees"], f["mesures"])} des mesures</p><p>en ont trouvé : {_n(f["quantifiees"])} sur {_n(f["mesures"])}, de {str(f["premiere"])[:4]} à {str(f["derniere"])[:4]}.</p></div>')
+    a('</div></section>')
+
+    def cartes(rub, ancre, titre, intro=""):
+        if not R.get(rub):
+            return
+        a(f'<section id="{ancre}"><h2>{titre}</h2>{intro}<div class="grille">')
+        g = {}
+        for x in R[rub]:
+            g.setdefault(x["cle"], []).append(x)
+        for k, l in g.items():
+            a(f'<div class="bloc"><h3>{h(k)}</h3>' + "".join(f'<p>{_fait(x, src, h)}</p>' for x in l) + '</div>')
+        a('</div></section>')
+
+    cartes("usage", "usages", f"Les usages {du}")
+
+    if R.get("statut"):
+        a(f'<section id="droit"><h2>{h(m["question_droit"])}</h2>')
+        # Un fait « secondaire » est replié, jamais retiré.
+        def frise(l):
+            return '<ol class="frise">' + "".join(map(pas, sorted(l, key=lambda x: x["date"] or ""))) + "</ol>"
+
+        def pas(x):
+            c = {"France": "fr", "International": "int"}.get(x["cle"], "ue")
+            d = BF._date_fr(x["date"]) + (f' → {BF._date_fr(x["date_fin"])}' if x.get("date_fin") else "")
+            return (f'<li class="{c}"><b class="d">{d}</b><span class="ou">{h(x["cle"])}</span><p>{_fait(x, src, h)}</p></li>')
+        a(frise([x for x in R["statut"] if not x.get("secondaire")]))
+        reste = [x for x in R["statut"] if x.get("secondaire")]
+        if reste:
+            a(f'<details class="suite"><summary>L\'historique détaillé ({len(reste)} autres dates)</summary>{frise(reste)}</details>')
+        a('</section>')
+
+    a(f'<section id="molecule"><h2>{"La molécule : formule, masse, solubilité" if f["famille"] != "metal" else "L’élément chimique"}</h2><dl class="mol">')
+    for x in R.get("molecule", []):
+        a(f'<dt>{h(x["cle"])}</dt><dd>{_fait(x, src, h)}</dd>')
+    deja = {x["cle"] for x in R.get("molecule", [])}
+    for k, v in (("Numéro CAS", f["cas"]), ("Code SANDRE", f["code"])):
+        if k not in deja:
+            a(f'<dt>{k}</dt><dd>{h(v or "—")}</dd>')
+    a('</dl></section>')
+    cartes("nature", "nature", f"{Le} dans le sol et dans l'eau")
+    cartes("sante", "sante", f"{Le} et la santé : trois registres distincts",
+           '<p>Un classement européen, une étude et un avis du CIRC ne répondent pas à la même question. Aucun ne se déduit des autres.</p>')
+
+    a(f'<section id="limite"><h2>Quelle limite pour {le} dans l\'eau potable ?</h2>{_seuils(f, h)}</section>')
+
+    a(f'<section id="carte"><h2>Où trouve-t-on {du} dans l\'eau du robinet ?</h2><p>Part des communes où l\'on en a trouvé au moins une fois, <b>parmi celles où l\'on en a cherché</b>. '
+      'Les laboratoires n\'ont pas tous la même finesse de mesure : un écart entre deux départements peut venir de là. « Détectable dès » donne la limite de quantification médiane.</p><div class="deux">')
+    a(carte(depts, h, prefixe))
+    cl = sorted((d for d in depts if d["cherchee"] >= MIN_COMMUNES and d["trouvee"]), key=lambda d: (-d["trouvee"] / d["cherchee"], d["dept"]))
+    def ligne(d):
+        return (f'<tr><td>{lien("departement/" + d["dept"] + ".html", B._nom_dept(d["dept"]))}</td><td class="n">{_pct(d["trouvee"], d["cherchee"])}</td>'
+                f'<td class="n">{_n(d["trouvee"])} / {_n(d["cherchee"])}</td><td class="n">{BF._nb(round(d["lq"], 4)) if d["lq"] is not None else "—"}</td></tr>')
+    tete = f'<thead><tr><th>Département</th><th class="n">Part</th><th class="n">Communes</th><th class="n">Détectable dès <span class="u">({h(f["unite"])})</span></th></tr></thead>'
+    a(f'<div><div class="tableau"><div class="tableau-defile"><table>{tete}<tbody>{"".join(map(ligne, cl[:10]))}</tbody></table></div></div>')
+    if len(cl) > 10:
+        a(f'<details><summary>Les {len(cl) - 10} autres départements</summary><div class="tableau"><div class="tableau-defile"><table>{tete}<tbody>{"".join(map(ligne, cl[10:]))}</tbody></table></div></div></details>')
+    a('</div></div></section>')
+
+    a(f'<section id="communes"><h2>Dernières communes où l\'on a trouvé {du}</h2><p>Par date de prélèvement, la plus récente d\'abord. Ce n\'est pas un classement. Pour la vôtre : {lien("communes.html", "chercher ma commune")}.</p>'
+      f'<div class="tableau"><div class="tableau-defile"><table><thead><tr><th>Commune</th><th>Département</th><th>Prélèvement</th><th class="n">Mesure <span class="u">({h(f["unite"])})</span></th></tr></thead><tbody>')
+    for c in communes[:15]:
+        dep = ' <span class="etat etat--depassement">dépassement</span>' if c["depasse_applicable"] else ""
+        a(f'<tr><td>{lien("commune/" + c["code_insee"] + ".html", c["commune"].title())}</td><td>{h(B._nom_dept(c["dept"]))}</td>'
+          f'<td>{BF._date_fr(c["date_prelevement"])}</td><td class="n">{BF._nb(c["resultat_num"])}{dep}</td></tr>')
+    a('</tbody></table></div></div></section>')
+
+    if voisines:
+        a('<section id="voisines"><h2>Substances proches</h2><p class="somm">' + "".join(lien(f"substance/{s}.html", n) for s, n in voisines) + '</p></section>')
+
+    a('<section id="sources"><h2>Sources</h2><ol class="src">')
+    for (s, u), i in src.ordre.items():
+        cit = "".join(f"<blockquote>« {h(c)} »</blockquote>" for c in dict.fromkeys(src.cit.get((s, u), [])))
+        a(f'<li id="s{i}"><a href="{h(u)}" rel="noopener">{h(s)}</a>' + (f'<details><summary>Extrait lu</summary>{cit}</details>' if cit else "") + '</li>')
+    ast = ('<p id="ast"><b>*</b> Fait sourcé, mais que nous n\'avons pas lu dans un texte officiel.</p>'
+           if any(x["fiabilite"] == "a_verifier" for l in R.values() for x in l) else "")
+    maj = f' Page mise à jour le {BF._date_fr(modifie)}.' if modifie else ''
+    a(f'</ol>{ast}<p>Mesures : contrôle sanitaire, Hub\'Eau.{maj}</p></section></div>')
+    return "\n".join(o)

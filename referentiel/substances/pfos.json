@@ -1,0 +1,605 @@
+{
+ "libelles": [
+  "Acide sulfonique de perfluorooctane (PFOS)",
+  "Sulfonate de perfluorooctane"
+ ],
+ "nom": "PFOS",
+ "autres_noms": [
+  "Acide perfluorooctanesulfonique",
+  "Acide sulfonique de perfluorooctane",
+  "Sulfonate de perfluorooctane"
+ ],
+ "le": "le PFOS",
+ "du": "du PFOS",
+ "question_droit": "Le PFOS est-il interdit ?",
+ "titre": "PFOS dans l'eau du robinet : statut, communes et carte",
+ "accroche": "Usages, interdiction, santé",
+ "note_seuil": "Le PFOS compte dans la somme des 20 PFAS, qui a sa propre limite.",
+ "voisines": [
+  [
+   "acide-perfluoro-octanoique-pfoa",
+   "PFOA"
+  ],
+  [
+   "perfluorohexane-sulfonate-pfhxs",
+   "PFHxS"
+  ],
+  [
+   "acide-perfluorobutanoique-pfba",
+   "PFBA"
+  ],
+  [
+   "acide-perfluorohexanoique-pfhxa",
+   "PFHxA"
+  ],
+  [
+   "somme-de-20-substances-perfluoroalkylees-pfas",
+   "Somme des 20 PFAS"
+  ]
+ ],
+ "mis_a_jour": "2026-12-22",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFOS est un tensioactif fluoré de la famille des PFAS. Il est fabriqué par l'humain et n'existe pas à l'état naturel.",
+   "source": "US EPA, fiche technique PFOS et PFOA, novembre 2017",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-12/documents/ffrrofactsheet_contaminants_pfos_pfoa_11-20-17_508.pdf",
+   "citation": "They are human-made compounds that do not occur naturally in the",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il arrive dans l'environnement par les rejets industriels, les stations d'épuration, les décharges, le lessivage de mousses anti-incendie et l'usure de produits traités.",
+   "source": "INERIS, Données technico-économiques PFOS, v5, avril 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1763-23-1%20--%20PFOS%20--%20FTE.pdf",
+   "citation": "les voies de pénétration dans l’environnement sont nombreuses, notamment les effluents des stations d’épuration d’eaux usées, la lixiviation des décharges d’ordures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mousses anti-incendie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFOS a servi d'agent tensioactif dans des mousses contre les feux de liquides, notamment dans les aéroports et sur les sites militaires.",
+   "source": "CIRC, questions-réponses sur le volume 135 des Monographies, 2023",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2023/11/QA_Mono135.pdf",
+   "citation": "PFOA and, to a much larger extent, PFOS have been widely used in some firefighting foams (also known as aqueous film-forming foams, AFFFs), which are used particularly in airport and military firefighting operations as well as in training.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Textile et papier",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi à rendre tissus, tapis, cuirs, papiers et emballages résistants à l'eau, aux graisses et aux taches.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOS (UNEP/POPS/POPRC.2/17/Add.5), 2006",
+   "url": "https://www.mhlw.go.jp/shingi/2009/06/dl/s0626-5f.pdf",
+   "citation": "the majority of PFOS has been used as water, oil, soil and grease repellents (e.g. on fabric, leather, paper, packaging, rugs and carpets)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'Union européenne, en 2004, il servait surtout au revêtement des métaux, à la photographie, aux semi-conducteurs et aux fluides hydrauliques d'aviation.",
+   "source": "INERIS, Données technico-économiques PFOS, v5, avril 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1763-23-1%20--%20PFOS%20--%20FTE.pdf",
+   "citation": "Dans l’Union Européenne, en 2004, les principaux secteurs sont les revêtements métalliques, la photographie et la photolithographie, la fabrication de semi-conducteurs et les fluides hydrauliques destinés à l’aviation (ECE, 2006).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un insecticide apparenté au PFOS, le sulfluramide, est utilisé dans des appâts contre les fourmis coupe-feuilles. La convention de Stockholm réserve cet usage à l'agriculture.",
+   "source": "Convention de Stockholm, amendements aux annexes, UK Treaty Series n° 13 (2024)",
+   "url": "https://assets.publishing.service.gov.uk/media/66167ec66ad004cd0fac0583/TS_13.2024_Amendments_Annexes_Stockholm_Convention_Persistent_Organic_Pollutants.pdf",
+   "citation": "Insect baits with sulfluramid (CAS No. 4151-50-2) as an active ingredient for control of leaf-cutting ants from Atta spp. and Acromyrmex spp. For agricultural use only",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFOS et le PFOA ont été employés dans le traitement de surface de papiers et cartons, y compris des emballages alimentaires.",
+   "source": "CIRC, questions-réponses sur le volume 135 des Monographies, 2023",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2023/11/QA_Mono135.pdf",
+   "citation": "surface treatments for household products, textiles, leather, masonry, and paper and board, including food packaging",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Entretien",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est entré dans la composition de cires et de produits de polissage pour l'automobile et les sols.",
+   "source": "INRS, fiche toxicologique n° 298, édition 2013",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_298-1.pdf",
+   "citation": "les cires et produits de polissage pour l'automobile et les sols",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C8HF17O3S (forme acide)",
+   "source": "PubChem, CID 74483",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/74483/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularFormula\": \"C8HF17O3S\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "500,13 g/mol (forme acide)",
+   "source": "PubChem, CID 74483",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/74483/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularWeight\": \"500.13\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "519 mg/L à 20 °C et 680 mg/L à 24-25 °C, en eau pure (mesures sur le sel de potassium)",
+   "source": "Convention de Stockholm, profil de risque du PFOS (UNEP/POPS/POPRC.2/17/Add.5), 2006, tableau 2",
+   "url": "https://www.mhlw.go.jp/shingi/2009/06/dl/s0626-5f.pdf",
+   "citation": "519 mg/L (20 ± 0,5ºC) […] 680 mg/L (24 - 25ºC)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau de mer",
+   "date": "",
+   "date_fin": "",
+   "texte": "12,4 mg/L à 22-23 °C (sel de potassium)",
+   "source": "Gouvernement du Canada, rapport d'évaluation écologique préalable sur le PFOS, chapitre 2",
+   "url": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmental-protection-act-registry/publications/ecological-screening-report-sulfonate/chapter-2.html",
+   "citation": "(12.4 mg.L-1 in natural seawater at 22-23°C, and 20.0 mg.L-1 in a 3.5% NaCl solution at 22-24°C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Pression de vapeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "3,31 × 10⁻⁴ Pa à 20 °C : la substance s'évapore très peu.",
+   "source": "INRS, fiche toxicologique n° 298, édition 2013",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_298-1.pdf",
+   "citation": "3,31.10 -4 Pa à 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "1763-23-1",
+   "source": "INRS, fiche toxicologique n° 298, édition 2013",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_298-1.pdf",
+   "citation": "1763-23-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Code SANDRE",
+   "date": "",
+   "date_fin": "",
+   "texte": "6561 : formes linéaires et ramifiées. L'ancien code 6560 est gelé.",
+   "source": "Sandre, référentiel des paramètres",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6561.xml",
+   "citation": "Substance chimique de formule brute C8F17O3S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFOS est extrêmement persistant : aucune des conditions environnementales testées ne l'a dégradé.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOS (UNEP/POPS/POPRC.2/17/Add.5), 2006",
+   "url": "https://www.mhlw.go.jp/shingi/2009/06/dl/s0626-5f.pdf",
+   "citation": "PFOS is extremely persistent. It does not hydrolyse, photolyse or biodegrade in any environmental condition tested (OECD, 2002).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Seule l'incinération à haute température est connue pour le détruire. Dans l'eau, sa demi-vie par hydrolyse a été fixée à plus de 41 ans.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOS (UNEP/POPS/POPRC.2/17/Add.5), 2006",
+   "url": "https://www.mhlw.go.jp/shingi/2009/06/dl/s0626-5f.pdf",
+   "citation": "The only known condition whereby PFOS is degraded is through high temperature incineration under correct operating conditions (3M, 2003a).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est retrouvé dans les sols, l'air et les eaux souterraines de nombreux sites aux États-Unis.",
+   "source": "US EPA, fiche technique PFOS et PFOA, novembre 2017",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2017-12/documents/ffrrofactsheet_contaminants_pfos_pfoa_11-20-17_508.pdf",
+   "citation": "are found in soil, air and groundwater at sites across the United States",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est présent dans le monde entier, y compris dans les régions polaires, loin des zones industrielles.",
+   "source": "INERIS, Données technico-économiques PFOS, v5, avril 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1763-23-1%20--%20PFOS%20--%20FTE.pdf",
+   "citation": "Le PFOS est présent dans le monde entier y compris dans les zones non industrialisées (régions polaires) (OSPAR, 2005).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule dans les organismes, non dans les graisses mais dans le sang et le foie, où il se lie aux protéines.",
+   "source": "Convention de Stockholm, comité d'étude des POP, profil de risque du PFOS (UNEP/POPS/POPRC.2/17/Add.5), 2006",
+   "url": "https://www.mhlw.go.jp/shingi/2009/06/dl/s0626-5f.pdf",
+   "citation": "Instead, PFOS binds preferentially to proteins in the plasma, such as albumin and β-lipoproteins (Kerstner-Wood et al., 2003), and in the liver",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le corps humain, il faut plusieurs années pour que sa quantité diminue de moitié : de 3,1 à 7,4 ans selon le profil de l'agence américaine ATSDR, jusqu'à 27 ans selon sa fiche de synthèse.",
+   "source": "ATSDR (États-Unis), profil toxicologique des perfluoroalkylés, chapitre 3, et ToxGuide",
+   "url": "https://www.atsdr.cdc.gov/toxprofiles/tp200-c3.pdf",
+   "citation": "In humans, estimates for elimination t1/2 range from hours (PFBA: 72–81 hours) to several years (PFOA: 2.1–8.5 years; PFOS: 3.1–7.4 years; PFHxS: 4.7–15.5 years). […] ToxGuide : 3.3–27 years for PFOS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2009-05-08",
+   "date_fin": "",
+   "texte": "Décision SC-4/17 : le PFOS, ses sels et le PFOSF sont inscrits à l'annexe B de la convention de Stockholm, qui restreint la production et l'usage. En vigueur le 26 août 2010.",
+   "source": "Nations unies, notification dépositaire C.N.524.2009 ; entrée en vigueur : UK Treaty Series n° 13 (2024)",
+   "url": "https://treaties.un.org/doc/Publication/CN/2009/CN.524.2009-Frn.pdf",
+   "citation": "SC-4/17 Inscription de l’acide perfluorooctane sulfonique, de ses sels et du fluorure de perfluorooctane sulfonique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020-12-03",
+   "date_fin": "",
+   "texte": "Décision SC-9/4, adoptée en mai 2019 : il ne reste qu'un usage acceptable (appâts au sulfluramide) et deux dérogations, chromage dur en circuit fermé et certaines mousses anti-incendie.",
+   "source": "Convention de Stockholm, amendements aux annexes, UK Treaty Series n° 13 (2024)",
+   "url": "https://assets.publishing.service.gov.uk/media/66167ec66ad004cd0fac0583/TS_13.2024_Amendments_Annexes_Stockholm_Convention_Persistent_Organic_Pollutants.pdf",
+   "citation": "The Amendments adopted in 2019 entered into force 3 December 2020",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020-12-03",
+   "date_fin": "2025-12-03",
+   "texte": "La dérogation internationale pour le chromage dur en circuit fermé a expiré pour la Norvège, dernier pays inscrit au registre pour cet usage.",
+   "source": "Convention de Stockholm, registre des dérogations spécifiques PFOS",
+   "url": "https://chm.pops.int/Implementation/Exemptions/SpecificExemptions/PFOSRoSE/tabid/4644/Default.aspx",
+   "citation": "Metal plating (hard-metal plating) in closed-loop systems",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020-12-03",
+   "date_fin": "2028-04-06",
+   "texte": "Mousses anti-incendie : la dérogation enregistrée par l'Argentine court jusqu'au 6 avril 2028.",
+   "source": "Convention de Stockholm, registre des dérogations spécifiques PFOS",
+   "url": "https://chm.pops.int/Implementation/Exemptions/SpecificExemptions/PFOSRoSE/tabid/4644/Default.aspx",
+   "citation": "06/04/2028",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-05-09",
+   "date_fin": "2030-06-02",
+   "texte": "Décision SC-12/1 (2025) : la dérogation de la République de Corée pour les mousses anti-incendie en installations fixes ou mobiles est prolongée jusqu'au 2 juin 2030.",
+   "source": "Convention de Stockholm, demandes de prolongation, République de Corée",
+   "url": "https://www.pops.int/Implementation/Exemptions/Requestsforextensionofanexemption/RepublicofKorea/tabid/10356/Default.aspx",
+   "citation": "PFOS, its salts and PFOSF for use for fire-fighting foam for liquid fuel vapour suppression and liquid fuel fires",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-09-25",
+   "date_fin": "",
+   "texte": "Décision POPRC-22/4 : le comité d'étude des POP transmet à la conférence des Parties ses recommandations sur les derniers usages du PFOS.",
+   "source": "Convention de Stockholm, page officielle de la réunion POPRC-22",
+   "url": "https://chm.pops.int/TheConvention/POPsReviewCommittee/Meetings/POPRC22/Overview/tabid/10498/Default.aspx",
+   "citation": "The Committee completed its evaluation of the continued need for the acceptable purposes and specific exemptions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-12-12",
+   "date_fin": "",
+   "texte": "Directive 2006/122/CE : elle restreint la vente et l'emploi du PFOS dans l'Union, applicable à partir du 27 juin 2008, avec des exceptions industrielles.",
+   "source": "Directive 2006/122/CE",
+   "url": "https://www.legislation.gov.uk/eudr/2006/122",
+   "citation": "May not be placed on the market or used as a substance or constituent of preparations",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-12-27",
+   "date_fin": "2011-06-27",
+   "texte": "Mousses anti-incendie au PFOS mises sur le marché avant le 27 décembre 2006 : leur emploi restait permis jusqu'au 27 juin 2011 (directive 2006/122/CE, repris par le règlement 757/2010).",
+   "source": "Règlement (UE) n° 757/2010",
+   "url": "https://www.legislation.gov.uk/eur/2010/757/adopted",
+   "citation": "Fire-fighting foams that were placed on the market before 27 December 2006 may be used until 27 June 2011.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2010-08-24",
+   "date_fin": "",
+   "texte": "Règlement (UE) n° 757/2010 : le PFOS entre dans le règlement européen sur les polluants organiques persistants. Applicable le 26 août 2010, avec cinq usages dérogatoires.",
+   "source": "Règlement (UE) n° 757/2010",
+   "url": "https://www.legislation.gov.uk/eur/2010/757/adopted",
+   "citation": "It shall apply from 26 August 2010.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2010-08-26",
+   "date_fin": "2015-08-26",
+   "texte": "Règlement (UE) n° 757/2010 : dérogation limitée dans le temps pour les agents mouillants des systèmes contrôlés de dépôt électrolytique.",
+   "source": "Règlement (UE) n° 757/2010",
+   "url": "https://www.legislation.gov.uk/eur/2010/757/adopted",
+   "citation": "until 26 August 2015, wetting agents for use in controlled electroplating systems",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-08-12",
+   "date_fin": "",
+   "texte": "Directive 2013/39/UE : le PFOS et ses dérivés sont ajoutés à la liste des substances prioritaires de la politique de l'eau, au numéro 35.",
+   "source": "Directive 2013/39/UE",
+   "url": "https://www.legislation.gov.uk/eudr/2013/39/adopted",
+   "citation": "Perfluorooctane sulfonic acid and its derivatives (PFOS)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-06-20",
+   "date_fin": "",
+   "texte": "Règlement (UE) 2019/1021 : il remplace le règlement de 2004 et maintient le PFOS à l'annexe I. Seul le chromage dur non décoratif en circuit fermé reste un usage dérogatoire.",
+   "source": "Règlement (UE) 2019/1021",
+   "url": "https://www.legislation.gov.uk/eur/2019/1021/adopted",
+   "citation": "mist suppressants for non-decorative hard chromium (VI) plating in closed loop systems",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-06-09",
+   "date_fin": "2025-09-07",
+   "texte": "Règlement délégué (UE) 2020/1203 : la dérogation pour le chromage dur reçoit une date de fin, le 7 septembre 2025. Elle a été supprimée avant ce terme.",
+   "source": "Règlement délégué (UE) 2020/1203",
+   "url": "https://www.legislation.gov.uk/eur/2020/1203/2020-12-31/data.xht",
+   "citation": "until 7 September 2025 for use as mist suppressant",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-04-14",
+   "date_fin": "",
+   "texte": "Règlement délégué (UE) 2025/718 : la dérogation pour le chromage dur est supprimée, le PFOS y étant remplacé. Texte en vigueur vingt jours après sa publication du 27 juin 2025.",
+   "source": "Règlement délégué (UE) 2025/718 (version espagnole du Journal officiel)",
+   "url": "https://www.boe.es/doue/2025/718/L00001-00003.pdf",
+   "citation": "confirma que el PFOS ha sido sustituido para ese uso en la Unión. Por lo tanto, esta exención específica ya no es necesaria y debe suprimirse.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-12-03",
+   "date_fin": "",
+   "texte": "Règlement délégué (UE) 2025/718 : les traces de PFOS tolérées dans les produits sont abaissées, et l'entrée couvre désormais ses sels et les substances apparentées.",
+   "source": "Règlement délégué (UE) 2025/718 (version espagnole du Journal officiel)",
+   "url": "https://www.boe.es/doue/2025/718/L00001-00003.pdf",
+   "citation": "Los puntos 2 y 3 del anexo serán aplicables a partir del 3 de diciembre de 2025.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-10-02",
+   "date_fin": "",
+   "texte": "Règlement (UE) 2025/1988 sur les PFAS dans les mousses anti-incendie : le PFOS en est exclu, car il est déjà interdit par le règlement (UE) 2019/1021.",
+   "source": "Règlement (UE) 2025/1988 (version espagnole du Journal officiel)",
+   "url": "https://boe.es/doue/2025/1988/L00001-00011.pdf",
+   "citation": "El punto 1 no será aplicable: a) al ácido perfluorooctano sulfónico (PFOS), sus sales y los compuestos afines al PFOS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "Directive (UE) 2026/805 : dans la surveillance des eaux de surface, le PFOS est désormais évalué au sein d'une somme de 25 PFAS. Transposition au plus tard le 21 décembre 2027.",
+   "source": "Directive (UE) 2026/805, texte PE-CONS 18/26 du 30 mars 2026",
+   "url": "https://data.consilium.europa.eu/doc/document/PE-18-2026-INIT/fr/pdf",
+   "citation": "Couvert par le groupe de substances 65 [substances per- et polyfluoroalkylées (PFAS) – somme des 25]",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-06-20",
+   "date_fin": "",
+   "texte": "Arrêté du 20 juin 2023 : certaines installations classées doivent rechercher des PFAS dans leurs rejets d'eau. Le PFOS figure nommément dans la liste.",
+   "source": "Arrêté du 20 juin 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-200623-relatif-a-lanalyse-substances-per-polyfluoroalkylees-rejets-aqueux",
+   "citation": "L'analyse de chacune des substances suivantes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-02-27",
+   "date_fin": "",
+   "texte": "Loi n° 2025-188 : elle vise les PFAS en général, sans nommer le PFOS. Dès 2026, elle interdit ceux-ci dans cosmétiques, farts, vêtements et chaussures, sauf exceptions.",
+   "source": "Loi n° 2025-188 du 27 février 2025 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/loi-ndeg-2025-188-270225-visant-a-proteger-population-risques-lies-substances",
+   "citation": "Sont interdites, à compter du 1er janvier 2026, la fabrication, l'importation, l'exportation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2030-01-01",
+   "date_fin": "",
+   "texte": "Loi n° 2025-188 : l'interdiction des PFAS s'étend à tous les textiles au 1er janvier 2030, sauf usages essentiels. Le PFOS n'est pas nommé.",
+   "source": "Loi n° 2025-188 du 27 février 2025 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/loi-ndeg-2025-188-270225-visant-a-proteger-population-risques-lies-substances",
+   "citation": "Sont interdites, à compter du 1er janvier 2030, la fabrication, l'importation, l'exportation",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-09-08",
+   "date_fin": "",
+   "texte": "Décret n° 2025-958 : les rejets industriels de PFAS dans l'eau doivent baisser de 70 % d'ici février 2028 par rapport à 2023, puis tendre vers zéro en 2030. Le PFOS n'est pas nommé.",
+   "source": "Décret n° 2025-958 du 8 septembre 2025 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/44653",
+   "citation": "une diminution de 70 % d'ici le 27 février 2028",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2009-08-10",
+   "date_fin": "",
+   "texte": "Classification harmonisée (CLP) : cancérogénicité suspectée, H351 ; effets sur le fœtus, H360D ; bébés allaités, H362 ; organes en cas d'exposition répétée, H372.",
+   "source": "INERIS, Données technico-économiques PFOS, v5, avril 2013, tableau 4 (règlement (CE) n° 790/2009)",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1763-23-1%20--%20PFOS%20--%20FTE.pdf",
+   "citation": "(règlement (CE) n°790/2009 de la Commission du 10 août 2009)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-04-01",
+   "date_fin": "",
+   "texte": "Perturbateur endocrinien : le PFOS ne figure pas sur la liste des substances reconnues comme telles par l'Union européenne (liste consultée dans sa version d'avril 2026).",
+   "source": "edlists.org, liste I (autorités nationales de l'UE)",
+   "url": "https://edlists.org/the-ed-lists/list-i-substances-identified-as-endocrine-disruptors-by-the-eu",
+   "citation": "This list contains substances that have undergone an evaluation of endocrine disrupting properties, as regulated in the EU in PPPR, BPR or REACH",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-05-01",
+   "date_fin": "",
+   "texte": "Une étude publiée en 2022 applique au PFOS les critères européens de perturbation endocrinienne et les juge remplis. Elle précise que ce n'est pas une identification officielle.",
+   "source": "Pípal et al., EFSA Journal, mai 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9131586/",
+   "citation": "The initial analysis showed potential endocrine adverse effects and endocrine activity, meeting the ED criteria.",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des études chez l'humain suggèrent un lien entre des niveaux élevés de PFOS et une réponse plus faible aux vaccins chez l'enfant, ou un cholestérol plus élevé.",
+   "source": "ATSDR, ToxFAQs Perfluoroalkyls (PFAS)",
+   "url": "https://www.atsdr.cdc.gov/toxfaqs/tfacts200.pdf",
+   "citation": "decreased vaccine response in children (PFOA, PFOS, PFHxS, PFDA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2020, l'EFSA a évalué ensemble quatre PFAS, dont le PFOS. Elle a retenu comme effet le plus critique la baisse de la réponse immunitaire à la vaccination.",
+   "source": "EFSA, communiqué sur les PFAS dans l'alimentation, 2020",
+   "url": "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+   "citation": "the decreased response of the immune system to vaccination",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2023-11-14",
+   "date_fin": "",
+   "texte": "En novembre 2023, le CIRC a classé le PFOS dans le groupe 2B, « peut-être cancérogène pour l'homme ». C'était sa première évaluation.",
+   "source": "CIRC, questions-réponses sur le volume 135 des Monographies, 2023",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2023/11/QA_Mono135.pdf",
+   "citation": "PFOS is possibly carcinogenic to humans (Group 2B). The Group 2B evaluation for PFOS was based on strong mechanistic evidence across test systems, including in exposed humans.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-02-14",
+   "date_fin": "",
+   "texte": "Ce classement repose sur des indices mécanistiques forts. Les indications de cancer sont jugées limitées chez l'animal et insuffisantes chez l'humain.",
+   "source": "CIRC, publication du volume 135, 14 février 2025",
+   "url": "https://www.iarc.who.int/news-events/iarc-monographs-volume-135-perfluorooctanoic-acid-pfoa-and-perfluorooctanesulfonic-acid-pfos/",
+   "citation": "There was limited evidence for cancer in experimental animals and inadequate evidence for cancer in humans for PFOS.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": null,
+   "date_fin": "",
+   "texte": "Interdit dans l'Union européenne, sauf à l'état de traces. La dernière dérogation, pour le chromage dur, a été supprimée en 2025.",
+   "source": "Règlement délégué (UE) 2025/718 (version espagnole du Journal officiel)",
+   "url": "https://www.boe.es/doue/2025/718/L00001-00003.pdf",
+   "citation": "confirma que el PFOS ha sido sustituido para ese uso en la Unión. Por lo tanto, esta exención específica ya no es necesaria y debe suprimirse.",
+   "fiabilite": "verifie"
+  }
+ ]
+}

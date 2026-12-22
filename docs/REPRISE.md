@@ -4714,3 +4714,23 @@ n'est pas réglementaire ferait prendre pour un texte ce qui n'en est pas un.
 6. **Les 1 243 − 110 paramètres restants** n'ont pas d'identité et n'en ont pas
    besoin tout de suite : aucun ne porte de dépassement.
 7. **Rien n'est commité.** 8 fichiers modifiés, 5 nouveaux.
+
+## Pages de substance enrichies et référencement — 22 décembre 2026
+
+**Fait.** Une substance enrichie = un fichier dans `referentiel/substances/`
+(identité, faits sourcés un par un, substances proches). `sortie/fiche_substance.py`
+compose la page, `site/referencement.py` porte titres, adresses canoniques,
+données structurées, `sitemap.xml` et `robots.txt`. `build_site.py` les appelle :
+déposer un fichier suffit à ajouter une page. Trois pilotes validés par Yannick :
+imidaclopride, PFOS, sélénium.
+
+**Règles arrêtées.** Source officielle d'abord. Un fait secondaire sans bonne
+source se retire. Ce qui reste `a_verifier` porte un astérisque, expliqué en bas
+de page. Une substance publiée sous deux libellés (`libelles`) a une page
+principale, l'autre adresse y renvoie par sa canonique.
+
+**Reste.** Rien n'est construit ni publié sur le VPS. 115 substances à rédiger,
+par lots de 5, au signal de Yannick (coût mesuré : 160 000 à 230 000 tokens
+l'unité, avant la passe de sourçage). Extraits lus sur des pages web à recontrôler
+sur l'original avant publication. Identités du flufénacet et du S-métolachlore à
+revoir (statut européen), après lecture des règlements.

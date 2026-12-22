@@ -1,0 +1,479 @@
+{
+ "libelles": [
+  "Imidaclopride"
+ ],
+ "nom": "Imidaclopride",
+ "autres_noms": [],
+ "le": "l'imidaclopride",
+ "du": "de l'imidaclopride",
+ "question_droit": "L'imidaclopride est-il interdit ?",
+ "titre": "Imidaclopride dans l'eau du robinet : limite, statut, carte",
+ "accroche": "Usages, interdiction, limite",
+ "voisines": [
+  [
+   "glyphosate",
+   "Glyphosate"
+  ],
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "metaldehyde",
+   "Métaldéhyde"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ]
+ ],
+ "mis_a_jour": "2026-12-22",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": null,
+   "date_fin": null,
+   "texte": "L'imidaclopride est un insecticide de la famille des néonicotinoïdes. Il circule dans la plante traitée et agit surtout contre les insectes piqueurs-suceurs, comme les pucerons.",
+   "source": "Comité mixte FAO/OMS d'experts (JECFA), WHO Food Additives Series 85, 2023 ; Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), évaluation 2002",
+   "url": "https://inchem.org/documents/jecfa/jecmono/v85je01.pdf",
+   "citation": "It is a chloronicotinyl compound belonging to the neonicotinoid group, and it is used as a systemic insecticide.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": null,
+   "date_fin": null,
+   "texte": "Les néonicotinoïdes sont apparentés à la nicotine par leur structure et leur mode d'action : ils agissent sur des récepteurs du système nerveux des insectes.",
+   "source": "JMPR (FAO/OMS), évaluation toxicologique 2001",
+   "url": "https://inchem.org/documents/jmpr/jmpmono/2001pr07.htm",
+   "citation": "The neonicotinoid insecticides are related to nicotine in their structure and action at the nicotinic acetylcholine receptor.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": null,
+   "date_fin": null,
+   "texte": "Insecticide appliqué au sol, sur les semences ou sur le feuillage de nombreuses cultures. Ces usages ne sont plus approuvés dans l'Union européenne depuis le 1er décembre 2020.",
+   "source": "Comité mixte FAO/OMS d'experts (JECFA), WHO Food Additives Series 85, 2023 ; Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), évaluation 2002 ; règlement d'exécution (UE) 2020/1643",
+   "url": "https://inchem.org/documents/jecfa/jecmono/v85je01.pdf",
+   "citation": "Imidacloprid is used on a variety of agricultural commodities, to control sucking insects and some chewing insects",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vétérinaire",
+   "date": null,
+   "date_fin": null,
+   "texte": "Antiparasitaire utilisé surtout chez le chien et le chat contre les puces, et chez le chien contre les poux.",
+   "source": "Comité mixte FAO/OMS d'experts (JECFA), WHO Food Additives Series 85, 2023 ; indications confirmées par l'EMA (EMA/CVMP/523600/2021)",
+   "url": "https://inchem.org/documents/jecfa/jecmono/v85je01.pdf",
+   "citation": "In veterinary medicine, imidacloprid is used primarily in dogs and cats to kill all life stages of fleas, and to prevent and control lice infestation on dogs.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Biocide",
+   "date": null,
+   "date_fin": null,
+   "texte": "Substance active de produits biocides du type 18, distincts des produits agricoles. Elle reste approuvée pour cet usage dans l'Union européenne.",
+   "source": "Décision d'exécution (UE) 2025/1791, considérant 9 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2025/1791/L00001-00002.pdf",
+   "citation": "el imidacloprid sigue estando aprobado para su uso en biocidas del tipo de producto 18",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": null,
+   "date_fin": null,
+   "texte": "C₉H₁₀ClN₅O₂",
+   "source": "FAO, spécifications et évaluations : imidaclopride, 2008",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/Specs/Imidacloprid08.pdf",
+   "citation": "C9H10ClN5O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": null,
+   "date_fin": null,
+   "texte": "255,7 g/mol",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), évaluation 2002",
+   "url": "https://www.fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Evaluations/2002/IMIDA_EV.pdf",
+   "citation": "255.7 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": null,
+   "date_fin": null,
+   "texte": "610 mg/L à 20 °C",
+   "source": "FAO, spécifications et évaluations : imidaclopride, 2008",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/Specs/Imidacloprid08.pdf",
+   "citation": "0.61 g/l at 20°C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": null,
+   "date_fin": null,
+   "texte": "0,57 à 21 °C",
+   "source": "FAO, spécifications et évaluations : imidaclopride, 2008",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/Specs/Imidacloprid08.pdf",
+   "citation": "Log POW = 0.57 at 21°C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": null,
+   "date_fin": null,
+   "texte": "138261-41-3",
+   "source": "Règlement délégué (UE) 2021/849, annexe, entrée 612-252-00-4 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2021/188/L00027-00043.pdf",
+   "citation": "138261-41-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": null,
+   "date_fin": null,
+   "texte": "Dans le sol, la moitié de la substance disparaît en 48 jours à plus d'un an selon les essais de laboratoire, et généralement en moins de 180 jours en conditions agricoles normales.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), évaluation 2002",
+   "url": "https://www.fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Evaluations/2002/IMIDA_EV.pdf",
+   "citation": "However under normal agricultural conditions imidacloprid will be of medium persistence with half-lives generally less than 180 days.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": null,
+   "date_fin": null,
+   "texte": "L'évaluation FAO/OMS de 2002 classe sa mobilité dans le sol comme moyenne d'après son adsorption, puis la juge faible au vu de l'ensemble des essais.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), évaluation 2002",
+   "url": "https://www.fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Evaluations/2002/IMIDA_EV.pdf",
+   "citation": "With an average Koc value of 242 imidacloprid would be classified as having medium mobility in soil.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": null,
+   "date_fin": null,
+   "texte": "Une base universitaire britannique lui attribue au contraire un fort potentiel de lessivage, c'est-à-dire d'entraînement par l'eau à travers le sol.",
+   "source": "PPDB, université du Hertfordshire",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/397.htm",
+   "citation": "High leachability",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": null,
+   "date_fin": null,
+   "texte": "Dans l'eau, la lumière la décompose vite : demi-vie calculée de 4,2 heures. À l'obscurité, elle est stable à pH 5 et 7. En présence de sédiments, la demi-vie va de 30 à 162 jours.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), évaluation 2002",
+   "url": "https://www.fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Evaluations/2002/IMIDA_EV.pdf",
+   "citation": "imidacloprid to be stable in buffered solutions at pH 5 and 7 at 25°C when stored in the dark",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-05-24",
+   "date_fin": null,
+   "texte": "Le règlement d'exécution (UE) 485/2013 restreint les usages de trois néonicotinoïdes, dont l'imidaclopride, et interdit les semences traitées de nombreuses cultures à partir du 1er décembre 2013, sauf sous serre.",
+   "source": "Règlement d'exécution (UE) n° 485/2013, art. 2 et 5",
+   "url": "https://www.legislation.gov.uk/eur/2013/485/pdfs/eur_20130485_adopted_en.pdf",
+   "citation": "containing clothianidin, thiamethoxam or imidacloprid shall not be used or placed on the market with the exception of seeds used in greenhouses.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-05-29",
+   "date_fin": null,
+   "texte": "Le règlement d'exécution (UE) 2018/783 limite l'imidaclopride aux serres permanentes. Hors de ces serres, les semences traitées sont interdites à partir du 19 décembre 2018.",
+   "source": "Règlement d'exécution (UE) 2018/783, art. 2 et 6, annexe",
+   "url": "https://www.legislation.gov.uk/eur/2018/783/pdfs/eur_20180783_adopted_en.pdf",
+   "citation": "Only uses as insecticide, in permanent greenhouses or for the treatment of seeds intended to be used only in permanent greenhouses, may be authorised.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-01",
+   "date_fin": null,
+   "texte": "L'approbation de l'imidaclopride comme substance phytopharmaceutique prend fin le 1er décembre 2020, par le règlement d'exécution (UE) 2020/1643 du 5 novembre 2020. Les demandeurs ne soutenaient plus son renouvellement.",
+   "source": "Règlement d'exécution (UE) 2020/1643, considérant 6 et annexe",
+   "url": "https://www.legislation.gov.uk/eur/2020/1643/pdfs/eur_20201643_adopted_en.pdf",
+   "citation": "in the sixth column, expiration of approval, of row 216, Imidacloprid, the date is replaced by ‘1 December 2020’",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-04-15",
+   "date_fin": null,
+   "texte": "Usage vétérinaire : le règlement d'exécution (UE) 2021/621 fixe une limite de résidus d'imidaclopride dans les poissons, préalable à son emploi chez les animaux producteurs d'aliments.",
+   "source": "Règlement d'exécution (UE) 2021/621, considérants 1 à 8 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2021/131/L00120-00122.pdf",
+   "citation": "La Agencia ha considerado que procede extrapolar el LMR de imidacloprid en salmónidos a todos los peces.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-06-09",
+   "date_fin": null,
+   "texte": "Le Parlement européen s'oppose, par une résolution, au règlement d'exécution (UE) 2021/621 et invite la Commission à l'abroger.",
+   "source": "Parlement européen, Observatoire législatif, 2021/2705(RSP)",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1666081",
+   "citation": "objecting to Commission Implementing Regulation (EU) 2021/621 of 15 April 2021",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2022-01-24",
+   "date_fin": null,
+   "texte": "Usage vétérinaire : l'Agence européenne des médicaments publie la fiche d'un médicament associant imidaclopride et moxidectine, indiqué comme autorisé dans l'Union européenne.",
+   "source": "EMA, rapport public européen d'évaluation (24/01/2022, documents mis à jour le 07/10/2025)",
+   "url": "https://www.ema.europa.eu/en/medicines/veterinary/EPAR/imoxat",
+   "citation": "This medicine is authorised for use in the European Union",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-03-02",
+   "date_fin": null,
+   "texte": "Usage biocide (type 18) : la décision d'exécution (UE) 2023/460 reporte la fin de l'approbation du 30 juin 2023 au 31 décembre 2025.",
+   "source": "Décision d'exécution (UE) 2023/460, art. 1 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2023/067/L00058-00059.pdf",
+   "citation": "se retrasa al 31 de diciembre de 2025.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-09-10",
+   "date_fin": "2027-12-31",
+   "texte": "Usage biocide (type 18) : la décision d'exécution (UE) 2025/1791 reporte la fin de l'approbation au 31 décembre 2027, le temps d'examiner les demandes de renouvellement.",
+   "source": "Décision d'exécution (UE) 2025/1791, art. 1 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2025/1791/L00001-00002.pdf",
+   "citation": "se retrasa al 31 de diciembre de 2027.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-01-22",
+   "date_fin": "2026-02-09",
+   "texte": "Usage biocide : l'Agence européenne des produits chimiques consulte sur les solutions de remplacement de l'imidaclopride, candidat potentiel à la substitution. La consultation se termine le 9 février 2026.",
+   "source": "HSE (Royaume-Uni), bulletin biocides du 22 janvier 2026",
+   "url": "https://content.govdelivery.com/accounts/UKHSE/bulletins/40560d6",
+   "citation": "The European Chemicals Agency (ECHA) is consulting on the availability of substitutes and alternatives to imidacloprid.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": null,
+   "texte": "La directive (UE) 2026/805 inscrit l'imidaclopride parmi les substances visées par des normes de qualité environnementale des eaux de surface. Les États doivent la transposer au plus tard le 21 décembre 2027.",
+   "source": "Directive (UE) 2026/805, texte PE-CONS 18/26, annexe VI, entrée 62, et art. 4",
+   "url": "https://data.consilium.europa.eu/doc/document/PE-18-2026-INIT/fr/pdf",
+   "citation": "(62) Imidaclopride",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2016-08-08",
+   "date_fin": null,
+   "texte": "La loi du 8 août 2016 pour la reconquête de la biodiversité interdit les produits phytopharmaceutiques contenant des néonicotinoïdes à partir du 1er septembre 2018. Des dérogations restent possibles jusqu'au 1er juillet 2020.",
+   "source": "Conseil d'État, 12 juillet 2021, n° 424617, point 2",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2021-07-12/424617",
+   "citation": "L'utilisation de produits phytopharmaceutiques contenant une ou des substances actives de la famille des néonicotinoïdes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-07-30",
+   "date_fin": null,
+   "texte": "Le décret n° 2018-675 du 30 juillet 2018 dresse la liste des néonicotinoïdes interdits. L'imidaclopride y est nommé.",
+   "source": "Conseil d'État, 12 juillet 2021, n° 424617, point 3",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2021-07-12/424617",
+   "citation": "l'acétamipride, la clothianidine, l'imidaclopride, le thiaclopride et le thiaméthoxame",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-12-14",
+   "date_fin": "2023-07-01",
+   "texte": "La loi n° 2020-1578 du 14 décembre 2020 permet, jusqu'au 1er juillet 2023, d'autoriser par arrêté l'emploi de semences de betteraves sucrières traitées aux néonicotinoïdes.",
+   "source": "Conseil d'État, ordonnance du 15 mars 2021, n° 450194, points 2 et 3",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2021-03-15/450194",
+   "citation": "Jusqu'au 1er juillet 2023, des arrêtés conjoints des ministres chargés de l'agriculture et de l'environnement",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2021-02-05",
+   "date_fin": "",
+   "texte": "L'arrêté du 5 février 2021 autorise pour 120 jours l'emploi de semences de betteraves sucrières traitées à l'imidaclopride ou au thiaméthoxame.",
+   "source": "Conseil d'État, 3 mai 2023, n° 450155",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-05-03/450155",
+   "citation": "pour une période de cent vingt jours, l'emploi de semences de betteraves sucrières traitées avec des produits phytopharmaceutiques contenant les substances actives imidaclopride ou thiaméthoxame",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-01-31",
+   "date_fin": "",
+   "texte": "L'arrêté du 31 janvier 2022 autorise de nouveau, pour 120 jours, l'emploi de semences de betteraves sucrières traitées à l'imidaclopride ou au thiaméthoxame.",
+   "source": "Conseil d'État, 3 mai 2023, n° 450155",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-05-03/450155",
+   "citation": "une nouvelle autorisation à titre dérogatoire et provisoire pour l'emploi de semences de betteraves sucrières traitées avec les mêmes produits phytopharmaceutiques pour une nouvelle période de cent vingt jours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-01-19",
+   "date_fin": null,
+   "texte": "Arrêt C-162/21 : un État membre ne peut pas autoriser par dérogation des semences traitées avec des produits expressément interdits pour cet usage. L'affaire portait sur deux autres néonicotinoïdes.",
+   "source": "CJUE, 19 janvier 2023, C-162/21, dispositif (copie hébergée par la LPO)",
+   "url": "https://www.lpo.fr/content/download/22379/file/Arre%CC%82t%20C_162_21FR.PDF",
+   "citation": "dès lors que la mise sur le marché et l’utilisation de semences traitées à l’aide de ces mêmes produits ont été expressément interdites par un règlement d’exécution.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-05-03",
+   "date_fin": null,
+   "texte": "Le Conseil d'État annule les arrêtés du 5 février 2021 et du 31 janvier 2022, qui autorisaient les semences de betteraves traitées à l'imidaclopride ou au thiaméthoxame.",
+   "source": "Conseil d'État, 3 mai 2023, n° 450155, art. 1er",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-05-03/450155",
+   "citation": "L'arrêté du ministre de l'agriculture et de l'alimentation et de la ministre de la transition écologique du 5 février 2021",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2021-03-11",
+   "date_fin": null,
+   "texte": "Classement européen harmonisé : toxicité aiguë par ingestion (catégorie 3) et toxicité pour les milieux aquatiques. Cette entrée ne comporte aucune classe de cancérogénicité ni de toxicité pour la reproduction.",
+   "source": "Règlement délégué (UE) 2021/849, annexe, entrée 612-252-00-4 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2021/188/L00027-00043.pdf",
+   "citation": "Acute Tox. 3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-02-26",
+   "date_fin": null,
+   "texte": "Perturbation endocrinienne : aucune conclusion européenne trouvée. En février 2025, l'autorité chargée du dossier biocide déclarait avoir besoin de plus de temps pour achever cette évaluation.",
+   "source": "Décision d'exécution (UE) 2025/1791, considérant 7 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2025/1791/L00001-00002.pdf",
+   "citation": "era necesario disponer de más tiempo para completar la evaluación de las propiedades de alteración endocrina",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2018",
+   "date_fin": null,
+   "texte": "Une revue de 2018 rapporte des effets sur la reproduction et le système hormonal chez des animaux de laboratoire, surtout des rats. Elle ne porte pas sur l'être humain.",
+   "source": "Mikolić et Brčić Karačonji, Arh Hig Rada Toksikol, 2018, 69:103-108",
+   "url": "https://hrcak.srce.hr/file/297742",
+   "citation": "have shown adverse effects of imidacloprid on the reproductive ability in both parental and offspring generation",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": null,
+   "texte": "Des études publiées rapportent des effets sur la reproduction de rats mâles. En 2023, un comité FAO/OMS les juge trop peu détaillées et trop incohérentes pour évaluer un risque.",
+   "source": "Comité mixte FAO/OMS d'experts (JECFA), WHO Food Additives Series 85, 2023, section 2.2.5 (c)",
+   "url": "https://inchem.org/documents/jecfa/jecmono/v85je01.pdf",
+   "citation": "The Committee considered that these studies did not provide sufficient details and displayed inconsistent results, hence they could not be used for risk assessment.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020",
+   "date_fin": null,
+   "texte": "Effets chez l'être humain : non établis. Une revue américaine de 191 études sur les néonicotinoïdes, dont six épidémiologiques, juge les données limitées pour évaluer un effet sur la santé.",
+   "source": "National Toxicology Program (États-Unis), rapport de recherche 15",
+   "url": "https://ntp.niehs.nih.gov/go/rr15abs",
+   "citation": "a limited body of evidence was identified for use in health hazard assessment",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": null,
+   "texte": "Le CIRC n'avait jamais évalué les néonicotinoïdes à la date de ce rapport : l'imidaclopride n'y a donc pas de classement.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029, p. 229",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "Neonicotinoid insecticides have not previously been evaluated by the IARC Monographs programme.",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": null,
+   "texte": "Un groupe consultatif réuni par le CIRC a recommandé d'évaluer les néonicotinoïdes en priorité haute pour 2025-2029. C'est une recommandation d'étude, pas un classement.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029, p. 231",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "Recommendation: High priority (and ready for evaluation within 2.5 years)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": null,
+   "date_fin": null,
+   "texte": "Plus approuvé comme pesticide agricole dans l'Union européenne depuis le 1er décembre 2020.",
+   "source": "Règlement d'exécution (UE) 2020/1643, considérant 6 et annexe",
+   "url": "https://www.legislation.gov.uk/eur/2020/1643/pdfs/eur_20201643_adopted_en.pdf",
+   "citation": "in the sixth column, expiration of approval, of row 216, Imidacloprid, the date is replaced by ‘1 December 2020’",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": null,
+   "date_fin": null,
+   "texte": "Toujours approuvé dans les insecticides non agricoles (biocides), jusqu'au 31 décembre 2027.",
+   "source": "Décision d'exécution (UE) 2025/1791, art. 1 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2025/1791/L00001-00002.pdf",
+   "citation": "se retrasa al 31 de diciembre de 2027.",
+   "fiabilite": "verifie"
+  }
+ ]
+}

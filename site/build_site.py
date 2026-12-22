@@ -474,7 +474,7 @@ def pied(version, calcule_le, corpus=None, prefixe=""):
 def page(titre, corps, page_courante, description, version, calcule_le,
          scripts="", sous_titre=None, formule=True, prefixe="", fil=None,
          largeur="std", titre_dans_corps=False, og_titre=None,
-         og_description=None, corpus=None, cle_bandeau=None):
+         og_description=None, corpus=None, cle_bandeau=None, seo=None):
     """
     Le squelette commun, forme v2.
 
@@ -501,7 +501,17 @@ def page(titre, corps, page_courante, description, version, calcule_le,
     `og_titre` diffère volontairement de `titre` : l'un sert le moteur de
     recherche, l'autre arrête le défilement dans un fil social. Ne pas les
     fusionner (consigne §4.1 de la communication).
+
+    `seo` (facultatif, cf. `referencement.py`) : `titre` remplace le <title>
+    entier, `chemin` donne l'adresse canonique, `jsonld` les données
+    structurées. Absent, la page est rendue exactement comme avant.
     """
+    tete_seo, partage = "", f"{prefixe}assets/partage.png"
+    titre_onglet = f"{titre} — Observatoire de la potabilité réglementaire"
+    if seo:
+        import referencement as RF
+        tete_seo = "\n" + RF.tete(seo)
+        titre_onglet, partage = seo["titre"], RF.url("assets/partage.png")
     # « pleine » : `main` reste NU et chaque section porte sa propre zone.
     # C'est ce que demande la charte v2 d'une page en sections — la règle
     # `main > section.section:nth-of-type(even)` y pose un fond alterné qui va
@@ -546,17 +556,17 @@ def page(titre, corps, page_courante, description, version, calcule_le,
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{h(titre)} — Observatoire de la potabilité réglementaire</title>
+<title>{h(titre_onglet)}</title>
 <meta name="description" content="{h(description)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Observatoire de la potabilité réglementaire">
 <meta property="og:title" content="{h(og_titre or titre)}">
 <meta property="og:description" content="{h(og_description or description)}">
-<meta property="og:image" content="{prefixe}assets/partage.png">
+<meta property="og:image" content="{partage}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="fr_FR">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary_large_image">{tete_seo}
 <meta name="theme-color" content="#08344C" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C1620" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/svg+xml" href="{prefixe}assets/marque.svg">
@@ -4157,6 +4167,9 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
         slugs_substances = set(dossiers)
         identites = ID_SUB.charger()
         rep = DP.repertoire(con, version)
+        import fiche_substance as FS
+        import referencement as RF
+        par_slug = {f["slug"]: f for f in rep}
 
         for slug, libelle, _o in substances:
             corps_s, titre_s, origine_s = DP.corps(con, slug, version, h, prefixe="../")
@@ -4167,18 +4180,27 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
                 version, calcule_le, prefixe="../",
                 sous_titre=h(d_s.get("titre") or ""),
                 fil=[("Accueil", "index.html"),
-                     ("Reclassements", "reclassements.html"), (titre_s, None)]))
+                     ("Reclassements", "reclassements.html"), (titre_s, None)],
+                seo=(RF.seo_brief(libelle, par_slug[slug])[0]
+                     if slug in par_slug else None)))
 
         slugs_substances |= {f["slug"] for f in rep}
+        # Entre le dossier long et le brief : la page enrichie, pour les
+        # substances qui ont un fichier dans `referentiel/substances/`.
+        enrichies = FS.pages(con, version, rep, h, DEPTS_PUBLIES, slugs_substances)
+        print(f"  {len(enrichies)} page(s) de substance enrichie(s)")
         for f in rep:
             if f["slug"] in dossiers:
                 continue                     # le dossier long l'emporte
+            if f["slug"] in enrichies:
+                ecrire(os.path.join(public, "substance", f'{f["slug"]}.html'),
+                       enrichies[f["slug"]])
+                continue
+            seo_s, desc_s = RF.seo_brief(f["libelle"], f)
             ecrire(os.path.join(public, "substance", f'{f["slug"]}.html'), page(
                 f["libelle"],
                 DP.brief(f, identites, h, prefixe="../"), "substances.html",
-                f'Ce que le corpus cherche et trouve sous « {f["libelle"]} » : '
-                f'à quoi ce paramètre est comparé, depuis quand, et dans '
-                f'combien de bulletins elle est recherchée.',
+                desc_s,
                 version, calcule_le, prefixe="../", formule=False,
                 # Refus explicite de photographie, comme la fiche communale :
                 # une photographie par page de NAVIGATION, pas une photographie
@@ -4186,7 +4208,8 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
                 # `substances.html` leur donnait le cliché du répertoire.
                 cle_bandeau="",
                 fil=[("Accueil", "index.html"),
-                     ("Substances", "substances.html"), (f["libelle"], None)]))
+                     ("Substances", "substances.html"), (f["libelle"], None)],
+                seo=seo_s))
 
         # LE FILTRE ET LES REPLIS SE CONTREDISENT, et c'est le seul point
         # délicat de cette page : une ligne repliée ne se laisse pas trouver.
@@ -4299,6 +4322,11 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
                json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     finally:
         con.close()
+
+    # Un aperçu (`--communes`) n'a pas toutes ses pages : pas de plan du site.
+    if not communes or fiches_depuis:
+        import referencement as RF
+        print(f"  plan du site : {RF.plan_du_site(public)} adresses")
 
     total = sum(os.path.getsize(os.path.join(r, f))
                 for r, _, fs in os.walk(public) for f in fs)

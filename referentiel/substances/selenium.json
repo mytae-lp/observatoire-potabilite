@@ -1,0 +1,404 @@
+{
+ "libelles": [
+  "Sélénium"
+ ],
+ "nom": "Sélénium",
+ "autres_noms": [
+  "Se"
+ ],
+ "le": "le sélénium",
+ "du": "du sélénium",
+ "question_droit": "Comment le sélénium est-il encadré ?",
+ "titre": "Sélénium dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Origine, usages, limite",
+ "libelle_a_part": "Sélénium si conditions géologiques particulières",
+ "note_plus": "Là où la géologie l'explique, une limite de 30 µg/L peut s'appliquer. {n} mesures relèvent de ce cas et ne sont pas comptées sur cette page.",
+ "voisines": [
+  [
+   "arsenic",
+   "Arsenic"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "nickel",
+   "Nickel"
+  ],
+  [
+   "baryum",
+   "Baryum"
+  ],
+  [
+   "uranium-en-g-l",
+   "Uranium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-22",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sélénium est un métalloïde. C'est aussi un oligo-élément, nécessaire en petite quantité à la santé humaine et animale.",
+   "source": "BRGM, fiche substance Sélénium, décembre 2011",
+   "url": "https://www.mineralinfo.fr/sites/default/files/2023-03/brgm_plaquette_selenium_2011.pdf",
+   "citation": "C’est aussi un oligo-élément, pour usages pharmaceutiques et agricoles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est présent dans l'écorce terrestre, souvent associé à des minéraux contenant du soufre. Pour la population générale, il vient surtout de l'alimentation : céréales, viande, poisson.",
+   "source": "OMS, fiche chimique Sélénium, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/selenium-fact-sheet-2022.pdf",
+   "citation": "Selenium is present in Earth’s crust, often in association with sulfur-containing minerals.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "En métallurgie, il est ajouté en faible proportion à des aciers et à des alliages de cuivre pour les rendre plus faciles à usiner.",
+   "source": "BRGM, fiche substance Sélénium, décembre 2011",
+   "url": "https://www.mineralinfo.fr/sites/default/files/2023-03/brgm_plaquette_selenium_2011.pdf",
+   "citation": "pour améliorer l’usinabilité d’aciers et d’alliages de cuivre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Verre",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie du verre l'utilise pour effacer la teinte verte due au fer, ou pour colorer le verre en rouge.",
+   "source": "BRGM, fiche substance Sélénium, décembre 2011",
+   "url": "https://www.mineralinfo.fr/sites/default/files/2023-03/brgm_plaquette_selenium_2011.pdf",
+   "citation": "comme décolorant de la teinte verte due au fer, et comme colorant de teinte rouge",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Électronique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à fabriquer des redresseurs de courant et des cellules photoélectriques. Il a aussi servi dans les tambours de photocopieurs.",
+   "source": "INRS, fiche toxicologique n° 150, mise à jour 2011",
+   "url": "https://inrs.fr/dam/jcr:0aea6c4c-e14f-41ba-b57d-d35d4a56b232/FicheTox_150.pdf",
+   "citation": "industrie électrique et électronique : fabrication de redresseurs de courants, de cellules photo-électriques, de tambours de photocopieurs",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentation animale",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des composés du sélénium sont ajoutés à l'alimentation du bétail.",
+   "source": "INRS, fiche toxicologique n° 150, mise à jour 2011",
+   "url": "https://inrs.fr/dam/jcr:0aea6c4c-e14f-41ba-b57d-d35d4a56b232/FicheTox_150.pdf",
+   "citation": "industrie alimentaire : additif alimentaire pour le bétail",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Compléments alimentaires",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sélénium entre dans la composition de compléments alimentaires destinés aux humains.",
+   "source": "BRGM, fiche substance Sélénium, décembre 2011",
+   "url": "https://www.mineralinfo.fr/sites/default/files/2023-03/brgm_plaquette_selenium_2011.pdf",
+   "citation": "Le sélénium est un oligo-élément utilisé en compléments d’alimentation humaine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, une forme injectable (acide sélénieux) est autorisée comme source de sélénium pour les patients nourris par perfusion.",
+   "source": "FDA, notice Selenious Acid Injection, 2019 (États-Unis)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/209379s000lbl.pdf",
+   "citation": "as a source of selenium for parenteral nutrition",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est ajouté à certains engrais pour compenser son manque dans les sols.",
+   "source": "BRGM, fiche substance Sélénium, décembre 2011",
+   "url": "https://www.mineralinfo.fr/sites/default/files/2023-03/brgm_plaquette_selenium_2011.pdf",
+   "citation": "Il est ajouté à certains engrais pour pallier son manque dans les sols.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Se",
+   "source": "BRGM, fiche substance Sélénium, décembre 2011",
+   "url": "https://www.mineralinfo.fr/sites/default/files/2023-03/brgm_plaquette_selenium_2011.pdf",
+   "citation": "Le sélénium (Se) est le 34° élément chimique du tableau de Mendeleïev.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "34",
+   "source": "BRGM, fiche substance Sélénium, décembre 2011",
+   "url": "https://www.mineralinfo.fr/sites/default/files/2023-03/brgm_plaquette_selenium_2011.pdf",
+   "citation": "Le sélénium (Se) est le 34° élément chimique du tableau de Mendeleïev.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "78,971 u",
+   "source": "PubChem (NIH), élément 34",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/34/JSON",
+   "citation": "78.971(8)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formes dans l'eau (séléniate, sélénite)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Séléniate dans les eaux contenant de l'oxygène ; sélénite, plus abondant dans les eaux qui en manquent.",
+   "source": "SIGES Seine-Normandie (BRGM), Origine du sélénium dans le bassin Seine-Normandie",
+   "url": "https://www.siges.fr/fr/mon-territoire/seine-normandie/origine-du-selenium-dans-bassin-seine-normandie",
+   "citation": "Dans les eaux, le séléniate est présent en milieu aérobie alors que le sélénite est plus abondant en milieu réducteur.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sélénium élémentaire : insoluble dans l'eau. Sélénite de sodium : 850 g/L à 20 °C. Séléniate de sodium : 840 g/L à 35 °C.",
+   "source": "INRS, fiche toxicologique n° 150, mise à jour 2011",
+   "url": "https://inrs.fr/dam/jcr:0aea6c4c-e14f-41ba-b57d-d35d4a56b232/FicheTox_150.pdf",
+   "citation": "Le sélénium est insoluble dans l'eau et les solvants organiques usuels.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les eaux souterraines du Bassin parisien, les premières études du BRGM attribuent le sélénium surtout à une origine naturelle.",
+   "source": "SIGES Seine-Normandie (BRGM), Origine du sélénium dans le bassin Seine-Normandie",
+   "url": "https://www.siges.fr/fr/mon-territoire/seine-normandie/origine-du-selenium-dans-bassin-seine-normandie",
+   "citation": "Ces premières études indiquent que le sélénium mesuré dans les eaux souterraines est majoritairement d'origine naturelle.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le Bassin parisien, il se trouve surtout dans des couches du Tertiaire, dont les sables et marnes du Thanétien, les argiles de l'Yprésien et les marnes du Lutétien.",
+   "source": "BRGM, rapport RP-63289-FR (champs captants du sud de Lille)",
+   "url": "https://infoterre.brgm.fr/rapports/RP-63289-FR.pdf",
+   "citation": "Le sélénium se retrouve principalement dans les sables et marnes du Thanétien, les argiles de l’Yprésien, les sables du Cuisien, les marnes du Lutétien",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au sud de Lille, le BRGM conclut que le sélénium des eaux captées est essentiellement naturel. Une part due aux activités humaines n'est pas exclue, mais elle serait très probablement mineure.",
+   "source": "BRGM, rapport RP-63289-FR (champs captants du sud de Lille)",
+   "url": "https://infoterre.brgm.fr/rapports/RP-63289-FR.pdf",
+   "citation": "une origine anthropique du sélénium dans les eaux souterraines du site étudié n’est pas à exclure, mais elle sera très probablement mineure",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine : un avis différent",
+   "date": null,
+   "date_fin": null,
+   "texte": "L'INERIS avance une autre explication, à l'échelle mondiale : les fortes teneurs viendraient le plus souvent d'engrais contenant du sélénium, ou de l'irrigation de sols naturellement riches.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Sélénium et ses composés, v2.2, septembre 2011",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7782-49-2%20--%20s%C3%A9l%C3%A9nium%20--%20FDTE.pdf",
+   "citation": "Les concentrations élevées en sélénium sont dues, la plupart du temps, aux traitements des terres agricoles avec des fertilisants contenant du sélénium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au contact de l'oxygène, le sélénium des roches passe dans l'eau sous forme de séléniate.",
+   "source": "SIGES Seine-Normandie (BRGM), Origine du sélénium dans le bassin Seine-Normandie",
+   "url": "https://www.siges.fr/fr/mon-territoire/seine-normandie/origine-du-selenium-dans-bassin-seine-normandie",
+   "citation": "Par oxydation, le sélénium est alors mis en solution sous forme de séléniate.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les séléniates se déplacent facilement : ils sont très solubles et se fixent peu aux particules du sol. Les sélénites sont davantage retenus par les sols.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Sélénium et ses composés, v2.2, septembre 2011",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7782-49-2%20--%20s%C3%A9l%C3%A9nium%20--%20FDTE.pdf",
+   "citation": "Globalement, les sélénites sont donc plus facilement adsorbés par les sols que les séléniates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sélénium est un élément chimique : la fiche de l'INERIS juge la biodégradation « non concernée ». Il change de forme selon l'acidité et l'oxygène du milieu.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Sélénium et ses composés, v2.2, septembre 2011",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7782-49-2%20--%20s%C3%A9l%C3%A9nium%20--%20FDTE.pdf",
+   "citation": "La spéciation est déterminée par le pH et les conditions redox",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule dans les organismes vivants, à des degrés très variables selon sa forme chimique et l'espèce : algues, invertébrés, poissons.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Sélénium et ses composés, v2.2, septembre 2011",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7782-49-2%20--%20s%C3%A9l%C3%A9nium%20--%20FDTE.pdf",
+   "citation": "Le sélénium, élément essentiel, se bio-accumule mais des différences existent selon la spéciation.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-06-10",
+   "date_fin": "",
+   "texte": "La directive 2002/46/CE encadre les compléments alimentaires. Le sélénium figure parmi les minéraux qui peuvent y être utilisés, sous des formes listées.",
+   "source": "Directive 2002/46/CE du 10 juin 2002 (legislation.gov.uk, version du 21.4.2006)",
+   "url": "https://www.legislation.gov.uk/eudr/2002/46/2006-04-21/data.html",
+   "citation": "Selenium (μg)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-11-30",
+   "date_fin": "",
+   "texte": "Le règlement (CE) n° 1170/2009 remplace la liste des formes admises dans les compléments alimentaires. Elle comprend des sélénites, un séléniate, la L-sélénométhionine et la levure enrichie en sélénium.",
+   "source": "Règlement (CE) n° 1170/2009 du 30 novembre 2009 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eur/2009/1170/data.html",
+   "citation": "selenium enriched yeast",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2012-05-16",
+   "date_fin": "",
+   "texte": "Le règlement (UE) n° 432/2012 fixe les allégations de santé permises sur les aliments. Six concernent le sélénium, dont celle sur la fonction thyroïdienne normale.",
+   "source": "Règlement (UE) n° 432/2012 du 16 mai 2012 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eur/2012/432/data.html",
+   "citation": "Selenium contributes to the normal thyroid function",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-02-03",
+   "date_fin": "2029-02-03",
+   "texte": "Le règlement (UE) 2019/49 autorise le sélénite de sodium comme additif pour l'alimentation de toutes les espèces animales, dans la limite de 0,50 mg de sélénium au total par kg d'aliment complet.",
+   "source": "Règlement d'exécution (UE) 2019/49 du 4 janvier 2019, JO L 10 du 14.1.2019 (version espagnole)",
+   "url": "https://www.boe.es/doue/2019/010/L00002-00007.pdf",
+   "citation": "relativo a la autorización de selenito de sodio, selenito de sodio granulado recubierto y L-selenometionina de zinc como aditivos en los piensos para todas las especies animales",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le règlement européen CLP n° 1272/2008 classe le sélénium, dès sa publication en 2008 : toxique par ingestion et par inhalation, effets présumés sur les organes en cas d'exposition répétée.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, tableau 3.1, JO L 353 du 31.12.2008 (fichier BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "034-001-00-2 selenium 231-957-4 7782-49-2 Acute Tox. 3 (*) H331 ; Acute Tox. 3 (*) H301 ; STOT RE 2 (*) H373 (**) ; Aquatic Chronic 4 H413",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'EFSA a fixé en 2014 un apport adéquat de 70 µg de sélénium par jour pour les adultes.",
+   "source": "EFSA, avis sur l'apport maximal tolérable en sélénium, EFSA Journal 2023 (PMC9854220)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854220/",
+   "citation": "Instead, the Panel established an Adequate Intake (AI) for adults of 70 μg/day.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'EFSA a fixé en 2023 un apport maximal tolérable de 255 µg par jour pour les adultes, femmes enceintes et allaitantes comprises.",
+   "source": "EFSA, avis sur l'apport maximal tolérable en sélénium, EFSA Journal 2023 (PMC9854220)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854220/",
+   "citation": "A UL of 255 μg/day is established for adult men and women (including pregnant and lactating women).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'EFSA a retenu la perte de cheveux comme effet de référence : c'est un signe précoce et bien établi d'un excès de sélénium.",
+   "source": "EFSA, avis sur l'apport maximal tolérable en sélénium, EFSA Journal 2023 (PMC9854220)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9854220/",
+   "citation": "Alopecia, as an early observable feature and a well‐established adverse effect of excess selenium exposure, is selected as the critical endpoint on which to base a UL for selenium.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des apports très faibles en sélénium ont été associés à une maladie du cœur, dite de Keshan, et à une maladie des os et du cartilage, dite de Kaschin-Beck.",
+   "source": "OMS, fiche chimique Sélénium, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/selenium-fact-sheet-2022.pdf",
+   "citation": "Very low selenium status in humans has been associated with a juvenile, multifocal myocarditis called Keshan disease and a chondrodystrophy called Kaschin-Beck disease.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1987",
+   "date_fin": "",
+   "texte": "Le CIRC a classé le sélénium et ses composés dans le groupe 3 en 1987 : inclassables quant à leur cancérogénicité pour l'homme.",
+   "source": "CIRC, monographie vol. 9 (1975) et supplément 7 (1987), résumé IPCS INCHEM",
+   "url": "https://inchem.org/documents/iarc/vol09/selenium.html",
+   "citation": "Subsequent evaluation: Suppl. 7 (1987) (p. 71: Group 3)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": null,
+   "date_fin": "2029-02-03",
+   "texte": "Pas un pesticide : un élément naturel. L'Union européenne encadre son emploi dans l'alimentation animale et les compléments alimentaires.",
+   "source": "Règlement d'exécution (UE) 2019/49 du 4 janvier 2019, JO L 10 du 14.1.2019 (version espagnole)",
+   "url": "https://www.boe.es/doue/2019/010/L00002-00007.pdf",
+   "citation": "relativo a la autorización de selenito de sodio, selenito de sodio granulado recubierto y L-selenometionina de zinc como aditivos en los piensos para todas las especies animales",
+   "fiabilite": "verifie"
+  }
+ ]
+}
