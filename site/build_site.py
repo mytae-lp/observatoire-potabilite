@@ -3820,7 +3820,8 @@ def _poids(octets):
 
 # ---------------------------------------------------------------------------
 def construire(destination=None, db=DB_PATH, depts=None, communes=None,
-               sans_fiches=False, depts_fiches=None, legal_incomplet=False):
+               sans_fiches=False, depts_fiches=None, legal_incomplet=False,
+               fiches_depuis=None):
     """
     `communes` — un jeu de codes INSEE, et c'est un outil d'APERÇU, pas de
     publication. Ajouté le 16 août 2026 : juger une fiche demandait jusque-là
@@ -4258,6 +4259,16 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
             # l'adresse — le navigateur la recharge, il ne la manque pas.
             n_fiches = existantes
         else:
+            if fiches_depuis:
+                communes = communes_touchees(con, version, fiches_depuis)
+                # Un ensemble vide se lirait « pas de filtre » plus bas, et
+                # referait les 190 000 fiches : la date est alors fausse.
+                if not communes:
+                    raise SystemExit(f"aucun bulletin figé depuis le "
+                                     f"{fiches_depuis} : rien à refaire")
+                print(f"  fiches refaites pour {len(communes)} commune(s) "
+                      f"touchée(s) depuis le {fiches_depuis}, les autres "
+                      "laissées en place", flush=True)
             n_fiches = fiches_communes(con, version, lignes, public,
                                        communes, depts_fiches,
                                        slugs_substances)
@@ -4288,6 +4299,28 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
               "dans la liste, sans fiche — il n'y a pas de bulletin à montrer.")
     print("  publication : déposer le contenu de ce dossier sur un hébergement statique")
     return public
+
+
+def communes_touchees(con, version, depuis):
+    """
+    Les communes dont une fiche change après un rafraîchissement : celles qui
+    ont un bulletin figé depuis cette date, et celles dont le bulletin affiché
+    — emprunté au réseau, souvent — en est un.
+
+    La maille est la COMMUNE, pas le bulletin : quand un bulletin plus récent
+    arrive, `INSEE.html` change de contenu, l'ancien prend l'adresse
+    `INSEE-<prélèvement>.html`, et le sélecteur de toutes ses pages change.
+    """
+    return {r[0] for r in con.execute("""
+        WITH neufs AS (
+            SELECT code_prelevement, code_insee FROM analyses_figees
+            WHERE version_referentiel = ? AND est_complet
+              AND CAST(calcule_le AS DATE) >= CAST(? AS DATE))
+        SELECT code_insee FROM neufs
+        UNION
+        SELECT c.code_insee FROM couverture_communes c
+        JOIN neufs n ON n.code_prelevement = c.code_prelevement
+        WHERE c.version_referentiel = ?""", [version, depuis, version]).fetchall()}
 
 
 def bloc_situation(c, communes_dept, commune_prelevement=None):
@@ -4555,6 +4588,10 @@ def main():
                         "bâti sur le corpus entier : c'est ce qui permet "
                         "d'ajouter un département sans refaire les 45 000 "
                         "fiches des précédents.")
+    p.add_argument("--fiches-depuis", metavar="AAAA-MM-JJ",
+                   help="ne refaire que les fiches des communes qui ont un "
+                        "bulletin figé depuis cette date (après un "
+                        "rafraîchissement mensuel). Les autres restent en place.")
     p.add_argument("--sans-fiches", action="store_true",
                    help="reconstruit TOUT sauf les fiches de commune : les huit "
                         "pages communes, la carte, les départements et les "
@@ -4571,7 +4608,11 @@ def main():
     if communes and not a.sortie:
         p.error("--communes exige --sortie : le site publié ne doit jamais "
                 "recevoir une construction partielle, ses liens seraient morts.")
+    if a.fiches_depuis and (a.sans_fiches or a.fiches_depts or communes):
+        p.error("--fiches-depuis ne se combine pas avec --sans-fiches, "
+                "--fiches-depts ou --communes.")
     construire(destination=a.sortie, depts=depts, communes=communes,
+               fiches_depuis=a.fiches_depuis,
                sans_fiches=a.sans_fiches, legal_incomplet=a.legal_incomplet,
                depts_fiches={d.strip() for d in a.fiches_depts.split(",")
                              if d.strip()} if a.fiches_depts else None)
