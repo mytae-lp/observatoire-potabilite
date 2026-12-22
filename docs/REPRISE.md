@@ -1,5 +1,23 @@
 # Reprise — état au 8 août 2026
 
+> **22 décembre 2026, 12 h 13 — RAFRAÎCHISSEMENT DES 96 DÉPARTEMENTS TERMINÉ,
+> base LIBRE, RIEN DE CONSTRUIT NI PUBLIÉ.** `outils/rafraichir.sh` sorti en
+> 0 après 1 314 min (lancé le 21/12 à 14 h 18). Moisson 573 min, 96 035 appels
+> à 2,82/s, 1 reprise (103 appels). Ingestion ~6 h 47, figeage + couverture
+> ~5 h 30. **+7 497 bulletins complets, tous figés : 183 052 sous
+> 982f3e6ea21d.** Derniers prélèvements d'octobre 2026 (le corpus s'arrêtait
+> au 30 juin). **Reculs de statut : 0.** Progrès : rattachée→analysée 1 169,
+> non_doc→analysée 68, non_doc→rattachée 99 ; même statut avec bulletin plus
+> récent 14 095 ; 1 166 communes sans ligne avant (inscrites d'office, repli de
+> voisines). 2A/2B : rien de neuf. Journal :
+> `data/journal/rafraichissement-96-departements-2026-12-21_14h18.log`
+> (nom approché, `ls -t data/journal/rafraichissement-96*`). L'extrapolation
+> depuis l'essai était fausse (2 500 bulletins / 2 h d'ingestion prévus) ; le
+> VPS a en réalité 6 vCPU / ~18 Go, pas 4 / 8 comme dit `EXPLOITATION.md`.
+> **Reste, après accord de Yannick** : construction (`build_site.py`, voir
+> `--fiches-depuis` de f4d6933), puis publication ; rédaction des nouveaux
+> points complets via `rediger_lot.py` (essai 3 unités d'abord).
+
 > **22 décembre 2026, matin — DOSSIER 04 : page validée par Yannick, branchée
 > à `build_site.py`, PAS ENCORE EN LIGNE.** Page `site/dossier_liste_change.py`,
 > chiffres `data/etudes/convergence_panel/`. Les cartes 04 et 07 corrigées
