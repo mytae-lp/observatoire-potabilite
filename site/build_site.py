@@ -3821,7 +3821,7 @@ def _poids(octets):
 # ---------------------------------------------------------------------------
 def construire(destination=None, db=DB_PATH, depts=None, communes=None,
                sans_fiches=False, depts_fiches=None, legal_incomplet=False,
-               fiches_depuis=None):
+               fiches_depuis=None, fils=1):
     """
     `communes` — un jeu de codes INSEE, et c'est un outil d'APERÇU, pas de
     publication. Ajouté le 16 août 2026 : juger une fiche demandait jusque-là
@@ -4260,7 +4260,8 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
             n_fiches = existantes
         else:
             if fiches_depuis:
-                communes = communes_touchees(con, version, fiches_depuis)
+                communes = (communes_touchees(con, version, fiches_depuis)
+                            | fiches_perimees(lignes, public))
                 # Un ensemble vide se lirait « pas de filtre » plus bas, et
                 # referait les 190 000 fiches : la date est alors fausse.
                 if not communes:
@@ -4269,9 +4270,22 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
                 print(f"  fiches refaites pour {len(communes)} commune(s) "
                       f"touchée(s) depuis le {fiches_depuis}, les autres "
                       "laissées en place", flush=True)
-            n_fiches = fiches_communes(con, version, lignes, public,
-                                       communes, depts_fiches,
-                                       slugs_substances)
+            if fils > 1:
+                n_fiches = fiches_en_parallele(con, db, version, lignes,
+                                               public, communes, depts_fiches,
+                                               slugs_substances, fils)
+            else:
+                n_fiches = fiches_communes(con, version, lignes, public,
+                                           communes, depts_fiches,
+                                           slugs_substances)
+            # Une construction partielle ne compte que ce qu'elle a refait.
+            if fiches_depuis:
+                manquent = [c["code_insee"] for c in lignes
+                            if c["statut"] != "non_documentee"
+                            and not os.path.exists(os.path.join(
+                                public, "commune", f"{c['code_insee']}.html"))]
+                print(f"  {n_fiches} fiche(s) refaite(s) ; communes documentées "
+                      f"sans page : {len(manquent)} {manquent[:10]}", flush=True)
 
         # --- index de recherche ------------------------------------------
         index = [{"i": c["code_insee"], "n": c["commune"], "d": c["dept"],
@@ -4321,6 +4335,73 @@ def communes_touchees(con, version, depuis):
         SELECT c.code_insee FROM couverture_communes c
         JOIN neufs n ON n.code_prelevement = c.code_prelevement
         WHERE c.version_referentiel = ?""", [version, depuis, version]).fetchall()}
+
+
+def fiches_perimees(lignes, public):
+    """
+    Les communes documentées dont la page est absente, ou ne porte pas le
+    bulletin que la base leur attribue. Complète `communes_touchees` : une
+    commune rattachée peut changer de bulletin emprunté pour un bulletin déjà
+    figé, donc sans rien de neuf à sa date (496 cas le 22 décembre 2026).
+    """
+    perimees = set()
+    for c in lignes:
+        if c["statut"] == "non_documentee" or not c["code_prelevement"]:
+            continue
+        try:
+            with open(os.path.join(public, "commune",
+                                   f"{c['code_insee']}.html"), "rb") as fh:
+                if str(c["code_prelevement"]).encode() in fh.read():
+                    continue
+        except FileNotFoundError:
+            pass
+        perimees.add(c["code_insee"])
+    return perimees
+
+
+_FIL = {}
+
+
+def _ouvrir_fil(db, version, lignes, public, slugs, accroches, depts):
+    """Une fois par processus : sa connexion en LECTURE SEULE et le corpus."""
+    global DEPTS_PUBLIES
+    DEPTS_PUBLIES = depts
+    con = duckdb.connect(db, read_only=True,
+                         config={"threads": 1, "memory_limit": "2GB"})
+    con.execute("SET enable_progress_bar = false")
+    _FIL.update(con=con, version=version, lignes=lignes, public=public,
+                slugs=slugs, accroches=accroches)
+
+
+def _fiches_d_un_lot(lot):
+    return fiches_communes(_FIL["con"], _FIL["version"], _FIL["lignes"],
+                           _FIL["public"], lot, None, _FIL["slugs"],
+                           _FIL["accroches"])
+
+
+def fiches_en_parallele(con, db, version, lignes, public, communes, depts_fiches,
+                        slugs, fils):
+    """
+    Les mêmes fiches, réparties sur plusieurs processus. Chaque commune est
+    entière dans un seul lot : deux processus n'écrivent jamais le même fichier.
+    `spawn` et non `fork` : DuckDB ne survit pas à une copie de processus.
+    """
+    import multiprocessing as mp
+    choix = sorted(c["code_insee"] for c in lignes
+                   if (not communes or c["code_insee"] in communes)
+                   and (not depts_fiches or c["dept"] in depts_fiches))
+    if not choix:
+        return 0
+    taille = 100
+    lots = [set(choix[i:i + taille]) for i in range(0, len(choix), taille)]
+    fixe = (db, version, lignes, public, slugs, accroches_fiches(con, version),
+            DEPTS_PUBLIES)
+    n = 0
+    with mp.get_context("spawn").Pool(fils, _ouvrir_fil, fixe) as pool:
+        for i, k in enumerate(pool.imap_unordered(_fiches_d_un_lot, lots), 1):
+            n += k
+            print(f"  fiches : lot {i}/{len(lots)}, {n} écrite(s)", flush=True)
+    return n
 
 
 def bloc_situation(c, communes_dept, commune_prelevement=None):
@@ -4403,8 +4484,13 @@ def pages_departements(lignes, version, calcule_le, public):
     return n
 
 
+def accroches_fiches(con, version):
+    return {p: dict(d, u="../" + d["u"])
+            for p, d in DP.accroches(con, version).items()}
+
+
 def fiches_communes(con, version, lignes, public, communes=None,
-                    depts_fiches=None, slugs=None):
+                    depts_fiches=None, slugs=None, accroches=None):
     """
     Une page par commune documentée, bâtie sur le MÊME corps et le MÊME rendu
     que la fiche autonome — mêmes obligations d'affichage, mêmes trois états,
@@ -4416,8 +4502,10 @@ def fiches_communes(con, version, lignes, public, communes=None,
 
     # Les fiches vivent dans commune/ : l'accroche vers le dossier de substance
     # se préfixe ICI, une fois, plutôt que d'être réparée côté navigateur.
-    accroches = {p: dict(d, u="../" + d["u"])
-                 for p, d in DP.accroches(con, version).items()}
+    # Calculées une fois pour tout le parallèle : ~37 s par appel sur le corpus
+    # de décembre 2026, le premier poste de coût si chaque lot les refait.
+    if accroches is None:
+        accroches = accroches_fiches(con, version)
 
     corps = lire("corps_fiche.html")
     groupes = par_departement(lignes)
@@ -4592,6 +4680,9 @@ def main():
                    help="ne refaire que les fiches des communes qui ont un "
                         "bulletin figé depuis cette date (après un "
                         "rafraîchissement mensuel). Les autres restent en place.")
+    p.add_argument("--fils", type=int, default=1, metavar="N",
+                   help="processus parallèles pour les fiches (défaut 1). "
+                        "Laisser au moins deux cœurs libres au serveur.")
     p.add_argument("--sans-fiches", action="store_true",
                    help="reconstruit TOUT sauf les fiches de commune : les huit "
                         "pages communes, la carte, les départements et les "
@@ -4612,7 +4703,7 @@ def main():
         p.error("--fiches-depuis ne se combine pas avec --sans-fiches, "
                 "--fiches-depts ou --communes.")
     construire(destination=a.sortie, depts=depts, communes=communes,
-               fiches_depuis=a.fiches_depuis,
+               fiches_depuis=a.fiches_depuis, fils=a.fils,
                sans_fiches=a.sans_fiches, legal_incomplet=a.legal_incomplet,
                depts_fiches={d.strip() for d in a.fiches_depts.split(",")
                              if d.strip()} if a.fiches_depts else None)
