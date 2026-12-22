@@ -7,14 +7,11 @@
 > paramètre vérifiés sur Hub'Eau, **tous bulletins** (la base ne tient que les
 > complets). Aucun n'est re-mesuré après le retrait ; mais 38 sur 46 avaient été
 > recontrôlés sans quantification avant — règle du Tarn, pas une perte
-> d'information démontrée. **Cas qui tiennent** : fenbutatin (24 Groléjac),
-> acide hydroxybenzoïque (58 Gâcogne), choline (03 Durdat-Larequille), et
-> surtout **bromates de l'Aube : ~130 mesures/an 2016-2024, zéro en 2025-2026**
-> pour tout le département (ex-Champagne-Ardenne à zéro en 2025, reprise en
-> 2026 sauf l'Aube ; Moselle à 4/an de 2017 à 2020). Détail :
-> `data/etudes/retraits_depassement_vps/LECTURE_2026-12-21.md`. À instruire :
-> texte sur l'obligation de mesure des bromates (non lu), CCTP Grand Est 2025
-> (couvert par la demande CADA envoyée).
+> d'information démontrée. Les cas restants et leur lecture sont dans les
+> notes d'étude privées (`data/etudes/`, hors dépôt, sauvegarde sur le VPS :
+> `~/sauvegardes/etudes-2026-12-21/`) — **décision de Yannick du 22/12/2026 :
+> le détail de l'enquête en cours ne s'écrit plus dans ce fichier, le dépôt
+> est public.**
 
 > **21 décembre 2026, 21 h 50 — 7 DEMANDES CADA ENVOYÉES aux ARS.**
 > TED (API de recherche, depuis Chrome) ne comble aucun trou : pas d'avis
