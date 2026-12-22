@@ -4373,7 +4373,36 @@ def _ouvrir_fil(db, version, lignes, public, slugs, accroches, depts):
                 slugs=slugs, accroches=accroches)
 
 
+def _charger_lot(con, version, lot):
+    """
+    Les mesures et verdicts du lot, en tables temporaires qui MASQUENT celles de
+    la base pour cette seule connexion. Une fiche lance une dizaine de requêtes
+    par bulletin ; sur des tables de dizaines de millions de lignes, chacune
+    coûtait 40 à 70 ms. L'ordre de la base est gardé (`rowid`) : il départage
+    les ex æquo, et la page doit rester identique à l'octet près.
+    """
+    for t in ("mesures", "verdicts_figes", "_bulletins_du_lot"):
+        con.execute(f"DROP TABLE IF EXISTS temp.{t}")
+    con.execute("""
+        CREATE TEMP TABLE _bulletins_du_lot AS
+        SELECT code_prelevement FROM main.analyses_figees
+        WHERE version_referentiel = ? AND code_insee IN (SELECT unnest(?))
+        UNION
+        SELECT code_prelevement FROM main.couverture_communes
+        WHERE version_referentiel = ? AND code_insee IN (SELECT unnest(?))
+          AND code_prelevement IS NOT NULL""",
+                [version, list(lot), version, list(lot)])
+    base = con.execute("SELECT current_database()").fetchone()[0]
+    for t in ("mesures", "verdicts_figes"):
+        con.execute(f"""
+            CREATE TEMP TABLE {t} AS SELECT * FROM "{base}".main.{t}
+            WHERE code_prelevement IN (SELECT code_prelevement
+                                       FROM _bulletins_du_lot)
+            ORDER BY rowid""")
+
+
 def _fiches_d_un_lot(lot):
+    _charger_lot(_FIL["con"], _FIL["version"], lot)
     return fiches_communes(_FIL["con"], _FIL["version"], _FIL["lignes"],
                            _FIL["public"], lot, None, _FIL["slugs"],
                            _FIL["accroches"])
