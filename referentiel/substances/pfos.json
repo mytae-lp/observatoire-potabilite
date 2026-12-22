@@ -162,17 +162,6 @@
   },
   {
    "rubrique": "molecule",
-   "cle": "Solubilité dans l'eau de mer",
-   "date": "",
-   "date_fin": "",
-   "texte": "12,4 mg/L à 22-23 °C (sel de potassium)",
-   "source": "Gouvernement du Canada, rapport d'évaluation écologique préalable sur le PFOS, chapitre 2",
-   "url": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmental-protection-act-registry/publications/ecological-screening-report-sulfonate/chapter-2.html",
-   "citation": "(12.4 mg.L-1 in natural seawater at 22-23°C, and 20.0 mg.L-1 in a 3.5% NaCl solution at 22-24°C)",
-   "fiabilite": "verifie"
-  },
-  {
-   "rubrique": "molecule",
    "cle": "Pression de vapeur",
    "date": "",
    "date_fin": "",
@@ -289,7 +278,7 @@
    "texte": "Décision SC-9/4, adoptée en mai 2019 : il ne reste qu'un usage acceptable (appâts au sulfluramide) et deux dérogations, chromage dur en circuit fermé et certaines mousses anti-incendie.",
    "source": "Convention de Stockholm, amendements aux annexes, UK Treaty Series n° 13 (2024)",
    "url": "https://assets.publishing.service.gov.uk/media/66167ec66ad004cd0fac0583/TS_13.2024_Amendments_Annexes_Stockholm_Convention_Persistent_Organic_Pollutants.pdf",
-   "citation": "The Amendments adopted in 2019 entered into force 3 December 2020",
+   "citation": "Insect baits with sulfluramid (CAS No. 4151-50-2) as an active ingredient for control of leaf-cutting ants from Atta spp. and Acromyrmex spp. For agricultural use only",
    "fiabilite": "verifie",
    "secondaire": true
   },
@@ -301,7 +290,7 @@
    "texte": "La dérogation internationale pour le chromage dur en circuit fermé a expiré pour la Norvège, dernier pays inscrit au registre pour cet usage.",
    "source": "Convention de Stockholm, registre des dérogations spécifiques PFOS",
    "url": "https://chm.pops.int/Implementation/Exemptions/SpecificExemptions/PFOSRoSE/tabid/4644/Default.aspx",
-   "citation": "Metal plating (hard-metal plating) in closed-loop systems",
+   "citation": "metal plating (hard metal plating) only in closed-loop systems",
    "fiabilite": "verifie",
    "secondaire": true
   },
