@@ -1,5 +1,35 @@
 # Reprise — état au 8 août 2026
 
+> **23 décembre 2026, 13 h — PUBLICATION D'ENSEMBLE, ÉTAT ACTUEL (à lire en premier).**
+> Accord de Yannick donné pour une seule publication : rafraîchissement des 96
+> départements, dossier 04, cartes 04/07, 13 substances enrichies, redirection
+> du fil d'Ariane.
+> - **Construit et contrôlé** sur le VPS (`site/public`, 12 h 34) : 108 528 fiches
+>   refaites le 22/12, 200 675 en place, 0 commune documentée sans page ;
+>   372 807 liens vérifiés sur 960 pages, morts seulement ceux du fil d'Ariane
+>   des anciens bulletins, que `.htaccess` redirige (032b7f0). 94 exports : la
+>   Corse n'en a pas, aucune commune documentée.
+> - **Le serveur enchaîne seul** : `~/enchainer_publication.sh` attend
+>   `tests/test_sorties.py` et la simulation (`~/ctrl_tests.log`,
+>   `~/ctrl_simu.log`), publie si les deux rendent 0, **sinon s'arrête sans rien
+>   envoyer**. Journaux : `data/journal/enchainement-publication-2026-12-23.log`
+>   puis `data/journal/publication-site-*.log`.
+> - **Si « ARRÊT »** : lire l'échec. Le contrôle n° 6 (prescription) est connu
+>   défaillant depuis le 18 août (il signale des textes cités) ; si c'est le seul,
+>   le dire à Yannick puis lancer `~/publier_avec_reprise.sh site`.
+> - **Si « PUBLICATION code=0 »** : vérifier en ligne `dossier-liste-change.html`,
+>   `dossiers.html`, les 14 pages de substance, `sitemap.xml`, `robots.txt`, et que
+>   `/26362.html` renvoie vers `/commune/26362.html` ; l'annoncer à Yannick (il
+>   attend le sitemap pour la Search Console) ; supprimer sur le VPS `~/banc04`,
+>   `~/ctrl04.py`, `~/ctrl_*.log`, `~/enchainer_publication.sh`.
+> - **Ne pas faire de `git pull` ni de construction sur le VPS avant la fin de
+>   l'envoi** : la branche contient les 15 substances de la publication suivante.
+> - **Outil neuf** : `build_site.py --fiches-depuis AAAA-MM-JJ --fils 4`
+>   (108 528 fiches en 2 h 15 au lieu de 9 h et plus), script
+>   `~/construire_apres_rafraichissement.sh AAAA-MM-JJ`, qui ne publie pas.
+> - **Ensuite** : article de blog du 04 (notes privées, `data/etudes/dossier_04/`),
+>   puis dossiers 08, 02, 05, 07 (à recadrer), 03, 06.
+
 > **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL.** 28 substances
 > validées par Yannick sur 118, aucun brouillon en attente.
 > - **Publication en cours, 13 substances** (pilotes, lots 1 et 2) : construites et
