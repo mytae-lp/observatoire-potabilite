@@ -1,0 +1,451 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Métolachlore"
+ ],
+ "nom": "Métolachlore",
+ "autres_noms": [
+  "Métolachlore total"
+ ],
+ "le": "le métolachlore",
+ "du": "du métolachlore",
+ "question_droit": "Le métolachlore est-il interdit ?",
+ "titre": "Métolachlore dans l'eau du robinet : limite, statut, carte",
+ "accroche": "Désherbant, interdiction, limite",
+ "note_plus": "Le métolachlore et le S-métolachlore sont deux substances distinctes en droit ; l'analyse courante de l'eau ne les sépare pas.",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ],
+  [
+   "imidaclopride",
+   "Imidaclopride"
+  ],
+  [
+   "glyphosate",
+   "Glyphosate"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le métolachlore est un désherbant de la famille des chloroacétamides. C'est un mélange de deux formes de la même molécule, R et S, images l'une de l'autre dans un miroir. L'analyse d'eau « métolachlore » compte les deux formes ensemble.",
+   "source": "Sandre, fiche du paramètre 1221 « Métolachlore total »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1221.xml",
+   "citation": "Mélange des formes énantiomériques R et S en proportion non définie.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des traitements des cultures. Le ruissellement, la dérive de pulvérisation ou l'infiltration peuvent l'amener dans les rivières et les nappes.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Metolachlor/s-Metolachlor »",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/metolachlors-metolachlor",
+   "citation": "Agricultural use of metolachlor may potentially lead to contamination of source waters through processes such as run-off, spray drift or entry into groundwater.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdit. Au 15 décembre 2026, le métolachlore et le S-métolachlore, sa version enrichie en forme S, ne sont plus inscrits parmi les substances autorisées en Europe.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Metolachlor;51218-45-2;NON_INSCRITE;métolachlore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ce sont deux substances distinctes en droit, avec des dates de fin différentes. L'analyse d'eau courante, elle, ne les sépare pas : le résultat « métolachlore » compte aussi le S-métolachlore.",
+   "source": "Eaufrance, fiche 2 « Métolachlore », version du 20 décembre 2024",
+   "url": "https://www.eaufrance.fr/sites/default/files/documents/fiche_2_-_metolachlore_-_version_2024-12-20.pdf",
+   "citation": "lachlore (2974) doit être considéré comme un dou-",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs et tournesol",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage contre les graminées annuelles. Ce sont les deux cultures retenues par la dernière évaluation européenne, qui porte sur le S-métolachlore. Cet usage n'est plus permis dans l'Union européenne.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "hydraulic foliar spray application on maize and sunflower against annual grasses",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Autres cultures",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le métolachlore d'origine a aussi servi sur le soja, l'arachide, le sorgho, la pomme de terre et le coton, avant le semis ou avant la levée. C'est une liste mondiale, pas celle de la France.",
+   "source": "OMS, document de référence « Metolachlor in Drinking-water » (WHO/SDE/WSH/03.04/39)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/metolachlor-background-document.pdf",
+   "citation": "pre-emergence and preplant weed control in corn, soy",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Gazons et plantes d'ornement",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, il était aussi homologué en 1995 pour les pelouses, les plantes d'ornement, les arbres et les arbustes.",
+   "source": "EPA (États-Unis), R.E.D. Facts : Metolachlor (EPA-738-F-95-007), avril 1995",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-108801_1-Apr-95.pdf",
+   "citation": "on lawns and turf, ornamental plants, trees, shrubs and",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Forêt et bords de voies",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis encore, en 1995 : désherbage en forêt, le long des voies, des clôtures et des haies.",
+   "source": "EPA (États-Unis), R.E.D. Facts : Metolachlor (EPA-738-F-95-007), avril 1995",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-108801_1-Apr-95.pdf",
+   "citation": "rights of way, fencerows and hedgerows, and in forestry",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1974-12-01",
+   "date_fin": "",
+   "texte": "Première autorisation en France d'un produit contenant du métolachlore (le mélange d'origine), associé à l'atrazine, d'après le catalogue officiel.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "atrazine (Atrazine) 170.0 g/L | métolachlore (Metolachlor) 330.0 g/L;Herbicide;Suspension aqueuse;RETIRE;07/02/2003;01/12/1974",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-07",
+   "date_fin": "",
+   "texte": "Premières autorisations en France de produits au S-métolachlore, la forme enrichie, d'après le catalogue officiel.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "S-métolachlore (S-Metolachlor) 960.0 g/L;Herbicide;Concentré émulsionnable;RETIRE;23/04/2024;07/12/2001",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-11-20",
+   "date_fin": "",
+   "texte": "Le règlement (CE) n° 2076/2002 refuse d'inscrire le métolachlore parmi les substances autorisées. Motif commun à toute la liste : aucun engagement à fournir le dossier d'évaluation n'avait été notifié. Le S-métolachlore n'est pas dans cette liste.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002), art. 2 et 3, annexe I",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "Les substances actives pour lesquelles aucun engagement à préparer le dossier nécessaire n'a été notifié ne devraient pas être incluses à l'annexe I",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-07-25",
+   "date_fin": "2003-12-31",
+   "texte": "Date limite pour retirer les autorisations nationales du métolachlore. Les stocks pouvaient être écoulés jusqu'au 31 décembre 2003 au plus tard.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002), art. 2 et 3, annexe I",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "soient retirées d'ici au 25 juillet 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-02-06",
+   "date_fin": "",
+   "texte": "À cette date, tous les produits au métolachlore d'origine sauf un sont enregistrés comme retirés en France. Le dernier l'est le 28 juin 2006.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "métolachlore (Metolachlor) 960.0 g/L;Herbicide;Concentré émulsionnable;RETIRE;06/02/2004",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2005-04-01",
+   "date_fin": "",
+   "texte": "Le S-métolachlore est autorisé par la directive 2005/3/CE. Elle demande déjà aux États de surveiller le passage de la substance et de ses métabolites dans les eaux souterraines.",
+   "source": "Directive 2005/3/CE de la Commission, 19 janvier 2005 (JO L 20, 22.1.2005), art. 4 et annexe",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32005L0003",
+   "citation": "accorder une attention particulière à la possibilité de contamination des eaux souterraines, en particulier par la substance active et ses métabolites CGA 51202 et CGA 354743, lorsque la sub",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-04-20",
+   "date_fin": "",
+   "texte": "Retrait en France d'une première série de produits au S-métolachlore, enregistré dans le catalogue officiel.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "S-métolachlore (S-Metolachlor) 400.0 g/L;Herbicide;Suspo-émulsion;RETIRE;20/04/2023",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-20",
+   "date_fin": "",
+   "texte": "Délais annoncés pour ces retraits de 2023 : vente du S-métolachlore jusqu'au 20 octobre 2023, utilisation des stocks jusqu'au 20 octobre 2024. Le règlement européen adopté ensuite a fixé une limite plus proche, le 23 juillet 2024.",
+   "source": "Assemblée nationale, question écrite n° 8270, publiée le 23 mai 2023 (texte de la question, sans réponse) ; règlement d'exécution (UE) 2024/20, art. 4",
+   "url": "https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE8270.pdf",
+   "citation": "jusqu'au 20 octobre 2023 tandis que les stocks de ce pesticide pourront être utilisés jusqu'au 20 octobre 2024.",
+   "fiabilite": "a_verifier",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-12-12",
+   "date_fin": "",
+   "texte": "Le règlement (UE) 2024/20 ne renouvelle pas l'autorisation du S-métolachlore. La Commission cite sa présence et celle de ses métabolites dans les eaux souterraines au-dessus de 0,1 µg/L, et un risque élevé pour les mammifères mangeurs de vers.",
+   "source": "Règlement d'exécution (UE) 2024/20 de la Commission, 12 décembre 2023 (JO L, 3.1.2024)",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/20/oj/fra",
+   "citation": "L’approbation de la substance active «s-métolachlore» n’est pas renouvelée.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2024-04-23",
+   "date_fin": "2024-07-23",
+   "texte": "Date limite pour retirer les autorisations nationales du S-métolachlore. Les délais d'écoulement devaient prendre fin au plus tard le 23 juillet 2024.",
+   "source": "Règlement d'exécution (UE) 2024/20 de la Commission, 12 décembre 2023 (JO L, 3.1.2024)",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/20/oj/fra",
+   "citation": "au plus tard le 23 avril 2024",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024-04-23",
+   "date_fin": "",
+   "texte": "Les derniers produits au S-métolachlore sont retirés en France, à la date limite européenne.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "S-métolachlore (S-Metolachlor) 960.0 g/L;Herbicide;Concentré émulsionnable;RETIRE;23/04/2024",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'Organisation mondiale de la santé retient une valeur guide de 10 µg/L pour le métolachlore, fondée sur une évaluation de 1993. C'est un repère sanitaire, pas une limite légale.",
+   "source": "OMS, fiche chimique « Metolachlor », Directives de qualité pour l'eau de boisson",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/metolachlor-fs-newf09729abda0e4ca48f05df8ea1f30974.pdf",
+   "citation": "0.01 mg/l (10 µg/l)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₅H₂₂ClNO₂",
+   "source": "OMS, document de référence « Metolachlor in Drinking-water » (WHO/SDE/WSH/03.04/39)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/metolachlor-background-document.pdf",
+   "citation": "Molecular formula: C15H22ClNO2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "283,81 g/mol",
+   "source": "OMS/OIT, fiche internationale de sécurité chimique (ICSC) 1360, février 2000",
+   "url": "https://inchem.org/documents/icsc/icsc/eics1360.htm",
+   "citation": "Molecular mass: 283.81",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "530 mg/L à 20 °C",
+   "source": "OMS, document de référence « Metolachlor in Drinking-water » (WHO/SDE/WSH/03.04/39)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/metolachlor-background-document.pdf",
+   "citation": "530 mg/litre at 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,9",
+   "source": "OMS/OIT, fiche internationale de sécurité chimique (ICSC) 1360, février 2000",
+   "url": "https://inchem.org/documents/icsc/icsc/eics1360.htm",
+   "citation": "Octanol/water partition coefficient as log Pow: 2.9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "51218-45-2 pour le métolachlore, mélange des deux formes. Le S-métolachlore a son propre numéro, 87392-12-9.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "S-Metolachlor;87392-12-9 (S-isomer)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, la moitié du métolachlore disparaît en 47 à 107 jours, selon l'OMS.",
+   "source": "OMS, document de référence « Metolachlor in Drinking-water » (WHO/SDE/WSH/03.04/39)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/metolachlor-background-document.pdf",
+   "citation": "The half-life in soil has been reported to range from 47 to 107 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'agence américaine EPA donne une plage bien plus large dans le sol de surface : de 7 à 292 jours pour en perdre la moitié.",
+   "source": "EPA (États-Unis), R.E.D. Facts : Metolachlor (EPA-738-F-95-007), avril 1995",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-108801_1-Apr-95.pdf",
+   "citation": "soil with a half-life in the 6-12 inch soil layer ranging from 7 to 292 days.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est mobile à très mobile selon les sols, et il a été retrouvé dans des nappes.",
+   "source": "EPA (États-Unis), R.E.D. Facts : Metolachlor (EPA-738-F-95-007), avril 1995",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-108801_1-Apr-95.pdf",
+   "citation": "It ranges from mobile to highly mobile in different soils",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, il se transforme en d'autres substances, dont l'ESA, l'OXA et le NOA 413173. Elles sont mesurées à part dans l'eau et ne sont pas comptées dans le résultat « métolachlore ».",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "groundwater relevant metabolites SYN547977, ESA (CGA354743), OXA ( CGA51202 )",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2013",
+   "date_fin": "2018",
+   "texte": "Entre 2013 et 2018, des puits ont été suivis dans onze pays d'Europe, sur des sites choisis pour leur vulnérabilité. Le S-métolachlore y dépassait 0,1 µg/L dans 24 puits sur 119.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "at 24 of the 119 wells monitored (20%) for sites specifically selected to represent vulnerable situations",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule peu dans les poissons.",
+   "source": "EPA (États-Unis), R.E.D. Facts : Metolachlor (EPA-738-F-95-007), avril 1995",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-108801_1-Apr-95.pdf",
+   "citation": "Metolachlor has a low potential to bioaccumulate in fish.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-05-01",
+   "date_fin": "",
+   "texte": "Le S-métolachlore est classé « susceptible de provoquer le cancer » (catégorie 2), en plus de l'allergie de la peau et de la toxicité pour les milieux aquatiques. Texte du 19 juin 2024, applicable depuis le 1er mai 2026. L'entrée vise la forme enrichie, sous son propre numéro CAS.",
+   "source": "Règlement délégué (UE) 2024/2564 de la Commission, 19 juin 2024 (JO L, 30.9.2024), entrée 607-432-00-4",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2024/2564/oj/fra",
+   "citation": "87392-12-9 Carc. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Premier classement européen du S-métolachlore : allergie de la peau et toxicité pour les milieux aquatiques, sans classe de cancérogénicité.",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, entrée 607-432-00-4, version d'origine (JO L 353, 31.12.2008)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "87392-12-9 [1] Skin Sens. 1 H317",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-02-03",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : l'évaluation européenne du S-métolachlore n'a pas été menée à son terme. La Commission a demandé à l'EFSA de conclure sans elle, car d'autres points critiques étaient déjà relevés.",
+   "source": "Règlement d'exécution (UE) 2024/20 de la Commission, 12 décembre 2023 (JO L, 3.1.2024)",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/20/oj/fra",
+   "citation": "à l’exclusion de l’évaluation complète des propriétés perturbant le système endocrinien",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'OMS retient une dose journalière tolérable de 3,5 µg par kilo de poids corporel. Elle part d'une étude d'un an chez le chien, avec une marge de 1 000, dont une part pour une interrogation sur le cancer.",
+   "source": "OMS, fiche chimique « Metolachlor », Directives de qualité pour l'eau de boisson",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/metolachlor-fs-newf09729abda0e4ca48f05df8ea1f30974.pdf",
+   "citation": "TDI 3.5 µg/kg body weight, based on a NOAEL of 3.5 mg/kg body weight",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "Chez le rat exposé longtemps au métolachlore, l'EFSA relève davantage de tumeurs du foie, de la thyroïde, de l'hypophyse et du nez. Elle signale aussi, chez l'être humain, quelques indices d'un lien avec des tumeurs du foie.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "some evidence of a link between exposure to metolachlor and increased incidences of liver tumours in humans was observed in epidemiological data",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "L'EFSA juge peu probable que le S-métolachlore abîme les gènes.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "S‐metolachlor was concluded unlikely to be genotoxic in humans",
+   "fiabilite": "verifie"
+  }
+ ]
+}

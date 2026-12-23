@@ -4758,7 +4758,7 @@ liste versionnée `referentiel/substances/_liste.csv` (elle remplace celle hors 
 Lot 2 (`2026-12-23-1`) validé par Yannick, à publier : fer, manganèse, radon 222,
 chloridazone desphényl et méthyl desphényl. Lot 3 (`2026-12-23-2`) en brouillon, à relire par
 Yannick : aluminium, bentazone, sulfates, atrazine déséthyl et déséthyl déisopropyl.
-Lot 4 (`2026-12-23-3`) en recherche : chlorothalonil R417888, bromates, métolachlore,
+Lot 4 (`2026-12-23-3`) en brouillon, à relire par Yannick : chlorothalonil R417888, bromates, métolachlore,
 métaldéhyde, métazachlore. Lots 3 et 4 : pour une publication suivante.
 
 À reprendre :
@@ -4776,3 +4776,10 @@ métaldéhyde, métazachlore. Lots 3 et 4 : pour une publication suivante.
   la limite vient de la règle de famille. « Pertinent » lu dans le rapport IGAS 2024 ;
 - aluminium : la conclusion française de 2003 sur Alzheimer est citée d'après une
   réponse ministérielle de 2008, le rapport reste à lire.
+- chlorothalonil R417888 : pas de valeur sanitaire maximale de l'Anses en novembre
+  2024, à recontrôler. La ligne MET-01 de l'index lie les 3 µg/L à une restriction de
+  consommation, l'ARS Normandie écrit l'inverse : index à vérifier dans l'avis ;
+- métolachlore : le code SANDRE 1221 compte aussi le S-métolachlore (2974), à ne pas
+  sommer. Délais français de 2023 lus dans une question parlementaire seulement ;
+- bromates : loi californienne retirée, lue chez un cabinet d'avocats ;
+- dates à revoir : bentazone 31/10/2027, métaldéhyde 15/10/2028, métazachlore 31/05/2029.

@@ -1,0 +1,420 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Bromates"
+ ],
+ "nom": "Bromates",
+ "autres_noms": [
+  "Ion bromate",
+  "BrO3"
+ ],
+ "le": "les bromates",
+ "du": "des bromates",
+ "question_droit": "Les bromates sont-ils interdits ?",
+ "titre": "Bromates dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Ozone, origine, limite",
+ "titre_molecule": "L'ion bromate : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "note_plus": "La valeur la plus faible possible sous cette limite doit être visée, sans compromettre la désinfection.",
+ "voisines": [
+  [
+   "acide-dibromoacetique",
+   "Acide dibromoacétique"
+  ],
+  [
+   "acide-dichloroacetique",
+   "Acide dichloroacétique"
+  ],
+  [
+   "acide-trichloroacetique",
+   "Acide trichloroacétique"
+  ],
+  [
+   "acide-bromoacetique",
+   "Acide bromoacétique"
+  ],
+  [
+   "acide-monochloroacetique",
+   "Acide monochloroacétique"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bromate est un ion fait de brome et d'oxygène. On le trouve dans des sels, surtout le bromate de potassium et le bromate de sodium.",
+   "source": "OMS, Bromate in Drinking-water, document de base (WHO/SDE/WSH/05.08/78)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bromate-backgound.pdf",
+   "citation": "may exist in a number of salts, the most common of which are potassium and sodium bromate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "En général, pas de la ressource. Dans l'eau de boisson, les bromates se forment surtout pendant la désinfection à l'ozone, quand l'eau contient des bromures, une forme naturelle du brome.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Bromate (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/bromate-chemical-fact-sheet.pdf",
+   "citation": "main source in drinking-water is its formation during ozonation when the bromide ion is present in water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Encadrés. Ils se forment en désinfectant l'eau : le texte français demande donc de viser la valeur la plus faible possible sous la limite, sans compromettre la désinfection.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "La valeur la plus faible possible inférieure à cette limite doit être visée sans pour autant compromettre la désinfection.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Autre origine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les bromates peuvent aussi venir de l'hypochlorite, une solution chlorée qui désinfecte l'eau. Ils s'y forment quand ses matières premières contiennent des bromures.",
+   "source": "OMS, Bromate in Drinking-water, document de base (WHO/SDE/WSH/05.08/78)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bromate-backgound.pdf",
+   "citation": "This reaction is due to the presence of bromide in the raw materials (chlorine and sodium hydroxide) used in the manufacture of sodium hypochlorite",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Coiffure",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les bromates de sodium et de potassium servent surtout dans les solutions neutralisantes des permanentes, et dans la teinture des textiles par colorants au soufre.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Bromate (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/bromate-chemical-fact-sheet.pdf",
+   "citation": "used mainly in permanent wave neutralizing solutions and the dyeing of textiles using sulfur dyes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Boulangerie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bromate de potassium a servi à améliorer la farine et la pâte à pain. À la cuisson, de petites quantités se transforment en bromure ; à dose plus forte, il peut en rester dans le pain.",
+   "source": "OMS, Bromate in Drinking-water, document de base (WHO/SDE/WSH/05.08/78)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bromate-backgound.pdf",
+   "citation": "increasing amounts of residual potassium bromate were detected",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bière et poisson",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a aussi servi à traiter l'orge pour la bière, et dans des produits à base de pâte de poisson.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Bromate (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/bromate-chemical-fact-sheet.pdf",
+   "citation": "treating barley in beer making and in fish paste products",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bromate de sodium sert, avec le bromure de sodium, à extraire l'or de son minerai. Le bromate est aussi employé dans le nettoyage de chaudières.",
+   "source": "EPA, Toxicological Review of Bromate, mars 2001 (EPA/635/R-01/002)",
+   "url": "https://iris.epa.gov/static/pdfs/1002tr.pdf",
+   "citation": "used in conjunction with sodium bromide to extract gold from gold ores",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive 98/83/CE fixe 10 µg/L pour les bromates, avec une étape à 25 µg/L entre cinq et dix ans après son entrée en vigueur.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie B, note 2 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "from five years after the entry into force of this Directive until 10 years after its entry into force is 25 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La même directive demande aux États de viser une valeur plus basse quand c'est possible, sans compromettre la désinfection.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie B, note 2 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Where possible, without compromising disinfection, Member States should strive for a lower value.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Première étape en France : 25 µg/L pour les bromates, du 25 décembre 2003 au 25 décembre 2008.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "du 25 décembre 2003 au 25 décembre 2008 et pour les paramètres suivants : - bromates : 25 micro g/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2008-12-25",
+   "date_fin": "",
+   "texte": "La limite prévue par le décret de 2001 s'applique aux bromates à compter du 25 décembre 2008. L'étape à 25 µg/L prend fin.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "pour les paramètres bromates et trihalométhanes, à compter du 25 décembre 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 demande que les sous-produits de la désinfection restent aussi bas que possible, sans mettre en danger cette désinfection, dont l'efficacité doit être vérifiée.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, JO L 435 du 23.12.2020 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "generada por productos derivados de la desinfección sea lo más baja posible, sin ponerla en peligro",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-07-01",
+   "date_fin": "",
+   "texte": "Eaux minérales naturelles et eaux de source traitées à l'air enrichi en ozone : 3 µg/L de bromates au plus, au moment de la mise en bouteille. Les produits non conformes ne peuvent plus être mis en vente à partir du 1er juillet 2004, sauf stocks déjà étiquetés.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, JO L 126 du 22.5.2003, annexe III (legislation.gov.uk)",
+   "url": "https://legislation.gov.uk/eudr/2003/40/pdfs/eudr_20030040_adopted_en.pdf",
+   "citation": "products not complying with the present Directive from 1 July",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-03-14",
+   "date_fin": "",
+   "texte": "En bouteille, l'arrêté du 14 mars 2007 distingue deux eaux : 3 µg/L de bromates pour les eaux de source, 10 µg/L pour les eaux rendues potables par traitement.",
+   "source": "Arrêté du 14 mars 2007 relatif aux critères de qualité des eaux conditionnées (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-140307-relatif-criteres-qualite-eaux-conditionnees-traitements-mentions",
+   "citation": "3 pour les eaux de source",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-11-11",
+   "date_fin": "",
+   "texte": "Seuls les additifs inscrits sur la liste de l'Union peuvent être utilisés dans les aliments. Le bromate de potassium ne figure pas dans la liste publiée en 2011, qui ne l'autorise donc ni dans la farine ni dans le pain.",
+   "source": "Règlement (UE) n° 1129/2011 du 11 novembre 2011, JO L 295 du 12.11.2011 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2011/295/L00001-00177.pdf",
+   "citation": "Solo los aditivos alimentarios incluidos en la lista de la",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1990-04-01",
+   "date_fin": "",
+   "texte": "Angleterre et pays de Galles : le bromate de potassium est retiré des additifs permis dans la farine et le pain au 1er avril 1990.",
+   "source": "The Potassium Bromate (Prohibition as a Flour Improver) Regulations 1990, SI 1990/399 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/uksi/1990/399/made",
+   "citation": "removing Potassium bromate from amongst those additives specified as permitted in flour and bread",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : la règle fédérale admet toujours le bromate de potassium dans le pain, jusqu'à 0,0075 partie pour 100 parties de farine.",
+   "source": "Code of Federal Regulations, titre 21, § 136.110 (eCFR, version à jour au 21 décembre 2026)",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-136/subpart-B/section-136.110",
+   "citation": "is not more than 0.0075 part for each 100 parts by weight of flour used",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1995",
+   "date_fin": "",
+   "texte": "Le comité d'experts FAO/OMS sur les additifs alimentaires (JECFA) juge inapproprié l'emploi du bromate de potassium dans les aliments. Il a retiré la dose auparavant admise dans la farine.",
+   "source": "OMS, Bromate in Drinking-water, document de base (WHO/SDE/WSH/05.08/78)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bromate-backgound.pdf",
+   "citation": "the use of potassium bromate as a flour treatment agent is not appropriate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide provisoire de 10 µg/L dans l'eau de boisson. Elle est provisoire à cause des limites des méthodes d'analyse et de traitement.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Bromate (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/bromate-chemical-fact-sheet.pdf",
+   "citation": "The guideline value is provisional because of limitations in available analytical and treatment methods.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "BrO₃⁻ (ion bromate)",
+   "source": "PubChem (NIH), fiche Bromate, CID 84979",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/84979/JSON",
+   "citation": "BrO3-",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "127,90 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Bromate, CID 84979",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/84979/JSON",
+   "citation": "\"String\": \"127.90\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "15541-45-4, pour l'ion bromate. Ses sels ont chacun leur propre numéro.",
+   "source": "EPA, Toxicological Review of Bromate, mars 2001 (EPA/635/R-01/002)",
+   "url": "https://iris.epa.gov/static/pdfs/1002tr.pdf",
+   "citation": "CAS No. 15541-45-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ses sels se dissolvent facilement dans l'eau : 133 g/L à 40 °C pour le bromate de potassium.",
+   "source": "EPA, Toxicological Review of Bromate, mars 2001 (EPA/635/R-01/002)",
+   "url": "https://iris.epa.gov/static/pdfs/1002tr.pdf",
+   "citation": "white crystalline substances that are readily soluble in water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bromate ne s'évapore pas et se fixe très peu au sol et aux sédiments.",
+   "source": "OMS, Bromate in Drinking-water, document de base (WHO/SDE/WSH/05.08/78)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bromate-backgound.pdf",
+   "citation": "Bromate does not volatilize and is only slightly adsorbed onto soil or sediment.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est un oxydant fort. Dans l'environnement, il réagit le plus probablement avec la matière organique et redevient du bromure.",
+   "source": "OMS, Bromate in Drinking-water, document de base (WHO/SDE/WSH/05.08/78)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bromate-backgound.pdf",
+   "citation": "its most likely fate is reaction with organic matter, leading to the formation of bromide ion",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une fois formé dans l'eau, il est difficile à enlever, selon l'OMS.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Bromate (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/bromate-chemical-fact-sheet.pdf",
+   "citation": "Bromate is difficult to remove once formed.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneur après ozonation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Après ozonation, les teneurs rapportées vont de moins de 2 à 293 µg/L. Elles dépendent notamment des bromures présents, de la dose d'ozone et du pH.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Bromate (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/bromate-chemical-fact-sheet.pdf",
+   "citation": "characteristics after ozonation at concentrations ranging from less than 2 to 293 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez le rat, 24 heures après une dose, le bromate n'était plus détecté dans les huit tissus analysés : on y trouvait du bromure. D'autres auteurs le jugent au contraire très stable dans le corps.",
+   "source": "EPA, Toxicological Review of Bromate, mars 2001 (EPA/635/R-01/002)",
+   "url": "https://iris.epa.gov/static/pdfs/1002tr.pdf",
+   "citation": "in any of the eight tissues analyzed",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "L'Union européenne classe le bromate de potassium cancérogène de catégorie 1B (« peut provoquer le cancer ») et toxique en cas d'ingestion. Ce classement vise le sel pur, pas l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "231-829-8 7758-01-2 Ox. Sol. 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS associe la valeur de 2 µg/L à un excès théorique de cancers d'au plus 1 cas pour 100 000 personnes, calculé à partir d'essais sur des rats mâles. Sa valeur guide est plus haute, à 10 µg/L.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Bromate (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/bromate-chemical-fact-sheet.pdf",
+   "citation": "A health-based value of 2 µg/l is associated with the upper-bound excess cancer risk of 10−5.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les intoxications aiguës viennent surtout de l'ingestion de solutions pour permanente : vomissements, douleurs, atteinte des reins, parfois surdité définitive. Chez l'enfant, des cas graves sont décrits à des doses de 46 à 92 mg de bromate par kilo de poids.",
+   "source": "OMS, Bromate in Drinking-water, document de base (WHO/SDE/WSH/05.08/78)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bromate-backgound.pdf",
+   "citation": "ingestion of home permanent wave solutions, which usually contain either 2% potassium bromate or 10% sodium bromate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "Le CIRC classe le bromate de potassium « peut-être cancérogène pour l'homme » (groupe 2B). C'est ce sel qui a été testé : preuves suffisantes chez l'animal, insuffisantes chez l'homme.",
+   "source": "CIRC, monographie vol. 73, 1999, résumé et évaluation (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol73/73-17.html",
+   "citation": "Potassium bromate is possibly carcinogenic to humans (Group 2B)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "Un groupe consultatif du CIRC recommande, en priorité haute, de réévaluer les composés du bromate. C'est une recommandation, pas un nouveau classement.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "an IARC Monographs re-evaluation of bromate compounds is warranted",
+   "fiabilite": "verifie"
+  }
+ ]
+}

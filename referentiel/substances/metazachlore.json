@@ -1,0 +1,429 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Métazachlore"
+ ],
+ "nom": "Métazachlore",
+ "autres_noms": [
+  "2-chloro-N-(2,6-diméthylphényl)-N-(1H-pyrazol-1-ylméthyl)acétamide"
+ ],
+ "le": "le métazachlore",
+ "du": "du métazachlore",
+ "question_droit": "Le métazachlore est-il interdit en France ?",
+ "titre": "Métazachlore dans l'eau du robinet : limite, statut",
+ "accroche": "Usages, autorisation, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ],
+  [
+   "imidaclopride",
+   "Imidaclopride"
+  ],
+  [
+   "glyphosate",
+   "Glyphosate"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le métazachlore est un désherbant de synthèse de la famille des chloroacétamides, employé surtout sur le colza et les choux.",
+   "source": "Ineris, fiche « Metazachlore », DRC-18-158744-11569C, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/67129-08-2%20--%20Metazachlore%20--%20Mini-FTE.pdf",
+   "citation": "(chloroacétamides) destiné aux",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des traitements agricoles : c'est une substance active de pesticide, pulvérisée sur les parcelles contre les herbes annuelles et les graminées.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2017, 15(6):4833",
+   "url": "https://doi.org/10.2903/j.efsa.2017.4833",
+   "citation": "foliar spraying on winter and spring rapeseed and on ornamental trees and shrubs (nursery, ornamental trees, shrubs and forest) against annual weeds and grass weeds",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé comme herbicide dans l'Union européenne jusqu'au 31 mai 2029, par prolongation : le réexamen de la substance n'est pas terminé.",
+   "source": "Règlement d'exécution (UE) 2026/1826, art. 1 et considérant 34",
+   "url": "https://publications.europa.eu/resource/celex/32026R1826",
+   "citation": "à la ligne 217 concernant le métazachlore, dans la sixième colonne intitulée «Expiration de l’approbation», la date est remplacée par celle du «31 mai 2029»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, des herbicides au métazachlore restent autorisés au 15 décembre 2026, tous réservés aux professionnels.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "métazachlore (Metazachlor) 500.0 g/L;Herbicide;Suspension concentrée;AUTORISE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Colza",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du colza et des autres crucifères cultivées pour leur huile : c'est son premier usage cité par l'Ineris.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026 ; Ineris, fiche « Metazachlore », 2018",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Crucifères oléagineuses*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Légumes et tournesol",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des choux, des navets et des poireaux. Le tournesol figure aussi parmi les cultures autorisées.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Choux*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Semences et plantes à parfum",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des cultures destinées à produire des semences, et de plantes à parfum, aromatiques et médicinales.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026 ; Ineris, fiche « Metazachlore », 2018",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Porte graine*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Quantités vendues",
+   "date": "",
+   "date_fin": "",
+   "texte": "639 tonnes vendues en France en 2016, soit environ 2 % en masse des substances herbicides vendues cette année-là.",
+   "source": "Ineris, fiche « Metazachlore », DRC-18-158744-11569C, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/67129-08-2%20--%20Metazachlore%20--%20Mini-FTE.pdf",
+   "citation": "639 tonnes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1982-12-01",
+   "date_fin": "",
+   "texte": "Date de première autorisation la plus ancienne inscrite dans la base E-Phy pour un herbicide au métazachlore : le 1er décembre 1982.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Suspension concentrée;AUTORISE;;01/12/1982",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-08-01",
+   "date_fin": "2019-07-31",
+   "texte": "Première inscription sur la liste européenne des substances autorisées dans les pesticides, jusqu'au 31 juillet 2019.",
+   "source": "Directive 2008/116/CE, art. 4 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32008L0116",
+   "citation": "La présente directive entre en vigueur le 1 er août 2009.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-08-01",
+   "date_fin": "",
+   "texte": "L'autorisation est soumise à une dose maximale : 1 kg par hectare, une seule fois tous les trois ans, et seulement comme herbicide.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 217 (version d'origine) ; condition posée dès la directive 2008/116/CE",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "Seules les utilisations en tant qu’herbicide, appliqué à raison d’1,0 kg/ha seulement tous les trois ans, peuvent être autorisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-08-01",
+   "date_fin": "",
+   "texte": "Les États doivent veiller aux eaux souterraines dans les régions sensibles. Une surveillance doit y être mise en place, s'il y a lieu, pour cinq produits de dégradation du métazachlore.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 217 (version d'origine) ; condition posée dès la directive 2008/116/CE",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "afin de détecter une éventuelle contamination des eaux souterraines par les métabolites 479M04, 479M08, 479M09, 479M11 et 479M12.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-02-24",
+   "date_fin": "2021-07-31",
+   "texte": "Première prolongation de l'autorisation, de deux ans, jusqu'au 31 juillet 2021.",
+   "source": "Règlement d'exécution (UE) 2017/195",
+   "url": "https://publications.europa.eu/resource/celex/32017R0195",
+   "citation": "à la rubrique 217 relative au métazachlore, sixième colonne, «Expiration de l'approbation», la date en question est remplacée par la date du «31 juillet 2021»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-05-10",
+   "date_fin": "2022-07-31",
+   "texte": "Deuxième prolongation, jusqu'au 31 juillet 2022.",
+   "source": "Règlement d'exécution (UE) 2021/745",
+   "url": "https://publications.europa.eu/resource/celex/32021R0745",
+   "citation": "à la ligne 217, «Métazachlore», la date est remplacée par la date du «31 juillet 2022»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2022-05-30",
+   "date_fin": "2023-07-31",
+   "texte": "Troisième prolongation, jusqu'au 31 juillet 2023.",
+   "source": "Règlement d'exécution (UE) 2022/708",
+   "url": "https://publications.europa.eu/resource/celex/32022R0708",
+   "citation": "à la ligne 217, «Métazachlore», la date est remplacée par la date du «31 juillet 2023»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-05-08",
+   "date_fin": "2026-10-31",
+   "texte": "Quatrième prolongation, jusqu'au 31 octobre 2026.",
+   "source": "Règlement d'exécution (UE) 2023/918",
+   "url": "https://publications.europa.eu/resource/celex/32023R0918",
+   "citation": "ligne 217, «Métazachlore», la date est remplacée par la date du «31 octobre 2026»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-08-01",
+   "date_fin": "2029-05-31",
+   "texte": "Cinquième prolongation, de trente et un mois, jusqu'au 31 mai 2029. Le renouvellement est demandé depuis juillet 2016 ; l'État chargé de l'évaluation prévoit de rendre son projet de rapport fin décembre 2026 au plus tard.",
+   "source": "Règlement d'exécution (UE) 2026/1826, considérant 34",
+   "url": "https://publications.europa.eu/resource/celex/32026R1826",
+   "citation": "la durée de la prolongation de la période d’approbation devrait être fixée à trente et un mois, expirant le 31 mai 2029.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-15",
+   "date_fin": "",
+   "texte": "Au 15 décembre 2026, conditions d'emploi en vigueur pour protéger les eaux souterraines : au plus 500 g par hectare une fois tous les trois ans, ou 750 g par hectare une fois tous les quatre ans. C'est moins que le maximum européen.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026 (date de l'état de la base)",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "plus d'une fois tous les 3 ans à la dose de 500 g métazachlore/ha ou plus d'une fois tous les 4 ans à la dose de 750 g métazachlore/ha",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-07-27",
+   "date_fin": "",
+   "texte": "Le métazachlore figure parmi les polluants suivis pour juger l'état écologique des rivières et des lacs. Norme : 0,019 µg/L en moyenne annuelle. Elle vaut pour les eaux de surface, pas pour l'eau du robinet.",
+   "source": "Arrêté du 27 juillet 2018, tableau 44 (JO du 30 août 2018) ; valeur inchangée dans le texte modifié en 2023, base Aida",
+   "url": "https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/am_27_07_18_methodes.pdf",
+   "citation": "1670 Métazachlore X X X X X X X 0,019",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₄H₁₆ClN₃O",
+   "source": "BVL (Allemagne), rapport d'évaluation, 2013, partie B, section 5",
+   "url": "https://www.bvl.bund.de/SharedDocs/Downloads/04_Pflanzenschutzmittel/01_zulassungsberichte/006179-00-01.pdf?__blob=publicationFile&v=3",
+   "citation": "C14H16Cl N3O",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "277,8 g/mol",
+   "source": "BVL (Allemagne), rapport d'évaluation, 2013, partie B, section 5",
+   "url": "https://www.bvl.bund.de/SharedDocs/Downloads/04_Pflanzenschutzmittel/01_zulassungsberichte/006179-00-01.pdf?__blob=publicationFile&v=3",
+   "citation": "277.8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "630 mg/L à 20 °C, à pH 7, valeur du dossier européen reprise par l'agence allemande.",
+   "source": "BVL (Allemagne), rapport d'évaluation, 2013, partie B, section 5",
+   "url": "https://www.bvl.bund.de/SharedDocs/Downloads/04_Pflanzenschutzmittel/01_zulassungsberichte/006179-00-01.pdf?__blob=publicationFile&v=3",
+   "citation": "630 (20°C , pH 7)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau, autre valeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "450 mg/L à 20 °C, à pH 7, selon une base universitaire britannique.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/450.htm",
+   "citation": "Solubility - In water at 20 °C at pH 7 (mg l⁻¹) 450",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,49 à 21 °C, à pH 7. Sous 3, l'évaluation ne demande pas d'étudier davantage l'accumulation dans les organismes.",
+   "source": "BVL (Allemagne), rapport d'évaluation, 2013",
+   "url": "https://www.bvl.bund.de/SharedDocs/Downloads/04_Pflanzenschutzmittel/01_zulassungsberichte/006179-00-01.pdf?__blob=publicationFile&v=3",
+   "citation": "Metazachlor has a log POW value of < 3 (2.49).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "67129-08-2",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 217 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "67129-08-2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, sa persistance est faible à modérée : la moitié disparaît en 3 à 25 jours environ au laboratoire, et en 2 à 14 jours environ en plein champ.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2017, 15(6):4833, tableau 2",
+   "url": "https://doi.org/10.2903/j.efsa.2017.4833",
+   "citation": "Metazachlor Low to moderate persistence Single first‐order (SFO) DT 50 3.1–25.3 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa mobilité dans le sol est moyenne à élevée. Dans les essais en plein champ, il n'a pas été mesuré de passage vers les couches profondes.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2017, 15(6):4833",
+   "url": "https://doi.org/10.2903/j.efsa.2017.4833",
+   "citation": "The persistence of metazachlor was low to moderate and showed no tendency to move into deeper layers of soil in amounts measurable by the soil methods.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se transforme en plusieurs autres substances. Les principales dans l'eau sont le métazachlore ESA et le métazachlore OXA, qui ont chacune leur propre page.",
+   "source": "Ineris, fiche « Metazachlore », DRC-18-158744-11569C, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/67129-08-2%20--%20Metazachlore%20--%20Mini-FTE.pdf",
+   "citation": "métazachlore ESA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pour la molécule elle-même, sur colza, l'EFSA juge faible la possibilité de dépasser 0,1 µg/L dans les nappes. Elle la juge élevée pour cinq de ses produits de dégradation.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2017, 15(6):4833",
+   "url": "https://doi.org/10.2903/j.efsa.2017.4833",
+   "citation": "above the parametric drinking water limit of 0.1 μg/L was concluded to be low in geoclimatic situations that are represented by all FOCUS groundwater scenarios",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Rivières",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2015, il a été mesuré au-dessus de la limite de quantification des laboratoires dans 19 % de 24 092 analyses d'eaux de surface françaises. Cette limite allait de 0,002 à 0,05 µg/L.",
+   "source": "Ineris, fiche « Metazachlore », DRC-18-158744-11569C, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/67129-08-2%20--%20Metazachlore%20--%20Mini-FTE.pdf",
+   "citation": "recense 24 092 mesures de metazachlore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2013-12-01",
+   "date_fin": "",
+   "texte": "Classé « susceptible de provoquer le cancer » (cancérogène de catégorie 2, mention H351). Ce classement décrit un danger de la substance, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (UE) n° 618/2012, annexe II, applicable au 1er décembre 2013",
+   "url": "https://publications.europa.eu/resource/celex/32012R0618",
+   "citation": "Metazachlor (ISO); 2-chloro-N-(2,6-dimethylphenyl)-N-(1H-pyrazol-1-ylmethyl)acetamide 266-583-0 67129-08-2 Skin Sens. 1B Carc. 2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2013-12-01",
+   "date_fin": "",
+   "texte": "Le même règlement le classe comme pouvant provoquer une allergie de la peau (H317) et comme très toxique pour les organismes aquatiques, avec des effets durables (H410).",
+   "source": "Règlement (UE) n° 618/2012, annexe II, applicable au 1er décembre 2013",
+   "url": "https://publications.europa.eu/resource/celex/32012R0618",
+   "citation": "H317 H351 H400 H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-07-28",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : l'évaluation n'est pas close. En juillet 2026, la Commission note que l'EFSA peut encore demander des informations complémentaires sur ce point.",
+   "source": "Règlement d'exécution (UE) 2026/1826, considérant 39",
+   "url": "https://publications.europa.eu/resource/celex/32026R1826",
+   "citation": "si elle le juge nécessaire pour évaluer les propriétés perturbant le système endocrinien de ces substances actives",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'EFSA parle d'un potentiel cancérogène pour le foie de la substance. Elle s'en sert de point de comparaison pour juger ses produits de dégradation.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2017, 15(6):4833, annexe A",
+   "url": "https://doi.org/10.2903/j.efsa.2017.4833",
+   "citation": "the liver carcinogenic potential of the parent compound",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dose journalière admissible retenue dans l'évaluation européenne : 0,08 mg par kilo de poids corporel et par jour. C'est la quantité qu'une personne peut absorber chaque jour, toute sa vie, sans effet attendu.",
+   "source": "BVL (Allemagne), rapport d'évaluation, 2013, partie B, section 4",
+   "url": "https://www.bvl.bund.de/SharedDocs/Downloads/04_Pflanzenschutzmittel/01_zulassungsberichte/006179-00-01.pdf?__blob=publicationFile&v=3",
+   "citation": "ADI 0.08 mg/kg bw",
+   "fiabilite": "verifie"
+  }
+ ]
+}

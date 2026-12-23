@@ -1,0 +1,429 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chlorothalonil R417888"
+ ],
+ "nom": "Chlorothalonil R417888",
+ "autres_noms": [
+  "Chlorothalonil SA",
+  "M12",
+  "R417888"
+ ],
+ "le": "le chlorothalonil R417888",
+ "du": "du chlorothalonil R417888",
+ "question_droit": "Le chlorothalonil est-il interdit ?",
+ "titre": "Chlorothalonil R417888 dans l'eau du robinet : limite, carte",
+ "accroche": "Origine, limite, valeur sanitaire",
+ "voisines": [
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ],
+  [
+   "chloridazone-methyl-desphenyl",
+   "Chloridazone méthyl desphényl"
+  ],
+  [
+   "chloridazone-desphenyl",
+   "Chloridazone desphényl"
+  ],
+  [
+   "chlorothalonil-r471811",
+   "Chlorothalonil R471811"
+  ],
+  [
+   "esa-metolachlore",
+   "ESA metolachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un métabolite, c'est-à-dire un produit de dégradation, du chlorothalonil, un fongicide (produit contre les champignons). À ne pas confondre avec le R471811, une autre molécule issue du même fongicide, classée différemment.",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "Le métabolite R417888 est issu de la dégradation du chlorothalonil, SA utilisée pour son activité fongicide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorothalonil épandu sur les cultures se transforme dans le sol. Le R417888 en est l'un des produits, et il se dégrade à son tour en R471811.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "le R471811 est un produit de dégradation du R417888",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2024-11",
+   "date_fin": "",
+   "texte": "Le fongicide d'origine, le chlorothalonil, n'est plus utilisé en France. Ce qu'on mesure aujourd'hui vient de ses emplois passés.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "Les molécules ne sont aujourd’hui plus utilisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2024-04-29",
+   "date_fin": "",
+   "texte": "Le R417888 est classé « pertinent » : pour l'eau du robinet, il est jugé comme un pesticide et non comme un simple résidu.",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "le métabolite R417888 du chlorothalonil est considéré comme un métabolite « pertinent pour les EDCH »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Céréales",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le R417888 n'a pas d'usage propre. La molécule mère, le chlorothalonil, protégeait surtout les céréales, contre les maladies du blé et de l'orge.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "principalement dans le cadre de la culture des céréales (maladies du blé et de l'orge)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pomme de terre et légumes",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère servait aussi sur les pois, les féveroles, les pommes de terre et les légumes.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "mais aussi sur les protéagineux (pois, féverole), pommes de terre et légumes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Hors agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère a aussi été employée hors des champs, par exemple sur les terrains de golf.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "non agricoles (terrains de golf)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Matériaux et peintures",
+   "date": "1996",
+   "date_fin": "",
+   "texte": "Dans le monde, la molécule mère a aussi servi à protéger le bois, les filets de pêche et les peintures de coques de bateaux.",
+   "source": "Programme international sur la sécurité chimique (OMS), Critères d'hygiène de l'environnement 183, 1996",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc183.htm",
+   "citation": "it is used in wood preservatives, fish net coatings and anti-fouling paints",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Ventes",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "En 2018, avant son interdiction, le chlorothalonil était la dixième substance pesticide la plus vendue en France.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "Il était la dixième substance la plus vendue en France en 2018, avant son interdiction",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "L'évaluation européenne du chlorothalonil prévoit déjà que le R417888 dépassera 0,1 µg/L dans les nappes. Il est alors jugé « non pertinent », selon les règles des pesticides.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "Sur la base des données disponibles, il a été conclu que ces 2 métabolites étaient non pertinents.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-04-29",
+   "date_fin": "",
+   "texte": "L'Union européenne décide de ne pas renouveler l'approbation du chlorothalonil. Parmi les motifs : ses métabolites, dont le R417888, attendus au-dessus de 0,1 µg/L dans les eaux souterraines.",
+   "source": "Règlement d'exécution (UE) 2019/677 du 29 avril 2019 (JO L 114, 30.4.2019, version espagnole recopiée par le BOE)",
+   "url": "https://www.boe.es/doue/2019/114/L00015-00017.pdf",
+   "citation": "No se renueva la aprobación de la sustancia activa clorotalonil. […] se prevé que los metabolitos R417888, R419492, R471811",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-11-20",
+   "date_fin": "",
+   "texte": "Date limite donnée aux États pour retirer les autorisations des produits au chlorothalonil.",
+   "source": "Règlement d'exécution (UE) 2019/677 du 29 avril 2019 (JO L 114, 30.4.2019, version espagnole recopiée par le BOE)",
+   "url": "https://www.boe.es/doue/2019/114/L00015-00017.pdf",
+   "citation": "clorotalonil, a más tardar, el 20 de noviembre de 2019",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-11",
+   "date_fin": "",
+   "texte": "L'Anses retire 25 autorisations de vente de produits à base de chlorothalonil, et 8 permis de commerce parallèle.",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "Fin novembre 2019, l’Anses a procédé au retrait de 25 autorisations de mise sur le marché et 8 permis de commerce parallèle",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-02-20",
+   "date_fin": "",
+   "texte": "Fin de la vente et de la distribution des produits à base de chlorothalonil.",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "fin de vente et de distribution a été fixée au 20 février 2020",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-05-20",
+   "date_fin": "",
+   "texte": "Dernier jour pour utiliser les stocks de chlorothalonil.",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "La fin d’utilisation des stocks de produits a été fixée au 20 mai 2020",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024-04-29",
+   "date_fin": "",
+   "texte": "L'Anses propose de classer le R417888 « pertinent », faute de pouvoir écarter un effet sur les gènes. Le même avis conclut à l'inverse pour le R471811.",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "n’a pas permis d’exclure l’existence d’un potentiel génotoxique de ce dernier, conduisant à proposer son classement comme « pertinent pour les EDCH »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024-11",
+   "date_fin": "",
+   "texte": "En novembre 2024, l'Anses n'avait pas encore fixé de valeur sanitaire maximale pour le R417888. Une valeur provisoire de 3 µg/L, reprise de l'agence allemande de l'environnement, s'applique en attendant.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "Dans l’attente de la définition d’une Vmax, la valeur sanitaire transitoire de 3 µg/l s’applique pour le métabolite R 417888 du chlorothalonil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020-01-01",
+   "date_fin": "",
+   "texte": "La Suisse interdit le chlorothalonil, après avoir trouvé ses métabolites dans les eaux souterraines et l'eau potable.",
+   "source": "Office fédéral de la sécurité alimentaire (Suisse), directive 2024/1 du 22 mai 2024",
+   "url": "https://www.fr.ch/de/document/602316",
+   "citation": "die Zulassung für Produkte mit diesem Wirkstoff per 1. Januar 2020 entzogen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-03-12",
+   "date_fin": "",
+   "texte": "En Suisse, le Tribunal administratif fédéral confirme le retrait d'un produit au chlorothalonil. Il estime pourtant que le R417888 doit rester classé « non pertinent » dans la procédure des pesticides.",
+   "source": "Tribunal administratif fédéral (Suisse), communiqué du 26 mars 2026 sur l'arrêt B-531/2020",
+   "url": "https://www.bvger.ch/media-releases/6ff38103-16f6-4b2c-a9ff-59b7ec97fc32/de/mm_b-531-2020-de-web.pdf",
+   "citation": "Vielmehr ist an der Einstufung von vier Metaboliten als nicht relevant festzuhalten",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-05-21",
+   "date_fin": "",
+   "texte": "L'autorité sanitaire suisse maintient sa position pour l'eau potable : tous les métabolites du chlorothalonil y sont « pertinents », avec un maximum de 0,1 µg/L chacun. Selon elle, l'arrêt ne tranche pas ce point.",
+   "source": "Office fédéral de la sécurité alimentaire (Suisse), position du 21 mai 2026 sur l'arrêt B-531/2020",
+   "url": "https://www.fr.ch/de/document/602321",
+   "citation": "gilt für als relevant beurteilte Pflanzenschutzmittelmetaboliten ein Höchstwert von 0,1 µg/l in Trinkwasser […] Beurteilung des BLV aller Metaboliten als relevant",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-03-13",
+   "date_fin": "",
+   "texte": "L'Allemagne classe le R417888 « non pertinent ». Elle lui applique une valeur d'orientation de 3 µg/L, qui n'est pas une limite légale.",
+   "source": "Umweltbundesamt (Allemagne), valeurs d'orientation pour les métabolites non pertinents, 13 mars 2026",
+   "url": "https://www.umweltbundesamt.de/system/files/document/GOW-Liste_Pestizid_nrM-20260313.pdf",
+   "citation": "M 12 (417888); CAS-Nr.: 1418095-02-9 […] 3,0 pro Stoff […] gibt es keinen gesetzlichen Grenzwert",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₈H₃Cl₃N₂O₄S",
+   "source": "PubChem (Instituts américains de la santé), fiche 138402812",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/138402812",
+   "citation": "C8H3Cl3N2O4S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "329,5 g/mol",
+   "source": "PubChem (Instituts américains de la santé), fiche 138402812",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/138402812",
+   "citation": "\"MolecularWeight\": \"329.5\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Nom chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Acide 2-amido-3,5,6-trichloro-4-cyanobenzènesulfonique",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "l’acide 2-amido-3,5,6-trichloro-4- cyanobenzènesulfonique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "1418095-02-9",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "Son numéro CAS est le 1418095-02-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,1, valeur calculée et non mesurée.",
+   "source": "PubChem (Instituts américains de la santé), fiche 138402812",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/138402812",
+   "citation": "\"XLogP\": 1.1",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2014-11-17",
+   "date_fin": "",
+   "texte": "Le R417888 est classé très fortement mobile dans le sol, alors que la molécule mère l'est faiblement : l'eau de pluie l'entraîne facilement vers les nappes.",
+   "source": "Anses, avis du 17 novembre 2014 sur une préparation à base de chlorothalonil (dossier 2012-0984)",
+   "url": "https://agriculture.gouv.fr/sites/minagri/files/documents/pdf/AVIS_AMAS_MIXANIL_cle0c5965.pdf",
+   "citation": "Les métabolites SDS-3701, R 417888 et R 611965 sont respectivement considérés comme moyennement, très fortement et fortement mobiles dans le sol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2024-06",
+   "date_fin": "",
+   "texte": "Dans le sol, il faut de 59 à 248 jours, selon le terrain, pour que la moitié du R417888 disparaisse.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "entre 59 et 248 jours pour le R417888",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Formation",
+   "date": "2024-06",
+   "date_fin": "",
+   "texte": "Dans un essai en laboratoire, le R417888 représentait jusqu'à 20 % du chlorothalonil apporté au sol après 62 jours, et toujours autant après 181 jours.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "Le R417888 atteint un maximum de 20 % après 62 jours, et représente toujours 20 % dans ce même sol après 181 jours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "En Suisse, 19 stations sur 529 dépassaient 0,1 µg/L de R417888 en 2025. Aucune ne dépassait 1 µg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2025",
+   "url": "https://www.bafu.admin.ch/dam/fr/sd-web/a2v4oGhTCQCw/NAQUA_PSM_Grundwasser_2025.xlsx",
+   "citation": "Chlorothalonil R417888 | Chlorothalonil | oui | 529 | 126 | 115 | 19 | 0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "En Suisse, les métabolites du chlorothalonil reculent lentement dans les nappes depuis l'interdiction. L'office de l'environnement s'attend à les y trouver pendant des années encore.",
+   "source": "Office fédéral de l'environnement (Suisse), chlorothalonil dans les eaux souterraines",
+   "url": "https://www.bafu.admin.ch/fr/chlorothalonil-dans-les-eaux-souterraines",
+   "citation": "les concentrations de métabolites du chlorothalonil dans les eaux souterraines diminuent lentement",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2019-04-29",
+   "date_fin": "",
+   "texte": "La molécule mère, le chlorothalonil, est classée cancérogène suspecté (catégorie 2). L'agence européenne EFSA a proposé un classement plus sévère (1B). Ces classements ne portent pas sur le R417888.",
+   "source": "Règlement d'exécution (UE) 2019/677 du 29 avril 2019 (JO L 114, 30.4.2019, version espagnole recopiée par le BOE)",
+   "url": "https://www.boe.es/doue/2019/114/L00015-00017.pdf",
+   "citation": "el clorotalonil está clasificado como carcinógeno de categoría 2 […] el clorotalonil debe clasificarse como carcinógeno de categoría 1B",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "La molécule mère, le chlorothalonil, est classée « peut-être cancérogène pour l'homme » (groupe 2B). Ce classement ne porte pas sur le métabolite.",
+   "source": "CIRC, monographie volume 73, 1999",
+   "url": "https://inchem.org/documents/iarc/vol73/73-06.html",
+   "citation": "Chlorothalonil is possibly carcinogenic to humans (Group 2B)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-04-29",
+   "date_fin": "",
+   "texte": "Sur des cellules humaines en laboratoire, le R417888 a cassé des chromosomes dans deux essais sur trois. L'Anses juge que l'essai négatif chez la souris n'est pas assez solide pour lever le doute.",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "d’aberrations chromosomiques sur des lymphocytes primaires humains pour deux études (27 […] et 29) sur les trois réalisées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-04-29",
+   "date_fin": "",
+   "texte": "Le R417888 n'a pas d'effet contre les champignons : ce n'est pas ce critère qui l'a fait classer « pertinent ».",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "le métabolite R417888 ne montre aucune activité fongicide",
+   "fiabilite": "verifie"
+  }
+ ]
+}
