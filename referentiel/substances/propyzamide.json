@@ -1,0 +1,438 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Propyzamide"
+ ],
+ "nom": "Propyzamide",
+ "autres_noms": [
+  "Pronamide (nom employé aux États-Unis)",
+  "3,5-dichloro-N-(1,1-diméthylprop-2-ynyl)benzamide"
+ ],
+ "le": "le propyzamide",
+ "du": "du propyzamide",
+ "question_droit": "Le propyzamide est-il interdit en France ?",
+ "titre": "Propyzamide dans l'eau du robinet : limite, statut",
+ "accroche": "Usages, autorisation, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ],
+  [
+   "metazachlore",
+   "Métazachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le propyzamide est un désherbant de synthèse de la famille des benzamides. Les racines l'absorbent, et il agit surtout contre les graminées.",
+   "source": "Ineris, fiche « Propyzamide », DRC-18-158744-03310B, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/23950-58-5%20--%20Propyzamide%20--%20Mini-FTE.pdf",
+   "citation": "Le propyzamide agit par absorption racinaire sur un grand nombre de graminées annuelles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des traitements agricoles : c'est une substance active de pesticide, pulvérisée surtout sur le colza d'hiver et les salades.",
+   "source": "EFSA, examen des données de confirmation sur le propyzamide, EFSA Journal 2022, 20(2):7034",
+   "url": "https://doi.org/10.2903/j.efsa.2022.7034",
+   "citation": "The representative uses evaluated were post‐emergence spray applications in winter oilseed rape and lettuce, to control grasses and some broad leafed weeds",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé dans l'Union européenne jusqu'au 30 novembre 2027, par prolongation : le réexamen de la substance n'est pas terminé.",
+   "source": "Règlement d'exécution (UE) 2025/787 du 24 avril 2025, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32025R0787",
+   "citation": "à la ligne 9, relative au propyzamide, la date mentionnée dans la sixième colonne, intitulée «Expiration de l’approbation», est remplacée par celle du 30 novembre 2027",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, des herbicides au propyzamide restent autorisés au 23 décembre 2026, tous réservés aux professionnels.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Professionnel;;;;propyzamide (Propyzamide) 400.0 g/L;Herbicide;Suspension concentrée;AUTORISE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Colza",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du colza et des autres plantes de la même famille cultivées pour leur huile. Sur colza, une application, de novembre à janvier.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "colza: période d'application de novembre à janvier",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Salades et légumes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des laitues, scaroles et frisées. Les artichauts, les choux-fleurs, les brocolis et les racines de chicorée figurent aussi parmi les cultures autorisées.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "laitue, scarole, frisée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Légumineuses",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de la luzerne, des lentilles, du pois protéagineux d'hiver et de la féverole d'hiver.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Sur pois protéagineux d'hiver, féverole d'hiver",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vigne",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des vignes déjà installées.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Vigne*Désherbage*Cult. Installées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Arbres et arbustes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des plantations et des pépinières d'arbres et d'arbustes, sur les rangs seulement.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Arbres et arbustes*Désherbage*Pépi. Pl. terre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Semences et plantes aromatiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de cultures destinées à produire des semences, et de plantes à parfum ou médicinales comme l'estragon et la camomille romaine.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "estragon, absinthe petite, achillée millefeuille, armoise, balsamite, bardane et camomille romaine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Quantités vendues",
+   "date": "",
+   "date_fin": "",
+   "texte": "699 tonnes vendues en France métropolitaine en 2015, soit environ 2 % en masse des substances herbicides vendues cette année-là. Les ventes avaient augmenté de 171 % depuis 2010.",
+   "source": "Ineris, fiche « Propyzamide », DRC-18-158744-03310B, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/23950-58-5%20--%20Propyzamide%20--%20Mini-FTE.pdf",
+   "citation": "Ventes en France métropolitaine en 2015 : 699 tonnes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1970-12-01",
+   "date_fin": "",
+   "texte": "Date de première autorisation la plus ancienne inscrite dans la base E-Phy pour un herbicide au propyzamide : le 1er décembre 1970.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "propyzamide (Propyzamide) 50.0 %;Herbicide;Poudre mouillable;RETIRE;06/02/2004;01/12/1970",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-04-01",
+   "date_fin": "2014-03-31",
+   "texte": "Première inscription sur la liste européenne des substances autorisées dans les pesticides, pour dix ans et comme herbicide seulement. L'échéance de 2014 a ensuite été repoussée.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 55 (version d'origine) ; inscription par la directive 2003/39/CE",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "1 er avril 2004 31 mars 2014 Seules les utilisations en tant qu'herbicide peuvent être autorisées. Pour la mise en œuvre des principes uniformes visés à l’article 29, paragraphe 6, du règlement",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-01-19",
+   "date_fin": "2019-01-31",
+   "texte": "Une prolongation décidée en janvier 2018 porte l'échéance au 31 janvier 2019, le temps de finir le réexamen.",
+   "source": "Règlement d'exécution (UE) 2018/755 du 23 mai 2018, considérants et annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32018R0755",
+   "citation": "a prolongé la période d'approbation du propyzamide jusqu'au 31 janvier 2019",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-07-01",
+   "date_fin": "2025-06-30",
+   "texte": "Autorisation renouvelée pour sept ans, avec le statut de « substance dont on envisage la substitution ». Motif : elle est persistante et toxique pour la vie aquatique. Sa demi-vie en eau douce dépasse quarante jours.",
+   "source": "Règlement d'exécution (UE) 2018/755 du 23 mai 2018, considérants et annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32018R0755",
+   "citation": "d'une substance persistante et toxique étant donné que sa demi-vie en eau douce est supérieure à quarante jours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-07-01",
+   "date_fin": "",
+   "texte": "Les États doivent veiller à la protection des eaux souterraines dans les zones vulnérables.",
+   "source": "Règlement d'exécution (UE) 2018/755 du 23 mai 2018, considérants et annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32018R0755",
+   "citation": "à la protection des eaux souterraines dans les zones vulnérables",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-04-24",
+   "date_fin": "2027-11-30",
+   "texte": "Nouvelle prolongation, jusqu'au 30 novembre 2027. Le dossier complémentaire de renouvellement a été déposé en juin 2022 et l'évaluation n'est pas terminée.",
+   "source": "Règlement d'exécution (UE) 2025/787 du 24 avril 2025, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32025R0787",
+   "citation": "à la ligne 9, relative au propyzamide […] est remplacée par celle du 30 novembre 2027",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2021-05-04",
+   "date_fin": "",
+   "texte": "Retrait de plusieurs usages : arbres fruitiers, petits fruits, soja, tournesol et salsifis.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Tournesol*Désherbage;04/05/2021;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Au 23 décembre 2026, une condition d'emploi en vigueur vise les eaux souterraines : dans les plantations et les pépinières, un des produits ne peut couvrir que 50 % de la surface à la dose la plus forte.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026 (date de l'état de la base)",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Pour protéger les eaux souterraines, traiter 50 % de la surface au maximum",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1972",
+   "date_fin": "",
+   "texte": "Aux États-Unis, où il s'appelle pronamide, il est autorisé pour la première fois en 1972. Un réexamen de 1977 à 1979 y a restreint l'emploi de certains produits.",
+   "source": "EPA (États-Unis), fiche « R.E.D. Facts, Pronamide », EPA-738-F-94-007, mai 1994",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-101701_1-May-94.pdf",
+   "citation": "Pronamide was first registered as a pesticide in the U.S. in 1972.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₂H₁₁Cl₂NO",
+   "source": "Sandre, dictionnaire de données sur l'eau, paramètre 1414",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1414.xml",
+   "citation": "Substance chimique de formule brute C12H11Cl2NO de la famille des benzamides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "256,1 g/mol",
+   "source": "PubChem (NIH, États-Unis), CID 32154",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/32154",
+   "citation": "\"MolecularWeight\": \"256.12\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "9 mg/L à 20 °C, à pH 7 : il se dissout peu. Valeur du dossier européen reprise par une base universitaire britannique.",
+   "source": "Université du Hertfordshire, base PPDB, fiche « Propyzamide »",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/556.htm",
+   "citation": "Solubility - In water at 20 °C at pH 7 (mg l⁻¹) 9.0",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "3,27, selon la même base.",
+   "source": "Université du Hertfordshire, base PPDB, fiche « Propyzamide »",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/556.htm",
+   "citation": "Log P 3.27",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "23950-58-5",
+   "source": "Règlement d'exécution (UE) 2018/755 du 23 mai 2018, considérants et annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32018R0755",
+   "citation": "N o CAS 23950-58-5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa persistance dans le sol est jugée modérée à avérée par l'Ineris : en plein champ, la moitié disparaît en 55 à 233 jours.",
+   "source": "Ineris, fiche « Propyzamide », DRC-18-158744-03310B, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/23950-58-5%20--%20Propyzamide%20--%20Mini-FTE.pdf",
+   "citation": "DT50 champ compris entre 55 et 233 jours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Ineris juge sa mobilité dans le sol faible : la molécule s'accroche à la matière organique.",
+   "source": "Ineris, fiche « Propyzamide », DRC-18-158744-03310B, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/23950-58-5%20--%20Propyzamide%20--%20Mini-FTE.pdf",
+   "citation": "Le propyzamide présente une faible mobilité dans le sol et une persistance de modérée à avérée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité, autre avis",
+   "date": "1994-05",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement concluait autrement en 1994 : très persistant dans le sol et relativement mobile, l'entraînement par l'eau étant sa principale voie de départ.",
+   "source": "EPA (États-Unis), fiche « R.E.D. Facts, Pronamide », EPA-738-F-94-007, mai 1994",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-101701_1-May-94.pdf",
+   "citation": "relatively mobile in soil. Leaching appears to be its major route of dissipation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Rivières et nappes",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "En 2015, il a été quantifié dans 21 % de 15 635 mesures d'eaux de surface françaises, et dans 19 mesures d'eaux souterraines sur 2 092. Le maximum dans les nappes était de 0,11 µg/L.",
+   "source": "Ineris, fiche « Propyzamide », DRC-18-158744-03310B, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/23950-58-5%20--%20Propyzamide%20--%20Mini-FTE.pdf",
+   "citation": "Parmi ces mesures, 3 247 (soit 21%) […] Parmi ces mesures, 19 présentent une concentration en propyzamide supérieure à la limite de quantification",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se transforme en d'autres substances. Pour l'une d'elles, le RH-24580, les calculs européens sur colza d'hiver prévoient plus de 0,1 µg/L dans les nappes pour 5 des 6 situations étudiées. C'est un modèle, pas une mesure.",
+   "source": "EFSA, examen des données de confirmation sur le propyzamide, EFSA Journal 2022, 20(2):7034",
+   "url": "https://doi.org/10.2903/j.efsa.2022.7034",
+   "citation": "was confirmed above the parametric drinking water limit of 0.1 µg/L in geoclimatic regions represented by 5/6 FOCUS groundwater scenarios",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classé « susceptible de provoquer le cancer » (cancérogène de catégorie 2, mention H351), et très toxique pour la vie aquatique, avec des effets durables (H410). Ce classement décrit un danger, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, entrée 616-055-00-4, version d'origine (JO L 353, 31.12.2008, version espagnole)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "23950-58-5 Carc. 2 H351 GHS08 H351",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1994-05",
+   "date_fin": "",
+   "texte": "En 1994, l'agence américaine de l'environnement le classe « cancérogène probable » (groupe B2), d'après des cancers du foie chez la souris mâle et des tumeurs bénignes chez le rat.",
+   "source": "EPA (États-Unis), fiche « R.E.D. Facts, Pronamide », EPA-738-F-94-007, mai 1994",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-101701_1-May-94.pdf",
+   "citation": "EPA has classified pronamide as a Group B2 (probable human) carcinogen.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014-12-02",
+   "date_fin": "",
+   "texte": "La même agence retient en 2014 une autre conclusion : « probablement pas cancérogène pour l'être humain ». Le classement européen, lui, reste « cancérogène suspecté ».",
+   "source": "EPA (États-Unis), liste des substances évaluées pour leur potentiel cancérogène, copie du centre national d'information sur les pesticides (NPIC)",
+   "url": "http://npic.orst.edu/chemicals_evaluated.pdf",
+   "citation": "Pronamide 23950-58-5 101701 Not Likely To Be Carcinogenic To Humans. 12/2/2014",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dose journalière admissible européenne : 0,05 mg par kilo de poids corporel et par jour, fixée d'après des effets sur le foie et les reins. C'est la quantité qu'une personne peut absorber chaque jour, toute sa vie, sans effet attendu.",
+   "source": "EFSA, limites de résidus du propyzamide dans les oléagineux et le miel, EFSA Journal 2026, 24(10):10324",
+   "url": "https://doi.org/10.2903/j.efsa.2026.10324",
+   "citation": "an ADI of 0.05 mg/kg bw per day (based on the results of short‐term and long‐term studies (liver, kidney effects)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-02-04",
+   "date_fin": "",
+   "texte": "En 2022, l'EFSA ne pouvait pas exclure que deux de ses produits de transformation dans les plantes, RH-24644 et RH-26702, abîment l'ADN.",
+   "source": "EFSA, examen des données de confirmation sur le propyzamide, EFSA Journal 2022, 20(2):7034",
+   "url": "https://doi.org/10.2903/j.efsa.2022.7034",
+   "citation": "Genotoxic potential could not be ruled out for metabolites RH‐24644 and RH‐26702",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026-10",
+   "date_fin": "",
+   "texte": "En 2026, après de nouvelles données, l'EFSA juge peu probable que ces deux substances et cinq autres abîment l'ADN. Rien n'indique qu'elles soient plus toxiques que le propyzamide.",
+   "source": "EFSA, limites de résidus du propyzamide dans les oléagineux et le miel, EFSA Journal 2026, 24(10):10324",
+   "url": "https://doi.org/10.2903/j.efsa.2026.10324",
+   "citation": "were considered unlikely to be genotoxic and there is no evidence that any of them are more toxic than the parent compound",
+   "fiabilite": "verifie"
+  }
+ ]
+}

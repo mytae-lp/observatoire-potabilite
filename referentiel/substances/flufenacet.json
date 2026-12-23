@@ -1,0 +1,440 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Flufenacet"
+ ],
+ "nom": "Flufénacet",
+ "autres_noms": [
+  "Flufenacet",
+  "Thiafluamide",
+  "FOE 5043"
+ ],
+ "le": "le flufénacet",
+ "du": "du flufénacet",
+ "question_droit": "Le flufénacet est-il interdit en France ?",
+ "titre": "Flufénacet dans l'eau du robinet : limite, interdiction",
+ "accroche": "Herbicide interdit, TFA, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ],
+  [
+   "metazachlore",
+   "Métazachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le flufénacet est un désherbant de synthèse de la famille des oxyacétamides, employé surtout sur les céréales d'hiver.",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "herbicide de la famille des oxyacétamides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des traitements agricoles : c'est une substance active de pesticide, pulvérisée sur le blé, l'orge et le seigle.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "The representative uses evaluated were spray applications on wheat, barley and rye",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdit : l'Union européenne a refusé en 2025 de renouveler son autorisation. Le dernier délai possible pour utiliser les stocks a pris fin le 10 décembre 2026.",
+   "source": "Règlement d'exécution (UE) 2025/910 du 20 mai 2025, art. 1 et 5",
+   "url": "https://publications.europa.eu/resource/celex/32025R0910",
+   "citation": "expire au plus tard le 10 décembre 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, plus aucun herbicide au flufénacet n'est autorisé dans la base officielle au 23 décembre 2026.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Flufenacet;142459-58-3;NON_INSCRITE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Blé, orge et seigle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des céréales. C'était son usage principal en France, jusqu'à la fin 2026.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Blé*Désherbage;10/12/2025;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pomme de terre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de la pomme de terre, avec des produits retirés dès le 24 mai 2025.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Pomme de terre*Désherbage;24/05/2025;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Riz",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du riz, retiré à la même date que les céréales.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Riz*Désherbage;10/12/2025;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Quantités",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il représentait plus de 30 % des quelque 2 500 tonnes de pesticides classés PFAS utilisées chaque année en France, en moyenne de 2020 à 2022.",
+   "source": "Assemblée nationale, réponse du ministère de l'agriculture à la question écrite n° 2153, JO du 3 février 2026",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE2153.pdf",
+   "citation": "représente plus de 30 % du volume",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1997-12-01",
+   "date_fin": "",
+   "texte": "Date de première autorisation la plus ancienne inscrite dans la base E-Phy pour un herbicide au flufénacet : le 1er décembre 1997.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "RETIRE;23/04/2015;01/12/1997",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-01-01",
+   "date_fin": "2013-12-31",
+   "texte": "Première inscription sur la liste européenne des substances autorisées dans les pesticides, jusqu'au 31 décembre 2013, et seulement comme herbicide.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 65 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "1 er janvier 2004 31 décembre 2013 Seules les utilisations comme herbicide peuvent être autorisées. Pour la mise en œuvre des principes uniformes visés à l’article 29, paragraphe 6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-01-01",
+   "date_fin": "",
+   "texte": "Les États doivent porter une attention particulière aux eaux souterraines dans les régions sensibles par leur sol ou leur climat.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 65 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "doivent accorder une attention particulière à la protection des eaux souterraines, lorsque la substance active est appliquée dans des régions sensibles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2015-04-01",
+   "date_fin": "",
+   "texte": "Inscrit sur la liste européenne des substances dont on envisage le remplacement, car il remplit les critères de substance persistante et toxique.",
+   "source": "Règlement d'exécution (UE) 2015/408 du 11 mars 2015, considérant 6",
+   "url": "https://publications.europa.eu/resource/celex/32015R0408",
+   "citation": "flufénacet, fluopicolide, fluquinconazole, haloxyfop-P, imazamox",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2016-07-06",
+   "date_fin": "2017-10-31",
+   "texte": "Autorisation prolongée jusqu'au 31 octobre 2017, le temps du réexamen.",
+   "source": "Règlement d'exécution (UE) 2016/950 du 15 juin 2016",
+   "url": "https://publications.europa.eu/resource/celex/32016R0950",
+   "citation": "à l'entrée n o 65, «Flufénacet», la date est remplacée par la date du «31 octobre 2017»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-10-02",
+   "date_fin": "2025-06-15",
+   "texte": "Dernière prolongation, jusqu'au 15 juin 2025.",
+   "source": "Règlement d'exécution (UE) 2023/1757 du 11 septembre 2023",
+   "url": "https://publications.europa.eu/resource/celex/32023R1757",
+   "citation": "consacrée au flufénacet, dans la sixième colonne, intitulée «Expiration de l’approbation», la date est remplacée par la date du «15 juin 2025»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-06-10",
+   "date_fin": "",
+   "texte": "Autorisation non renouvelée. Deux motifs : la substance est un perturbateur endocrinien, et l'un de ses produits de dégradation, l'acide trifluoroacétique (TFA), peut atteindre les eaux souterraines à des niveaux bien supérieurs à 0,1 µg/L.",
+   "source": "Règlement d'exécution (UE) 2025/910 du 20 mai 2025, considérants 9 et 10",
+   "url": "https://publications.europa.eu/resource/celex/32025R0910",
+   "citation": "contamine les eaux souterraines à des niveaux bien supérieurs à la limite réglementaire de 0,1 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-12-10",
+   "date_fin": "",
+   "texte": "Date limite donnée aux États pour retirer les autorisations de tous les produits au flufénacet.",
+   "source": "Règlement d'exécution (UE) 2025/910 du 20 mai 2025, art. 4",
+   "url": "https://publications.europa.eu/resource/celex/32025R0910",
+   "citation": "au plus tard le 10 décembre 2025",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-12-10",
+   "date_fin": "",
+   "texte": "Retrait des dernières autorisations françaises.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "RETIRE;10/12/2025",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-12-10",
+   "date_fin": "2026-12-10",
+   "texte": "Délai accordé pour écouler les stocks : vente possible jusqu'au 10 juin 2026, utilisation jusqu'au 10 décembre 2026.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Retrait;0.6;L/ha;;;1;10/06/2026;10/12/2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-02-03",
+   "date_fin": "",
+   "texte": "Le ministère de l'agriculture retient une autre date : il écrit que le flufénacet est « interdit depuis le 10 juin 2025 », jour où le règlement européen est entré en vigueur, avec un délai de 18 mois pour les stocks.",
+   "source": "Assemblée nationale, réponse du ministère de l'agriculture à la question écrite n° 2153, JO du 3 février 2026",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE2153.pdf",
+   "citation": "Le flufénacet est donc interdit depuis le 10 juin 2025 avec",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-01-12",
+   "date_fin": "",
+   "texte": "La limite de 0,10 µg/L pour la somme des PFAS s'applique à l'eau du robinet. Le flufénacet n'est pas compté dans cette somme : elle porte sur une liste fermée de vingt substances, dont la chaîne fluorée est plus longue.",
+   "source": "Directive (UE) 2020/2184, art. 25, annexe I, partie B, et annexe III, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "dont la liste figure à l’annexe III, partie B, point 3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₄H₁₃F₄N₃O₂S",
+   "source": "PubChem, base du NIH (États-Unis)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/86429",
+   "citation": "C14H13F4N3O2S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "363,33 g/mol",
+   "source": "PubChem, base du NIH (États-Unis)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/86429",
+   "citation": "363.33",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "142459-58-3",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 65 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "142459-58-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "51 mg/L à 20 °C, à pH 7, selon une base universitaire britannique qui reprend le dossier européen.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/331.htm",
+   "citation": "Solubility - In water at 20 °C at pH 7 (mg l⁻¹) 51",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "PFAS ou non",
+   "date": "",
+   "date_fin": "",
+   "texte": "Oui, au sens large : l'EFSA indique que sa structure répond à la définition des PFAS, les composés fluorés dits « éternels ».",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "flufenacet, some of its metabolites (those indicated with an * in Appendix D ) and diflufenican are identified as compounds that meet the definition of per‐ and polyfluoroalkyl substances (PFAS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Définition retenue",
+   "date": "",
+   "date_fin": "",
+   "texte": "La définition large est celle de l'OCDE, en 2021 : à quelques exceptions près, toute molécule qui porte au moins un carbone entièrement fluoré. Le flufénacet en porte un seul, dans un groupe trifluorométhyle.",
+   "source": "Définition de l'OCDE (2021), citée par des chercheurs de l'agence américaine de l'environnement, 2023",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827356/",
+   "citation": "with a few noted exceptions, any chemical with at least a perfluorinated methyl group",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, au laboratoire, sa persistance va de faible à moyenne : la moitié disparaît en un jour à 100 jours selon les sols. En plein champ, elle va de modérée à moyenne.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "flufenacet exhibited low to medium persistence",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa mobilité dans le sol est moyenne à faible. Plusieurs de ses produits de dégradation, dont le TFA, sont au contraire très mobiles.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "Flufenacet exhibited medium to low mobility in soil.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se transforme en plusieurs autres substances, dont le flufénacet ESA, le flufénacet OXA et le TFA. En 2020, l'Anses a jugé le flufénacet ESA « pertinent » pour l'eau potable.",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "le métabolite flufénacet ESA est considéré comme un métabolite « pertinent pour les EDCH »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pour la molécule elle-même, l'EFSA juge faible la possibilité de dépasser 0,1 µg/L dans les nappes, dans les neuf situations européennes calculées.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "The potential for groundwater exposure from the representative uses by flufenacet and FOE thiadone above the parametric drinking water limit of 0.1 μg/L was concluded to be low",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "TFA dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pour le TFA issu du flufénacet, les mêmes calculs donnent plus de 0,1 µg/L dans tous les cas étudiés, et plus de 10 µg/L dans la plupart. Le TFA a aussi d'autres origines que ce pesticide.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997 ; autres origines du TFA : réponse ministérielle n° 2153, JO du 3 février 2026",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "For all uses and all scenarios these concentrations were predicted to be above 0.1 μg/L.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-06-10",
+   "date_fin": "",
+   "texte": "Reconnu perturbateur endocrinien pour l'être humain et pour les autres espèces, par son action sur la thyroïde. C'est l'un des motifs du refus de renouvellement.",
+   "source": "Règlement d'exécution (UE) 2025/910 du 20 mai 2025, considérant 9",
+   "url": "https://publications.europa.eu/resource/celex/32025R0910",
+   "citation": "considéré comme un perturbateur endocrinien pour l’homme et les organismes non ciblés en ce qui concerne la modalité T (thyroïde)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classé nocif en cas d'ingestion (H302), pouvant provoquer une allergie de la peau (H317) et pouvant abîmer des organes en cas d'exposition répétée (H373). Ces mentions décrivent un danger de la substance pure, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "flufenacet (ISO); — Acute Tox. 4 (*) H302",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-09-27",
+   "date_fin": "",
+   "texte": "L'EFSA conclut à une perturbation de la thyroïde, d'après des changements de poids et de tissu de cette glande et des hormones, observés dans des études sur l'animal.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "changes in thyroid weight and thyroid histopathology",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-09-27",
+   "date_fin": "",
+   "texte": "Dans les études longues sur le rat et la souris, l'EFSA ne relève pas de potentiel cancérogène. Les organes touchés sont le foie, la thyroïde, l'œil et le rein.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "The substance showed no carcinogenic potential in both species.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-09-27",
+   "date_fin": "",
+   "texte": "Dose journalière admissible : 0,004 mg par kilo de poids corporel et par jour. C'est la quantité qu'une personne peut absorber chaque jour, toute sa vie, sans effet attendu.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "The agreed ADI is 0.004 mg/kg bw per day",
+   "fiabilite": "verifie"
+  }
+ ]
+}

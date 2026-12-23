@@ -8,8 +8,8 @@ argument-hint: "[nombre, ou noms séparés par des virgules] | valider"
 
 Yannick n'est pas développeur : phrases simples, et finir par ce qu'il doit faire.
 Sa demande de lot vaut accord pour lancer les agents de CE lot, pas du suivant.
-Sans nombre donné : 5. Au-delà de 5, annoncer le coût (environ 220 000 tokens par
-substance) et attendre son accord.
+Sans nombre donné : 5. Au-delà de 5, annoncer le coût (environ 165 000 tokens par
+substance traitée en paire, 240 000 pour une substance seule) et attendre son accord.
 
 ## « valider » : il a lu les pages et dit oui
 
@@ -27,8 +27,13 @@ par `ListAgents` et sur le serveur qu'aucune autre session ne construit ni ne pu
    sur le serveur et affiche le dossier du lot. Une substance « à trancher » porte
    plusieurs libellés : vérifier qu'ils désignent la MÊME mesure avant de la prendre.
    Plusieurs lots peuvent tourner ensemble : ajouter `--lot <date-n>` aux étapes 4 et 5.
-3. Un agent `general-purpose`, `model: opus`, en arrière-plan, par substance. Deux
-   substances sœurs (métabolites d'une même molécule) vont au même agent. Le message :
+   Puis `py -X utf8 outils/textes_communs.py <date-n> <motifs.json>` : il écrit
+   `<lot>/communs_<slug>.txt`, les passages des lots passés qui nomment chaque substance.
+3. Un agent `general-purpose`, `model: opus`, en arrière-plan, pour DEUX substances
+   voisines (même famille, même usage, même molécule mère) ; un agent seul pour celle qui
+   n'a pas de voisine. Au-delà de 5 substances, deux vagues : relire la première avant de
+   lancer la seconde. Les consignes de partage sont dans `<lot du 2026-12-23-5>/BRIEF.md` :
+   partir des textes communs, mais un fait ne s'étend jamais à la voisine. Le message :
 
    > Tu rassembles les faits sourcés de la page « <substance> » (SANDRE <code>) d'un
    > observatoire français de l'eau du robinet. Lis d'abord

@@ -1,0 +1,452 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Diméthénamide"
+ ],
+ "nom": "Diméthénamide",
+ "autres_noms": [
+  "Diméthénamide total",
+  "2-chloro-N-(2,4-diméthyl-3-thiényl)-N-(2-méthoxy-1-méthyléthyl)acétamide"
+ ],
+ "le": "le diméthénamide",
+ "du": "du diméthénamide",
+ "question_droit": "Le diméthénamide est-il interdit en France ?",
+ "titre": "Diméthénamide dans l'eau du robinet : limite, statut",
+ "accroche": "Mélange interdit, forme P autorisée",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ],
+  [
+   "metazachlore",
+   "Métazachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le diméthénamide est un désherbant de synthèse de la famille des chloroacétamides. C'est un mélange de deux formes en miroir, R et S ; seule la forme S, appelée diméthénamide-P, agit utilement sur les herbes.",
+   "source": "FAO/OMS, réunion conjointe sur les résidus de pesticides (JMPR), toxicologie du diméthénamide-P et du mélange, 2005",
+   "url": "https://www.inchem.org/documents/jmpr/jmpmono/v2005pr09.pdf",
+   "citation": "only the P (or S) enantiomer has useful",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des traitements agricoles. L'analyse de l'eau compte ensemble les deux formes : ce qu'on y mesure peut donc venir du mélange, aujourd'hui interdit, ou du diméthénamide-P, toujours employé.",
+   "source": "Sandre, paramètre 5617, fiche consultée le 23 décembre 2026",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5617.xml",
+   "citation": "Sauf cas particulier la surveillance environnementale doit se faire principalement sur le paramètre Diméthénamide total [1678]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le mélange d'origine (CAS 87674-68-8) n'est plus autorisé dans l'Union européenne : la décision date du 22 décembre 2006.",
+   "source": "Anses, avis 2021-SA-0020-b du 26 janvier 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "n’est plus autorisée à la mise sur le marché de l’UE depuis le 22 décembre 2006",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le diméthénamide-P (CAS 163515-14-8), sa forme active, est autorisé comme herbicide dans l'Union européenne jusqu'au 31 août 2034. En France, des herbicides qui en contiennent sont autorisés au 23 décembre 2026.",
+   "source": "Règlement d'exécution (UE) 2019/1137, annexe I ; Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://publications.europa.eu/resource/celex/32019R1137",
+   "citation": "1 er septembre 2019 31 août 2034",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs et sorgho",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du maïs, du maïs doux et du sorgho, avec le diméthénamide-P.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Maïs doux*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Colza",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du colza et des autres crucifères cultivées pour leur huile, avec le diméthénamide-P, le plus souvent associé à d'autres herbicides.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Crucifères oléagineuses*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Betterave et chicorée",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de la betterave industrielle et fourragère, et de la chicorée cultivée pour sa racine, avec le diméthénamide-P.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Betterave industrielle et fourragère*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Légumes et tournesol",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des choux, des navets et du tournesol, avec le diméthénamide-P.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Tournesol*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Semences",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de choux, de navets et de radis cultivés pour produire des semences, avec le diméthénamide-P.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Uniquement sur radis porte graines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1992-10-01",
+   "date_fin": "",
+   "texte": "Date de première autorisation la plus ancienne inscrite dans la base E-Phy pour un herbicide au diméthénamide, le mélange d'origine : le 1er octobre 1992.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "RETIRE;28/04/2007;01/10/1992",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-01-01",
+   "date_fin": "2013-12-31",
+   "texte": "Le diméthénamide-P est inscrit sur la liste européenne des substances autorisées dans les pesticides, d'abord jusqu'au 31 décembre 2013.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 67 (version d'origine) ; inscription par la directive 2003/84/CE",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "1 er janvier 2004 31 décembre 2013 Seules les utilisations comme herbicide peuvent être autorisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-12-22",
+   "date_fin": "",
+   "texte": "L'Union européenne refuse d'inscrire le diméthénamide, mélange d'origine, sur la liste des substances autorisées. Motif : une contamination possible des eaux souterraines par des produits de dégradation non identifiés, au-dessus de 0,1 µg/L.",
+   "source": "Décision 2006/1009/CE de la Commission du 22 décembre 2006, considérant 5 et article premier",
+   "url": "https://publications.europa.eu/resource/celex/32006D1009",
+   "citation": "Le diméthénamide n'est pas inscrit en tant que substance active à l'annexe I de la directive 91/414/CEE.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-04-28",
+   "date_fin": "",
+   "texte": "Retrait de plusieurs herbicides français contenant le mélange d'origine, selon la base E-Phy.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "RETIRE;28/04/2007;01/10/1992",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2007-06-22",
+   "date_fin": "2008-06-22",
+   "texte": "Date limite donnée aux États pour retirer les autorisations des produits contenant le mélange d'origine. Les stocks pouvaient encore être écoulés et utilisés jusqu'au 22 juin 2008 au plus tard.",
+   "source": "Décision 2006/1009/CE de la Commission du 22 décembre 2006, articles 2 et 3",
+   "url": "https://publications.europa.eu/resource/celex/32006D1009",
+   "citation": "soient retirées pour le 22 juin 2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2012-10-05",
+   "date_fin": "2016-10-31",
+   "texte": "Première prolongation du diméthénamide-P, jusqu'au 31 octobre 2016.",
+   "source": "Règlement (UE) n° 823/2012, article premier",
+   "url": "https://publications.europa.eu/resource/celex/32012R0823",
+   "citation": "31 octobre 2016 pour les substances actives […] diméthénamide-P (numéro 67)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2016-07-06",
+   "date_fin": "2017-10-31",
+   "texte": "Deuxième prolongation du diméthénamide-P, jusqu'au 31 octobre 2017.",
+   "source": "Règlement d'exécution (UE) 2016/950, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32016R0950",
+   "citation": "à l'entrée n o 67, «Diméthénamide-P», la date est remplacée par la date du «31 octobre 2017»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-09-20",
+   "date_fin": "2018-10-31",
+   "texte": "Troisième prolongation du diméthénamide-P, jusqu'au 31 octobre 2018.",
+   "source": "Règlement d'exécution (UE) 2017/1511, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32017R1511",
+   "citation": "à l'entrée 67 consacrée au diméthénamide-p, dans la sixième colonne intitulée «Expiration de l'approbation», la date est remplacée par la date du «31 octobre 2018»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-09-24",
+   "date_fin": "2019-10-31",
+   "texte": "Quatrième prolongation du diméthénamide-P, jusqu'au 31 octobre 2019.",
+   "source": "Règlement d'exécution (UE) 2018/1262, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32018R1262",
+   "citation": "entrée 67 consacrée au diméthénamide-p, dans la sixième colonne intitulée «Expiration de l'approbation», la date est remplacée par la date du «31 octobre 2019»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-09-01",
+   "date_fin": "2034-08-31",
+   "texte": "L'autorisation du diméthénamide-P est renouvelée jusqu'au 31 août 2034. Les États doivent porter une attention particulière aux eaux souterraines, notamment à ses produits de dégradation.",
+   "source": "Règlement d'exécution (UE) 2019/1137, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32019R1137",
+   "citation": "à la protection des eaux souterraines, notamment en ce qui concerne les métabolites du diméthénamide-P",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-09-01",
+   "date_fin": "",
+   "texte": "Le renouvellement demande au fabricant des informations sur ce que deviennent les résidus quand l'eau est traitée pour être rendue potable. Le délai est de deux ans après la publication d'un guide européen sur le sujet.",
+   "source": "Règlement d'exécution (UE) 2019/1137, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32019R1137",
+   "citation": "informations confirmatives concernant l'incidence des procédés de traitement des eaux sur la nature des résidus",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Au 23 décembre 2026, des conditions d'emploi protègent les eaux souterraines. Selon l'herbicide, le diméthénamide-P ne doit pas être appliqué plus d'une fois par an, plus d'une année sur deux, ou plus d'une année sur trois sur la même parcelle.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026 (date de l'état de la base)",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "ne pas appliquer ce produit ou tout autre produit contenant du diméthénamide-P plus d'une année sur deux",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₂H₁₈ClNO₂S, la même pour le mélange et pour le diméthénamide-P.",
+   "source": "Sandre, paramètre 1678, fiche consultée le 23 décembre 2026",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1678.xml",
+   "citation": "Substance chimique de formule brute C12H18ClNO2S, de la famille des chloroacétamides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "275,8 g/mol",
+   "source": "FAO/OMS, réunion conjointe sur les résidus de pesticides (JMPR), diméthénamide-P, résidus, 2005",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Evaluation05/2005_Dimethenamid-P1.pdf",
+   "citation": "275.8 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "87674-68-8 pour le mélange, 163515-14-8 pour le diméthénamide-P. Le code Sandre 1678, utilisé pour l'analyse de l'eau, désigne le « diméthénamide total », les deux formes ensemble.",
+   "source": "Sandre, paramètre 1678, fiche consultée le 23 décembre 2026",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1678.xml",
+   "citation": "Mélange des formes énantiomériques R et S en proportion non définie […] Il existe un Isomère S enregistré sous le code CAS n°163515-14-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Environ 1 449 mg/L à 25 °C, valeur mesurée sur le diméthénamide-P.",
+   "source": "FAO/OMS, réunion conjointe sur les résidus de pesticides (JMPR), diméthénamide-P, résidus, 2005",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Evaluation05/2005_Dimethenamid-P1.pdf",
+   "citation": "1449 […] mg/L at 25",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, la persistance du diméthénamide-P est faible à modérée : la moitié disparaît en 8 à 32 jours environ au laboratoire, et en 2 à 35 jours environ en plein champ.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2018, 16(4):5211, tableau 1",
+   "url": "https://doi.org/10.2903/j.efsa.2018.5211",
+   "citation": "Low to moderate persistence Single first‐order (SFO) DT 50 7.7–31.5 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mélange et forme P",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les études de sol montrent que le mélange et le diméthénamide-P se dégradent à une vitesse semblable.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2018, 16(4):5211",
+   "url": "https://doi.org/10.2903/j.efsa.2018.5211",
+   "citation": "the metabolism and degradation rate of racemic dimethenamid and dimethenamid‐P under aerobic conditions in soil are similar",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "La mobilité du diméthénamide-P dans le sol est moyenne à élevée. Celle de ses principaux produits de dégradation est très élevée.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2018, 16(4):5211",
+   "url": "https://doi.org/10.2903/j.efsa.2018.5211",
+   "citation": "Dimethenamid‐P exhibited high to medium mobility in soil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pour le diméthénamide-P lui-même, l'EFSA juge faible la possibilité de dépasser 0,1 µg/L dans les nappes. Elle prévoit en revanche des dépassements pour plusieurs de ses produits de dégradation.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2018, 16(4):5211",
+   "url": "https://doi.org/10.2903/j.efsa.2018.5211",
+   "citation": "The potential for groundwater exposure from the representative uses by dimethenamid‐P above the parametric drinking water limit of 0.1 μg/L was concluded to be low",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Produits de dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, on recherche surtout le diméthénamide ESA et le diméthénamide OXA. En 2022, l'Anses les a jugés « non pertinents » pour l'eau potable. Cet avis porte sur eux, pas sur le diméthénamide.",
+   "source": "Anses, avis 2021-SA-0020-b du 26 janvier 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "le diméthénamide ESA (M656PH027) est considéré comme un métabolite « non pertinent pour les EDCH »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes en Suisse",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2025, le diméthénamide a été mesuré dans 1 station sur 312 du réseau suisse de surveillance des eaux souterraines, sans dépasser 0,1 µg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2025",
+   "url": "https://www.bafu.admin.ch/dam/fr/sd-web/a2v4oGhTCQCw/NAQUA_PSM_Grundwasser_2025.xlsx",
+   "citation": "NAQUA_PSM_fr : Diméthénamide | 312 | 1 | 1 | 0 | 0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2017-01-01",
+   "date_fin": "",
+   "texte": "Le diméthénamide-P est classé nocif en cas d'ingestion (H302) et comme pouvant provoquer une allergie de la peau (H317). Ces mentions décrivent un danger de la substance pure, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (UE) 2015/1221, annexe, applicable au 1er janvier 2017",
+   "url": "https://publications.europa.eu/resource/celex/32015R1221",
+   "citation": "163515-14-8 Acute Tox. 4 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 H302 H317 H400 H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2017-01-01",
+   "date_fin": "",
+   "texte": "Le même règlement classe le diméthénamide-P comme très toxique pour les organismes aquatiques, avec des effets durables (H410).",
+   "source": "Règlement (UE) 2015/1221, annexe, applicable au 1er janvier 2017",
+   "url": "https://publications.europa.eu/resource/celex/32015R1221",
+   "citation": "163515-14-8 Acute Tox. 4 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 H302 H317 H400 H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2019-07-03",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : la Commission conclut en 2019 qu'il n'y a pas lieu de considérer que le diméthénamide-P a ces propriétés.",
+   "source": "Règlement d'exécution (UE) 2019/1137, considérant 9",
+   "url": "https://publications.europa.eu/resource/celex/32019R1137",
+   "citation": "il n'y a pas lieu de considérer que le diméthénamide-P a des propriétés perturbant le système endocrinien",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2005, les experts de la FAO et de l'OMS jugent improbable que le mélange ou le diméthénamide-P provoquent des cancers chez l'être humain.",
+   "source": "FAO/OMS, réunion conjointe sur les résidus de pesticides (JMPR), toxicologie du diméthénamide-P et du mélange, 2005",
+   "url": "https://www.inchem.org/documents/jmpr/jmpmono/v2005pr09.pdf",
+   "citation": "the Meeting concluded that racemic dimethenamid and dimethenamid-P are unlikely to pose a carcinogenic risk to man",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dose journalière admissible fixée par la FAO et l'OMS en 2005 pour les deux formes : jusqu'à 0,07 mg par kilo de poids corporel. C'est la quantité qu'une personne peut absorber chaque jour, toute sa vie, sans effet attendu.",
+   "source": "FAO/OMS, réunion conjointe sur les résidus de pesticides (JMPR), toxicologie du diméthénamide-P et du mélange, 2005",
+   "url": "https://www.inchem.org/documents/jmpr/jmpmono/v2005pr09.pdf",
+   "citation": "0-0.07 mg/kg bw was established for dimethenamid-P and racemic dimethenamid",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'EFSA retient en 2018 une dose journalière admissible plus basse pour le diméthénamide-P : 0,04 mg par kilo de poids corporel et par jour.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2018, 16(4):5211",
+   "url": "https://doi.org/10.2903/j.efsa.2018.5211",
+   "citation": "the appropriate ADI is 0.04 mg/kg bw per day",
+   "fiabilite": "verifie"
+  }
+ ]
+}

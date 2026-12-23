@@ -31,7 +31,8 @@
 >   puis dossiers 08, 02, 05, 07 (à recadrer), 03, 06.
 
 > **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL.** 28 substances
-> validées par Yannick sur 118, aucun brouillon en attente.
+> validées par Yannick sur 118. **Le soir, lot 6 (10 substances) en brouillon, à relire
+> par Yannick** : voir « Lot 6 » en fin de fichier.
 > - **Publication en cours, 13 substances** (pilotes, lots 1 et 2) : construites et
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
@@ -43,7 +44,7 @@
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
 >   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 15
->   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 82 à faire,
+>   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 72 à faire,
 >   4 à trancher, 4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
 >   grouper car elles forcent un refigeage ; PDF Anses 2021-SA-0020-a (terbuméton
@@ -4844,3 +4845,26 @@ métolachlore OXA, terbuméton déséthyl. À reprendre :
   L'absence de fluoration en France est sourcée par un texte de 2008 ;
 - la page d'une substance en valeur de vigilance dit « limite de qualité des pesticides »
   pour l'avant, et signale l'extrapolation d'avant décembre 2020 (§2.12).
+
+### Lot 6 — 23 décembre 2026, en brouillon
+
+Dossier `2026-12-23-5` : ammonium, chlorure de vinyle, chlortoluron, diméthénamide,
+dimétachlore, alachlore ESA, métolachlore NOA 413173, flufénacet, oxadixyl, propyzamide.
+Pages relues, **pas encore validées par Yannick**.
+
+**Méthode changée à sa demande** : les substances voisines vont par deux au même agent, et
+`outils/textes_communs.py` sort d'abord ce que les lots passés ont déjà téléchargé.
+Mesuré : 163 000 tokens par substance en paire, 242 000 pour une substance seule,
+179 000 en moyenne sur le lot (relecture non comprise).
+
+À reprendre :
+- dimétachlore : un avis ECHA du 14/03/2024 proposerait « cancérogène suspecté » (H351).
+  Vu en résultat de recherche, original non lu, rien d'écrit dans la fiche. Lire aussi
+  l'avis Anses 2023-SA-0041-e, qui réviserait sa valeur sanitaire ;
+- alachlore ESA : valeur sanitaire de 50 µg/L (Anses, 2014) ou de 10 (recensement d'août
+  2023 dans le rapport IGAS). Les deux sont écrites, la seconde avec astérisque ;
+- flufénacet : un avis Anses de janvier 2026 sur ses métabolites, signalé, non lu ;
+- chlorure de vinyle, référentiel : ligne sans code SANDRE ni CAS, `seuil_strict` à 0,50
+  alors que l'OMS retient 0,3 µg/L. À grouper avec baryum et plomb (refigeage) ;
+- ammonium : date du passage de 0,5 à 0,10 mg/L en France non établie ;
+- dates à revoir : propyzamide 30/11/2027, chlortoluron 30/06/2028, dimétachlore 31/03/2029.

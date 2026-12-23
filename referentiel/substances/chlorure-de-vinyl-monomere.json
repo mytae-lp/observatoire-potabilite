@@ -1,0 +1,476 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chlorure de vinyl monomère"
+ ],
+ "nom": "Chlorure de vinyle monomère (CVM)",
+ "autres_noms": [
+  "CVM",
+  "Chlorure de vinyle",
+  "Chloroéthylène",
+  "Chloroéthène"
+ ],
+ "le": "le chlorure de vinyle monomère",
+ "du": "du chlorure de vinyle monomère",
+ "question_droit": "Le CVM est-il interdit ?",
+ "titre": "CVM dans l'eau du robinet : limite, origine et carte",
+ "accroche": "PVC ancien, limite, santé",
+ "note_plus": "En France, cette limite se vérifie par des mesures dans l'eau. La règle européenne la définit par un calcul, à partir du plastique.",
+ "voisines": [
+  [
+   "chlorodibromomethane",
+   "Chlorodibromométhane"
+  ],
+  [
+   "dichloromonobromomethane",
+   "Dichloromonobromométhane"
+  ],
+  [
+   "bromoforme",
+   "Bromoforme"
+  ],
+  [
+   "chloroforme",
+   "Chloroforme"
+  ],
+  [
+   "orthophosphates-en-po4",
+   "Orthophosphates (en PO4)"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorure de vinyle monomère (CVM) est un gaz fabriqué par l'industrie. Il sert à faire le PVC : ses molécules s'y accrochent les unes aux autres pour former le plastique.",
+   "source": "Instruction DGS/EA4 n° 2012-366 du 18 octobre 2012, BO Santé n° 2012/11",
+   "url": "https://www.normandie.ars.sante.fr/media/66586/download",
+   "citation": "Le chlorure de vinyle monomère (CVM) est un produit chimique purement synthétique.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il vient soit de certaines canalisations en PVC d'avant 1980, soit d'une pollution de la ressource, par exemple une nappe touchée par des solvants chlorés.",
+   "source": "Instruction DGS/EA4 n° 2012-366 du 18 octobre 2012, BO Santé n° 2012/11",
+   "url": "https://www.normandie.ars.sante.fr/media/66586/download",
+   "citation": "contamination de la ressource en eau, soit d’une migration dans l’eau à partir de certaines conduites",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Encadré dans l'eau : le CVM a sa propre ligne dans la liste des limites de qualité, reprise par l'arrêté du 30 décembre 2022, en vigueur depuis le 1er janvier 2023.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Chlorure de vinyle 0,50 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2009-06-22",
+   "date_fin": "",
+   "texte": "Interdit comme gaz propulseur d'aérosol dans l'Union européenne, pour tout usage. C'est la seule restriction inscrite à son nom dans ce texte.",
+   "source": "Règlement (CE) n° 552/2009 du 22 juin 2009, annexe XVII de REACH, entrée 2, JO L 164 du 26.6.2009 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2009/164/L00007-00031.pdf",
+   "citation": "No está admitido como propulsor de aerosoles para ningún empleo.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Plastique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Environ 95 % de la production mondiale sert à fabriquer du PVC et des plastiques voisins.",
+   "source": "OMS, Vinyl Chloride in Drinking-water, document de base (WHO/SDE/WSH/03.04/119), 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/vinylchloride.pdf",
+   "citation": "About 95% of the world production of vinyl chloride",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une petite part sert à fabriquer des solvants chlorés.",
+   "source": "OMS, Vinyl Chloride in Drinking-water, document de base (WHO/SDE/WSH/03.04/119), 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/vinylchloride.pdf",
+   "citation": "remainder goes into the production of chlorinated solvents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Aérosols (passé)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi de gaz propulseur dans des aérosols : pesticides, médicaments, cosmétiques. L'OMS indique que cet usage est interdit depuis 1974 aux États-Unis et dans d'autres pays.",
+   "source": "OMS (IPCS), Environmental Health Criteria 215, Vinyl chloride, 1999 (inchem.org)",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc215.htm",
+   "citation": "as a propellant in aerosol sprays for a variety of products, such as pesticides, drugs and cosmetics",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Froid (passé)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi de fluide dans des appareils de réfrigération. Cet usage a été abandonné, car le gaz est toxique et inflammable.",
+   "source": "INRS, fiche toxicologique n° 184, Chlorure de vinyle, édition juin 2024",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_184-1.pdf",
+   "citation": "Le chlorure de vinyle a également été utilisé comme fluide frigorigène et comme anesthésiant",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical (passé)",
+   "date": "",
+   "date_fin": "",
+   "texte": "À forte dose, ce gaz endort. Il a été envisagé un temps comme anesthésique, selon l'OMS ; l'INRS écrit qu'il a été utilisé ainsi, puis abandonné.",
+   "source": "OMS (IPCS), Environmental Health Criteria 215, Vinyl chloride, 1999 (inchem.org)",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc215.htm",
+   "citation": "at one time was considered as a possible anaesthetic",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1976-07-27",
+   "date_fin": "",
+   "texte": "La directive 76/769/CEE interdit le CVM comme gaz propulseur d'aérosol, quel que soit l'usage.",
+   "source": "Directive 76/769/CEE du 27 juillet 1976, annexe, point 2, JO L 262 du 27.9.1976 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1976/769/pdfs/eudr_19760769_adopted_en.pdf",
+   "citation": "May not be used as aerosol propellant for",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1978-01-30",
+   "date_fin": "",
+   "texte": "Emballages alimentaires : la directive 78/142/CEE limite à 1 mg par kilo le CVM qui reste dans le plastique fini. Les États doivent l'appliquer au plus tard le 26 novembre 1979.",
+   "source": "Directive 78/142/CEE du 30 janvier 1978, annexe I, JO L 44 du 15.2.1978 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1978/142/pdfs/eudr_19780142_adopted_en.pdf",
+   "citation": "One milligram per kilogram in the final product",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "Eau potable : la directive 98/83/CE fixe 0,5 µg/L. Cette valeur se calcule d'après ce que le plastique au contact de l'eau peut libérer au plus : la directive ne demande pas de mesurer le CVM dans l'eau.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie B, note 1 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "calculated according to specifications of the maximum release from the corresponding polymer in contact with the water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret n° 2001-1220 reprend en droit français la limite européenne pour l'eau. Le CVM y est d'abord évalué par calcul, et mesuré seulement dans des cas particuliers.",
+   "source": "Réponse du ministère de la Santé à la question écrite n° 03053, publiée le 24 avril 2025",
+   "url": "https://www.senat.fr/questions/base/2025/qSEQ250103053.html",
+   "citation": "Dès 2001, les obligations européennes ont été transposées dans la réglementation nationale (décret n° 2001-1220 du 20 décembre 2001).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Date d'application de ce décret pour l'ensemble des limites de qualité, sauf quelques paramètres cités à part. Le CVM n'est pas parmi eux.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, article 4 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "du présent décret sont applicables à compter du 25 décembre 2003",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "L'analyse du CVM dans l'eau devient systématique à la sortie des installations de traitement. Les règles européennes, elles, ne prévoient qu'un calcul.",
+   "source": "Réponse du ministère de la Santé à la question écrite n° 03053, publiée le 24 avril 2025",
+   "url": "https://www.senat.fr/questions/base/2025/qSEQ250103053.html",
+   "citation": "L'analyse du CVM dans l'eau à la sortie des installations de traitement a été rendue systématique dans le cadre du contrôle sanitaire des ARS à partir de 2007.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2012-10-18",
+   "date_fin": "",
+   "texte": "Une instruction du ministère de la Santé organise le repérage des canalisations en PVC antérieures à 1980 où l'eau reste plus de deux jours. Aucune dérogation à la limite n'est possible pour la boisson.",
+   "source": "Instruction DGS/EA4 n° 2012-366 du 18 octobre 2012, BO Santé n° 2012/11",
+   "url": "https://www.normandie.ars.sante.fr/media/66586/download",
+   "citation": "aucune dérogation pour la boisson ne peut être octroyée par le préfet",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-04-29",
+   "date_fin": "",
+   "texte": "Une nouvelle instruction confie ce repérage et les analyses au responsable du réseau. Entre 1 et 2 µg/L en moyenne, le retour sous la limite doit se faire en 1 an au plus ; au-delà du délai, la consommation doit être restreinte.",
+   "source": "Instruction n° DGS/EA4/2020/67 du 29 avril 2020",
+   "url": "https://www.normandie.ars.sante.fr/media/66587/download",
+   "citation": "Au-delà de ces délais, des restrictions de consommation doivent être prononcées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-06-09",
+   "date_fin": "",
+   "texte": "Le ministère de la Santé renvoie toujours à l'instruction de 2020 : sans retour sous la limite dans les délais, la consommation est restreinte et de l'eau potable est mise à disposition.",
+   "source": "Réponse du ministère de la Santé à la question écrite n° 3450, JO du 9 juin 2026 (Assemblée nationale)",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3450.pdf",
+   "citation": "des mesures de restrictions de consommation d'eau doivent être prononcées",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-05-01",
+   "date_fin": "",
+   "texte": "Le règlement (UE) n° 10/2011 garde, pour les plastiques au contact des aliments, 1 mg de CVM par kilo de produit fini. Le CVM ne doit pas être détecté dans l'aliment.",
+   "source": "Règlement (UE) n° 10/2011 du 14 janvier 2011, annexe I, substance 127, JO L 12 du 15.1.2011 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2011/012/L00001-00089.pdf",
+   "citation": "0000075-01-4 Cloruro de vinilo No Sí No ND 1 mg/kg en el producto",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-12-12",
+   "date_fin": "",
+   "texte": "Travail : la directive (UE) 2017/2398 abaisse la limite dans l'air des lieux de travail à 1 partie par million (2,6 mg/m³) sur huit heures. Les États ont jusqu'au 17 janvier 2020. La France appliquait déjà 1 partie par million depuis 2006, selon l'INRS.",
+   "source": "Directive (UE) 2017/2398 du 12 décembre 2017, annexe, JO L 345 du 27.12.2017 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2017/345/L00087-00095.pdf",
+   "citation": "Cloruro de vinilo monómero 200-831-0 75-01-4 2,6 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 sur l'eau potable garde 0,50 µg/L, toujours définie par le calcul de ce que le plastique peut libérer.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "The parametric value of 0,50 μg/l refers to the residual monomer concentration in the water as calculated",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 0,3 µg/L dans l'eau de boisson. Elle demande aussi de rester aussi bas que la technique le permet.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Vinyl chloride (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/vinyl-chloride-fact-sheet-2022.pdf",
+   "citation": "levels should be kept as low as technically feasible",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₂H₃Cl",
+   "source": "OMS, Vinyl Chloride in Drinking-water, document de base (WHO/SDE/WSH/03.04/119), 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/vinylchloride.pdf",
+   "citation": "C2H3Cl",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "62,5 g/mol",
+   "source": "INRS, fiche toxicologique n° 184, Chlorure de vinyle, édition juin 2024",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_184-1.pdf",
+   "citation": "62,5 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "75-01-4",
+   "source": "INRS, fiche toxicologique n° 184, Chlorure de vinyle, édition juin 2024",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_184-1.pdf",
+   "citation": "75-01-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Peu soluble dans l'eau : 1,1 g/L à 25 °C.",
+   "source": "OMS, Vinyl Chloride in Drinking-water, document de base (WHO/SDE/WSH/03.04/119), 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/vinylchloride.pdf",
+   "citation": "Slightly soluble (1.1 g/litre) at 25",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Migration depuis le PVC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les PVC d'avant 1980 peuvent garder bien plus de CVM que les PVC récents. Le passage dans l'eau augmente avec la longueur de canalisation, la température et le temps de contact.",
+   "source": "Instruction DGS/EA4 n° 2012-366 du 18 octobre 2012, BO Santé n° 2012/11",
+   "url": "https://www.normandie.ars.sante.fr/media/66586/download",
+   "citation": "sont ainsi les seuls à pouvoir induire une migration de CVM dans l’eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Durée",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sur un réseau étudié, la teneur dans l'eau doublait entre 24 et 48 heures de contact. Ce passage dans l'eau baisse avec les années, mais pourrait en théorie durer plusieurs siècles.",
+   "source": "Instruction n° DGS/EA4/2020/67 du 29 avril 2020",
+   "url": "https://www.normandie.ars.sante.fr/media/66587/download",
+   "citation": "il est estimé que le relargage de CVM peut encore théoriquement durer plusieurs siècles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Formation dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau souterraine, le CVM peut se former quand deux solvants chlorés, le trichloroéthylène et le tétrachloroéthylène, se dégradent.",
+   "source": "OMS, Vinyl Chloride in Drinking-water, document de base (WHO/SDE/WSH/03.04/119), 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/vinylchloride.pdf",
+   "citation": "reported in groundwater as a degradation product of the chlorinated solvents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité et persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sol ne le retient pas et il rejoint facilement les nappes. Il peut y rester inchangé plusieurs mois, voire plusieurs années.",
+   "source": "OMS, Vinyl Chloride in Drinking-water, document de base (WHO/SDE/WSH/03.04/119), 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/vinylchloride.pdf",
+   "citation": "remain unchanged for several months or even years",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Évaporation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'échappe vite des eaux de surface : la moitié part en 1 à 40 heures environ. Dans l'air, la moitié disparaît en 1 à 4 jours.",
+   "source": "OMS, Vinyl Chloride in Drinking-water, document de base (WHO/SDE/WSH/03.04/119), 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/vinylchloride.pdf",
+   "citation": "from surface waters range from about 1 to 40 h",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule peu dans les organismes aquatiques, selon l'INERIS.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Chlorure de vinyle, version 3, mai 2010",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/75-01-4%20--%20Chlorure%20de%20vinyle%20--%20FDTE.pdf",
+   "citation": "La bioaccumulation du chlorure de vinyle chez les organismes aquatiques sera par conséquent limitée.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "L'Union européenne le classe cancérogène de catégorie 1A (« peut provoquer le cancer », effet avéré chez l'homme) et gaz extrêmement inflammable. Ce classement vise le gaz pur, pas l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "200-831-0 75-01-4 Press. Gas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1987",
+   "date_fin": "",
+   "texte": "Le CIRC le classe « cancérogène pour l'homme » (groupe 1). Il l'avait déjà évalué en 1974 et en 1979. Le lien le mieux établi concerne l'angiosarcome, un cancer du foie. Il citait aussi le cerveau, le poumon et le sang.",
+   "source": "CIRC, monographies, supplément 7, 1987, résumé et évaluation (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/suppl7/vinylchloride.html",
+   "citation": "Vinyl chloride is carcinogenic to humans (Group 1)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "Le volume 100F des monographies confirme ce classement en groupe 1.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "000075-01-4 Vinyl chloride 1 Sup 7, 97, 100F 2012",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les preuves chez l'homme viennent d'ouvriers qui en respiraient de fortes concentrations. Selon l'OMS, plus l'exposition montait, plus les cancers du foie étaient fréquents ; elle ne voit pas de lien fort avec les autres cancers.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Vinyl chloride (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/vinyl-chloride-fact-sheet-2022.pdf",
+   "citation": "from industrial populations exposed to high concentrations via the inhalation route",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "Par l'eau du robinet, un excès de cancers est calculé à partir d'essais sur l'animal. En 2012, le ministère de la Santé notait qu'aucune association n'avait été établie entre des cancers du foie et la consommation d'eau du robinet.",
+   "source": "Instruction DGS/EA4 n° 2012-366 du 18 octobre 2012, BO Santé n° 2012/11",
+   "url": "https://www.normandie.ars.sante.fr/media/66586/download",
+   "citation": "d’angiosarcomes ou de carcinomes hépatocellulaires et une consommation d’eau du robinet",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez des ouvriers fortement exposés, l'INRS décrit une « maladie du chlorure de vinyle » : fatigue, os des doigts détruits, troubles de la circulation, atteinte du foie.",
+   "source": "INRS, fiche toxicologique n° 184, Chlorure de vinyle, édition juin 2024",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_184-1.pdf",
+   "citation": "atteinte trophique cutanée et osseuse caractérisée par une destruction des os des doigts",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1972-11-09",
+   "date_fin": "",
+   "texte": "Travail : un tableau des maladies professionnelles, le n° 52, est créé pour les affections dues au CVM. Il couvre notamment l'angiosarcome et la destruction des os du bout des doigts.",
+   "source": "INRS, tableau n° 52 du régime général (mis à jour par le décret du 24 septembre 2026)",
+   "url": "https://www.inrs.fr/publications/bdd/mp/tableau.html?refINRS=RG%2052",
+   "citation": "Date de création : Décret du 9 novembre 1972",
+   "fiabilite": "verifie"
+  }
+ ]
+}

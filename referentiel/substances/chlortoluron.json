@@ -1,0 +1,437 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chlortoluron"
+ ],
+ "nom": "Chlortoluron",
+ "autres_noms": [
+  "Chlorotoluron",
+  "3-(3-chloro-p-tolyl)-1,1-diméthylurée"
+ ],
+ "le": "le chlortoluron",
+ "du": "du chlortoluron",
+ "question_droit": "Le chlortoluron est-il interdit en France ?",
+ "titre": "Chlortoluron dans l'eau du robinet : limite, statut",
+ "accroche": "Herbicide des céréales, limite, statut",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ],
+  [
+   "metazachlore",
+   "Métazachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlortoluron, ou chlorotoluron, est un désherbant de synthèse de la famille des urées substituées, employé sur les céréales d'hiver.",
+   "source": "OMS, document de fond « Chlorotoluron in drinking-water », 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorotoluron.pdf",
+   "citation": "herbicide widely used to control annual grasses and broad-leaved weeds in winter cereals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des traitements agricoles : c'est une substance active de pesticide, appliquée sur les parcelles avant la levée de la céréale ou peu après.",
+   "source": "OMS, directives de qualité pour l'eau de boisson, fiche « Chlorotoluron »",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/chlorotoluron-chemical-fact-sheet.pdf",
+   "citation": "is a preemergence or early postemergence herbicide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé comme herbicide dans l'Union européenne jusqu'au 30 juin 2028, par prolongation : le réexamen de la substance n'est pas terminé.",
+   "source": "Règlement d'exécution (UE) 2026/1421 du 30 juin 2026, annexe",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1421/oj",
+   "citation": "consacrée au chlorotoluron, dans la sixième colonne, intitulée «Expiration de l’approbation», la date est remplacée par la date du «30 juin 2028»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, dix herbicides au chlortoluron restent autorisés au 23 décembre 2026, tous réservés aux professionnels.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Professionnel;;;;chlorotoluron (Chlorotoluron) 500.0 g/L;Herbicide;Suspension concentrée;AUTORISE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Blé et orge",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du blé et de l'orge d'hiver. C'est son usage principal.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Blé*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Seigle et triticale",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du seigle d'hiver, du triticale et de l'épeautre, avec certains produits seulement.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Uniquement sur blé d'hiver, triticale et épeautre.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Semences",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de graminées fourragères et de lupin, quand ils sont cultivés pour produire des semences.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Autorisé uniquement sur lupin porte graine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Quantités vendues",
+   "date": "",
+   "date_fin": "",
+   "texte": "1 481 tonnes vendues en France en 2024. Il fait partie des cinq substances les plus vendues parmi celles classées cancérogènes, mutagènes ou toxiques pour la reproduction de catégorie 2.",
+   "source": "Ministère de la transition écologique (SDES), ventes de produits phytosanitaires en 2024, juillet 2026",
+   "url": "https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/20260817-essentiel_ventes_2024_sdes.pdf",
+   "citation": "le chlorotoluron (1 481 t)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1971-12-01",
+   "date_fin": "",
+   "texte": "Date de première autorisation la plus ancienne inscrite dans la base E-Phy pour un herbicide au chlortoluron : le 1er décembre 1971.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "RETIRE;01/11/1991;01/12/1971",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'Organisation mondiale de la santé fixe une valeur guide de 30 µg/L dans l'eau de boisson, sur une évaluation de 1993. C'est un repère de santé, pas la limite qui s'applique en France.",
+   "source": "OMS, directives de qualité pour l'eau de boisson, fiche « Chlorotoluron »",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/chlorotoluron-chemical-fact-sheet.pdf",
+   "citation": "Guideline value 0.03 mg/l (30",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-03-01",
+   "date_fin": "2016-02-28",
+   "texte": "Première inscription sur la liste européenne des substances autorisées dans les pesticides, jusqu'au 28 février 2016, et seulement comme herbicide.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 102 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "1 er mars 2006 28 février 2016 PARTIE A Seules les utilisations en tant qu'herbicide peuvent être autorisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-03-01",
+   "date_fin": "",
+   "texte": "Les États doivent porter une attention particulière aux eaux souterraines dans les régions sensibles par leur sol ou leur climat.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 102 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "attention particulière à la protection des eaux souterraines, lorsque la substance active est utilisée dans des régions sensibles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2015-04-01",
+   "date_fin": "",
+   "texte": "Inscrit sur la liste européenne des substances dont on envisage le remplacement, car il remplit les critères de substance persistante et toxique.",
+   "source": "Règlement d'exécution (UE) 2015/408 du 11 mars 2015, considérant 6",
+   "url": "https://publications.europa.eu/resource/celex/32015R0408",
+   "citation": "amitrole, bifenthrine, bromuconazole, chlorotoluron (stéréochimie non définie), composés de cuivre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2016-02-29",
+   "date_fin": "2026-08-15",
+   "texte": "Autorisation maintenue par huit prolongations successives, la dernière jusqu'au 15 août 2026.",
+   "source": "Règlement d'exécution (UE) 2026/1421 du 30 juin 2026, considérant 5",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1421/oj",
+   "citation": "L’approbation du chlorotoluron a été prorogée à huit reprises, en dernier lieu par le règlement d’exécution (UE) 2023/1757, jusqu’au 15 août 2026.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-07-27",
+   "date_fin": "",
+   "texte": "Le chlortoluron figure parmi les polluants suivis pour juger l'état écologique des rivières et des lacs. Norme : 0,1 µg/L en moyenne annuelle. Elle vaut pour les eaux de surface, pas pour l'eau du robinet.",
+   "source": "Arrêté du 27 juillet 2018, tableau 44 (JO du 30 août 2018)",
+   "url": "https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/am_27_07_18_methodes.pdf",
+   "citation": "1136 Chlortoluron X X X X X X X X X X X X 0,1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-11-26",
+   "date_fin": "",
+   "texte": "Le Parlement européen demande à la Commission de revenir sur la prolongation de l'autorisation, en visant surtout le chlortoluron. La Commission répond que la loi l'oblige à prolonger tant que le réexamen n'est pas fini.",
+   "source": "Commission européenne, suite donnée à la résolution du Parlement européen du 26 novembre 2020, SP(2021)129",
+   "url": "https://data.europarl.europa.eu/distribution/doc/SP-2021-129-TA-9-2020-0325_fr.docx",
+   "citation": "oblige la Commission à prolonger la période d’approbation des substances concernées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-07-21",
+   "date_fin": "2028-06-30",
+   "texte": "Neuvième prolongation, jusqu'au 30 juin 2028. Le renouvellement est demandé depuis février 2013.",
+   "source": "Règlement d'exécution (UE) 2026/1421 du 30 juin 2026, considérant 25 et annexe",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1421/oj",
+   "citation": "La demande de renouvellement de l’approbation de la substance active «chlorotoluron» a été soumise le 26 février 2013",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Au 23 décembre 2026, tous les produits autorisés portent une restriction sur les sols drainés artificiellement, pour protéger la vie aquatique. Pour la plupart, l'emploi y est interdit toute l'année ; pour trois, il l'est en automne, et au printemps si le sol contient au moins 45 % d'argile.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "ne pas appliquer ce produit sur sols artificiellement drainés ayant une teneur en argile supérieure ou égale à 45 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₀H₁₃ClN₂O",
+   "source": "PubChem, base du NIH (États-Unis)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/27375",
+   "citation": "C10H13ClN2O",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "212,67 g/mol",
+   "source": "PubChem, base du NIH (États-Unis)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/27375",
+   "citation": "212.67",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "15545-48-9",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 102 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "15545-48-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "70 mg/L à 20 °C, selon l'Organisation mondiale de la santé.",
+   "source": "OMS, document de fond « Chlorotoluron in drinking-water », 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorotoluron.pdf",
+   "citation": "70 mg/litre at 20",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau, autre valeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "76 mg/L à 20 °C, à pH 7, selon une base universitaire britannique qui reprend le dossier européen.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/151.htm",
+   "citation": "Solubility - In water at 20 °C at pH 7 (mg l⁻¹) 76.0",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,29 selon l'Organisation mondiale de la santé. Ce nombre indique l'affinité de la molécule pour les graisses plutôt que pour l'eau.",
+   "source": "OMS, document de fond « Chlorotoluron in drinking-water », 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorotoluron.pdf",
+   "citation": "2.29",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, la moitié disparaît en plusieurs mois au laboratoire. En plein champ, après un traitement de printemps, il faut 30 à 40 jours, et davantage en automne.",
+   "source": "OMS, document de fond « Chlorotoluron in drinking-water », 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorotoluron.pdf",
+   "citation": "with a half-life of 30-40 days; dissipation was slower in autumn",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance, autres valeurs",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une base universitaire britannique, qui reprend un dossier européen plus récent, donne des durées plus courtes : 33,5 jours au laboratoire et 12,5 jours en plein champ.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/151.htm",
+   "citation": "DT₅₀ (field) 12.5",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Organisation mondiale de la santé le dit mobile dans le sol dans sa fiche, et légèrement mobile dans son document de fond. Elle juge probable qu'il atteigne les rivières après un traitement.",
+   "source": "OMS, document de fond « Chlorotoluron in drinking-water », 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorotoluron.pdf",
+   "citation": "Chlorotoluron is slightly mobile in soil and likely to reach surface waters following agricultural application.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se dégrade lentement dans l'eau : la moitié disparaît en 120 jours environ dans une eau de rivière et 80 jours dans une eau d'étang. Il donne surtout le chlortoluron desméthyl.",
+   "source": "OMS, document de fond « Chlorotoluron in drinking-water », 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorotoluron.pdf",
+   "citation": "half-lives of approximately 120 and 80 days were reported for river and pond water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes en France",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "En 2011, le BRGM le mesure dans 1,9 % des analyses d'eaux souterraines de métropole, avec un maximum de 0,37 µg/L.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des substances présentes dans les eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "Chlortoluron 1136 15545-48-9 1,9% 0,37",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes en Suisse",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2025, il a été mesuré dans 6 stations sur 529 du réseau suisse de surveillance des eaux souterraines, dont une au-dessus de 0,1 µg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2025",
+   "url": "https://www.bafu.admin.ch/dam/fr/sd-web/a2v4oGhTCQCw/NAQUA_PSM_Grundwasser_2025.xlsx",
+   "citation": "NAQUA_PSM_fr : Chlortoluron | | 529 | 6 | 4 | 1 | 0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classé « susceptible de provoquer le cancer » (H351) et « susceptible de nuire au fœtus » (H361d), deux classements de catégorie 2, et très toxique pour les organismes aquatiques (H410). Ces mentions décrivent un danger de la substance, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "chlorotoluron (ISO); 239-592-2 15545-48-9 Carc. 2 H351 … H361d Wng H361d",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2015-04-01",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : en 2015, un règlement le considère comme perturbateur endocrinien, selon des critères provisoires. La Commission a précisé ensuite que ces critères ne sont plus valables.",
+   "source": "Règlement d'exécution (UE) 2015/408 du 11 mars 2015, considérant 9",
+   "url": "https://publications.europa.eu/resource/celex/32015R0408",
+   "citation": "les substances actives chlorotoluron (stéréochimie non définie), dimoxystrobine, époxiconazole, molinate, profoxydime, tépraloxydim et thiaclopride doivent être considérées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-06-30",
+   "date_fin": "",
+   "texte": "Avec les critères actuels, l'évaluation n'est pas close. L'EFSA a demandé en juin 2024 des informations complémentaires, à remettre au plus tard le 18 décembre 2026. Fin juin 2026, elles n'avaient pas été communiquées.",
+   "source": "Règlement d'exécution (UE) 2026/1421 du 30 juin 2026, considérant 25",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1421/oj",
+   "citation": "que le demandeur doit fournir au plus tard le 18 décembre 2026 et qui n’ont pas encore été communiquées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez la souris, de fortes doses pendant deux ans ont augmenté les tumeurs du rein des mâles. Une étude de deux ans chez le rat n'a pas montré d'effet cancérogène. L'Organisation mondiale de la santé ne relève pas d'atteinte des gènes.",
+   "source": "OMS, directives de qualité pour l'eau de boisson, fiche « Chlorotoluron »",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/chlorotoluron-chemical-fact-sheet.pdf",
+   "citation": "kidneys of male mice given high doses for 2 years",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dose journalière tolérable selon l'Organisation mondiale de la santé : 11,3 µg par kilo de poids corporel. C'est la quantité qu'une personne peut absorber chaque jour, toute sa vie, sans effet attendu.",
+   "source": "OMS, directives de qualité pour l'eau de boisson, fiche « Chlorotoluron »",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/chlorotoluron-chemical-fact-sheet.pdf",
+   "citation": "derived from a NOAEL of 11.3 mg/kg body weight per day for systemic effects in a 2-year feeding study in mice",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une base universitaire britannique, qui reprend le dossier européen, donne une dose journalière admissible plus haute : 0,04 mg par kilo de poids corporel, soit 40 µg.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/151.htm",
+   "citation": "ADI - Acceptable Daily Intake (mg kg⁻¹ bw day⁻¹) 0.04",
+   "fiabilite": "a_verifier"
+  }
+ ]
+}

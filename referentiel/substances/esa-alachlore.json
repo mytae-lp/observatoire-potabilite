@@ -1,0 +1,463 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "ESA alachlore"
+ ],
+ "nom": "Alachlore ESA",
+ "autres_noms": [
+  "ESA alachlore",
+  "Alachlor ESA",
+  "Acide éthanesulfonique de l'alachlore"
+ ],
+ "le": "l'alachlore ESA",
+ "du": "de l'alachlore ESA",
+ "question_droit": "L'alachlore est-il interdit ?",
+ "titre": "Alachlore ESA dans l'eau du robinet : seuil, carte",
+ "accroche": "Origine, seuil, valeur sanitaire",
+ "note_plus": "C'est une valeur indicative, pas une limite de qualité : l'Anses classe l'alachlore ESA « non pertinent » depuis le 30 janvier 2019.",
+ "voisines": [
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ],
+  [
+   "chloridazone-methyl-desphenyl",
+   "Chloridazone méthyl desphényl"
+  ],
+  [
+   "chloridazone-desphenyl",
+   "Chloridazone desphényl"
+  ],
+  [
+   "chlorothalonil-r417888",
+   "Chlorothalonil R417888"
+  ],
+  [
+   "oxa-metolachlore",
+   "Métolachlore OXA"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un métabolite, c'est-à-dire un produit de dégradation, de l'alachlore, un désherbant. À ne pas confondre avec l'alachlore OXA, un autre métabolite, que l'Anses a classé autrement.",
+   "source": "Sandre, fiche du paramètre 6800 « Alachlor ESA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6800.xml",
+   "citation": "Métabolite du paramètre Alachlore de code Sandre n°1101",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'alachlore épandu sur les champs se dégrade sous l'action d'organismes vivants : l'ESA est l'un des produits qui se forment alors.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Formation de l’alachlore ESA et de l’alachlore OXA par biodégradation de l’alachlore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-05",
+   "date_fin": "",
+   "texte": "L'alachlore ESA est classé « non pertinent » en France. Il n'est donc pas jugé comme un pesticide dans l'eau du robinet : la limite de qualité des pesticides ne s'applique pas à lui.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "ESA alachlore […] MÉTABOLITES NON PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère est interdite. Au 23 décembre 2026, l'alachlore n'est pas inscrit parmi les substances autorisées en Europe. L'interdiction porte sur le désherbant, pas sur l'ESA, qui se forme quand le désherbant se dégrade.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Alachlor;15972-60-8;NON_INSCRITE;alachlore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs et soja",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "L'alachlore ESA n'a pas d'usage propre. La molécule mère, l'alachlore, désherbait en France le maïs et le soja. Cet usage a pris fin.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques : alachlore, 5 mars 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/15972-60-8%20--%20ALACHLORE%20--%20FTE.pdf",
+   "citation": "L’usage de l’alachlore en tant qu’herbicide (dicotylédones et graminées) est autorisé pour les cultures présentées ci-après : - maïs ; - soja.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mélanges pour le maïs",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "La molécule mère était aussi vendue mélangée à un autre désherbant, la pendiméthaline, pour le maïs.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques : alachlore, 5 mars 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/15972-60-8%20--%20ALACHLORE%20--%20FTE.pdf",
+   "citation": "l’alachlore est également commercialisé en France en mélange avec de la pendiméthaline",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Arachide et zones non cultivées",
+   "date": "2016-09",
+   "date_fin": "",
+   "texte": "Aux États-Unis, la molécule mère a servi sur le maïs, le soja et l'arachide, et pour désherber des zones non agricoles.",
+   "source": "Département de la santé du Minnesota (États-Unis), « Alachlor and Drinking Water », septembre 2016",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/docs/guidance/gw/alachlorinfo.pdf",
+   "citation": "used on crops such as corn, soybeans, and peanuts. It is also used for general weed control in areas not used for farming",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1968-12-01",
+   "date_fin": "",
+   "texte": "Première autorisation en France d'un produit contenant de l'alachlore, la molécule mère, d'après le catalogue officiel.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "alachlore (Alachlor) 480.0 g/L;Herbicide;Concentré émulsionnable;RETIRE;28/04/2007;01/12/1968",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-12-18",
+   "date_fin": "",
+   "texte": "La Commission refuse d'inscrire l'alachlore parmi les substances autorisées. Elle cite des métabolites attendus dans les nappes au-dessus de 0,1 µg/L et un effet cancérogène qu'elle ne peut pas exclure pour l'alachlore.",
+   "source": "Décision 2006/966/CE de la Commission, 18 décembre 2006 (JO L 397, 30.12.2006), version anglaise",
+   "url": "https://eur-lex.europa.eu/eli/dec/2006/966/oj",
+   "citation": "Alachlor shall not be included as active substance in Annex I to Directive 91/414/EEC.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-04-28",
+   "date_fin": "",
+   "texte": "Date de retrait enregistrée pour la moitié des produits à l'alachlore du catalogue officiel français. D'autres l'ont été plus tôt, quelques-uns plus tard.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "alachlore (Alachlor) 480.0 g/L;Herbicide;Concentré émulsionnable;RETIRE;28/04/2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2007-06-18",
+   "date_fin": "",
+   "texte": "Date limite pour retirer les autorisations de l'alachlore dans tous les États membres.",
+   "source": "Décision 2006/966/CE de la Commission, 18 décembre 2006 (JO L 397, 30.12.2006), version anglaise",
+   "url": "https://eur-lex.europa.eu/eli/dec/2006/966/oj",
+   "citation": "alachlor are withdrawn by 18 June 2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-06-18",
+   "date_fin": "",
+   "texte": "Fin du délai le plus long que les États pouvaient accorder pour écouler les stocks d'alachlore.",
+   "source": "Décision 2006/966/CE de la Commission, 18 décembre 2006 (JO L 397, 30.12.2006), version anglaise",
+   "url": "https://eur-lex.europa.eu/eli/dec/2006/966/oj",
+   "citation": "shall be as short as possible and shall expire not later than 18 June 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2008-12-31",
+   "date_fin": "",
+   "texte": "L'alachlore figure parmi les trente substances dont le gouvernement annonce le retrait achevé à cette date, dans le cadre du plan Ecophyto.",
+   "source": "Assemblée nationale, réponse à la question écrite n° 47718, publiée le 16 mars 2010",
+   "url": "https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE47718.pdf",
+   "citation": "Elle a été finalisée le 31 décembre 2008 par le retrait du marché des produits phytosanitaires contenant au moins l'une de ces substances actives. […] actives suivantes : alachlore",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2014-01-02",
+   "date_fin": "",
+   "texte": "L'Anses fixe une valeur sanitaire maximale de 50 µg/L pour l'alachlore ESA. C'est un repère de santé, pas une limite légale. Un recensement plus récent donne un autre chiffre, 10 µg/L.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "142363-53-9 0,0157 oui rat (90 jours) DMENO = 157 10 000 50 [e] […] Avis du 2 janvier 2014 de l’Anses relatif à la détermination de valeurs sanitaires maximales (VMAX)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-08-28",
+   "date_fin": "",
+   "texte": "Un recensement des valeurs de l'Anses, repris dans un rapport d'inspection, indique 10 µg/L pour l'alachlore ESA, et non 50. L'avis qui expliquerait cet écart n'a pas été retrouvé.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "Recensement fait au 28 août 2023 […] Alachlore ESA 10 Non Pertinent",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2016-06",
+   "date_fin": "",
+   "texte": "Le Minnesota, aux États-Unis, publie un repère sanitaire de 50 µg/L pour l'alachlore ESA, dans le cas d'une exposition de longue durée.",
+   "source": "Département de la santé du Minnesota (États-Unis), résumé toxicologique « Alachlor ESA and Alachlor OXA », juin 2016",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/docs/guidance/gw/alachloresaoxa.pdf",
+   "citation": "Chronic Non-Cancer Risk Assessment Advice (nRAAChronic) = 50 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "L'Anses classe l'alachlore ESA « non pertinent » pour l'eau potable. Dans le même avis, l'alachlore OXA est classé « pertinent » : les deux ne se confondent pas.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "l’alachlore ESA est considéré comme un métabolite « non pertinent pour les EDCH »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-12-18",
+   "date_fin": "",
+   "texte": "Une instruction du ministère de la Santé fait entrer le tri « pertinent » ou « non pertinent » dans la pratique. Jusque-là, tous les métabolites étaient comptés comme pertinents. Les non pertinents n'ont plus de limite de qualité, mais une « valeur de vigilance » de 0,9 µg/L.",
+   "source": "Instruction n° DGS/EA4/2020/177 du 18 décembre 2020 (copie diffusée par l'ARS Centre-Val de Loire)",
+   "url": "https://www.centre-val-de-loire.ars.sante.fr/media/72332/download",
+   "citation": "Jusqu’à présent, tous les métabolites de pesticides étaient considérés par défaut comme pertinents dans les EDCH […] de 0,9 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Un arrêté inscrit 0,9 µg/L comme « valeur indicative » pour chaque métabolite non pertinent. Ce n'est pas une limite de qualité.",
+   "source": "Arrêté du 11 janvier 2007 modifié par l'arrêté du 30 décembre 2022, annexe I, partie III (texte consolidé, AIDA-Ineris)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Métabolites de pesticides non pertinents (1) , par substance individuelle 0,9 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Un arrêté fixe à 0,9 µg/L la valeur seuil nationale de l'alachlore ESA pour juger l'état des nappes. Elle ne s'applique pas à l'eau du robinet.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, Ineris)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "6800 142363-53-9 Alachlore ESA (3) 0,9 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-10-31",
+   "date_fin": "",
+   "texte": "Le Danemark applique 0,10 µg/L à chaque produit de dégradation des pesticides, même jugé non pertinent. L'alachlore ESA figure dans sa liste de contrôle obligatoire.",
+   "source": "Danemark, arrêté BEK n° 1272 du 31 octobre 2025 sur la qualité de l'eau, annexes 1 et 2 (texte danois)",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Ikkerelevante nedbrydningspro-  µg/L 0,10 […] Alachlor ESA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-03-13",
+   "date_fin": "",
+   "texte": "L'Allemagne classe l'alachlore ESA « non pertinent ». Elle lui applique une valeur d'orientation de 3 µg/L, qui n'est pas une limite légale.",
+   "source": "Umweltbundesamt (Allemagne), valeurs d'orientation pour les métabolites non pertinents, 13 mars 2026",
+   "url": "https://www.umweltbundesamt.de/system/files/document/GOW-Liste_Pestizid_nrM-20260313.pdf",
+   "citation": "2-[(2,6-Diethylphenyl)(methoxymethyl)-amino]-2- 3,0 subchronische Studie vorhanden",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "Une directive fixe une norme européenne des métabolites non pertinents dans les nappes : 1 µg/L chacun par défaut, 5 µg/L au plus si l'État le justifie. Elle prend effet le 22 décembre 2027 et ne vise pas l'eau du robinet.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026 (JO L, 20.4.2026), annexe I modifiée de la directive 2006/118/CE",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj/fra",
+   "citation": "substances numérotées de 3 à 8 à l’annexe I de la présente directive prennent effet à compter du 22 décembre 2027 […] norme de qualité par défaut de 1 μg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₄H₂₁NO₅S",
+   "source": "Sandre, fiche du paramètre 6800 « Alachlor ESA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6800.xml",
+   "citation": "Substance chimique de formule brute C14H21NO5S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "315,39 g/mol",
+   "source": "PubChem (NIH, États-Unis), composé 115236",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/115236",
+   "citation": "315.39",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "142363-53-9",
+   "source": "Sandre, fiche du paramètre 6800 « Alachlor ESA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6800.xml",
+   "citation": "142363-53-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Famille chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un acide sulfonique, d'où son nom : ESA vient de l'anglais « ethanesulfonic acid ».",
+   "source": "Département de la santé du Minnesota (États-Unis), résumé toxicologique « Alachlor ESA and Alachlor OXA », juin 2016",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/docs/guidance/gw/alachloresaoxa.pdf",
+   "citation": "Alachlor ethanesulfonic acid",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "1996",
+   "date_fin": "",
+   "texte": "Dans le Midwest des États-Unis, 303 puits analysés : l'alachlore ESA y a été détecté presque 10 fois plus souvent que l'alachlore, et à des concentrations bien plus élevées.",
+   "source": "USGS (États-Unis), Kolpin et al., pesticides et métabolites dans les nappes peu profondes du Midwest, 1996 (résumé)",
+   "url": "https://pubs.usgs.gov/publication/70018834",
+   "citation": "837 water-quality samples from 303 wells across the Midwest […] was detected almost 10 times as frequently and at much higher concentrations than its parent compound alachlor",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "1995",
+   "date_fin": "",
+   "texte": "Dans l'Iowa, aux États-Unis, c'était le composé le plus souvent trouvé : 65,1 % des 106 puits communaux analysés à l'été 1995.",
+   "source": "USGS (États-Unis), herbicides et produits de dégradation dans les eaux souterraines de l'Iowa, 1995 (résumé)",
+   "url": "https://pubs.usgs.gov/publication/70019819",
+   "citation": "106 municipal wells sampled during the summer of 1995 […] alachlor ethanesulfonic acid was the most frequently detected compound (65.1%)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les rivières",
+   "date": "1996",
+   "date_fin": "",
+   "texte": "Dans le Mississippi, l'alachlore ESA a été mesuré entre 0,2 et 1,5 µg/L, soit plus que l'alachlore lui-même.",
+   "source": "USGS (États-Unis), Thurman et al., alachlore et son métabolite sulfoné dans les rivières et réservoirs du Midwest (résumé)",
+   "url": "https://pubs.usgs.gov/publication/70019362",
+   "citation": "ESA also was detected in the Mississippi River from the mouth to the headwaters at concentrations of 0.2-1.5 […] exceeding the concentration of alachlor",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2013",
+   "date_fin": "2016",
+   "texte": "En Allemagne, 320 des 351 points suivis dans les nappes ne montraient pas de trace mesurable d'alachlore ESA. Seuls deux Länder l'avaient recherché.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "Alachlorsulfonsäure 2 351 320",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Après l'arrêt",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "Au Minnesota, l'alachlore n'est plus détecté dans les nappes depuis 2012, alors que ses produits de dégradation le sont encore dans tout l'État.",
+   "source": "Département de la santé du Minnesota (États-Unis), « Alachlor and Drinking Water », septembre 2016",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/docs/guidance/gw/alachlorinfo.pdf",
+   "citation": "has not detected alachlor in groundwater since 2012. […] Alachlor's degradates are detected throughout the state's groundwater and surface water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "D'après quatre essais, l'Anses considère que l'alachlore ESA n'abîme pas les gènes.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "le métabolite alachlore ESA a été considéré comme ni mutagène, ni génotoxique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "L'alachlore provoque des tumeurs chez le rat. Pour l'ESA, aucune étude de cancer n'a été menée, mais d'autres essais n'ont pas montré qu'il agisse de la même façon.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "aucune preuve n’indique que l’alachlore ESA pourrait partager un mode d’action similaire avec la substance active",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "L'Anses n'a trouvé aucune étude consacrée à un effet de l'alachlore ESA sur les hormones. La question n'est donc pas tranchée.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "aucune étude dédiée à la recherche d’un potentiel de perturbation endocrinienne de l’alachlore ESA n’a été mise en évidence",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016-06",
+   "date_fin": "",
+   "texte": "Chez le rat, à forte dose, l'effet retenu porte sur le sang : moins de globules rouges, anémie. C'est de cette étude que part le repère du Minnesota.",
+   "source": "Département de la santé du Minnesota (États-Unis), résumé toxicologique « Alachlor ESA and Alachlor OXA », juin 2016",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/docs/guidance/gw/alachloresaoxa.pdf",
+   "citation": "decreased erythrocyte counts; hemolytic anemia",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-11-21",
+   "date_fin": "",
+   "texte": "Le CIRC classe l'alachlore, la molécule mère, « cancérogène probable » (groupe 2A). Ce classement ne porte pas sur l'alachlore ESA.",
+   "source": "Cattley et al., Lancet Oncology, 2025 : résumé du groupe de travail du CIRC, monographie vol. 140 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729129",
+   "citation": "Atrazine and alachlor were each classified as “probably carcinogenic to humans” (Group 2A)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "La molécule mère, l'alachlore, est classée « susceptible de provoquer le cancer » (catégorie 2). Ce classement porte sur le désherbant, pas sur l'ESA.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "240-110-8 15972-60-8 Carc. 2 H351",
+   "fiabilite": "verifie"
+  }
+ ]
+}

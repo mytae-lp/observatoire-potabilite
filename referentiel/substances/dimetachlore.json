@@ -1,0 +1,419 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Dimétachlore"
+ ],
+ "nom": "Dimétachlore",
+ "autres_noms": [
+  "Diméthachlore",
+  "2-chloro-N-(2,6-diméthylphényl)-N-(2-méthoxyéthyl)acétamide"
+ ],
+ "le": "le dimétachlore",
+ "du": "du dimétachlore",
+ "question_droit": "Le dimétachlore est-il interdit en France ?",
+ "titre": "Dimétachlore dans l'eau du robinet : limite, statut",
+ "accroche": "Colza, autorisation, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ],
+  [
+   "metazachlore",
+   "Métazachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le dimétachlore, aussi écrit diméthachlore, est un désherbant de synthèse de la famille des chloroacétamides, employé surtout sur le colza.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "Chloracetamide Winterraps",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des traitements agricoles : c'est une substance active de pesticide, appliquée sur les parcelles du semis aux premières feuilles.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "15205901;Crucifères oléagineuses*Désherbage;02/08/2024;00;14;Autorisé",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé comme herbicide dans l'Union européenne jusqu'au 31 mars 2029, par prolongation : le réexamen de la substance n'est pas terminé.",
+   "source": "Règlement d'exécution (UE) 2026/1826, article premier, annexe et considérant 29",
+   "url": "https://publications.europa.eu/resource/celex/32026R1826",
+   "citation": "à la ligne 284 concernant le diméthachlore, dans la sixième colonne intitulée «Expiration de l’approbation», la date est remplacée par celle du «31 mars 2029»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, des herbicides au dimétachlore restent autorisés au 23 décembre 2026, tous réservés aux professionnels.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Professionnel;;;;diméthachlore (Dimethachlor) 500.0 g/L;Herbicide;Concentré émulsionnable;AUTORISE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Colza",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du colza et des autres crucifères cultivées pour leur huile. C'est son usage principal.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Crucifères oléagineuses*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chanvre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du chanvre, seulement quand il est cultivé pour produire des semences.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Autorisé uniquement sur chanvre porte-graines.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Moment et dose",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une seule application par culture, du semis aux toutes premières feuilles. Sur colza, la dose est limitée à 750 g par hectare sur trois ans.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Autorisé uniquement pour une dose maximale de 750 g de diméthachlore/ha sur une période de 3 ans.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1977-12-01",
+   "date_fin": "",
+   "texte": "Date de première autorisation la plus ancienne inscrite dans la base E-Phy pour un herbicide au dimétachlore : le 1er décembre 1977.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "RETIRE;01/11/1987;01/12/1977",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2010-01-01",
+   "date_fin": "2019-12-31",
+   "texte": "Première inscription sur la liste européenne des substances autorisées dans les pesticides, jusqu'au 31 décembre 2019.",
+   "source": "Directive 2009/77/CE, article 4 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32009L0077",
+   "citation": "La présente directive entre en vigueur le 1 er janvier 2010.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2010-01-01",
+   "date_fin": "",
+   "texte": "L'autorisation est soumise à une dose maximale : 1 kg par hectare tous les trois ans, et seulement comme herbicide.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 284 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "Seules les utilisations en tant qu’herbicide, appliqué à raison de 1 kg/ha maximum tous les trois ans, peuvent être autorisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2010-01-01",
+   "date_fin": "",
+   "texte": "Les États doivent veiller aux eaux souterraines dans les régions sensibles. Une surveillance doit y être mise en place, s'il y a lieu, pour quatre produits de dégradation du dimétachlore.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 284 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "une éventuelle contamination des eaux souterraines par les métabolites CGA 50266, CGA 354742, CGA 102935 et SYN 528702",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-03-28",
+   "date_fin": "2021-12-31",
+   "texte": "Première prolongation de l'autorisation, jusqu'au 31 décembre 2021.",
+   "source": "Règlement d'exécution (UE) 2017/555, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32017R0555",
+   "citation": "à la rubrique 284 relative au diméthachlore, sixième colonne, «Expiration de l'approbation», la date est remplacée par la date du «31 décembre 2021»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-09-09",
+   "date_fin": "2022-12-31",
+   "texte": "Deuxième prolongation, jusqu'au 31 décembre 2022.",
+   "source": "Règlement d'exécution (UE) 2021/1449, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32021R1449",
+   "citation": "à la ligne n o 284 consacrée au diméthachlore, dans la sixième colonne intitulée «Expiration de l’approbation», la date est remplacée par la date du «31 décembre 2022»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2022-09-28",
+   "date_fin": "2023-12-31",
+   "texte": "Troisième prolongation, jusqu'au 31 décembre 2023.",
+   "source": "Règlement d'exécution (UE) 2022/1480, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32022R1480",
+   "citation": "à la ligne n o 284, consacrée au diméthachlore, dans la sixième colonne, intitulée «Expiration de l’approbation», la date est remplacée par la date du «31 décembre 2023»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-12-12",
+   "date_fin": "2026-10-15",
+   "texte": "Quatrième prolongation, jusqu'au 15 octobre 2026.",
+   "source": "Règlement d'exécution (UE) 2023/2592, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32023R2592",
+   "citation": "à la ligne 284, «diméthachlore», la date est remplacée par «15 octobre 2026»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-08-01",
+   "date_fin": "2029-03-31",
+   "texte": "Cinquième prolongation, jusqu'au 31 mars 2029. Le renouvellement est demandé depuis décembre 2016. En juillet 2026, le demandeur n'avait pas encore remis les informations attendues sur la perturbation endocrinienne ; il a jusqu'au 12 mai 2027.",
+   "source": "Règlement d'exécution (UE) 2026/1826, article premier, annexe et considérant 29",
+   "url": "https://publications.europa.eu/resource/celex/32026R1826",
+   "citation": "que le demandeur devait fournir au plus tard le 12 mai 2027 et qui n’ont pas encore été communiquées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Au 23 décembre 2026, condition d'emploi en vigueur pour protéger les eaux souterraines, sur plusieurs herbicides : pas plus d'une application tous les trois ans, et 750 g par hectare au maximum. C'est moins que le maximum européen.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026 (date de l'état de la base)",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "contenant du diméthachlore plus d'une fois tous les 3 ans et à une dose maximale de 750 g/ha",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Suisse : les exploitations qui touchent les aides agricoles liées à l'écologie ne peuvent plus utiliser le dimétachlore. Le but est de protéger les eaux souterraines de ses produits de dégradation.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "l’interdiction d’utiliser du métazachlore, du diméthachlore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₃H₁₈ClNO₂",
+   "source": "PubChem, fiche 39722 (dimethachlor)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/39722",
+   "citation": "C13H18ClNO2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "255,74 g/mol",
+   "source": "PubChem, fiche 39722 (dimethachlor)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/39722",
+   "citation": "255.74",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "50563-36-5",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 284 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "284 Diméthachlore N o CAS: 50563-36-5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "2 100 mg/L à 20 °C, à pH 7, selon une base universitaire britannique qui reprend le dossier européen.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/239.htm",
+   "citation": "Solubility - In water at 20 °C at pH 7 (mg l⁻¹) 2100",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,17 à 25 °C, selon la même base. Ce nombre indique l'affinité de la molécule pour les graisses plutôt que pour l'eau.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/239.htm",
+   "citation": "Log P 2.17",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, il disparaît vite : la moitié en 7 jours environ au laboratoire et en 3 jours environ en plein champ, selon une base universitaire britannique.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/239.htm",
+   "citation": "DT₅₀ (lab at 20 °C) 7.37 […] DT₅₀ (field) 3.2",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "La même base le classe comme mobile dans le sol : l'eau peut l'entraîner.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/239.htm",
+   "citation": "K foc (mL g⁻¹) 69",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se transforme en plusieurs autres substances. L'agence sanitaire autrichienne en suit sept, dont le dimétachlore ESA (CGA 354742), le dimétachlore OXA (CGA 50266) et le CGA 369873.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "Dimethachlor-Sulfonsäure (CGA 354742) • Dimethachlor-Säure (CGA 50266) • SYN 528702 • CGA 373464 • CGA 369873 • SYN 530561 • CGA 102935",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pour la molécule elle-même, l'évaluation européenne prévoit moins de 0,1 µg/L dans l'eau qui descend vers les nappes. Pour ses produits de dégradation, elle prévoit des teneurs plus élevées.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "Dimethachlor - / O N < 0,1 < 0,1 < 0,1 0,0 0,0 - 50563-36-5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes en Suisse",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2022, le dimétachlore a été mesuré dans 1 station sur 222 du réseau suisse de surveillance des eaux souterraines, sans dépasser 0,1 µg/L. Son produit de dégradation CGA 369873 l'a été dans 86 stations sur 520.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2022",
+   "url": "https://www.bafu.admin.ch/dam/de/sd-web/7Mm4eiOOt8jg/naqua-pflanzenschutzmittel-im-grundwasser-2022.pdf",
+   "citation": "Diméthachlore 222 1 1 - - (Diméthachlore) Diméthachlore CGA 369873 n. per. 520 86 85 15",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classé nocif en cas d'ingestion (H302) et comme pouvant provoquer une allergie de la peau (H317). Ces mentions décrivent un danger de la substance pure, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "dimethachlor (ISO); 256-625-6 50563-36-5 Acute Tox. 4 (*) H302 GHS07 H302",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le même règlement le classe comme très toxique pour les organismes aquatiques, avec des effets durables (H410).",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "Aquatic Acute 1 H400 Wng H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2024-11-12",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : l'évaluation n'est pas close. En novembre 2024, l'EFSA a demandé des informations complémentaires sur ce point.",
+   "source": "Règlement d'exécution (UE) 2026/1826, article premier, annexe et considérant 29",
+   "url": "https://publications.europa.eu/resource/celex/32026R1826",
+   "citation": "Le 12 novembre 2024, l’Autorité a demandé des informations complémentaires aux fins de l’évaluation des critères d’approbation concernant les propriétés perturbant le système endocrinien",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2008, l'examen européen a proposé de le classer « susceptible de provoquer le cancer » (H351), à cause de tumeurs du nez et de la gorge chez des rats mâles. Une majorité d'experts y était favorable ; l'Allemagne, chargée du dossier, ne l'était pas.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "basierend auf erhöhten Inzidenzen von Tumoren des Nasen-Rachen-Raums bei männlichen Ratten zusätzlich Xn, R40 (Verdacht auf krebserzeugende Wirkung) bzw. Carc. Cat. 2, H351",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020-02-04",
+   "date_fin": "",
+   "texte": "En février 2020, l'Anses note que le classement européen du dimétachlore ne porte ni sur le cancer, ni sur les mutations, ni sur la reproduction.",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "ne fait pas l’objet d’un classement pour une propriété cancérogène, mutagène ou reprotoxique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dose journalière admissible : 0,1 mg par kilo de poids corporel et par jour, selon une base universitaire britannique. C'est la quantité qu'une personne peut absorber chaque jour, toute sa vie, sans effet attendu.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/239.htm",
+   "citation": "ADI - Acceptable Daily Intake (mg kg⁻¹ bw day⁻¹) 0.1",
+   "fiabilite": "a_verifier"
+  }
+ ]
+}

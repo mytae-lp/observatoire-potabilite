@@ -1,0 +1,371 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Oxadixyl"
+ ],
+ "nom": "Oxadixyl",
+ "autres_noms": [
+  "2-méthoxy-N-(2-oxo-1,3-oxazolidin-3-yl)acét-2',6'-xylidide"
+ ],
+ "le": "l'oxadixyl",
+ "du": "de l'oxadixyl",
+ "question_droit": "L'oxadixyl est-il interdit en France ?",
+ "titre": "Oxadixyl dans l'eau du robinet : limite, interdiction",
+ "accroche": "Usages passés, interdiction, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ],
+  [
+   "bentazone",
+   "Bentazone"
+  ],
+  [
+   "metazachlore",
+   "Métazachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'oxadixyl est un fongicide de synthèse : il combat des maladies de plantes causées par des champignons ou des organismes voisins, comme le mildiou. Il est systémique, c'est-à-dire qu'il circule dans la plante.",
+   "source": "EPA (États-Unis), fiche « Oxadixyl RED Facts », EPA 738-F-01-009, octobre 2001",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-126701_1-Oct-01.pdf",
+   "citation": "is a systemic fungicide used to treat seeds of a variety of food crops",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient de traitements agricoles anciens. Il servait sur les feuilles, les semences ou le sol, presque toujours mélangé à d'autres fongicides.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "cymoxanil (Cymoxanil) 3.2 % | mancozèbe (Mancozeb) 56.0 % | oxadixyl (Oxadixyl) 8.0 %;Fongicide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdit : l'oxadixyl n'est pas approuvé comme substance active de pesticide. Tous les produits qui en contiennent sont notés « retirés » dans la base officielle française.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Oxadixyl;77732-09-3;NON_INSCRITE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pomme de terre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Traitement des feuilles contre le mildiou. Cet usage est retiré.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Pomme de terre*Trt Part.Aer.*Mildiou(s);06/02/2004;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vigne",
+   "date": "",
+   "date_fin": "",
+   "texte": "Traitement des feuilles contre le mildiou de la vigne. Cet usage est retiré.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Vigne*Trt Part.Aer.*Mildiou(s);06/02/2004;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pois",
+   "date": "",
+   "date_fin": "",
+   "texte": "Traitement des semences de pois contre des organismes du sol qui font pourrir les jeunes plants. Cet usage est retiré.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Pois*Trt Sem. Plants*Champignons (pythiacées) (1);06/02/2004;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Légumes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Traitements contre le mildiou de la laitue, de l'oignon, de la tomate et de l'aubergine, entre autres. Ces usages sont retirés.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Laitue*Trt Part.Aer.*Mildiou(s);06/02/2004;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Jardins et plantes d'ornement",
+   "date": "",
+   "date_fin": "",
+   "texte": "Certains produits portaient la mention « Emploi autorisé dans les jardins ». Un usage sur le sol des cultures ornementales existait aussi. Ces usages sont retirés.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Emploi autorisé dans les jardins;;;cymoxanil (Cymoxanil) 16.0 % | oxadixyl (Oxadixyl) 40.0 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Aux États-Unis",
+   "date": "",
+   "date_fin": "",
+   "texte": "Traitement de semences de nombreuses cultures alimentaires, et emploi sur les golfs et les pelouses, jusqu'à l'annulation de 2001.",
+   "source": "EPA (États-Unis), fiche « Oxadixyl RED Facts », EPA 738-F-01-009, octobre 2001",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-126701_1-Oct-01.pdf",
+   "citation": "as well as vetch, golf course turf, and residential lawns",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1984-12-01",
+   "date_fin": "",
+   "texte": "Date de première autorisation la plus ancienne inscrite dans la base E-Phy pour un produit à l'oxadixyl : le 1er décembre 1984.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "oxadixyl (Oxadixyl) 80.0 g/L | captafol (Captafol) 96.0 g/L;;Liquide;RETIRE;01/10/1987;01/12/1984",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2001-09-27",
+   "date_fin": "",
+   "texte": "Aux États-Unis, toutes les autorisations sont annulées à la demande des entreprises qui les détenaient, au motif d'une demande en baisse. La première datait de 1992.",
+   "source": "EPA (États-Unis), fiche « Oxadixyl RED Facts », EPA 738-F-01-009, octobre 2001",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-126701_1-Oct-01.pdf",
+   "citation": "All oxadixyl product registrations are cancelled effective September 27, 2001.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-11-20",
+   "date_fin": "",
+   "texte": "Le règlement (CE) n° 2076/2002 refuse d'inscrire l'oxadixyl parmi les substances autorisées. Motif commun à toute la liste : aucun engagement à fournir le dossier d'évaluation n'avait été notifié.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002), art. 2 et 3, annexe I",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "Les substances actives pour lesquelles aucun engagement à préparer le dossier nécessaire n'a été notifié ne devraient pas être incluses […] Oxadixyl Oxine-cuivre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-07-25",
+   "date_fin": "2003-12-31",
+   "texte": "Date limite donnée aux États pour retirer les autorisations nationales. Les stocks pouvaient être écoulés jusqu'au 31 décembre 2003 au plus tard.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002), art. 2 et 3, annexe I",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "soient retirées d'ici au 25 juillet 2003 […] expirer au plus tard le 31 décembre 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-11-20",
+   "date_fin": "2007-06-30",
+   "texte": "Dérogation : la Belgique pouvait garder jusqu'au 30 juin 2007 le traitement des semences de pois. La France ne figure pas dans cette dérogation pour l'oxadixyl.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002), art. 2 et 3, annexe II",
+   "url": "https://www.legislation.gov.uk/eur/2002/2076/pdfs/eur_20022076_adopted_en.pdf",
+   "citation": "Oxadixyl Belgium Pea — seed treatment",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-02-06",
+   "date_fin": "",
+   "texte": "Date de retrait inscrite dans la base E-Phy pour la plupart des produits à l'oxadixyl encore autorisés : le 6 février 2004. C'est une date administrative, postérieure à la fin des stocks fixée par l'Europe.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "oxadixyl (Oxadixyl) 40.0 %;Fongicide;Poudre mouillable;RETIRE;06/02/2004",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2006-09-25",
+   "date_fin": "",
+   "texte": "Un dernier produit porte une date de retrait plus tardive, le 25 septembre 2006. La base n'en donne pas la raison.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "oxadixyl (Oxadixyl) 8.0 %;;;RETIRE;25/09/2006",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₄H₁₈N₂O₄",
+   "source": "Sandre, dictionnaire de données sur l'eau, paramètre 1666",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1666.xml",
+   "citation": "Substance chimique de formule brute C14H18N2O4, de la famille des oxazoles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "278,3 g/mol",
+   "source": "PubChem (NIH, États-Unis), CID 53735",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/53735",
+   "citation": "\"MolecularWeight\": \"278.30\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "3 400 mg/L à 20 °C, selon une base universitaire britannique : il se dissout très bien dans l'eau.",
+   "source": "Université du Hertfordshire, base PPDB, fiche « Oxadixyl », mise à jour le 19 mai 2026",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/497.htm",
+   "citation": "Solubility - In water at 20 °C at pH 7 (mg l⁻¹) 3400",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "0,65 selon la même base : la molécule va plutôt vers l'eau que vers les graisses.",
+   "source": "Université du Hertfordshire, base PPDB, fiche « Oxadixyl », mise à jour le 19 mai 2026",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/497.htm",
+   "citation": "Log P 0.65",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "77732-09-3",
+   "source": "Sandre, dictionnaire de données sur l'eau, paramètre 1666",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1666.xml",
+   "citation": "77732-09-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, la moitié disparaît en 75 jours environ en plein champ et en 225 jours au laboratoire, selon une base universitaire britannique.",
+   "source": "Université du Hertfordshire, base PPDB, fiche « Oxadixyl », mise à jour le 19 mai 2026",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/497.htm",
+   "citation": "DT₅₀ (lab at 20 °C) 225 […] DT₅₀ (field) 75",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sol le retient peu : la même base le classe comme mobile, avec une forte tendance à être entraîné par l'eau vers la profondeur.",
+   "source": "Université du Hertfordshire, base PPDB, fiche « Oxadixyl », mise à jour le 19 mai 2026",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/497.htm",
+   "citation": "GUS leaching potential index 4.58 Calculated High leachability",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "En 2007, quatre ans après l'interdiction, il fait encore partie des quinze pesticides les plus souvent mesurés dans les eaux souterraines françaises : il est quantifié dans 2,7 % des analyses.",
+   "source": "Service de l'observation et des statistiques (SOeS), les pesticides dans les milieux aquatiques, données 2007, Études & documents n° 26, juillet 2010",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/pesticides_2007_201007.pdf",
+   "citation": "font encore partie en 2007 des molécules les plus quantifiées dans les eaux souterraines […] Oxadixyl* 84,8 2,7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "En 2011, le BRGM le mesure dans 4,1 % de 1 067 analyses d'eaux souterraines de métropole, avec un maximum de 0,4 µg/L. La plupart des analyses étaient donc sous la limite de quantification, au plus 0,02 µg/L.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des substances présentes dans les eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "Oxadixyl 1666 77732-09-3 1067 4.1% 0.02 0.4 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Pourquoi il reste",
+   "date": "2010-07",
+   "date_fin": "",
+   "texte": "Le service statistique de l'État explique la présence de pesticides interdits dans les nappes par la lenteur : l'eau et les molécules mettent des années à migrer et à se renouveler.",
+   "source": "Service de l'observation et des statistiques (SOeS), les pesticides dans les milieux aquatiques, données 2007, Études & documents n° 26, juillet 2010",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/pesticides_2007_201007.pdf",
+   "citation": "Ceci s’explique par des temps de migration des molécules vers les eaux souterraines plus importants que vers les cours d’eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Classement européen harmonisé des dangers : aucun trouvé pour l'oxadixyl. La base britannique PPDB ne lui connaît pas de numéro dans la liste européenne.",
+   "source": "Université du Hertfordshire, base PPDB, fiche « Oxadixyl », mise à jour le 19 mai 2026",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/497.htm",
+   "citation": "CLP index number No data found",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1989-01-04",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement le classe « cancérogène possible pour l'être humain » (groupe C de son ancien système). C'est un danger de la substance, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "EPA (États-Unis), liste des substances évaluées pour leur potentiel cancérogène, copie du centre national d'information sur les pesticides (NPIC)",
+   "url": "http://npic.orst.edu/chemicals_evaluated.pdf",
+   "citation": "Oxadixyl 77732-09-3 126701 Group C--Possible Human Carcinogen. 1/4/1989",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2001-10",
+   "date_fin": "",
+   "texte": "L'évaluation n'a pas été reprise ensuite aux États-Unis : l'annulation volontaire de 2001 a arrêté le réexamen.",
+   "source": "EPA (États-Unis), fiche « Oxadixyl RED Facts », EPA 738-F-01-009, octobre 2001",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/fs_PC-126701_1-Oct-01.pdf",
+   "citation": "EPA did not complete risk assessments for oxadixyl",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2013-09",
+   "date_fin": "",
+   "texte": "L'oxadixyl est l'un des 8 pesticides, sur 106 évalués, pour lesquels l'eau du robinet apporte plus de 5 % de l'exposition alimentaire totale en moyenne. C'est une part, pas un niveau de danger.",
+   "source": "Instruction n° DGS/EA4/2020/177 du 18 décembre 2020, d'après un rapport de l'Anses de septembre 2013 (copie diffusée par l'ARS Centre-Val de Loire)",
+   "url": "https://www.centre-val-de-loire.ars.sante.fr/media/72332/download",
+   "citation": "sauf pour 8 pesticides et leurs métabolites : atrazine, simazine, oxadixyl, propoxur, benalaxyl",
+   "fiabilite": "verifie"
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Ammonium (en NH4)"
+ ],
+ "nom": "Ammonium",
+ "autres_noms": [
+  "Ion ammonium",
+  "NH4"
+ ],
+ "le": "l'ammonium",
+ "du": "de l'ammonium",
+ "question_droit": "Quelle est la norme de l'ammonium dans l'eau potable ?",
+ "titre": "Ammonium dans l'eau du robinet : norme, origine et carte",
+ "accroche": "Origine, usages, référence",
+ "note_plus": "Cette valeur est une référence de qualité, et non une limite sanitaire. Elle passe à 0,50 mg/L pour une eau souterraine, s'il est démontré que l'ammonium est d'origine naturelle.",
+ "titre_molecule": "L'ion ammonium : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "voisines": [
+  [
+   "sulfates",
+   "Sulfates"
+  ],
+  [
+   "fluorures-mg-l",
+   "Fluorures"
+  ],
+  [
+   "sodium",
+   "Sodium"
+  ],
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "magnesium",
+   "Magnésium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ammonium (NH4+) est une forme dissoute de l'azote, proche parente de l'ammoniac (NH3). La mesure faite dans l'eau compte les deux formes ensemble.",
+   "source": "Sandre, fiche du paramètre 1335, Ammonium",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1335.xml",
+   "citation": "Teneur en formes ammoniacales dans l'eau (ion ammonium NH4+ et ammoniac non ionisé NH3).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "La nature en produit, quand la matière organique se décompose. Dans l'eau potable, les sources humaines courantes sont les engrais, le ruissellement agricole et les eaux usées.",
+   "source": "Santé Canada, document technique « L'ammoniac », 2013, page 5",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac/page-5-recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac.html",
+   "citation": "Les sources anthropiques courantes de l'ammoniac qui se retrouve dans l'eau potable sont le ruissellement d'engrais et le ruissellement d'origine agricole ainsi que les effluents d'eaux usées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il est suivi par une référence de qualité, et non par une limite de qualité.",
+   "source": "Arrêté du 30 décembre 2022, JO du 31 décembre 2022 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/40771",
+   "citation": "Ammonium 0,10 mg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ammonium n'est pas interdit. Un de ses sels, le sulfate d'ammonium (E 517), est par exemple un additif alimentaire autorisé dans l'Union européenne.",
+   "source": "EFSA, réévaluation de l'acide sulfurique et des sulfates (E 513 à E 517), EFSA Journal 2019, 17(10):5868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008880/",
+   "citation": "ammonium (E 517) salts are authorised food additives in the EU",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Engrais",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est de loin le premier usage de l'ammoniac, à partir duquel on fabrique des sels d'ammonium. Aux États-Unis, vers 1980, 80 % de l'ammoniac produit servait d'engrais.",
+   "source": "OMS (IPCS), Environmental Health Criteria 54, Ammonia, 1986",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc54.htm",
+   "citation": "Most of the ammonia produced in the USA is consumed as fertilizers (80%)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ammoniac sert à fabriquer des fibres, des plastiques, des explosifs, du papier et du caoutchouc. Il sert aussi à produire du froid et à traiter les métaux.",
+   "source": "OMS, Ammonia in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/ammonia.pdf",
+   "citation": "in the manufacture of fibres, plastics, explosives, paper, and rubber",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le carbonate d'ammonium (E 503) et l'hydroxyde d'ammonium (E 527) figurent parmi les additifs alimentaires européens.",
+   "source": "Règlement (UE) n° 231/2012 du 9 mars 2012, spécifications des additifs alimentaires",
+   "url": "https://publications.europa.eu/resource/celex/32012R0231",
+   "citation": "E 503 (i) CARBONATE D’AMMONIUM … E 527 HYDROXYDE D’AMMONIUM",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Entretien",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ammoniaque, c'est-à-dire l'ammoniac dissous dans l'eau, entre dans des produits d'entretien.",
+   "source": "INRS, fiche toxicologique n° 16, Ammoniac et solutions aqueuses, juin 2021",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_16-1.pdf",
+   "citation": "L'ammoniac anhydre et ses solutions aqueuses sont utilisés dans divers secteurs … Produits d'entretien",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS cite l'emploi du chlorure d'ammonium comme diurétique, c'est-à-dire pour faire uriner davantage.",
+   "source": "OMS, Ammonia in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/ammonia.pdf",
+   "citation": "ammonium chloride is used as a diuretic",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, de l'ammoniac est ajouté au chlore pour former des chloramines, un désinfectant qui dure plus longtemps. Plus d'un Américain sur cinq boit une eau traitée ainsi.",
+   "source": "EPA (États-Unis), Chloramines in Drinking Water",
+   "url": "https://www.epa.gov/dwreginfo/chloramines-drinking-water",
+   "citation": "Are most commonly formed when ammonia is added to chlorine to treat drinking water … More than one in five Americans uses drinking water treated with chloramines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe à 0,5 mg/L la valeur à ne pas dépasser dans l'eau destinée à la consommation. Il range l'ammonium parmi les « substances indésirables ».",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Paramètres concernant des substances indésirables … Ammonium : 0,5 mg/l (NH4).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive de 1998 retient 0,50 mg/L pour l'ammonium. C'est un paramètre indicateur, qui sert à surveiller l'eau et les installations.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie C (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "PART C Indicator parameters … Ammonium 0,50 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Un décret limite l'ammonium à 4 mg/L dans l'eau brute, celle qui est prélevée avant d'être rendue potable. Cette limite ne vise pas l'eau du robinet.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "ammonium : 4 mg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-01-11",
+   "date_fin": "",
+   "texte": "L'arrêté sur la qualité de l'eau inscrit l'ammonium parmi les références de qualité, et non parmi les limites : 0,10 mg/L. Pour une eau souterraine, la référence est de 0,50 mg/L s'il est démontré que l'ammonium est d'origine naturelle.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexes I et II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "S'il est démontré que l'ammonium a une origine naturelle, la référence de qualité est de 0,50 mg/ L pour les eaux souterraines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2010-01-25",
+   "date_fin": "",
+   "texte": "Pour juger l'état d'une rivière, la classe « bon » va, dans le cas général, de 0,1 à 0,5 mg/L d'ammonium. Cette échelle ne sert pas à juger l'eau du robinet.",
+   "source": "Arrêté du 25 janvier 2010 modifié, état écologique des eaux de surface, tableau 42 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-250110-relatif-methodes-criteres-devaluation-letat-ecologique-letat-chimique",
+   "citation": "NH 4 + (mg NH 4 +/l) 1335 ≤0,1 ]0,1 ;0,5] ]0,5 ;2] ]2 ;5] >5",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-06-21",
+   "date_fin": "",
+   "texte": "La France interdit les isolants en ouate de cellulose contenant des sels d'ammonium, car ils peuvent dégager de l'ammoniac.",
+   "source": "Règlement (UE) 2016/1017 du 23 juin 2016 modifiant l'annexe XVII de REACH",
+   "url": "https://publications.europa.eu/resource/celex/32016R1017",
+   "citation": "Arrêté du 21 juin 2013 relatif à l'interdiction de mise sur le marché d'importation … d'isolants à base de ouate de cellulose adjuvantés de sel d'ammonium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-07-14",
+   "date_fin": "",
+   "texte": "Après cette date, un isolant en cellulose contenant des sels d'ammonium n'est admis que s'il dégage moins de 3 ppm d'ammoniac dans l'air, soit 2,12 mg par mètre cube. En France, la règle vaut dès le 14 juillet 2016.",
+   "source": "Règlement (UE) 2016/1017 du 23 juin 2016 modifiant l'annexe XVII de REACH",
+   "url": "https://publications.europa.eu/resource/celex/32016R1017",
+   "citation": "inférieure à 3 ppm en volume (2,12 mg/m 3 ) dans les conditions d'essai … Lorsqu'un État membre a déjà mis en place, au 14 juillet 2016, des mesures nationales",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive de 2020 garde 0,50 mg/L pour l'ammonium, toujours comme paramètre indicateur.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie C (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "Part C Indicator parameters … Ammonium 0,50 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "L'arrêté est réécrit. L'ammonium garde sa référence de 0,10 mg/L au robinet et son exception de 0,50 mg/L. La limite de 4 mg/L reste celle de l'eau brute.",
+   "source": "Arrêté du 30 décembre 2022, JO du 31 décembre 2022 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/40771",
+   "citation": "Ammonium 0,10 mg/ L … PARAMÈTRES LIMITES de qualité UNITÉS Ammonium 4 mg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état d'une nappe, la valeur nationale est de 0,5 mg/L. Elle ne vaut que là où la géologie n'apporte pas elle-même d'ammonium.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "14798-03-9 Ammonium 0,5 (1) mg/l … Valeur seuil applicable uniquement aux aquifères non influencés pour ce paramètre par le contexte géologi",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'OMS ne propose pas de valeur guide sanitaire : l'ammoniac et l'ammonium se trouvent dans l'eau de boisson à des teneurs bien inférieures à celles qui inquiètent pour la santé. Son évaluation date de 1993.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Ammonia",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/ammonia-fact-sheet-2022.pdf",
+   "citation": "no health-based guideline value is proposed",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-10-31",
+   "date_fin": "",
+   "texte": "Le Danemark fixe 0,05 mg/L. Il accepte jusqu'à 0,50 mg/L dans certains cas, si la valeur des nitrites est respectée au robinet.",
+   "source": "Danemark, arrêté BEK n° 1272 du 31 octobre 2025 sur la qualité de l'eau, annexe 1 (texte danois)",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Ammonium (NH4+) mg/L 0,05",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "NH₄⁺ (ion ammonium)",
+   "source": "Sandre, fiche du paramètre 1335, Ammonium",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1335.xml",
+   "citation": "ion ammonium NH4+",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "18,039 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Ammonium, CID 223",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/223/JSON",
+   "citation": "\"String\": \"18.039\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "14798-03-9, pour l'ion ammonium. L'ammoniac et chaque sel d'ammonium ont le leur.",
+   "source": "PubChem (NIH), fiche Ammonium, CID 223",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/223/JSON",
+   "citation": "\"String\": \"14798-03-9\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les sels d'ammonium se dissolvent à peu près comme les sels de métaux alcalins, la famille du sodium.",
+   "source": "OMS (IPCS), Environmental Health Criteria 54, Ammonia, 1986",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc54.htm",
+   "citation": "form ionized ammonium salts, which are similar in solubility to alkali metal salts",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Ammonium ou ammoniac",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les deux coexistent dans l'eau. À 20 °C, l'ammonium domine tant que le pH est inférieur à 9,3 ; au-dessus, c'est l'ammoniac.",
+   "source": "Santé Canada, document technique « L'ammoniac », 2013, page 5",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac/page-5-recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac.html",
+   "citation": "À 20 °C, la forme prédominante dans l'eau potable est l'ion ammonium à pH inférieur à 9,3, et l'ammoniac à pH 9,3 et plus",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Deux façons de compter",
+   "date": "",
+   "date_fin": "",
+   "texte": "1 mg d'azote ammoniacal correspond à 1,29 mg d'ammonium. Une valeur « en azote » et une valeur « en NH4 » ne se comparent donc pas directement.",
+   "source": "OMS (IPCS), Environmental Health Criteria 54, Ammonia, 1986",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc54.htm",
+   "citation": "1 mg ammonia-nitrogen is equivalent to 1.21 mg NH3 1.29 mg NH4+",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "La teneur naturelle des eaux souterraines est le plus souvent inférieure à 0,2 mg/L. Elle peut monter à 3 mg/L dans des couches riches en matière organique (humus) ou en fer, ou sous des forêts.",
+   "source": "OMS, Ammonia in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/ammonia.pdf",
+   "citation": "Higher natural contents (up to 3 mg/litre) are found in strata rich in humic substances or iron or in forests",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Signe de pollution",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, il peut signaler une pollution par des bactéries, des eaux usées ou des déjections animales.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Ammonia",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/ammonia-fact-sheet-2022.pdf",
+   "citation": "water is an indicator of possible bacterial, sewage and animal waste pollution",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Transformation",
+   "date": "",
+   "date_fin": "",
+   "texte": "En présence d'oxygène, des bactéries le changent d'abord en nitrites, puis en nitrates.",
+   "source": "OMS (IPCS), Environmental Health Criteria 54, Ammonia, 1986",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc54.htm",
+   "citation": "It occurs in two steps, involving primarily two bacterial genera, and forming nitrite as an intermediate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il bouge peu dans les sols, car les argiles le retiennent. Le nitrate qui en provient, lui, est facilement entraîné par l'eau.",
+   "source": "OMS (IPCS), Environmental Health Criteria 54, Ammonia, 1986",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc54.htm",
+   "citation": "The ammonium cation is relatively immobile in soils … Nitrate is, in turn, lost from soils by: leaching, which occurs readily",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Avec le chlore",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ammoniac réagit avec le chlore : il reste moins de chlore libre pour désinfecter l'eau, et des chloramines se forment.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 3e additif, chapitre sur l'acceptabilité",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_acceptability-aspects.pdf",
+   "citation": "does react with chlorine to reduce free chlorine and to form chloramines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable précise que les paramètres indicateurs, dont l'ammonium, n'ont pas d'effet direct sur la santé publique. Ils servent à surveiller les installations et la qualité de l'eau.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie C (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "Indicator parameters have no direct public health impact",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Un sel pur, le chlorure d'ammonium, est classé nocif en cas d'ingestion et irritant pour les yeux. Ce classement vise le produit, pas l'eau du robinet.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "ammonium chloride 235-186-4 12125-02-9 Xn; R22 … Xi; R36",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le corps en fabrique bien plus qu'il n'en reçoit : environ 4 000 mg par jour dans l'intestin, contre 18 mg par les aliments et l'eau, selon l'OMS.",
+   "source": "OMS, Ammonia in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/ammonia.pdf",
+   "citation": "4000 mg of ammonia per day are produced endogenously in the human intestine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS situe le seuil d'odeur de l'ammoniac vers 1,5 mg/L, en eau alcaline, et propose un seuil de goût de 35 mg/L pour l'ammonium. À ces teneurs, elle ne voit pas d'effet direct sur la santé.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 3e additif, chapitre sur l'acceptabilité",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_acceptability-aspects.pdf",
+   "citation": "Ammonia is not of direct relevance to health at these levels",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Son effet est surtout indirect. Selon Santé Canada, trop d'ammoniac dans le réseau peut dégrader l'eau : plus de nitrites, de nitrates et de bactéries.",
+   "source": "Santé Canada, document technique « L'ammoniac », 2013, page 12",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac/page-12-recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac.html",
+   "citation": "notamment une augmentation des concentrations de nitrite et de nitrate, une baisse des concentrations de chloramines résiduelles ainsi qu'une hausse du nombre de bactéries",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "En 2013, Santé Canada indiquait que le CIRC n'avait pas classé l'ammoniac, et qu'aucune donnée validée n'existait sur un effet cancérogène de l'ammoniac ou de l'ammonium avalés par l'homme.",
+   "source": "Santé Canada, document technique « L'ammoniac », 2013, page 11",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac/page-11-recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac.html",
+   "citation": "L'ammoniac n'a pas été classé par le CIRC du point de vue de sa cancérogénicité.",
+   "fiabilite": "verifie"
+  }
+ ]
+}
