@@ -1,0 +1,428 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Bentazone"
+ ],
+ "nom": "Bentazone",
+ "autres_noms": [
+  "Bentazon",
+  "3-isopropyl-1H-2,1,3-benzothiadiazin-4(3H)-one 2,2-dioxyde"
+ ],
+ "le": "la bentazone",
+ "du": "de la bentazone",
+ "question_droit": "La bentazone est-elle interdite en France ?",
+ "titre": "Bentazone dans l'eau du robinet : limite, statut, carte",
+ "accroche": "Usages, autorisation, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "imidaclopride",
+   "Imidaclopride"
+  ],
+  [
+   "glyphosate",
+   "Glyphosate"
+  ],
+  [
+   "anthraquinone-pesticide",
+   "Anthraquinone"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "La bentazone est un herbicide. Elle bloque l'utilisation de la lumière (photosynthèse) chez les plantes sensibles, surtout les mauvaises herbes à feuilles larges.",
+   "source": "OMS, Bentazone in drinking-water, document de référence, 2017",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bentazone-background-jan17.pdf",
+   "citation": "interferes with the ability of susceptible plants to use sunlight for photosynthesis",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est une substance fabriquée. Elle peut passer du sol aux nappes, surtout par fortes pluies, et atteindre les cours d'eau par les eaux de drainage, les rizières ou les rejets d'usines de production.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec ses deux additifs, 2022, fiche « Bentazone »",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/bentazone-fact-sheet-2022.pdf",
+   "citation": "Bentazone may leach from soil into groundwater, particularly during heavy rainfall",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisée dans l'Union européenne jusqu'au 31 octobre 2027. C'est une prolongation, le temps de terminer le réexamen de la substance.",
+   "source": "Règlement d'exécution (UE) 2025/787, considérant 41 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32025R0787",
+   "citation": "à la ligne 120 relative au bentazone, la date est remplacée par celle du 31 octobre 2027",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, trois herbicides à la bentazone sont autorisés au 15 décembre 2026, tous réservés aux professionnels.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "bentazone (Bentazone) 480.0 g/L;Herbicide;Concentré soluble;AUTORISE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Soja, pois et haricots",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage après la levée de la culture. Ces usages sont autorisés en France au 15 décembre 2026, avec d'autres légumes secs comme la lentille ou la fève.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Soja*Désherbage;28/12/2021;12;19;Autorisé",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du maïs et du maïs doux, au début de la pousse. Un des trois produits autorisés ne sert qu'à ces deux cultures.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Maïs*Désherbage;10/09/2026;10;18;Autorisé",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Luzerne et trèfle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de la luzerne, comme fourrage ou pour produire des semences. Le trèfle est concerné pour la production de semences.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Légumineuses fourragères*Désherbage;17/09/2012;12;19;Autorisé;1.25;L/ha;;;1;;;luzèrne",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Lin, oignon et herbes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du lin, de l'oignon et des fines herbes, ainsi que de plantes à parfum ou médicinales non alimentaires.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Lin*Désherbage;28/12/2021;12;19;Autorisé",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Riz",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS décrit un emploi dans les rizières, directement dans l'eau. En France, aucun produit n'est autorisé sur le riz au 15 décembre 2026.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec ses deux additifs, 2022, fiche « Bentazone » ; pour la France : Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/bentazone-fact-sheet-2022.pdf",
+   "citation": "actual use in the water (rice fields)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₀H₁₂N₂O₃S",
+   "source": "OMS, Health and Safety Guide n° 48 : Bentazone, 1990",
+   "url": "https://inchem.org/documents/hsg/hsg/hsg048.htm",
+   "citation": "C 10 H 12 N 2 O 3 S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "240,3 g/mol",
+   "source": "OMS, Health and Safety Guide n° 48 : Bentazone, 1990",
+   "url": "https://inchem.org/documents/hsg/hsg/hsg048.htm",
+   "citation": "The relative molecular mass is 240.3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "500 mg/L à 20 °C. Son sel de sodium, présent dans presque tous les produits, est beaucoup plus soluble : 2 300 g/L.",
+   "source": "OMS, Bentazone in drinking-water, document de référence, 2017 ; pour le sel : OMS, Health and Safety Guide n° 48 : Bentazone, 1990",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bentazone-background-jan17.pdf",
+   "citation": "highly soluble in water (500 mg/L at 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "−0,46 : la substance va dans l'eau, très peu dans les graisses.",
+   "source": "OMS, Bentazone in drinking-water, document de référence, 2017",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bentazone-background-jan17.pdf",
+   "citation": "low octanol–water partition coefficient (log Kow −0.46",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "25057-89-0",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec ses deux additifs, 2022, fiche « Bentazone »",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/bentazone-fact-sheet-2022.pdf",
+   "citation": "Bentazone (CAS No. 25057-89-0)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle se fixe très peu aux particules du sol. L'OMS la décrit comme très mobile : l'eau de pluie peut l'entraîner en profondeur.",
+   "source": "OMS, Bentazone in drinking-water, document de référence, 2017",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bentazone-background-jan17.pdf",
+   "citation": "indicating that it is very mobile in soil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, la moitié de la substance disparaît en moins de 14 jours à 98 jours, selon les estimations. Une fois plus bas que la couche où vivent les microbes, rien d'autre ne la dégrade.",
+   "source": "OMS, Bentazone in drinking-water, document de référence, 2017",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bentazone-background-jan17.pdf",
+   "citation": "Half-lives in soil have been estimated to range from <14 to 98 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation à la lumière",
+   "date": "",
+   "date_fin": "",
+   "texte": "La lumière la décompose, dans l'eau et dans le sol. Dans l'eau éclairée, la moitié disparaît en moins de 24 heures. L'eau seule, sans lumière, ne la décompose pas.",
+   "source": "OMS, Health and Safety Guide n° 48 : Bentazone, 1990",
+   "url": "https://inchem.org/documents/hsg/hsg/hsg048.htm",
+   "citation": "stable to hydrolysis, but photodegrades in water with a half-life of < 24 h",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle s'accumule peu dans les organismes : moins de 10 fois la concentration de l'eau chez l'écrevisse.",
+   "source": "OMS, Health and Safety Guide n° 48 : Bentazone, 1990",
+   "url": "https://inchem.org/documents/hsg/hsg/hsg048.htm",
+   "citation": "low potential for bioaccumulation, with a measured bioconcentration factor of < 10 in crayfish",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2001-08-01",
+   "date_fin": "",
+   "texte": "Première inscription sur la liste européenne des substances autorisées dans les pesticides, par la directive 2000/68/CE. Seul l'usage herbicide est permis, et les États doivent veiller à la protection des eaux souterraines.",
+   "source": "Directive 2000/68/CE du 23 octobre 2000, art. 3 et annexe",
+   "url": "https://www.legislation.gov.uk/eudr/2000/68/pdfs/eudr_20000068_adopted_en.pdf",
+   "citation": "This Directive shall enter into force on 1 August 2001.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-05-17",
+   "date_fin": "2018-06-30",
+   "texte": "L'autorisation, déjà prolongée plusieurs fois pendant le réexamen, l'est encore du 30 juin 2017 au 30 juin 2018.",
+   "source": "Règlement d'exécution (UE) 2017/841, considérant 2 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32017R0841",
+   "citation": "à l'entrée n o 11 «bentazone», la date est remplacée par la date du «30 juin 2018»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-06-01",
+   "date_fin": "2025-05-31",
+   "texte": "L'autorisation est renouvelée pour sept ans, jusqu'au 31 mai 2025. Cette durée doit permettre une réévaluation prioritaire, car plusieurs États ont trouvé de la bentazone dans leurs eaux souterraines.",
+   "source": "Règlement d'exécution (UE) 2018/660, considérants 11 et 12, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32018R0660",
+   "citation": "plusieurs États membres ont détecté la présence de bentazone dans les eaux souterraines via leurs programmes de surveillance",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-06-01",
+   "date_fin": "",
+   "texte": "Conditions du renouvellement : les États examinent avec soin la période d'emploi, l'état du sol et le climat, pour protéger les eaux souterraines, notamment dans les zones de protection d'eau potable.",
+   "source": "Règlement d'exécution (UE) 2018/660, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32018R0660",
+   "citation": "examinent avec soin le calendrier d'utilisation, l'état du sol et/ou les conditions climatiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-06-01",
+   "date_fin": "2027-10-31",
+   "texte": "L'autorisation est prolongée de 29 mois, jusqu'au 31 octobre 2027, par un règlement du 24 avril 2025. L'État chargé du réexamen n'avait pas terminé son évaluation.",
+   "source": "Règlement d'exécution (UE) 2025/787, considérant 41 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32025R0787",
+   "citation": "il convient de fixer la durée de la prolongation des périodes d’approbation à 29 mois",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-05-31",
+   "date_fin": "",
+   "texte": "Huit herbicides à la bentazone sont retirés le même jour, un an après le renouvellement européen.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "bentazone (Bentazone) 480.0 g/L;Herbicide;Concentré soluble;RETIRE;31/05/2019",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-15",
+   "date_fin": "",
+   "texte": "Pour protéger les eaux souterraines, l'un des trois produits autorisés porte cette règle : pas de bentazone, quel que soit le produit, en automne ni en hiver.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "ne pas appliquer ce produit ou tout autre produit contenant de la bentazone en automne et en hiver",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-15",
+   "date_fin": "",
+   "texte": "Deux des trois produits limitent aussi l'emploi à une année sur deux après certains usages, dont le maïs.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "suite à une utilisation sur « maïs » ou « maïs doux », ne pas appliquer ce produit ou tout autre produit contenant de la bentazone plus d'une année sur deux",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1993",
+   "date_fin": "2004",
+   "texte": "L'OMS fixe une valeur guide de 30 µg/L en 1993, relevée à 300 µg/L en 1998. En 2004, elle juge qu'une valeur guide n'est pas nécessaire.",
+   "source": "OMS, historique de la valeur guide de la bentazone, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/bentazone-history-2022.pdf",
+   "citation": "This guideline value was amended to 0.3 mg/l in the addendum to the Guidelines",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2017",
+   "date_fin": "",
+   "texte": "L'OMS donne une valeur sanitaire de repère de 500 µg/L pour une consommation durant toute la vie. Ce n'est pas une valeur guide officielle : les concentrations trouvées sont en général bien plus basses.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec ses deux additifs, 2022, fiche « Bentazone »",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/bentazone-fact-sheet-2022.pdf",
+   "citation": "Health-based value* 0.5 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-11-23",
+   "date_fin": "",
+   "texte": "Classement européen harmonisé : susceptible de nuire au fœtus (catégorie 2), nocive si on l'avale, irritante pour les yeux, allergisante pour la peau. La mention sur le fœtus a été ajoutée après un avis européen du 10 décembre 2020.",
+   "source": "Règlement délégué (UE) 2022/692, considérant 2, art. 2 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32022R0692",
+   "citation": "Repr. 2 Tox. aiguë 4 Irrit. oculaire 2 Sens. cut. 1 H361d H302 H319 H317",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2015-09-21",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : l'Autorité européenne de sécurité des aliments (EFSA) ne peut pas conclure en 2015, faute de données suffisantes. Un mécanisme hormonal n'est pas exclu pour des effets vus sur des fœtus de rats.",
+   "source": "EFSA, Assessment of endocrine disrupting properties in EFSA Conclusions, 2015, EN-867 (copie du ministère italien de l'environnement)",
+   "url": "https://www.mase.gov.it/portale/documents/d/guest/efsa_assessment_on_ed-pdf",
+   "citation": "the available data are not sufficient to clarify the potential endocrine activity of bentazone",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-07",
+   "date_fin": "",
+   "texte": "L'EFSA a publié en juillet 2025 un rapport sur les essais complémentaires demandés en 2018 au sujet de la perturbation endocrinienne. Nous n'avons pas pu le lire en entier : sa conclusion n'est pas reprise ici.",
+   "source": "EFSA, rapport technique EN-9523, juillet 2025 (notice lue, conclusion d'après des extraits)",
+   "url": "https://doi.org/10.2903/sp.efsa.2025.EN-9523",
+   "citation": "pesticide risk assessment for bentazone in light of confirmatory information on the endocrine disruption assessment",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-04",
+   "date_fin": "",
+   "texte": "La bentazone ne figure sur aucune des trois listes de perturbateurs endocriniens tenues par des autorités nationales européennes, dans leur version d'avril 2026.",
+   "source": "edlists.org, listes I, II et III, consultées le 23 décembre 2026",
+   "url": "https://edlists.org/the-ed-lists",
+   "citation": "Latest update 2026/04",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "Les experts FAO/OMS fixent une dose journalière acceptable de 0,09 mg par kg de poids corporel. À dose plus forte, le sang des rats coagule moins vite, et le foie et les reins sont touchés.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2016",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Report2016/3.2.1_BENTAZONE_172_.pdf",
+   "citation": "prolonged blood coagulation and clinical chemistry changes indicative of effects on liver and kidney",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "Cancer : l'OMS indique qu'elle n'est pas cancérogène chez le rat ni la souris. Les essais n'ont pas montré d'atteinte aux gènes.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec ses deux additifs, 2022, fiche « Bentazone »",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/bentazone-fact-sheet-2022.pdf",
+   "citation": "Bentazone is not carcinogenic in rats or mice, and showed no evidence of geno- toxicity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2018-11-02",
+   "date_fin": "",
+   "texte": "La bentazone ne figure pas dans la liste des substances classées par le CIRC, dans sa version du 2 novembre 2018. Une version plus récente n'a pas pu être lue.",
+   "source": "CIRC, liste alphabétique des agents classés, 2 novembre 2018",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Last update: 2 November 2018",
+   "fiabilite": "a_verifier"
+  }
+ ]
+}

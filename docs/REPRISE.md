@@ -4756,8 +4756,10 @@ neuf porte `"brouillon": true` jusqu'à la relecture de Yannick.
 Le process est en place : commande `/lot-substances`, script `outils/lot_substances.py`,
 liste versionnée `referentiel/substances/_liste.csv` (elle remplace celle hors git).
 Lot 2 (`2026-12-23-1`) validé par Yannick, à publier : fer, manganèse, radon 222,
-chloridazone desphényl et méthyl desphényl. Lot 3 (`2026-12-23-2`) en recherche :
-aluminium, bentazone, sulfates, atrazine déséthyl et déséthyl déisopropyl.
+chloridazone desphényl et méthyl desphényl. Lot 3 (`2026-12-23-2`) en brouillon, à relire par
+Yannick : aluminium, bentazone, sulfates, atrazine déséthyl et déséthyl déisopropyl.
+Lot 4 (`2026-12-23-3`) en recherche : chlorothalonil R417888, bromates, métolachlore,
+métaldéhyde, métazachlore. Lots 3 et 4 : pour une publication suivante.
 
 À reprendre :
 - manganèse : avis Anses 2016-SA-0203 non lu (site protégé). Les 60 µg/L viennent
@@ -4768,3 +4770,9 @@ aluminium, bentazone, sulfates, atrazine déséthyl et déséthyl déisopropyl.
 - radon : quatre usages viennent d'une version ATSDR de 2008 soumise à commentaires ;
 - le fer, le manganèse et le radon ont une référence de qualité : la page titre
   « Quelle référence » et non « Quelle limite ».
+- bentazone : rapport EFSA EN-9523 (juillet 2025, perturbation endocrinienne) à lire,
+  la page dit que sa conclusion n'est pas reprise. Approbation jusqu'au 31/10/2027 ;
+- atrazine déséthyl déisopropyl (SANDRE 1830) : aucune ligne propre au référentiel,
+  la limite vient de la règle de famille. « Pertinent » lu dans le rapport IGAS 2024 ;
+- aluminium : la conclusion française de 2003 sur Alzheimer est citée d'après une
+  réponse ministérielle de 2008, le rapport reste à lire.

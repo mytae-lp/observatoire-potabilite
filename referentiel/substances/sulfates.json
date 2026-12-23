@@ -1,0 +1,430 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Sulfates"
+ ],
+ "nom": "Sulfates",
+ "autres_noms": [
+  "Ion sulfate",
+  "SO4"
+ ],
+ "le": "les sulfates",
+ "du": "des sulfates",
+ "question_droit": "Les sulfates sont-ils interdits dans l'eau ?",
+ "titre": "Sulfates dans l'eau du robinet : origine, goût et carte",
+ "accroche": "Gypse, goût, référence de qualité",
+ "titre_molecule": "L'ion sulfate : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "note_plus": "Cette valeur est une référence de qualité, pas une limite sanitaire : le texte français l'accompagne de la seule note « Les eaux ne doivent pas être corrosives », et l'OMS ne propose pas de valeur guide fondée sur la santé.",
+ "voisines": [
+  [
+   "sodium",
+   "Sodium"
+  ],
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "magnesium",
+   "Magnésium"
+  ],
+  [
+   "potassium",
+   "Potassium"
+  ],
+  [
+   "chlorures",
+   "Chlorures"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sulfate est un ion fait de soufre et d'oxygène, naturellement très répandu dans les eaux. On appelle « sulfates » les sels qu'il forme avec le sodium, le potassium, le magnésium ou le calcium.",
+   "source": "INERIS, Valeur guide environnementale Sulfates, décembre 2019 (copie préfecture du Finistère)",
+   "url": "https://www.finistere.gouv.fr/contenu/telechargement/53120/367019/file/INERIS-VGE-Sulfates%20(1).pdf",
+   "citation": "Les ions sulfates (SO42-) sont naturellement largement distribués dans l’environnement aquatique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les teneurs les plus élevées se trouvent en général dans les eaux souterraines et viennent de sources naturelles. Des rejets industriels et les retombées de l'air en apportent aussi.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Sulfate (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/sulfate-fact-sheet-2022.pdf",
+   "citation": "the highest levels usually occur in ground- water and are from natural sources",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "À ne pas confondre : les sulfites",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les sulfites sont d'autres composés du soufre : le dioxyde de soufre (E220) et ses dérivés (E221 à E228), employés comme additifs dans des aliments et des boissons.",
+   "source": "Santé.fr, Est-il vrai que les sulfites sont mauvais pour la santé ?",
+   "url": "https://www.sante.fr/node/13232499",
+   "citation": "Les sulfites sont des composés chimiques contenant du soufre : dioxyde de soufre (E220) et sulfites dérivés (E221-228).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "À ne pas confondre : les « sulfates » des shampooings",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le laurylsulfate de sodium est un détergent moussant, de la famille des sulfates d'alcools gras. Ce n'est pas l'ion sulfate mesuré dans l'eau.",
+   "source": "COSMILE Europe, base d'information sur les ingrédients cosmétiques, fiche Sodium lauryl sulfate",
+   "url": "https://cosmileeurope.eu/fr/inci/ingredient/14906/sodium-lauryl-sulfate/",
+   "citation": "Le laurylsulfate de sodium est un tensioactif anionique (détergent) appartenant au groupe des sulfates d'alcools gras.",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Ni interdits, ni soumis à une limite sanitaire dans l'eau du robinet : les sulfates y ont une référence de qualité. Le texte l'accompagne d'une seule note : « Les eaux ne doivent pas être corrosives ».",
+   "source": "Arrêté du 30 décembre 2022, JO du 31 décembre 2022 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/40771",
+   "citation": "Sulfates 250 mg/ L Les eaux ne doivent pas être corrosives",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "Dans les aliments, les sulfates de sodium, de potassium, de calcium et d'ammonium (E 514 à E 517) sont des additifs autorisés dans l'Union européenne.",
+   "source": "EFSA, réévaluation de l'acide sulfurique et des sulfates (E 513 à E 517), EFSA Journal 2019, 17(10):5868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008880/",
+   "citation": "are authorised food additives in the EU, in accordance with Annex II and Annex III to Regulation (EC) No 1333/2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bâtiment",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le gypse, ou « pierre à plâtre », est du sulfate de calcium. En France, le plâtre consomme environ 80 % du gypse et de l'anhydrite extraits, et le ciment 15 %.",
+   "source": "BRGM, Mémento Gypse et anhydrite, rapport RP-69280-FR",
+   "url": "https://www.mineralinfo.fr/sites/default/files/documents/2021-10/BRGM-RP-69280-FR-M%C3%A9mento_Gypse_Anhydrite-FINAL.pdf",
+   "citation": "français avec environ 80% des tonnages extraits consommés. L’utilisation dans l’industrie du ciment occupe 15% de la consommation totale",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le gypse entre dans certains engrais, comme source de calcium et de soufre, deux éléments nutritifs des plantes.",
+   "source": "BRGM, Mémento Gypse et anhydrite, rapport RP-69280-FR",
+   "url": "https://www.mineralinfo.fr/sites/default/files/documents/2021-10/BRGM-RP-69280-FR-M%C3%A9mento_Gypse_Anhydrite-FINAL.pdf",
+   "citation": "Le gypse est ainsi utilisé dans certains engrais comme source de calcium et de soufre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les sulfates et les produits de l'acide sulfurique servent à fabriquer des engrais, des colorants, du verre, du papier, des savons, des textiles, des fongicides et des insecticides.",
+   "source": "OMS, Sulfate in Drinking-water, document de base, 2004 (WHO/SDE/WSH/03.04/114)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sulfate.pdf",
+   "citation": "are used in the production of fertilizers, chemicals, dyes, glass, paper, soaps, textiles, fungicides, insecticides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sulfate d'aluminium est employé dans la production d'eau potable, pour faire se déposer les particules. Le traitement peut ainsi augmenter la teneur moyenne en sulfates de l'eau.",
+   "source": "OMS, Sulfate in Drinking-water, document de base, 2004 (WHO/SDE/WSH/03.04/114)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sulfate.pdf",
+   "citation": "Aluminium sulfate (alum) is used as a sedimentation agent in the treatment of drinking-water.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sulfate de calcium (E 516) sert d'agent raffermissant et améliore la pâte à pain. Les sulfates de sodium (E 514) règlent l'acidité.",
+   "source": "EFSA, réévaluation de l'acide sulfurique et des sulfates (E 513 à E 517), EFSA Journal 2019, 17(10):5868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008880/",
+   "citation": "Yeast food, dough conditioner, firming agent, sequestrant",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sulfate de magnésium injectable est un médicament. Il est indiqué notamment contre la crise d'éclampsie, une complication grave de la grossesse, et contre certains troubles du rythme cardiaque.",
+   "source": "Base de données publique des médicaments, sulfate de magnésium 10 %, solution injectable",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65621001/extrait",
+   "citation": "Traitement préventif et curatif de la crise d'éclampsie.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Imagerie et forage",
+   "date": "",
+   "date_fin": "",
+   "texte": "La barytine, minerai de sulfate de baryum, sert surtout à alourdir les boues de forage du pétrole et du gaz. Très pure, elle sert de produit de contraste pour les radios du tube digestif.",
+   "source": "USGS, Mineral Commodity Summaries 2025, Barite",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-barite.pdf",
+   "citation": "Ultrapure barite is used as a contrast medium in X-ray and computed tomography examinations of the gastrointestinal tract.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret du 3 janvier 1989 rangeait les sulfates parmi les limites de qualité de l'eau du robinet, à 250 mg/L. Ce décret a été abrogé par celui du 20 décembre 2001.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-1, abrogé (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-89-3-030189-relatif-eaux-destinees-a-consommation-humaine-a-lexclusion",
+   "citation": "Sulfates : 250 mg/l (SO4)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret du 20 décembre 2001 crée les références de qualité, distinctes des limites. Ce sont des valeurs indicatives, pour suivre les installations d'eau et évaluer les risques pour la santé.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (copie FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "satisfaire à des références de qualité, valeurs indicatives établies à des fins de suivi des installations de production et de distribution d'eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS ne propose pas de valeur guide fondée sur la santé pour les sulfates. Elle recommande toutefois de signaler aux autorités sanitaires les ressources qui dépassent 500 mg/L.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Sulfate (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/sulfate-fact-sheet-2022.pdf",
+   "citation": "No health-based guideline is proposed for sulfate.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-06-18",
+   "date_fin": "",
+   "texte": "Une eau minérale naturelle peut porter la mention « sulfatée » si elle contient plus de 200 mg/L de sulfates.",
+   "source": "Directive 2009/54/CE du 18 juin 2009, annexe III (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2009/54/data.html",
+   "citation": "Contains sulphate Sulphate content greater than 200 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive de 2020 classe les sulfates parmi les paramètres indicateurs, à 250 mg/L, comme celle de 1998. Les valeurs de cette liste servent à la surveillance et au déclenchement d'éventuelles mesures.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "the values shall be set only for monitoring purposes and for the sake of ensuring that the requirements set out in Article 14 are met",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Pour l'eau brute, avant traitement, la valeur de 250 mg/L est au contraire une limite de qualité. Elle vaut pour l'eau destinée à la production d'eau potable, quelle que soit son origine.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, rédaction de l'arrêté du 30 décembre 2022 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Limites de qualité des eaux brutes de toute origine utilisées pour la production d'eau destinée à la consommation humaine",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes, la valeur seuil nationale est de 250 mg/L. Là où la géologie apporte des sulfates, une autre valeur est à définir localement.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "14808-79-8 Sulfates 250 (1) mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "SO₄²⁻ (ion sulfate)",
+   "source": "INERIS, Valeur guide environnementale Sulfates, décembre 2019 (copie préfecture du Finistère)",
+   "url": "https://www.finistere.gouv.fr/contenu/telechargement/53120/367019/file/INERIS-VGE-Sulfates%20(1).pdf",
+   "citation": "Anion sulfate 14808-79-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "96,06 g/mol, pour l'ion seul",
+   "source": "INERIS, Valeur guide environnementale Sulfates, décembre 2019 (copie préfecture du Finistère)",
+   "url": "https://www.finistere.gouv.fr/contenu/telechargement/53120/367019/file/INERIS-VGE-Sulfates%20(1).pdf",
+   "citation": "SO42- 96,06",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "14808-79-8, pour l'ion sulfate. Ses sels ont chacun leur propre numéro.",
+   "source": "PubChem (NIH), fiche Sulfate, CID 1117",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/1117/JSON",
+   "citation": "14808-79-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle dépend du sel. Vers 20 °C, l'eau dissout au moins 161 g/L de sulfate de sodium, mais environ 2 g/L de gypse, le sulfate de calcium hydraté.",
+   "source": "INERIS, Valeur guide environnementale Sulfates, décembre 2019 (copie préfecture du Finistère)",
+   "url": "https://www.finistere.gouv.fr/contenu/telechargement/53120/367019/file/INERIS-VGE-Sulfates%20(1).pdf",
+   "citation": "CaSO4(H20)2 2 050",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine dans les roches",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le gypse et l'anhydrite, deux formes de sulfate de calcium, composent surtout des roches appelées évaporites. Elles se sont formées par l'évaporation d'eau de mer ou de saumures.",
+   "source": "BRGM, Mémento Gypse et anhydrite, rapport RP-69280-FR",
+   "url": "https://www.mineralinfo.fr/sites/default/files/documents/2021-10/BRGM-RP-69280-FR-M%C3%A9mento_Gypse_Anhydrite-FINAL.pdf",
+   "citation": "Les évaporites se forment par l’évaporation de l’eau de mer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Du sous-sol à la nappe",
+   "date": "",
+   "date_fin": "",
+   "texte": "En Suisse, l'office fédéral de l'environnement attribue surtout les fortes teneurs des nappes à la dissolution du gypse ou de l'anhydrite. Des engrais sulfatés, le soufre agricole et des décharges de déchets de construction peuvent aussi en apporter.",
+   "source": "Office fédéral de l'environnement (Suisse), Éléments majeurs dans les eaux souterraines",
+   "url": "https://www.bafu.admin.ch/fr/elements-majeurs-dans-les-eaux-souterraines",
+   "citation": "principalement dues à la dissolution de gypse ou d’anhydrite évaporitiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part humaine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des mines, des fonderies, des papeteries, des usines textiles et des tanneries rejettent des sulfates dans l'eau. Le dioxyde de soufre, issu de la combustion de combustibles fossiles, peut en apporter aux eaux de surface.",
+   "source": "OMS, Sulfate in Drinking-water, document de base, 2004 (WHO/SDE/WSH/03.04/114)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sulfate.pdf",
+   "citation": "Sulfates are discharged into water from mines and smelters and from kraft pulp and paper mills, textile mills and tanneries.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité et persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ion sulfate est très mobile dans l'eau. Selon l'INERIS, il ne s'y dégrade pas et n'en sort pas de façon notable.",
+   "source": "INERIS, Valeur guide environnementale Sulfates, décembre 2019 (copie préfecture du Finistère)",
+   "url": "https://www.finistere.gouv.fr/contenu/telechargement/53120/367019/file/INERIS-VGE-Sulfates%20(1).pdf",
+   "citation": "il ne subit aucun phénomène de biodégradation, de précipitation ou de dissipation significatif",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le corps ne stocke pas le sulfate dans ses tissus : il l'élimine surtout par l'urine.",
+   "source": "EFSA, réévaluation de l'acide sulfurique et des sulfates (E 513 à E 517), EFSA Journal 2019, 17(10):5868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008880/",
+   "citation": "sulphate is freely distributed in blood and does not accumulate in tissues",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs dans les eaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS cite une teneur habituelle d'environ 20 mg/L dans les eaux douces, dans le monde. L'eau de mer en contient environ 2 700 mg/L.",
+   "source": "OMS, Sulfate in Drinking-water, document de base, 2004 (WHO/SDE/WSH/03.04/114)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sulfate.pdf",
+   "citation": "typical sulfate levels in fresh water are in the vicinity of 20 mg/litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2019-12",
+   "date_fin": "",
+   "texte": "Les sulfates ne figurent pas dans la liste européenne des substances dangereuses à classement harmonisé, d'après l'INERIS en 2019.",
+   "source": "INERIS, Valeur guide environnementale Sulfates, décembre 2019 (copie préfecture du Finistère)",
+   "url": "https://www.finistere.gouv.fr/contenu/telechargement/53120/367019/file/INERIS-VGE-Sulfates%20(1).pdf",
+   "citation": "Non inclus à l’Annexe VI du Règlement (CE) No 1272/2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Selon l'OMS, les données ne désignent pas de teneur en sulfates de l'eau de boisson susceptible de nuire à la santé. Un effet laxatif apparaît entre 1 000 et 1 200 mg/L, sans hausse des diarrhées ni déshydratation.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Sulfate (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/sulfate-fact-sheet-2022.pdf",
+   "citation": "indicate a laxative effect at concentrations of 1000-1200 mg/l, but no increase in diarrhoea, dehydration or weight loss",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-02-07",
+   "date_fin": "",
+   "texte": "L'Académie de médecine retient des teneurs plus basses pour les eaux en bouteille : un effet laxatif possible dès 200 mg/L chez l'adulte et 140 mg/L chez l'enfant.",
+   "source": "Académie nationale de médecine, rapport sur les mentions d'étiquetage des eaux conditionnées, 7 février 2022",
+   "url": "https://www.academie-medecine.fr/wp-content/uploads/2022/03/22.2.7-Rapport-etiquetage-eaux.pdf",
+   "citation": "Les eaux sulfatées (à partir de 200 mg/L chez l’adulte et 140 mg/L chez l’enfant) sont susceptibles d’accélérer le transit intestinal",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Le goût se perçoit à partir d'environ 250 mg/L pour le sulfate de sodium. L'OMS note aussi que les sulfates peuvent contribuer à la corrosion des réseaux d'eau.",
+   "source": "OMS, Sulfate in Drinking-water, document de base, 2004 (WHO/SDE/WSH/03.04/114)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sulfate.pdf",
+   "citation": "the lowest taste threshold concentration for sulfate is approximately 250 mg/litre as the sodium salt. Sulfate may also contribute to the corrosion of distribution systems.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003-02",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement (EPA) ne classe pas les sulfates quant au cancer chez l'homme, faute de données suffisantes.",
+   "source": "EPA (États-Unis), Health Effects Support Document for Sulfate, février 2003",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2014-09/documents/support_cc1_sulfate_healtheffects.pdf",
+   "citation": "has classified sulfate as Group D-not classified as to human carcinogenicity",
+   "fiabilite": "verifie"
+  }
+ ]
+}

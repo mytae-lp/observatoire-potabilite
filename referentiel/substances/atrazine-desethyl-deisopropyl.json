@@ -1,0 +1,384 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Atrazine déséthyl déisopropyl"
+ ],
+ "nom": "Atrazine déséthyl déisopropyl",
+ "autres_noms": [
+  "DEDIA",
+  "DACT",
+  "diaminochlorotriazine"
+ ],
+ "le": "l'atrazine déséthyl déisopropyl",
+ "du": "de l'atrazine déséthyl déisopropyl",
+ "question_droit": "D'où vient l'atrazine déséthyl déisopropyl ?",
+ "titre": "Atrazine déséthyl déisopropyl (DEDIA) dans l'eau du robinet",
+ "accroche": "Molécules mères, statut, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "imidaclopride",
+   "Imidaclopride"
+  ],
+  [
+   "glyphosate",
+   "Glyphosate"
+  ],
+  [
+   "anthraquinone-pesticide",
+   "Anthraquinone"
+  ],
+  [
+   "dalapon-spd",
+   "Dalapon"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine déséthyl déisopropyl, ou DEDIA, est un métabolite : ce qui reste d'un désherbant de la famille de l'atrazine quand il a perdu ses deux chaînes latérales. Les textes en anglais l'appellent DACT.",
+   "source": "Agence des pesticides de Californie (DPR), note sur la simazine et ses produits de dégradation, 10 mai 2022",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/simazine_risks_exposure_groundwater.pdf",
+   "citation": "DACT, diaminochlorotriazine, is a degradation product of simazine, atrazine and the chlorinated triazine herbicide propazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle se forme en second, quand les premiers produits de dégradation de l'atrazine se dégradent à leur tour dans le sol. Elle peut aussi venir d'autres désherbants : simazine, propazine, terbuthylazine.",
+   "source": "Agence danoise de protection de l'environnement, Environmental Project n° 944, 2004",
+   "url": "https://www2.mst.dk/Udgiv/publications/2004/87-7614-350-3/html/kap01_eng.htm",
+   "citation": "Terbutylazine is degraded to e.g. hydroxyterbutylazine, desethyl terbutylazine, desisopropyl atrazine (DIA), and desethyldesisopropyl atrazine (DACT)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Classée métabolite « pertinent » en France : la limite de qualité des pesticides s'applique à elle dans l'eau du robinet.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Atrazine déséthyl déisopropyl ADETD 1830 MÉTABOLITES PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine, une de ses molécules mères, est interdite en France depuis 2003. En 2024, la DEDIA fait encore partie des six substances le plus souvent en cause dans les dépassements qui se répètent.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2024 (décembre 2025)",
+   "url": "https://sante.gouv.fr/sites/sante-gouv/files/files-spip/pdf/bilan_qualite_pesticides_2024.pdf",
+   "citation": "l’atrazine déséthyl déisopropyl et l’atrazine déséthyl. 65 % des UDI",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs, sorgho, canne à sucre",
+   "date": "",
+   "date_fin": "",
+   "texte": "La DEDIA n'est pas un produit que l'on épand. L'atrazine, une de ses molécules mères, désherbait surtout ces trois cultures.",
+   "source": "Cattley et al., Lancet Oncology, 2025 : résumé du groupe de travail du CIRC, monographie vol. 140 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729129",
+   "citation": "used primarily in corn, sorghum, and sugarcane cultivation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vergers",
+   "date": "2022-05-10",
+   "date_fin": "",
+   "texte": "La simazine, autre molécule mère, est homologuée aux États-Unis sur de nombreuses cultures, dont les pommiers et les orangers.",
+   "source": "Agence des pesticides de Californie (DPR), note sur la simazine et ses produits de dégradation, 10 mai 2022",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/simazine_risks_exposure_groundwater.pdf",
+   "citation": "Simazine is registered for use on a variety of food and feed crops including apples, oranges",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pépinières et forêt",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "Au Danemark, en 2004, la simazine était encore permise en forêt et en pépinière, en quantité limitée.",
+   "source": "Agence danoise de protection de l'environnement, Environmental Project n° 944, 2004",
+   "url": "https://www2.mst.dk/Udgiv/publications/2004/87-7614-350-3/html/kap01_eng.htm",
+   "citation": "Simazine is allowed for use in Denmark in forestry and nurseries on a limited amount of plants, bushes and trees",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs fourrager",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "La terbuthylazine, qui peut aussi donner de la DEDIA, était permise au Danemark en 2004 en forêt et sur le maïs destiné au bétail.",
+   "source": "Agence danoise de protection de l'environnement, Environmental Project n° 944, 2004",
+   "url": "https://www2.mst.dk/Udgiv/publications/2004/87-7614-350-3/html/kap01_eng.htm",
+   "citation": "Terbutylazine is allowed for use in Denmark in forestry and in corn for fodder",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-10-22",
+   "date_fin": "",
+   "texte": "Le ministre de l'agriculture abroge des autorisations de produits à base d'atrazine, de simazine et de terbuthylazine, trois molécules mères possibles. Les stocks peuvent être utilisés jusqu'au 30 septembre 2003.",
+   "source": "Conseil d'État, 4 février 2004, n° 242782",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2004-02-04/242782",
+   "citation": "différents produits à base d'atrazine, de simazine, d'amétryne, de cyananazine et de terbuthylazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "L'Europe refuse aussi la simazine, le même jour que l'atrazine. Les autorisations doivent être retirées au plus tard le 10 septembre 2004, sauf dérogations limitées jusqu'au 30 juin 2007.",
+   "source": "Décision 2004/247/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), art. 1 et 2",
+   "url": "https://www.legislation.gov.uk/eudn/2004/247/pdfs/eudn_20040247_adopted_en.pdf",
+   "citation": "simazine are withdrawn by 10 September 2004",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-05-21",
+   "date_fin": "",
+   "texte": "L'Europe restreint la terbuthylazine : une application tous les trois ans sur un même champ, à 850 g par hectare au plus. Le motif tient à d'autres métabolites que la DEDIA.",
+   "source": "Règlement d'exécution (UE) 2021/824 du 21 mai 2021, considérant 12 et annexe (JO L 183, 25.5.2021, version espagnole)",
+   "url": "https://boe.es/doue/2021/183/L00035-00039.pdf",
+   "citation": "El uso se limitará a una aplicación cada tres años en el",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2016-02-17",
+   "date_fin": "",
+   "texte": "L'Anses fixe pour la DEDIA une valeur sanitaire maximale de 60 µg/L, un repère utilisé en cas de dépassement. Elle repose sur une étude de l'atrazine, pas de la DEDIA.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252, annexe 3, qui renvoie à l'avis du 17 février 2016",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "3397-62-4 0,02 non, SA rat (6 mois) DSENO = 1,8 100 60 [f]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2017-04-10",
+   "date_fin": "",
+   "texte": "Un seul laboratoire est alors agréé pour doser la DEDIA dans la surveillance de l'environnement, contre 34 pour l'atrazine.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "1 laboratoire agréé pour la DEDIA",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-08-28",
+   "date_fin": "",
+   "texte": "Dans le classement de l'Anses recensé à cette date, la DEDIA est « pertinente ». Sa valeur sanitaire maximale est de 60 µg/L.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "Atrazine-déséthyl-déisopropyl 60 Pertinent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2002",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement (EPA) range la DEDIA avec l'atrazine, la simazine et la propazine : même mécanisme de toxicité, donc effets à évaluer ensemble.",
+   "source": "EPA (États-Unis), Cumulative Risk From Triazine Pesticides, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/triazine_cumulative_risk.pdf",
+   "citation": "The Common Mechanism Group (CMG) is comprised of atrazine, simazine, propazine, DACT, DEA and DIA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "La valeur guide de l'OMS, 100 µg/L, s'applique à la somme de l'atrazine et de trois métabolites. La DEDIA en fait partie, sous le nom de diaminochlorotriazine.",
+   "source": "OMS, fiche chimique « Atrazine and its metabolites », 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/atrazine-fact-sheet-2022.pdf",
+   "citation": "deethyl-atrazine, deisopropyl-atrazine and diaminochlorotriazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₃H₄ClN₅",
+   "source": "Agence danoise de protection de l'environnement, Environmental Project n° 944, 2004",
+   "url": "https://www2.mst.dk/Udgiv/publications/2004/87-7614-350-3/html/kap01_eng.htm",
+   "citation": "h) C 3 H 4 ClN 5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "145,55 g/mol, un tiers de moins que l'atrazine",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'atrazine et ses produits de dégradation, 12 juillet 2023",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/atrazine_degradates_risks_exposure_groundwater.pdf",
+   "citation": "Molecular Weight: 145.55 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "0,11 : la molécule n'a presque pas d'affinité pour les graisses",
+   "source": "PubChem (États-Unis), fiche 18831, valeur Sangster LogP",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/18831",
+   "citation": "0.11",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "3397-62-4",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Atrazine déséthyl déisopropyl 3397-62-4 1830",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine et ses métabolites qui ont perdu une chaîne latérale ou les deux, comme la DEDIA, sont moyennement à très mobiles dans les sols sableux, limoneux et argileux.",
+   "source": "OMS, document de référence « Atrazine and Its Metabolites in Drinking-water » (WHO/HSE/WSH/10.01/11/Rev/1)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/atrazine-background-document.pdf",
+   "citation": "Atrazine and its dealkylated metabolites are moderately to very mobile in sandy, silt and clay soils",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "Au Danemark, trente ans de mesures montrent que la DEDIA et d'autres métabolites arrivent dans les nappes avec plus de dix ans de retard sur les ventes de désherbants.",
+   "source": "Kim et al., Environmental Science & Technology, 2022 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36162811/",
+   "citation": "was about a decade, and their degradation products showed even longer",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans la nappe du Rhin",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "En 2016, la DEDIA y est recherchée pour la première fois à cette échelle. Le BRGM juge sa situation préoccupante, alors qu'il s'attend à une baisse de l'atrazine et de ses autres métabolites.",
+   "source": "BRGM, rapport RP-68860-FR",
+   "url": "https://infoterre.brgm.fr/rapports/RP-68860-FR.pdf",
+   "citation": "l’atrazine déisopropyl déséthyl (DEDIA), recherché pour la 1ère fois",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "1993",
+   "date_fin": "2001",
+   "texte": "Dans les nappes danoises suivies de 1993 à 2001, elle était présente dans 7,3 % des puits. C'est plus que l'atrazine (5,1 %).",
+   "source": "Agence danoise de protection de l'environnement, Environmental Project n° 944, 2004",
+   "url": "https://www2.mst.dk/Udgiv/publications/2004/87-7614-350-3/html/kap01_eng.htm",
+   "citation": "h) Desethyl-desisopropyl atrazine (DACT) 891 7.3 2.6 0.12 1.3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet",
+   "date": "2014",
+   "date_fin": "2015",
+   "texte": "En 2014 et 2015, elle est trouvée dans 9,1 % des analyses françaises qui la cherchent. Son maximum, 2,4 µg/L, est le deuxième plus élevé des métabolites suivis.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252, tableau 2",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "2,4 µg.L-1 pour la déséthyl-déisopropyl-atrazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Chez la rate, à nombre égal de molécules, la DEDIA abaisse autant que l'atrazine le pic de l'hormone qui déclenche l'ovulation.",
+   "source": "EPA (États-Unis), Cumulative Risk From Triazine Pesticides, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/triazine_cumulative_risk.pdf",
+   "citation": "atrazine, simazine and DACT at equimolar",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "C'est le seul des trois métabolites chlorés de l'atrazine étudié sur un an chez le rat. À forte dose, les tumeurs mammaires augmentent, comme avec l'atrazine ; aucun effet n'est observé à 3,4 mg par kilo et par jour.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "In a 29/52-week study with DACT in Sprague-Dawley rats, effects comparable to those observed with atrazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2000",
+   "date_fin": "",
+   "texte": "Des experts consultés par l'agence américaine (EPA) ont jugé que ces tumeurs mammaires du rat, dues à ce mécanisme hormonal, ne sont pas transposables à l'être humain.",
+   "source": "EPA (États-Unis), Cumulative Risk From Triazine Pesticides, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/triazine_cumulative_risk.pdf",
+   "citation": "recommended that this endpoint was not relevant to humans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Contrairement à l'atrazine déséthyl, la DEDIA n'a presque pas d'effet sur les hormones du stress du rat, même à forte dose.",
+   "source": "Laws et al., Toxicological Sciences, 2009 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19690231/",
+   "citation": "Although DACT had only minimal effects on ACTH and steroid release",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : aucun statut réglementaire européen trouvé pour la DEDIA. Le refus de la simazine, une de ses molécules mères, est motivé par les eaux souterraines.",
+   "source": "Décision 2004/247/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), art. 1 et 2",
+   "url": "https://www.legislation.gov.uk/eudn/2004/247/pdfs/eudn_20040247_adopted_en.pdf",
+   "citation": "would have an unacceptable effect on groundwater",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-11-21",
+   "date_fin": "",
+   "texte": "Aucun classement de la DEDIA par le CIRC n'a été trouvé. Celui de 2025, « probablement cancérogène » (groupe 2A), vise l'atrazine et son résumé ne cite pas ce métabolite.",
+   "source": "Cattley et al., Lancet Oncology, 2025 : résumé du groupe de travail du CIRC, monographie vol. 140 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729129",
+   "citation": "Atrazine and alachlor were each classified as “probably carcinogenic to humans” (Group 2A)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

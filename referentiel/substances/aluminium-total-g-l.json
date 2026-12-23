@@ -1,0 +1,428 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Aluminium total µg/l"
+ ],
+ "nom": "Aluminium",
+ "autres_noms": [
+  "Al",
+  "Aluminium total"
+ ],
+ "le": "l'aluminium",
+ "du": "de l'aluminium",
+ "question_droit": "L'aluminium dans l'eau du robinet est-il réglementé ?",
+ "titre": "Aluminium dans l'eau du robinet : référence et origine",
+ "accroche": "Origine, usages, référence",
+ "note_plus": "200 µg/L est une référence de qualité, qui sert à surveiller le bon fonctionnement du traitement de l'eau, et non une limite sanitaire.",
+ "mis_a_jour": "2026-12-23",
+ "voisines": [
+  [
+   "fer-total",
+   "Fer"
+  ],
+  [
+   "manganese-total",
+   "Manganèse"
+  ],
+  [
+   "selenium",
+   "Sélénium"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "baryum",
+   "Baryum"
+  ]
+ ],
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'aluminium est un métal léger, blanc argenté. C'est le métal le plus abondant de la croûte terrestre, dont il forme environ 8 %.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Aluminium (évaluation de 2009)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/aluminium-chemical-fact-sheet.pdf",
+   "citation": "Aluminium is the most abundant metallic element and constitutes about 8% of Earth's crust",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est présent naturellement dans les sols, les roches et les eaux. Ses sels servent aussi à clarifier l'eau dans les usines de traitement, et une partie peut rester dans l'eau traitée.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Aluminium (évaluation de 2009)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/aluminium-chemical-fact-sheet.pdf",
+   "citation": "Such use may lead to increased concentrations of aluminium in finished water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Encadré, pas interdit. Dans l'eau du robinet, l'aluminium a une référence de qualité de 200 µg/L.",
+   "source": "Arrêté du 11 janvier 2007 modifié par l'arrêté du 30 décembre 2022, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Aluminium 200 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Union européenne limite aussi l'aluminium dans certains additifs alimentaires. Pour les cosmétiques, un règlement de 2026 fixe des maximums, qui s'appliquent à partir du 1er janvier 2027.",
+   "source": "Règlement (UE) 2026/909 du 27 avril 2026, JO L du 28.4.2026 (version espagnole)",
+   "url": "https://www.boe.es/doue/2026/909/L00001-00018.pdf",
+   "citation": "A partir del 1 de enero de 2027 no se introducirán en el mercado de la Unión los productos cosméticos que contengan estas sustancias y no cumplan las restricciones",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des sels d'aluminium sont ajoutés à l'eau pour agglomérer les fines particules, qui sont ensuite décantées et filtrées. L'essentiel de l'aluminium part avec les boues.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques en France, Aluminium, version de mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1344-28-1%20--%20Oxyde%20d%27aluminium%20--%20FTE.pdf",
+   "citation": "Les sels d’aluminium servent à assurer la coagulation et la floculation des particules fines en suspension ou solubles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Transports",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est le secteur qui consomme le plus d'aluminium dans le monde : carrosseries, roues et moteurs de voitures, avions.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques en France, Aluminium, version de mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1344-28-1%20--%20Oxyde%20d%27aluminium%20--%20FTE.pdf",
+   "citation": "le secteur des transports est celui qui consomme le plus d’aluminium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bâtiment et lignes électriques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert aux ossatures, aux bardages et aux toitures. Léger et bon conducteur, il équipe aussi les lignes électriques.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques en France, Aluminium, version de mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1344-28-1%20--%20Oxyde%20d%27aluminium%20--%20FTE.pdf",
+   "citation": "l’aluminium peut aussi bien servir à la réalisation de l'ossature, qu'à celle des bardages ou des toitures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Emballage",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est associé à d'autres matériaux, comme le papier, dans des emballages qui protègent des aliments, par exemple le lait.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques en France, Aluminium, version de mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1344-28-1%20--%20Oxyde%20d%27aluminium%20--%20FTE.pdf",
+   "citation": "couches successives de papier et d'aluminium permettant notamment de protéger certaines denrées comme le lait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentation",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'aluminium des aliments a trois origines : leur teneur naturelle, certains additifs, et le contact avec des casseroles ou des feuilles d'aluminium.",
+   "source": "EFSA, « EFSA Advises on the Safety of Aluminium in Food », 15 juillet 2008",
+   "url": "https://www.efsa.europa.eu/en/press/news/afc080715",
+   "citation": "from the use of food additives containing aluminium and from the presence of aluminium in food contact materials such as pots, pans and foil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Cosmétiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des sels d'aluminium entrent dans des déodorants et des produits contre la transpiration.",
+   "source": "Ministère de la Santé, réponse à la question écrite n° 3282, Assemblée nationale, 9 septembre 2008",
+   "url": "https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE3282.pdf",
+   "citation": "en cosmétologie (anti transpirant)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'hydroxyde d'aluminium sert de médicament contre l'acidité de l'estomac. Des sels d'aluminium sont utilisés dans des vaccins depuis les années 1920, pour renforcer la réponse immunitaire.",
+   "source": "Haut Conseil de la santé publique, « Aluminium et vaccins », 11 juillet 2013",
+   "url": "https://www.hcsp.fr/explore.cgi/hcspr20130711_aluminiumetvaccins.pdf",
+   "citation": "Les adjuvants à base de sels d’aluminium utilisés depuis les années 1920",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe à 0,2 mg/L (200 µg/L) la teneur maximale en aluminium de l'eau destinée à la consommation humaine. Dans sa version modifiée, une valeur de 0,5 mg/L est prévue pour l'eau chauffée afin de produire de l'eau chaude.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Aluminium total : 0,2 mg/l (Al)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable classe l'aluminium parmi les paramètres indicateurs, avec une valeur de 200 µg/L.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, JO L 330 du 5.12.1998 (version espagnole)",
+   "url": "https://www.boe.es/doue/1998/330/L00032-00054.pdf",
+   "citation": "Aluminio 200 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La nouvelle directive sur l'eau potable garde l'aluminium parmi les paramètres indicateurs, à 200 µg/L.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, JO L 435 du 23.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "Parámetros indicadores",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Dans la version en vigueur de l'arrêté sur la qualité de l'eau, l'aluminium figure parmi les références de qualité, à 200 µg/L. Aucune autre valeur n'y est prévue pour l'eau chaude ou une température particulière.",
+   "source": "Arrêté du 11 janvier 2007 modifié par l'arrêté du 30 décembre 2022, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Aluminium 200 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2014-01-31",
+   "date_fin": "",
+   "texte": "Deux additifs alimentaires contenant de l'aluminium, le silicate alumino-calcique (E 556) et le kaolin (E 559), ne sont plus autorisés après cette date.",
+   "source": "Règlement (UE) n° 380/2012 du 3 mai 2012 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eur/2012/380/data.html",
+   "citation": "authorised until 31 January 2014",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-04-27",
+   "date_fin": "",
+   "texte": "Un règlement fixe des maximums d'aluminium pour les cosmétiques. Pour les déodorants et antitranspirants : 7,73 % hors aérosol et 3,24 % en aérosol.",
+   "source": "Règlement (UE) 2026/909 du 27 avril 2026, JO L du 28.4.2026 (version espagnole)",
+   "url": "https://www.boe.es/doue/2026/909/L00001-00018.pdf",
+   "citation": "7,73 % (de Al)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-01-01",
+   "date_fin": "",
+   "texte": "Les cosmétiques contenant de l'aluminium qui ne respectent pas ces maximums ne pourront plus être mis sur le marché. Ceux qui y sont déjà pourront être vendus jusqu'au 1er juillet 2028.",
+   "source": "Règlement (UE) 2026/909 du 27 avril 2026, JO L du 28.4.2026 (version espagnole)",
+   "url": "https://www.boe.es/doue/2026/909/L00001-00018.pdf",
+   "citation": "A partir del 1 de enero de 2027 no se introducirán en el mercado de la Unión los productos cosméticos que contengan estas sustancias y no cumplan las restricciones",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS n'a pas fixé de valeur guide. Une valeur fondée sur la santé serait de 0,9 mg/L (900 µg/L), mais les usines peuvent faire mieux : 0,1 mg/L ou moins pour les grandes, 0,2 mg/L ou moins pour les petites.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Aluminium (évaluation de 2009)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/aluminium-chemical-fact-sheet.pdf",
+   "citation": "A health-based value of 0.9 mg/l could be derived from the JECFA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Al",
+   "source": "PubChem (NIH), élément 13",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/13/JSON",
+   "citation": "\"Al\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "13",
+   "source": "PubChem (NIH), élément 13",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/13/JSON",
+   "citation": "\"RecordNumber\": 13",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7429-90-5",
+   "source": "INERIS, données technico-économiques sur les substances chimiques en France, Aluminium, version de mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1344-28-1%20--%20Oxyde%20d%27aluminium%20--%20FTE.pdf",
+   "citation": "L’aluminium est un métal de numéro CAS 7429-90-5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "26,98 g/mol",
+   "source": "PubChem (NIH), élément 13",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/13/JSON",
+   "citation": "26.9815385",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est un élément : il ne se détruit pas dans l'environnement. Il change de forme ou se fixe à des particules.",
+   "source": "ATSDR (agence sanitaire américaine), Public Health Statement: Aluminum, 2008",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=1076&toxid=34",
+   "citation": "Aluminum cannot be destroyed in the environment. It can only change its form or become attached or separated from particles.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "La plupart de ses composés se dissolvent peu, sauf si l'eau est acide ou très alcaline.",
+   "source": "ATSDR (agence sanitaire américaine), Public Health Statement: Aluminum, 2008",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=1076&toxid=34",
+   "citation": "Most aluminum-containing compounds do not dissolve to a large extent in water unless the water is acidic or very alkaline",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Forme naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "On ne le trouve jamais à l'état de métal pur dans la nature. Il y est lié à d'autres éléments, surtout l'oxygène, le silicium et le fluor.",
+   "source": "ATSDR (agence sanitaire américaine), Public Health Statement: Aluminum, 2008",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=1076&toxid=34",
+   "citation": "is never found as the free metal in nature. It is found combined with other elements, most commonly with oxygen, silicon, and fluorine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans le corps",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une très petite part de l'aluminium avalé passe dans le corps. Ce qui est absorbé est éliminé surtout par l'urine.",
+   "source": "ATSDR (agence sanitaire américaine), Public Health Statement: Aluminum, 2008",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=1076&toxid=34",
+   "citation": "A very small amount of the aluminum in food or water will enter your body through the digestive tract",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Selon la directive européenne sur l'eau potable, les paramètres indicateurs, dont l'aluminium fait partie, n'ont pas d'incidence directe sur la santé publique. Ils aident à repérer un défaut de traitement.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, JO L 435 du 23.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "Los parámetros indicadores no tienen una incidencia directa en la salud pública",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Depuis 1987 au moins, le CIRC classe la production d'aluminium comme cancérogène pour l'homme (groupe 1). Ce classement vise le travail dans cette industrie, pas l'aluminium présent dans l'eau.",
+   "source": "CIRC, Monographies, Supplément 7 (1987), Aluminium Production (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/suppl7/aluminiumproduction.html",
+   "citation": "Aluminium production is carcinogenic to humans (Group 1)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2008-07-15",
+   "date_fin": "",
+   "texte": "L'EFSA fixe une dose hebdomadaire tolérable de 1 mg par kilo de poids corporel, pour l'aluminium de toute l'alimentation. Elle juge l'eau de boisson comme une source mineure.",
+   "source": "EFSA, « EFSA Advises on the Safety of Aluminium in Food », 15 juillet 2008",
+   "url": "https://www.efsa.europa.eu/en/press/news/afc080715",
+   "citation": "(TWI) of 1 milligram of aluminium per kilogram of body weight",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le comité d'experts FAO/OMS retient une autre valeur depuis 2011 : 2 mg par kilo de poids corporel et par semaine. Il l'avait fixée à 1 mg en 2006.",
+   "source": "Comité mixte FAO/OMS d'experts des additifs alimentaires (JECFA), base de données, Aluminium, évaluation de 2011",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/298",
+   "citation": "PTWI of 2 mg/kg bw",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Maladie d'Alzheimer et eau : l'OMS cite sa conclusion de 1997. Le lien observé dans plusieurs études ne peut pas être totalement écarté, mais de fortes réserves s'imposent avant d'y voir une cause.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Aluminium (évaluation de 2009)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/aluminium-chemical-fact-sheet.pdf",
+   "citation": "cannot be totally dismissed. However, strong reservations about inferring a causal relationship are warranted",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Maladie d'Alzheimer : selon le ministère de la Santé, trois agences françaises (Afssa, Afssaps, InVS) ont conclu en 2003 qu'une relation causale ne peut être raisonnablement envisagée.",
+   "source": "Ministère de la Santé, réponse à la question écrite n° 3282, Assemblée nationale, 9 septembre 2008",
+   "url": "https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE3282.pdf",
+   "citation": "c'est le cas de la maladie d'Alzheimer, une relation causale ne peut être raisonnablement envisagée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2008-07-15",
+   "date_fin": "",
+   "texte": "Maladie d'Alzheimer et alimentation : l'EFSA n'a pas considéré que l'aluminium apporté par les aliments présente un risque de développer cette maladie.",
+   "source": "EFSA, « EFSA Advises on the Safety of Aluminium in Food », 15 juillet 2008",
+   "url": "https://www.efsa.europa.eu/en/press/news/afc080715",
+   "citation": "the Panel did not consider exposure to aluminium through food to present a risk for developing Alzheimer’s disease",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2008-07-15",
+   "date_fin": "",
+   "texte": "Chez des patients dialysés, exposés longtemps à de fortes concentrations d'aluminium, l'EFSA relève une toxicité pour le système nerveux.",
+   "source": "EFSA, « EFSA Advises on the Safety of Aluminium in Food », 15 juillet 2008",
+   "url": "https://www.efsa.europa.eu/en/press/news/afc080715",
+   "citation": "in patients undergoing dialysis and thereby chronically exposed to high concentrations of aluminium",
+   "fiabilite": "verifie"
+  }
+ ]
+}

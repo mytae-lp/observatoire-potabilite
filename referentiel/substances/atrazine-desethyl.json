@@ -1,0 +1,384 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Atrazine déséthyl"
+ ],
+ "nom": "Atrazine déséthyl",
+ "autres_noms": [
+  "DEA",
+  "déséthylatrazine"
+ ],
+ "le": "l'atrazine déséthyl",
+ "du": "de l'atrazine déséthyl",
+ "question_droit": "Pourquoi trouve-t-on encore de l'atrazine déséthyl dans l'eau ?",
+ "titre": "Atrazine déséthyl dans l'eau du robinet : origine, limite",
+ "accroche": "Origine, persistance, limite",
+ "voisines": [
+  [
+   "chloridazone-methyl-desphenyl",
+   "Chloridazone méthyl desphényl"
+  ],
+  [
+   "chloridazone-desphenyl",
+   "Chloridazone desphényl"
+  ],
+  [
+   "chlorothalonil-r471811",
+   "Chlorothalonil R471811"
+  ],
+  [
+   "esa-metolachlore",
+   "ESA metolachlore"
+  ],
+  [
+   "esa-metazachlore",
+   "ESA metazachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine déséthyl, ou DEA, est un métabolite : une molécule née de la dégradation d'une autre, ici l'atrazine, un désherbant. C'est l'atrazine qui a perdu un petit morceau, le groupe éthyle.",
+   "source": "BRGM, rapport RP-68860-FR",
+   "url": "https://infoterre.brgm.fr/rapports/RP-68860-FR.pdf",
+   "citation": "déséthylatrazine issus de la dégradation du pesticide d’origine, l’atrazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, des bactéries dégradent l'atrazine, d'abord et surtout en atrazine déséthyl et en une molécule sœur, l'atrazine déisopropyl.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "l’atrazine se biodégrade en conditions aérobies d’abord et principalement en déséthyl-atrazine (DEA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ce n'est pas un produit que l'on vend ou que l'on interdit. L'atrazine, dont elle vient, est interdite en France depuis 2003, mais ses métabolites causent toujours des dépassements dans l'eau du robinet.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2024 (décembre 2025)",
+   "url": "https://sante.gouv.fr/sites/sante-gouv/files/files-spip/pdf/bilan_qualite_pesticides_2024.pdf",
+   "citation": "L’atrazine, bien que son utilisation soit interdite en France depuis 2003, et/ou ses métabolites sont toujours à l’origine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Classée métabolite « pertinent » : elle est donc soumise à la même limite de qualité qu'un pesticide dans l'eau du robinet.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Atrazine déséthyl ADET 1108 MÉTABOLITES PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine déséthyl n'a pas d'usage propre. Sa molécule mère, l'atrazine, a servi à désherber surtout le maïs, le sorgho et la canne à sucre.",
+   "source": "Cattley et al., Lancet Oncology, 2025 : résumé du groupe de travail du CIRC, monographie vol. 140 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729129",
+   "citation": "used primarily in corn, sorghum, and sugarcane cultivation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Voies ferrées et sols revêtus",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine a aussi désherbé des terrains non cultivés, comme les voies ferrées. Selon l'OMS, cet usage a contaminé surtout des nappes, et il a largement disparu.",
+   "source": "OMS, document de référence « Atrazine and Its Metabolites in Drinking-water » (WHO/HSE/WSH/10.01/11/Rev/1)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/atrazine-background-document.pdf",
+   "citation": "use for weed control on non-crop land, such as railway lines and paved areas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Forêt",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine a également servi de désherbant en forêt.",
+   "source": "OMS/IPCS, Health and Safety Guide n° 47 : atrazine, 1990",
+   "url": "https://inchem.org/documents/hsg/hsg/hsg047.htm",
+   "citation": "It is also used in forestry",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-09-30",
+   "date_fin": "",
+   "texte": "L'interdiction des produits contenant de l'atrazine, la molécule mère, devient effective.",
+   "source": "Assemblée nationale, question écrite n° 30450, réponse du ministère de l'écologie publiée le 10 février 2004",
+   "url": "https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE30450.pdf",
+   "citation": "de l'atrazine, dont l'interdiction est effective depuis le 30 septembre 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "L'Europe refuse d'autoriser l'atrazine. Ses produits de dégradation comptent dans ce refus : rien ne démontrait qu'ils resteraient sous 0,1 µg/L dans les eaux souterraines.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), considérant 9",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "concentrations of the active substance and its breakdown products will not exceed 0,1 µg/l in ground",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2016-02-17",
+   "date_fin": "",
+   "texte": "L'Anses fixe à 60 µg/L la valeur sanitaire maximale de l'atrazine déséthyl, un repère utilisé en cas de dépassement. Elle est calculée à partir d'une étude sur l'atrazine, et non sur le métabolite.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252, annexe 3, qui renvoie à l'avis du 17 février 2016",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Déséthyl-atrazine 6190-65-4 0,02 non, SA rat (6 mois) DSENO = 1,8 100 60 [f]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Dans son bilan des années 2001 à 2003, le ministère de la santé retenait une valeur sanitaire maximale de 2 µg/L, la même que pour l'atrazine.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "humaine est fixée à 2 µg/L",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Entrée en vigueur de l'arrêté qui définit un métabolite pertinent : il agit comme le pesticide d'origine, ou il fait peser un risque sanitaire sur les consommateurs.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Un métabolite de pesticide est jugé pertinent pour les eaux destinées à la consommation humaine s’il y a lieu de considérer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-08-28",
+   "date_fin": "",
+   "texte": "À cette date, l'atrazine déséthyl figure comme « pertinente » dans le classement de l'Anses, avec une valeur sanitaire maximale de 60 µg/L.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "Atrazine-déséthyl 60 Pertinent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "L'Autriche juge que l'atrazine déséthyl garde une activité de pesticide semblable à celle de l'atrazine, d'après l'Anses.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "sont considérés comme biologiquement actifs (la deséthyl-atrazine, la desisopropyl-atrazine",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "L'Organisation mondiale de la santé retient une valeur guide de 100 µg/L pour l'atrazine et trois métabolites réunis, dont l'atrazine déséthyl. C'est un repère sanitaire, pas une limite légale.",
+   "source": "OMS, fiche chimique « Atrazine and its metabolites », 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/atrazine-fact-sheet-2022.pdf",
+   "citation": "Atrazine and its chloro-s-triazine metabolites: 0.1 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₆H₁₀ClN₅",
+   "source": "Agence danoise de protection de l'environnement, Environmental Project n° 944, 2004",
+   "url": "https://www2.mst.dk/Udgiv/publications/2004/87-7614-350-3/html/kap01_eng.htm",
+   "citation": "e) C 6 H 10 ClN 5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "187,63 g/mol",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'atrazine et ses produits de dégradation, 12 juillet 2023",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/atrazine_degradates_risks_exposure_groundwater.pdf",
+   "citation": "Molecular Weight: 187.63 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "3 200 mg/L à 22 °C, soit environ cent fois plus que l'atrazine",
+   "source": "PubChem, base HSDB (bibliothèque nationale de médecine, États-Unis), déséthylatrazine",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/22563",
+   "citation": "In distilled water, 3200 mg/L at 22",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,5",
+   "source": "Agence danoise de protection de l'environnement, Environmental Project n° 944, 2004",
+   "url": "https://www2.mst.dk/Udgiv/publications/2004/87-7614-350-3/html/kap01_eng.htm",
+   "citation": "d) 2.2 e) 1.5 f) 1.2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "6190-65-4",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Atrazine déséthyl 6190-65-4 1108",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle se retrouve dans les eaux souterraines en quantités plus importantes que l'atrazine elle-même. L'Anses avance deux raisons : elle est plus soluble, et l'oxygène manque en profondeur pour la dégrader.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "les DEA et DIA sont retrouvées dans les eaux souterraines en quantités plus importantes que l’atrazine elle-même",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "En perdant son groupe éthyle, la molécule s'accroche moins au sol. Son passage vers les eaux souterraines en est facilité.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "diminue l’affinité pour la matière organique du sol (donc la rétention) et facilite le transfert vers les eaux souterraines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "La moitié disparaît en 120 jours, comme pour l'atrazine, selon un rapport de trois inspections de l'État. Il précise que leur « signature » dure bien au-delà.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "120 jours « affichés » pour l’atrazine et pour l’atrazine déséthyl",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans la nappe du Rhin",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sol peut retenir l'atrazine et son principal métabolite, l'atrazine déséthyl, puis les relâcher peu à peu : leur arrivée dans la nappe en est retardée.",
+   "source": "BRGM, rapport RP-68860-FR",
+   "url": "https://infoterre.brgm.fr/rapports/RP-68860-FR.pdf",
+   "citation": "allonge le temps de transfert de l’atrazine (et de son principal métabolite) vers la nappe",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet",
+   "date": "2001",
+   "date_fin": "2003",
+   "texte": "De 2001 à 2003, l'atrazine déséthyl était déjà la première cause de dépassement parmi les pesticides : 17,5 % de ses mesures dépassaient la limite, contre 6,8 % pour l'atrazine.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "observés pour l’atrazine-déséthyl (17,5 %)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "L'atrazine déséthyl agit par le même mécanisme hormonal que l'atrazine, avec une toxicité semblable. Des experts FAO/OMS lui appliquent donc la même dose journalière admissible, commune au groupe : 0,02 mg par kilo de poids corporel au plus.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "metabolites DEA, DIA and DACT share the same mode of action as atrazine and have a similar toxicological profile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "Chez le jeune rat mâle, elle retarde la puberté à partir d'une dose équivalant à 25 mg d'atrazine par kilo et par jour. Aucune étude de longue durée n'a été menée sur elle.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "No long-term studies were performed with DEA or DIA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Chez le rat mâle, une dose unique très forte (173 mg par kilo) déclenche en quelques minutes les hormones du stress, comme l'atrazine.",
+   "source": "Laws et al., Toxicological Sciences, 2009 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19690231/",
+   "citation": "Significant increases in plasma ACTH were observed within 15 min, following exposure to ATR, SIM, PRO, DIA, or DEA",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "Les tests n'ont pas montré d'effet sur les gènes, en laboratoire comme chez l'animal.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "DEA, DIA and DACT did not show genotoxicity in an adequate range of tests in vitro and in vivo",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : aucun statut réglementaire européen trouvé pour l'atrazine déséthyl. Le refus européen de l'atrazine est motivé par les eaux souterraines.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004)",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "would have an unacceptable effect on groundwater",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-11-21",
+   "date_fin": "",
+   "texte": "En 2025, le CIRC a classé l'atrazine « probablement cancérogène » (groupe 2A). Ce classement vise l'atrazine : le communiqué ne dit rien de l'atrazine déséthyl.",
+   "source": "CIRC, communiqué du 21 novembre 2025, monographies vol. 140",
+   "url": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-the-carcinogenicity-of-atrazine-alachlor-and-vinclozolin/",
+   "citation": "The Working Group evaluated both atrazine and alachlor as probably carcinogenic to humans (Group 2A)",
+   "fiabilite": "verifie"
+  }
+ ]
+}
