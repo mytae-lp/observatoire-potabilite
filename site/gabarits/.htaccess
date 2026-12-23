@@ -1,1 +1,5 @@
 ErrorDocument 404 /404.html
+
+# Les pages d'anciens bulletins construites avant le 23 décembre 2026 pointent,
+# dans leur fil d'Ariane, vers /26362.html au lieu de /commune/26362.html.
+RedirectMatch 301 "^/([0-9][0-9AB][0-9]{3})\.html$" "/commune/$1.html"

@@ -4698,7 +4698,8 @@ def fiches_communes(con, version, lignes, public, communes=None,
                      ("Les communes du corpus", "communes.html"),
                      (f"{_nom_dept(c['dept'])} ({c['dept']})",
                       f"departement/{c['dept']}.html"),
-                     (d["name"], None if cle == ORDER[0] else fichier(ORDER[0])),
+                     (d["name"], None if cle == ORDER[0]
+                      else "commune/" + fichier(ORDER[0])),
                      *([] if cle == ORDER[0] else [(f"Bulletin du {d['date']}",
                                                     None)])],
                 # La page ne porte QUE son bulletin. Elle embarquait ceux de
