@@ -1,0 +1,419 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Terbuthylazin déséthyl"
+ ],
+ "nom": "Terbuthylazine déséthyl",
+ "autres_noms": [
+  "Terbuthylazin déséthyl",
+  "déséthyl-terbuthylazine",
+  "MT1",
+  "DET"
+ ],
+ "le": "la terbuthylazine déséthyl",
+ "du": "de la terbuthylazine déséthyl",
+ "question_droit": "D'où vient la terbuthylazine déséthyl trouvée dans l'eau ?",
+ "titre": "Terbuthylazine déséthyl dans l'eau : origine, limite",
+ "accroche": "Origine, limite, repère de santé",
+ "note_plus": "La valeur sanitaire maximale de 12 µg/L est un repère de santé, distinct de la limite de qualité.",
+ "voisines": [
+  [
+   "terbuthylazin",
+   "Terbuthylazine"
+  ],
+  [
+   "terbumeton-desethyl",
+   "Terbuméton déséthyl"
+  ],
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "simazine",
+   "Simazine"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "La terbuthylazine déséthyl est un métabolite : une molécule née de la dégradation d'une autre, ici la terbuthylazine, un désherbant de la famille des triazines.",
+   "source": "Sandre, référentiel des paramètres, paramètre 2045",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/2045.xml",
+   "citation": "produit de dégradation de la terbuthylazine, famille des triazines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle se forme dans le sol, quand la terbuthylazine s'y dégrade. Dans des essais de laboratoire, elle a représenté jusqu'à 25,1 % de la quantité appliquée.",
+   "source": "EFSA, examen par les pairs actualisé de la terbuthylazine, EFSA Journal 2019, 17(9):5817",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009257/",
+   "citation": "metabolites desethyl‐terbuthylazine (MT1, max. 25.1% AR)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ce n'est pas un produit que l'on vend ou que l'on interdit. Sa molécule mère, la terbuthylazine, est autorisée comme désherbant dans l'Union européenne jusqu'au 31 mai 2027.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, partie B, ligne 16, version consolidée du 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "31 mai 2027 ◄ PARTIE A Seules les utilisations en tant qu’herbicide peuvent être autorisées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Classée métabolite « pertinent » : elle est donc soumise à la même limite de qualité qu'un pesticide dans l'eau du robinet.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Terbuthylazin déséthyl TBZDES […] MÉTABOLITES PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs",
+   "date": "",
+   "date_fin": "",
+   "texte": "La terbuthylazine déséthyl n'a pas d'usage propre. Sa molécule mère sert à désherber le maïs, seul usage autorisé en France au 23 décembre 2026.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Maïs*Désherbage;07/10/2021;13;19;Autorisé;1.0;L/ha;;;1;;;Uniquement sur maïs.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vigne, vergers et légumes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Jusqu'en 2003, la molécule mère servait en France, mélangée à d'autres substances, au désherbage des vignes, des arbres fruitiers et des légumes.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "Jusqu’en 2003, la terbuthylazine a été utilisée, en association avec d’autres substances actives",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Parcs et jardins",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère a aussi désherbé des parcs, des jardins et des arbres d'ornement. Ces usages ont été retirés en France en 2001.",
+   "source": "Avis du ministère de l'agriculture, JO du 27 novembre 2001 (copie Aida, Ineris)",
+   "url": "https://aida.ineris.fr/node/31133",
+   "citation": "désherbage arbres d'ornement, pommiers, poiriers, maïs, sorgho \" et \" traitements généraux désherbage parcs et jardins",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Dans le monde",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS cite aussi, pour la molécule mère, la pomme de terre, le pois, la canne à sucre, les agrumes, le café, le cacao et l'olivier.",
+   "source": "OMS, document de référence « Terbuthylazine (TBA) in Drinking-water » (WHO/SDE/WSH/03.04/63)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/terbuthylazine.pdf",
+   "citation": "TBA is a selective herbicide for maize, sorghum, potatoes, peas, sugar cane, vines, fruit trees, citrus, coffee, oil palm, cocoa, olives",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-10-28",
+   "date_fin": "2003-09-30",
+   "texte": "Retrait des autorisations de la terbuthylazine, la molécule mère, pour le maïs, le sorgho, des arbres fruitiers, les parcs et les jardins. Les stocks pouvaient être utilisés jusqu'au 30 septembre 2003.",
+   "source": "Avis du ministère de l'agriculture, JO du 27 novembre 2001 (copie Aida, Ineris)",
+   "url": "https://aida.ineris.fr/node/31133",
+   "citation": "jusqu'au 30 septembre 2003 pour l'utilisation. Ces mesures entrent en vigueur à la date du 28 octobre 2001",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Dans son bilan des années 2001 à 2003, le ministère de la santé retenait une valeur sanitaire maximale de 7 µg/L pour la terbuthylazine déséthyl, la même que pour sa molécule mère.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "Comme pour la terbuthylazine, la valeur sanitaire maximale (Vmax) dans l’eau destinée à la consommation humaine est fixée à 7 µg/L",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2008-02-07",
+   "date_fin": "",
+   "texte": "L'agence sanitaire française fixe sa valeur sanitaire maximale à 12 µg/L. Ce repère de santé, utilisé en cas de dépassement, est calculé à partir d'études sur la molécule mère, et non sur le métabolite.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "30125-63-4 0,004 non, SA rat (2 ans) chien (1 an) DSENO = 0,35 100 12 [b] […] [b] Avis du 7 février 2008 de l’Afssa",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2012-01-01",
+   "date_fin": "",
+   "texte": "L'Union européenne approuve la terbuthylazine. Si elle est classée « susceptible de provoquer le cancer », le demandeur devra préciser la pertinence de plusieurs métabolites, dont la terbuthylazine déséthyl, nommée MT1.",
+   "source": "Règlement d'exécution (UE) n° 820/2011 du 16 août 2011, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32011R0820",
+   "citation": "la pertinence des métabolites MT1 (N-tert-butyl-6-chloro-1,3,5-triazine-2,4-diamine)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-09-19",
+   "date_fin": "",
+   "texte": "L'Autorité européenne de sécurité des aliments (EFSA) la juge pertinente dans les eaux souterraines : elle garde une activité de désherbant.",
+   "source": "EFSA, examen par les pairs actualisé de la terbuthylazine, EFSA Journal 2019, 17(9):5817",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009257/",
+   "citation": "The relevant metabolite desethyl‐terbuthylazine (MT1) (considering estimated intakes above toxicological reference values as well as herbicidal activity)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-06-14",
+   "date_fin": "",
+   "texte": "L'emploi de la terbuthylazine est limité à une fois tous les trois ans sur la même parcelle. Les données fournies ne suffisaient pas à écarter un risque lié à ses métabolites si elle était appliquée chaque année.",
+   "source": "Règlement d'exécution (UE) 2021/824 du 21 mai 2021",
+   "url": "https://publications.europa.eu/resource/celex/32021R0824",
+   "citation": "ne sont pas suffisantes pour exclure un risque pour les consommateurs résultant de l’exposition aux métabolites de la terbuthylazine lorsqu’elle est appliquée chaque année",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Entrée en vigueur de l'arrêté qui définit un métabolite pertinent : il agit comme le pesticide d'origine, ou il fait peser un risque sanitaire sur les consommateurs.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Un métabolite de pesticide est jugé pertinent pour les eaux destinées à la consommation humaine s’il y a lieu de considérer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-08-28",
+   "date_fin": "",
+   "texte": "À cette date, elle figure comme « pertinente » dans le classement de l'Anses, avec une valeur sanitaire maximale de 12 µg/L.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "Terbuthylazine déséthyl 12 Pertinent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2024-11-24",
+   "date_fin": "2027-05-31",
+   "texte": "L'autorisation de la molécule mère est prolongée jusqu'au 31 mai 2027.",
+   "source": "Règlement d'exécution (UE) 2024/2781 du 31 octobre 2024, considérant 11 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32024R2781",
+   "citation": "À la ligne 16 relative à la terbuthylazine, la date mentionnée dans la sixième colonne intitulée «Expiration de l’approbation» est remplacée par celle du «31 mai 2027»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "La Suisse la classe aussi « pertinente ». En 2025, elle l'a mesurée dans 14 stations d'eaux souterraines sur 512, sans dépasser 0,1 µg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2025",
+   "url": "https://www.bafu.admin.ch/dam/fr/sd-web/a2v4oGhTCQCw/NAQUA_PSM_Grundwasser_2025.xlsx",
+   "citation": "Déséthyl-terbuthylazine (MT1) | Terbuthylazine | oui | 512 | 14 | 1 | 0 | 0 | 0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₇H₁₂ClN₅",
+   "source": "Sandre, référentiel des paramètres, paramètre 2045",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/2045.xml",
+   "citation": "Substance chimique de formule brute C7H12ClN5, produit de dégradation de la terbuthylazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "201,66 g/mol",
+   "source": "PubChem, bibliothèque nationale de médecine des États-Unis",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/108201",
+   "citation": "\"MolecularWeight\": \"201.66\"",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "2, une valeur calculée et non mesurée. Ce nombre dit si une substance préfère les graisses à l'eau.",
+   "source": "PubChem, bibliothèque nationale de médecine des États-Unis",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/108201",
+   "citation": "\"XLogP\": 2",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité comparée",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle se dissout mieux dans l'eau que la terbuthylazine, selon une synthèse de 2018.",
+   "source": "Tasca et al., Chemosphere, 2018 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29554512/",
+   "citation": "desethylterbuthylazine (DET), which has higher water solubility and binds more weakly to organic matter compared to the parent compound",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "30125-63-4",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Terbuthylazin déséthyl 30125-63-4 2045",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, sa persistance est moyenne à élevée : la moitié disparaît en 27 à 113 jours au laboratoire, et en 2 à 223 jours en plein champ.",
+   "source": "EFSA, examen par les pairs actualisé de la terbuthylazine, EFSA Journal 2019, 17(9):5817",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009257/",
+   "citation": "Single first order DT 50 27–113 days (20°C, soil moisture 11–29% w/w) (Field dissipation studies: single first‐order DT 50 2–223 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa mobilité dans le sol est élevée à très élevée, plus que celle de la terbuthylazine : l'eau l'entraîne plus facilement vers les nappes.",
+   "source": "EFSA, examen par les pairs de la terbuthylazine, EFSA Journal 2017, 15(6):4868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010187/",
+   "citation": "Terbuthylazine and hydroxy‐terbuthylazine exhibited medium mobility in soils, while the mobility of desethyl‐terbuthylazine and desethyl‐hydroxy‐terbuthylazine (MT14) was high to very high",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Passage vers les nappes",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "Les calculs européens prévoient plus de 0,1 µg/L dans la moitié des situations étudiées, soit 4 sur 8. Mais aucun des 8 essais en lysimètre, une cuve de terre dont on recueille l'eau, n'a dépassé cette valeur.",
+   "source": "EFSA, examen par les pairs actualisé de la terbuthylazine, EFSA Journal 2019, 17(9):5817",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009257/",
+   "citation": "The number of FOCUS scenarios exceeding the trigger value of 0.1 μg/L was 4, (0.163–0.4 μg/L) Lysimeter: No The trigger value of 0.1 μg/L was not exceeded in the 8 lysimeters",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "En 2007, elle était quantifiée dans 6,5 % des analyses d'eaux souterraines françaises, contre 2,4 % pour la terbuthylazine.",
+   "source": "Service de l'observation et des statistiques (SOeS), les pesticides dans les milieux aquatiques, données 2007, Études & documents n° 26, juillet 2010",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/pesticides_2007_201007.pdf",
+   "citation": "terbuthylazine déséthyl, quantifiée à 6,5 %, alors que sa molécule mère la terbuthylazine ne l’est qu’à 2,4 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet",
+   "date": "2014",
+   "date_fin": "2015",
+   "texte": "En 2014 et 2015, sur 17 081 analyses en France, les laboratoires l'ont mesurée dans 2,62 % des cas. Elle a dépassé 0,1 µg/L 19 fois, avec un maximum de 0,227 µg/L.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Deséthyl-terbuthylazine 17 081 447 2,62 % 19 0,11 % 0,227",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'EFSA lui applique les mêmes repères de santé qu'à la terbuthylazine, dont une dose journalière admissible de 0,004 mg par kilo de poids corporel.",
+   "source": "EFSA, examen par les pairs de la terbuthylazine, EFSA Journal 2017, 15(6):4868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010187/",
+   "citation": "the ADI is 0.004 mg/kg body weight (bw) per day […] the reference values of terbuthylazine are applicable to the metabolites desethyl‐terbuthylazine (MT1)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-09-19",
+   "date_fin": "",
+   "texte": "L'EFSA a calculé un cas défavorable, pour une eau tirée des nappes. Six métabolites réunis, dont celui-ci, atteindraient 191 % de la dose admissible chez le nourrisson.",
+   "source": "EFSA, examen par les pairs actualisé de la terbuthylazine, EFSA Journal 2019, 17(9):5817",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009257/",
+   "citation": "Intakes for MT1 + MT13 + MT14 + LM2 + LM4 + LM5 account for 191% of the ADI (infant) and 127% of the ADI (toddler)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-09-19",
+   "date_fin": "",
+   "texte": "L'EFSA ne lui trouve pas de pouvoir toxique pour les gènes.",
+   "source": "EFSA, examen par les pairs actualisé de la terbuthylazine, EFSA Journal 2019, 17(9):5817",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009257/",
+   "citation": "so this groundwater metabolite is considered relevant No genotoxic potential",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "Sur des cellules en laboratoire, elle active un récepteur des œstrogènes, des hormones féminines. Les doses testées sont bien plus fortes que celles trouvées dans les eaux.",
+   "source": "Armellino et al., Chemical Research in Toxicology, 2026 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13599381/",
+   "citation": "These concentrations are considerably higher than those of E2 inducing the major estrogenic activity […] and of those found in waters",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Chez de jeunes carpes, une exposition de 31 jours en tue la moitié à 441,6 µg/L. Ce résultat décrit un danger pour les poissons, pas pour l'eau de boisson.",
+   "source": "Velisek et al., Science of the Total Environment, 2016 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26363394/",
+   "citation": "the lethal concentration of terbuthylazine-desethyl was estimated to be 31days LC50=441.6μg/L",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2017-05-04",
+   "date_fin": "",
+   "texte": "Le classement européen harmonisé porte sur la molécule mère, la terbuthylazine : nocive en cas d'ingestion, effets possibles sur des organes en cas d'exposition répétée, très toxique pour les organismes aquatiques.",
+   "source": "Règlement (UE) 2017/776 du 4 mai 2017, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32017R0776",
+   "citation": "5915-41-3 Acute Tox. 4 STOT RE 2 Aquatic Acute 1 Aquatic Chronic 1 H302 H373 H400 H410",
+   "fiabilite": "verifie"
+  }
+ ]
+}

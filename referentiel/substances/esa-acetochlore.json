@@ -1,0 +1,396 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "ESA acetochlore"
+ ],
+ "nom": "Acétochlore ESA",
+ "autres_noms": [
+  "ESA acétochlore",
+  "Acetochlor ESA",
+  "Acide éthanesulfonique de l'acétochlore"
+ ],
+ "le": "l'acétochlore ESA",
+ "du": "de l'acétochlore ESA",
+ "question_droit": "L'acétochlore est-il interdit en France ?",
+ "titre": "Acétochlore ESA dans l'eau du robinet : seuil, carte",
+ "accroche": "Maïs, seuil, valeur sanitaire",
+ "note_plus": "C'est une valeur indicative, pas une limite de qualité : l'Anses classe l'acétochlore ESA « non pertinent » depuis le 30 janvier 2019.",
+ "voisines": [
+  [
+   "esa-alachlore",
+   "Alachlore ESA"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ],
+  [
+   "oxa-metolachlore",
+   "Métolachlore OXA"
+  ],
+  [
+   "flufenacet-esa",
+   "Flufénacet ESA"
+  ],
+  [
+   "oxa-metazachlore",
+   "Métazachlore OXA"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un métabolite, c'est-à-dire un produit de dégradation, de l'acétochlore, un désherbant. À ne pas confondre avec l'alachlore ESA, qui vient d'un autre désherbant.",
+   "source": "Sandre, fiche du paramètre 6856 « Acetochlor ESA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6856.xml",
+   "citation": "C14H21NO5S, métabolite du paramètre Acétochlore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se forme quand l'acétochlore épandu en plein champ se dégrade.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques : acétochlore, décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/34256-82-1%20--%20ACETOCHLORE%20--%20FTE.pdf",
+   "citation": "Lors de l’utilisation de cette substance en plein champ, l’acétochlore peut se dégrader et générer des métabolites. […] Ou Acetochlore ESA, no CAS 187022-11-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-05",
+   "date_fin": "",
+   "texte": "L'acétochlore ESA est classé « non pertinent » en France. Il n'est donc pas jugé comme un pesticide dans l'eau du robinet : la limite de qualité des pesticides ne s'applique pas à lui.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "ESA acetochlore CETCESA […] MÉTABOLITES NON PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère est interdite. Au 23 décembre 2026, l'acétochlore n'est pas inscrit parmi les substances autorisées en Europe. L'interdiction porte sur le désherbant, pas sur l'ESA, qui se forme quand le désherbant se dégrade.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Acetochlor;34256-82-1;NON_INSCRITE;acétochlore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs",
+   "date": "2016-12",
+   "date_fin": "",
+   "texte": "L'acétochlore ESA n'a pas d'usage propre. La molécule mère, l'acétochlore, servait en France presque uniquement à désherber le maïs, autour de la levée. Cet usage a pris fin.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques : acétochlore, décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/34256-82-1%20--%20ACETOCHLORE%20--%20FTE.pdf",
+   "citation": "une utilisation quasi exclusive comme herbicide pour la culture du maïs pour cette substance (application post-semi pré- levée et post-levée précoce",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Autres cultures",
+   "date": "2016-12",
+   "date_fin": "",
+   "texte": "Par le passé ou hors de France, la molécule mère a servi sur d'autres cultures : chou, pois, oignon, pomme, blé, betterave, canne à sucre, pomme de terre.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques : acétochlore, décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/34256-82-1%20--%20ACETOCHLORE%20--%20FTE.pdf",
+   "citation": "cette substance a, par le passé ou en dehors du territoire national, été utilisée sur une gamme plus large de cultures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Quantités vendues",
+   "date": "2010",
+   "date_fin": "2015",
+   "texte": "Un même rapport donne deux ordres de grandeur pour les ventes françaises de la molécule mère : environ 1 000 tonnes par an de 2010 à 2012, et « plusieurs dizaines de tonnes » dans son résumé. Après le retrait, quelques centaines de kilos ont été vendues en 2015.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques : acétochlore, décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/34256-82-1%20--%20ACETOCHLORE%20--%20FTE.pdf",
+   "citation": "les ventes sont stables à environ 1 000 tonnes par an […] plusieurs dizaines de tonnes par an […] quelques centaines de kilos vendus en 2015",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1999-02-04",
+   "date_fin": "",
+   "texte": "Première autorisation en France d'un produit contenant de l'acétochlore, la molécule mère, d'après le catalogue officiel.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "acétochlore (Acetochlor) 36.7 %;Herbicide;Suspension de capsules;RETIRE;13/09/2012;04/02/1999",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-12-21",
+   "date_fin": "",
+   "texte": "La Commission n'approuve pas l'acétochlore. Elle cite notamment un risque élevé de contamination des eaux souterraines par plusieurs métabolites, sans nommer l'ESA.",
+   "source": "Règlement d'exécution (UE) n° 1372/2011 du 21 décembre 2011",
+   "url": "https://publications.europa.eu/resource/celex/32011R1372",
+   "citation": "La substance active acétochlore n’est pas approuvée. […] Il existe un risque élevé de contamination des eaux souterraines pour plusieurs métabolites",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2012-06-23",
+   "date_fin": "",
+   "texte": "Date limite pour retirer les autorisations de l'acétochlore dans tous les États membres. Les stocks pouvaient ensuite s'écouler pendant douze mois au plus.",
+   "source": "Règlement d'exécution (UE) n° 1372/2011 du 21 décembre 2011",
+   "url": "https://publications.europa.eu/resource/celex/32011R1372",
+   "citation": "soient retirées pour le 23 juin 2012 […] expire, au plus tard, douze mois après le retrait de l’autorisation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2012-09-13",
+   "date_fin": "",
+   "texte": "Date de retrait enregistrée en France pour le produit de référence à l'acétochlore. Un second produit est retiré le 4 octobre 2012.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Suspension de capsules;RETIRE;13/09/2012 […] Suspension concentrée;RETIRE;04/10/2012",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-06-23",
+   "date_fin": "",
+   "texte": "L'interdiction de l'acétochlore entre en vigueur en France, selon l'INERIS.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques : acétochlore, décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/34256-82-1%20--%20ACETOCHLORE%20--%20FTE.pdf",
+   "citation": "Cette interdiction est entrée en vigueur en France le 23/06/2013.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2016-02-17",
+   "date_fin": "",
+   "texte": "L'Anses fixe une valeur sanitaire maximale de 10 µg/L pour l'acétochlore ESA. C'est un repère de santé, pas une limite légale. Il est calculé à partir de la molécule mère.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Acétochlore ESA 187022-11-3 0,0036 non, SA souris (78 DMENO = 1,1 300 10 [f] […] Avis du 17 février 2016 de l’Anses relatif à la détermination de valeurs sanitaires maximales (VMAX)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2018-08",
+   "date_fin": "",
+   "texte": "Le Minnesota, aux États-Unis, publie un repère sanitaire de 300 µg/L pour l'acétochlore ESA, dans le cas d'une exposition de longue durée.",
+   "source": "Département de la santé du Minnesota (États-Unis), résumé toxicologique « Acetochlor ESA », août 2018",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/docs/guidance/gw/acetochloresa.pdf",
+   "citation": "Chronic Non-Cancer Health Risk Limit (nHRLChronic) = 300 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "L'Anses classe l'acétochlore ESA « non pertinent » pour l'eau potable.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "l’acétochlore ESA est considéré comme un métabolite « non pertinent pour les EDCH »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-12-18",
+   "date_fin": "",
+   "texte": "Une instruction du ministère de la Santé fait entrer le tri « pertinent » ou « non pertinent » dans la pratique. Jusque-là, tous les métabolites étaient comptés comme pertinents. Les non pertinents n'ont plus de limite de qualité, mais une « valeur de vigilance » de 0,9 µg/L.",
+   "source": "Instruction n° DGS/EA4/2020/177 du 18 décembre 2020 (copie diffusée par l'ARS Centre-Val de Loire)",
+   "url": "https://www.centre-val-de-loire.ars.sante.fr/media/72332/download",
+   "citation": "Jusqu’à présent, tous les métabolites de pesticides étaient considérés par défaut comme pertinents dans les EDCH […] de 0,9 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Un arrêté inscrit 0,9 µg/L comme « valeur indicative » pour chaque métabolite non pertinent. Ce n'est pas une limite de qualité.",
+   "source": "Arrêté du 11 janvier 2007 modifié par l'arrêté du 30 décembre 2022, annexe I, partie III (texte consolidé, AIDA-Ineris)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Métabolites de pesticides non pertinents (1) , par substance individuelle 0,9 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Un arrêté fixe à 0,9 µg/L la valeur seuil nationale de l'acétochlore ESA pour juger l'état des nappes. Elle ne s'applique pas à l'eau du robinet.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, Ineris)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "6856 187022-11-3 Acétochlore ESA (3) 0,9 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₄H₂₁NO₅S",
+   "source": "Sandre, fiche du paramètre 6856 « Acetochlor ESA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6856.xml",
+   "citation": "Substance chimique de formule brute C14H21NO5S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "315,39 g/mol",
+   "source": "PubChem (NIH, États-Unis), composé 6426848",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6426848",
+   "citation": "315.39",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "187022-11-3",
+   "source": "Sandre, fiche du paramètre 6856 « Acetochlor ESA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6856.xml",
+   "citation": "187022-11-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Famille chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un acide sulfonique, d'où son nom : ESA vient de l'anglais « ethane sulfonic acid ».",
+   "source": "Département de la santé du Minnesota (États-Unis), résumé toxicologique « Acetochlor ESA », août 2018",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/docs/guidance/gw/acetochloresa.pdf",
+   "citation": "Acetochlor Ethane Sulfonic Acid",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans le sol",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "Dans deux sols étudiés, l'ESA apparaît dès 7 jours après l'épandage de l'acétochlore. Il est descendu jusqu'à 60 à 70 cm de profondeur.",
+   "source": "Baran et al., Journal of Environmental Quality, 2004 (résumé)",
+   "url": "https://doi.org/10.2134/jeq2004.2410",
+   "citation": "The metabolites were detected in the soils as early as 7 d after application […] 60 to 70 and 10 to 20 cm for ESA and OA",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes du Sud-Ouest",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Dans le bassin Adour-Garonne, un bilan de 2011 le mesurait dans 25 % des analyses d'eaux souterraines, avant l'interdiction de l'acétochlore.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques : acétochlore, décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/34256-82-1%20--%20ACETOCHLORE%20--%20FTE.pdf",
+   "citation": "Un bilan de la qualité des eaux souterraines établi en 2011 par l’Agence de l’Eau Adour- Garonne […] acétochlore OXA et acétochlore ESA (taux de quantifications respectifs de 5 et 25%",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes de Normandie",
+   "date": "2016",
+   "date_fin": "2018",
+   "texte": "De 2016 à 2018, il a été mesuré dans 8,2 % des analyses d'eaux souterraines destinées à la production d'eau potable, soit 42 sur 512. La Seine-Maritime ne l'avait pas recherché.",
+   "source": "ARS Normandie, les pesticides dans les eaux destinées à la consommation humaine, addenda sur les métabolites, données 2016-2018",
+   "url": "https://www.normandie.ars.sante.fr/media/36574/download?inline",
+   "citation": "Molécules détectées 2016-2018 […] Acétochlore ESA […] 42 8,2% […] 512 […] n’ont pas fait l’objet de suivi dans le département de Seine Maritime",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes aux États-Unis",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Dans sept États américains, l'ESA a été détecté sur 81 des 175 sites suivis, alors que l'acétochlore lui-même dépassait rarement 0,1 µg/L.",
+   "source": "De Guzman et al., Journal of Environmental Quality, 2005 (résumé)",
+   "url": "https://doi.org/10.2134/jeq2003.0412",
+   "citation": "175 sites in seven states […] Parent acetochlor was detected above 0.1 microg L(-1) in three or more samples at just seven sites […] which were detected at 81, 76, and 106 sites",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Difficile à distinguer à l'analyse",
+   "date": "2002",
+   "date_fin": "",
+   "texte": "L'acétochlore ESA et l'alachlore ESA ont la même formule brute, donc la même masse. Une mesure de masse, même précise, ne suffit pas à les séparer ; il faut comparer leurs fragments.",
+   "source": "Thurman et al., Journal of Chromatography A, 2002 (résumé)",
+   "url": "https://doi.org/10.1016/s0021-9673(01)01470-4",
+   "citation": "they could not be distinguished by accurate mass because they have the same empirical formula […] they may be distinguished using positive-ion electrospray because of different fragmentation spectra",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "D'après quatre essais, l'Anses considère que l'acétochlore ESA n'abîme pas les gènes.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "d’un test d’Ames, d’un test de mutation génique […] d’un test d’aberration chromosomique […] du micronoyau in vivo […] l’acétochlore-ESA est considéré comme ni mutagène, ni génotoxique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "Aucune étude de cancer n'a été menée sur l'ESA. Au vu des données disponibles, l'Anses ne retient pas de préoccupation majeure.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Aucune étude de cancérogenèse ou de reprotoxicité spécifique au métabolite acétochlore ESA […] de préoccupation majeure concernant son potentiel reprotoxique et cancérogène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "L'Anses n'a trouvé aucune étude consacrée à un effet de l'acétochlore ESA sur les hormones. Aucune propriété de ce type n'est identifiée à cette date.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "aucune étude dédiée à la recherche d’un potentiel de perturbation endocrinienne de l’acétochlore ESA n’a été mise en évidence […] n’a été identifiée à ce jour",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2018-08",
+   "date_fin": "",
+   "texte": "Le Minnesota relève, dans une étude de 28 jours, des changements des hormones de la thyroïde dès la plus faible dose testée. Il juge nécessaires des essais complémentaires sur ce point.",
+   "source": "Département de la santé du Minnesota (États-Unis), résumé toxicologique « Acetochlor ESA », août 2018",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/docs/guidance/gw/acetochloresa.pdf",
+   "citation": "Alterations in thyroid hormone levels were reported at the lowest dose tested in a 28-day range-finding study […] the need for additional testing on acetochlor ESA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2018-03-01",
+   "date_fin": "",
+   "texte": "La molécule mère, l'acétochlore, est classée « susceptible de provoquer le cancer » (H351) et « susceptible de nuire à la fertilité » (H361f). Ce classement porte sur le désherbant, pas sur l'ESA.",
+   "source": "Règlement (UE) 2016/1179 du 19 juillet 2016, annexe VI du règlement (CE) n° 1272/2008",
+   "url": "https://publications.europa.eu/resource/celex/32016R1179",
+   "citation": "34256-82-1 Carc. 2 Repr. 2 Acute Tox. 4 STOT SE 3 STOT RE 2 […] H351 H361f […] applicable à partir du 1 er mars 2018",
+   "fiabilite": "verifie"
+  }
+ ]
+}

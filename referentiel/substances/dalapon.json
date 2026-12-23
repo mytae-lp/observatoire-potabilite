@@ -1,0 +1,379 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Dalapon spd",
+  "Dalapon 85"
+ ],
+ "nom": "Dalapon",
+ "autres_noms": [
+  "2,2-DPA",
+  "Acide 2,2-dichloropropionique"
+ ],
+ "le": "le dalapon",
+ "du": "du dalapon",
+ "question_droit": "Le dalapon est-il interdit ?",
+ "titre": "Dalapon dans l'eau du robinet : origine, statut et carte",
+ "accroche": "Désherbant, chloration, statut",
+ "note_plus": "C'est une seule molécule sous deux étiquettes. L'administration déclare la limite des pesticides (0,1 µg/L) pour « Dalapon 85 » et aucune pour « Dalapon spd ». Les dépassements comptés ici ne concernent que la première, qui regroupe moins d'un tiers des mesures ; les autres ne sont pas jugées.",
+ "voisines": [
+  [
+   "chloroforme",
+   "Chloroforme"
+  ],
+  [
+   "bromates",
+   "Bromates"
+  ],
+  [
+   "glyphosate",
+   "Glyphosate"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un désherbant chimique contre les graminées, la famille des herbes et des céréales. Il était vendu sous forme de sel de sodium, parfois mêlé à un sel de magnésium.",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "Dalapon is marketed as the sodium salt or as a mixture of the sodium and magnesium salts",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "De deux origines possibles : le désherbant lui-même, ou la désinfection de l'eau, qui peut en former. Une étude de 2011 note que cette seconde origine est encore mal connue.",
+   "source": "Hawker et al., Journal of Environmental Monitoring, 2011, 13, 252-256 (résumé, PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21165509/",
+   "citation": "It is also an identified disinfection by-product (DBP), but little is known about the compound's formation and typical levels from this source",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Comme désherbant, il n'est plus autorisé : la base officielle le classe « non inscrit » au niveau européen, et tous les produits français qui en contenaient y sont marqués « retirés ».",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Dalapon;127-20-8;NON_INSCRITE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Cultures",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi contre les graminées dans de nombreuses cultures : arbres fruitiers, haricots, café, maïs, coton et pois.",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "used to control grasses in a wide variety of crops, including fruit trees, beans,",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Betterave",
+   "date": "1984",
+   "date_fin": "",
+   "texte": "En Californie, en 1984, la betterave à sucre était la première culture alimentaire traitée. L'essentiel des emplois se faisait toutefois hors des cultures alimentaires.",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "crop treated was sugarbeet (6.7% of total)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Voies ferrées et fossés",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il servait aussi hors des champs : pelouses, fossés de drainage, bords de voies ferrées et sites industriels.",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "lawns, drainage ditches, along railroad tracks, and in industrial areas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Désherbants mélangés",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, il entrait aussi dans des mélanges avec d'autres désherbants. Un produit autorisé en 1977 l'associait au diuron et à la simazine.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "dalapon (Dalapon) 17.2 % | diuron (Diuron) 17.2 % | simazine (Simazine) 21.5 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Australie",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "La fiche australienne, validée en 2011, décrit des produits à base de son sel de sodium pour les sites industriels, les chemins et les jardins.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche 2,2-DPA",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/2-2-dpa",
+   "citation": "There are registered products that contain 2,2-DPA as its sodium salt in Australia",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1959-12-01",
+   "date_fin": "",
+   "texte": "Les plus anciens produits au dalapon de la base officielle française ont été autorisés le 1er décembre 1959.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "dalapon (Dalapon) 85.0 %;;Poudre mouillable;RETIRE;01/11/1988;01/12/1959",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-11-20",
+   "date_fin": "",
+   "texte": "L'Union européenne décide de ne pas inscrire le dalapon sur la liste des substances permises dans les pesticides. Il figure dans une longue liste de substances écartées en même temps.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission du 20 novembre 2002, art. 2 et 3, annexe I (JO L 319, 23.11.2002)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "Dalapon […] Les substances actives énumérées à l'annexe I du présent règlement ne sont pas incluses comme substances actives",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-07-25",
+   "date_fin": "",
+   "texte": "Date limite pour retirer les autorisations des produits qui en contiennent, dans tous les États membres.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission du 20 novembre 2002, art. 2 et 3, annexe I (JO L 319, 23.11.2002)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "soient retirées d'ici au 25 juillet 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-12-31",
+   "date_fin": "",
+   "texte": "Si un État accorde un délai pour écouler les stocks, ce délai expire au plus tard le 31 décembre 2003.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission du 20 novembre 2002, art. 2 et 3, annexe I (JO L 319, 23.11.2002)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "expirer au plus tard le 31 décembre 2003",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-02-06",
+   "date_fin": "",
+   "texte": "Les derniers produits français au dalapon portent cette date de retrait dans la base officielle.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "dalapon (Dalapon) 85.0 %;;Poudre mouillable;RETIRE;06/02/2004",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Dans l'eau, le droit européen fixe 0,1 µg/L pour chaque pesticide et range parmi eux les herbicides organiques. C'est une règle générale : elle ne nomme pas le dalapon.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, art. 25 et annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "herbicides organiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024-09-02",
+   "date_fin": "",
+   "texte": "Un bulletin de contrôle francilien range « Dalapon spd » parmi les sous-produits de la désinfection, à côté du chloroforme et des bromates. Aucune limite n'y figure en face.",
+   "source": "ARS Île-de-France, bulletin de contrôle de l'eau de Choisy-le-Roi, 2 septembre 2024 (copie du SEDIF)",
+   "url": "https://www.sedif.com/sites/default/files/public%3A//indicateur_qualite/CHOISY-LE-ROI%20-%2020240902.pdf",
+   "citation": "Sous produits de la désinfection […] Dalapon spd",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1994-01-17",
+   "date_fin": "",
+   "texte": "États-Unis : une limite propre au dalapon s'applique dans l'eau potable, 0,2 mg/L, soit 200 µg/L.",
+   "source": "Code of Federal Regulations, titre 40, § 141.60 et 141.61 (eCFR, version au 21 décembre 2026)",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-141/subpart-G",
+   "citation": "75-99-0 Dalapon 0.2 […] of § 141.61 is January 17, 1994",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Australie : pour des raisons de santé, l'eau de boisson ne devrait pas dépasser 0,5 mg/L, soit 500 µg/L.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche 2,2-DPA",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/2-2-dpa",
+   "citation": "2,2-DPA in drinking water should not exceed 0.5 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₃H₄Cl₂O₂",
+   "source": "PubChem (NIH), fiche Dalapon, CID 6418",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6418/JSON",
+   "citation": "C3H4Cl2O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "142,97 g/mol",
+   "source": "PubChem (NIH), fiche Dalapon, CID 6418",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6418/JSON",
+   "citation": "\"String\": \"142.97\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "75-99-0 pour l'acide.",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "CAS Number: 75-99-0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "900 g par litre d'eau à 25 °C, selon la fiche de l'OMS et de l'OIT",
+   "source": "OMS et OIT, fiche internationale de sécurité chimique ICSC 1509 (inchem.org)",
+   "url": "https://inchem.org/documents/icsc/icsc/eics1509.htm",
+   "citation": "Solubility in water, g/100ml at 25°C: 90",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité, autre valeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "800 g par litre d'eau à 25 °C, selon l'agence américaine de l'environnement",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "800 g/L of water at 25 C; Very soluble in water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans la plupart des sols agricoles, il persiste en moyenne deux à quatre semaines pendant la saison de croissance. Six mois ont été observés dans des sols de forêts et de pépinières.",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "recommended rates of application has been reported to be two to four weeks in most agricultural soils",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est très mobile dans le sol, et la pluie l'entraîne facilement en profondeur. Quand les microbes du sol sont actifs, ils le dégradent sans doute plus vite.",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "Dalapon leaches readily in soil; however, under conditions favorable for microbial growth",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'agence américaine n'attend pas d'accumulation notable dans les organismes.",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "Bioconcentration is not expected to be significant",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation, autre avis",
+   "date": "2026-05-16",
+   "date_fin": "",
+   "texte": "Une base universitaire britannique lui prête au contraire un fort potentiel d'accumulation, sans donner de mesure.",
+   "source": "PPDB, université du Hertfordshire, fiche Dalapon (mise à jour du 16 mai 2026)",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1613.htm",
+   "citation": "does appear to have a high potential for bioaccumulation",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Après la désinfection",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Dans une usine d'eau australienne, il était mesuré entre 0,1 et 0,5 µg/L dans l'eau traitée, mais restait sous 0,01 µg/L dans l'eau captée. Les auteurs y voient le signe d'une formation pendant la désinfection.",
+   "source": "Hawker et al., Journal of Environmental Monitoring, 2011, 13, 252-256 (résumé, PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21165509/",
+   "citation": "suggesting that the occurrence is due to in situ formation as a DBP",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "L'Union européenne le classe nocif en cas d'ingestion, irritant pour la peau et capable de provoquer de graves lésions des yeux. Ce classement vise le produit pur, pas l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "2,2-dichloropropionic acid; 200-923-0 75-99-0 Acute Tox. 4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'effet retenu en Australie est une hausse du poids des reins chez des rats nourris pendant deux ans. La dose sans effet était de 15 mg par kilo de poids et par jour.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche 2,2-DPA",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/2-2-dpa",
+   "citation": "The NOEL is based on increased kidney weight in rats",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Cancer : l'agence américaine juge les données insuffisantes pour dire si une exposition par l'eau de boisson durant toute la vie peut en provoquer.",
+   "source": "EPA (États-Unis), Technical Factsheet on Dalapon (fiche archivée)",
+   "url": "https://archive.epa.gov/water/archive/web/pdf/archived-technical-fact-sheet-on-dalapon.pdf",
+   "citation": "There is inadequate evidence to state whether or not dalapon has the potential to cause cancer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Une étude sur trois générations de rats et une étude sur des lapins n'ont pas montré d'effet sur la reproduction ni de malformations.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche 2,2-DPA",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/2-2-dpa",
+   "citation": "did not produce any evidence of reproductive effects, delayed development or teratogenicity",
+   "fiabilite": "verifie"
+  }
+ ]
+}

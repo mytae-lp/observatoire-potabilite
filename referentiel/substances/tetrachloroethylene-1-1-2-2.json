@@ -1,0 +1,451 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Tétrachloroéthylène-1,1,2,2"
+ ],
+ "nom": "Tétrachloroéthylène",
+ "autres_noms": [
+  "Perchloroéthylène",
+  "Tétrachloroéthène",
+  "PCE"
+ ],
+ "le": "le tétrachloroéthylène",
+ "du": "du tétrachloroéthylène",
+ "question_droit": "Le perchloroéthylène est-il interdit ?",
+ "titre": "Tétrachloroéthylène dans l'eau : limite, origine, carte",
+ "accroche": "Solvant, pressing, limite",
+ "note_plus": "Cette limite de 10 µg/L vaut pour le tétrachloroéthylène et le trichloroéthylène additionnés, pas pour chacun séparément.",
+ "voisines": [
+  [
+   "chlorure-de-vinyl-monomere",
+   "Chlorure de vinyle monomère (CVM)"
+  ],
+  [
+   "chloroforme",
+   "Chloroforme"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le tétrachloroéthylène, ou perchloroéthylène, est un solvant : un liquide incolore qui s'évapore facilement et dissout les graisses.",
+   "source": "INRS, fiche toxicologique n° 29, Tétrachloroéthylène, édition novembre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_29-1.pdf",
+   "citation": "Le tétrachloroéthylène est un liquide incolore, volatil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il n'existe pas naturellement dans l'environnement : sa présence vient uniquement d'activités humaines.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Tétrachloroéthylène, version 6.1, décembre 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/127-18-4%20--%20T%C3%A9trachloro%C3%A9thyl%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "n’est pas présent naturellement dans l’environnement, sa présence étant uniquement liée à des activités anthropiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Encadré dans l'eau : la limite de qualité porte sur la somme du tétrachloroéthylène et du trichloroéthylène, 10 µg/L pour les deux ensemble.",
+   "source": "Arrêté du 30 décembre 2022, JO du 31 décembre 2022 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/40771",
+   "citation": "Tétrachloroéthylène et trichloroéthylène 10 µg/ L Somme des concentrations des paramètres spécifiés.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2022-01-01",
+   "date_fin": "",
+   "texte": "Interdit en France dans les machines de nettoyage à sec des pressings contigus à des locaux occupés par des tiers. Le produit lui-même n'est pas interdit pour tous les usages.",
+   "source": "INRS, fiche toxicologique n° 29, Tétrachloroéthylène, édition novembre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_29-1.pdf",
+   "citation": "dans des pressings contigus à des locaux occupés par des tiers, depuis le 1 er janvier 2022",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Nettoyage à sec",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est l'un de ses grands usages. En 1994, il représentait environ 90 % des solvants employés par les pressings européens.",
+   "source": "OMS (IPCS), CICAD n° 68, Tetrachloroethene, 2006 (inchem.org)",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad68.htm",
+   "citation": "accounted for about 90% of the total solvent used by the European dry cleaning industry",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Métaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à dégraisser et à nettoyer des pièces métalliques.",
+   "source": "INRS, fiche toxicologique n° 29, Tétrachloroéthylène, édition novembre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_29-1.pdf",
+   "citation": "dégraissage et nettoyage de pièces métalliques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est un intermédiaire : l'industrie le transforme en d'autres produits, notamment des hydrocarbures fluorés.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Tétrachloroéthylène, version 6.1, décembre 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/127-18-4%20--%20T%C3%A9trachloro%C3%A9thyl%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "intermédiaire de synthèse notamment dans la fabrication des hydrocarbures fluorés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Textile",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie textile l'emploie pour le traitement et la finition des tissus.",
+   "source": "OMS (IPCS), CICAD n° 68, Tetrachloroethene, 2006 (inchem.org)",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad68.htm",
+   "citation": "used for processing and finishing in the textile industry",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Extraction",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à extraire des huiles et des graisses.",
+   "source": "INRS, fiche toxicologique n° 29, Tétrachloroéthylène, édition novembre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_29-1.pdf",
+   "citation": "extraction des huiles et graisses",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Autres emplois cités",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS cite aussi des emplois comme vermifuge et pour traiter les grains par fumigation.",
+   "source": "OMS (IPCS), CICAD n° 68, Tetrachloroethene, 2006 (inchem.org)",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad68.htm",
+   "citation": "as an anthelmintic, as a heat exchange fluid, in grain fumigation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "Eau potable : la directive 98/83/CE fixe 10 µg/L pour la somme du tétrachloroéthylène et du trichloroéthylène.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie B (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Tetrachloroethene and Trichloroethene 10 μg/l Sum of concentrations of specified parameters",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret n° 2001-1220 reprend cette limite : 10 µg/L pour les deux substances additionnées.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, annexe I-1 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "Tétrachloroéthylène et trichloroéthylène 10 µg/l Somme des concentrations des paramètres spécifiés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 garde 10 µg/L. Elle précise que la valeur porte sur la somme des concentrations des deux paramètres.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Tétrachloroéthylène et trichloroéthylène 10 μg/l La somme des concentrations de ces deux paramètres",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'OMS fixe une valeur guide de 0,04 mg/L (40 µg/L) pour le tétrachloroéthylène seul. En 1984, elle avait proposé une valeur provisoire de 0,01 mg/L (10 µg/L).",
+   "source": "OMS, History of guideline development, Tetrachloroethene, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/tetrachloroethene-history-2022.pdf",
+   "citation": "The 1993 Guidelines established a health-based guideline value of 0.04 mg/L for tetrachloroethene.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022-03",
+   "date_fin": "",
+   "texte": "L'OMS relève sa valeur guide à 0,1 mg/L (100 µg/L), sur la base d'une évaluation de 2020. Elle se fonde sur une baisse de la vision des couleurs chez des personnes exposées au travail.",
+   "source": "OMS, History of guideline development, Tetrachloroethene, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/tetrachloroethene-history-2022.pdf",
+   "citation": "The guideline value was therefore amended to 0.1 mg/L based on a decrease in colour vision in humans exposed in occupational settings.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : la limite dans l'eau potable est de 0,005 mg/L (5 µg/L) pour le tétrachloroéthylène seul. L'objectif visé est zéro.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Tetrachloroethylene zero 0.005",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-03-01",
+   "date_fin": "",
+   "texte": "Pressings : une machine au perchloroéthylène mise en service à partir de cette date ne peut plus se trouver dans un local contigu à des locaux occupés par des tiers. Les machines plus anciennes s'arrêtent par étapes.",
+   "source": "Arrêté du 31 août 2009 modifié par l'arrêté du 5 décembre 2012, rubrique 2345, annexes I et III (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-310809-relatif-prescriptions-generales-applicables-installations-classees",
+   "citation": "1er mars 2013 pour toute machine mise en service à compter du 1er mars 2013",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2014-09-01",
+   "date_fin": "",
+   "texte": "Première étape : dans ces locaux, l'interdiction s'applique aux machines mises en service jusqu'à la fin de 1998.",
+   "source": "Arrêté du 31 août 2009 modifié par l'arrêté du 5 décembre 2012, rubrique 2345, annexes I et III (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-310809-relatif-prescriptions-generales-applicables-installations-classees",
+   "citation": "1er septembre 2014 pour toute machine mise en service avant le 31 décembre 1998 inclus",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-01-31",
+   "date_fin": "",
+   "texte": "Travail : la directive (UE) 2017/164 fixe une limite indicative dans l'air de 138 mg/m³ sur huit heures, et de 275 mg/m³ sur une courte durée.",
+   "source": "Directive (UE) 2017/164 du 31 janvier 2017, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32017L0164",
+   "citation": "127-18-4 Tétrachloréthylène 138 20 275 40 Peau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-11-30",
+   "date_fin": "",
+   "texte": "Il figure sur la liste des substances interdites dans les cosmétiques.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe II, entrée 314, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "314 Tétrachloréthylène 127-18-4 204-825-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2024-12-18",
+   "date_fin": "",
+   "texte": "États-Unis : une règle de l'EPA organise la fin progressive du nettoyage à sec au perchloroéthylène, interdit après le 19 décembre 2034. Elle entre en vigueur le 17 janvier 2025.",
+   "source": "EPA, règle finale sur le perchloroéthylène, Federal Register du 18 décembre 2024",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-30117.htm",
+   "citation": "After December 19, 2034, all persons are prohibited from",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-07-23",
+   "date_fin": "",
+   "texte": "États-Unis : l'EPA repousse certaines dates d'application de cette règle. Elle poursuit son réexamen et annonce des propositions de règles pour la fin de 2026.",
+   "source": "EPA, annonce du 23 juillet 2026 sur le perchloroéthylène",
+   "url": "https://www.epa.gov/chemicals-under-tsca/epa-extends-compliance-dates-perchloroethylene-and-carbon-tetrachloride-tsca-0",
+   "citation": "This rule revises only certain compliance dates; EPA's substantive reconsideration of the rules is ongoing.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₂Cl₄",
+   "source": "INRS, fiche toxicologique n° 29, Tétrachloroéthylène, édition novembre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_29-1.pdf",
+   "citation": "Formule C 2Cl 4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "165,85 g/mol",
+   "source": "INRS, fiche toxicologique n° 29, Tétrachloroéthylène, édition novembre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_29-1.pdf",
+   "citation": "165,85 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "127-18-4",
+   "source": "INRS, fiche toxicologique n° 29, Tétrachloroéthylène, édition novembre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_29-1.pdf",
+   "citation": "N° CAS 127-18-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très peu soluble dans l'eau : 0,015 g dans 100 g d'eau à 25 °C.",
+   "source": "INRS, fiche toxicologique n° 29, Tétrachloroéthylène, édition novembre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_29-1.pdf",
+   "citation": "pratiquement insoluble dans l'eau (0,015 g dans 100 g d'eau à 25 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Densité",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,623 à 20 °C : le liquide est plus lourd que l'eau.",
+   "source": "INRS, fiche toxicologique n° 29, Tétrachloroéthylène, édition novembre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_29-1.pdf",
+   "citation": "Densité 1,623 à 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sol le retient très peu : il gagne facilement les eaux souterraines.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Tétrachloroéthylène, version 6.1, décembre 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/127-18-4%20--%20T%C3%A9trachloro%C3%A9thyl%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "il est donc assez mobile et il gagne facilement les eaux souterraines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Plus dense que l'eau, il peut descendre et s'accumuler au fond de la nappe.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Tétrachloroéthylène, version 6.1, décembre 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/127-18-4%20--%20T%C3%A9trachloro%C3%A9thyl%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "Plus dense que l’eau il peut s’accumuler au fond de l’aquifère.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, il résiste à la dégradation en présence d'oxygène. Sans oxygène, des microbes le transforment en trichloroéthylène, puis en dichloroéthylène et en chlorure de vinyle, notamment.",
+   "source": "OMS (IPCS), CICAD n° 68, Tetrachloroethene, 2006 (inchem.org)",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad68.htm",
+   "citation": "biodegraded under anaerobic conditions to yield trichloroethene, dichloroethene, vinyl chloride",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Évaporation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'échappe des eaux de surface : la moitié s'évapore en 1 à 10 jours dans une rivière, en 10 à 30 jours dans un lac ou un étang.",
+   "source": "OMS (IPCS), CICAD n° 68, Tetrachloroethene, 2006 (inchem.org)",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad68.htm",
+   "citation": "days in rivers and 10–30 days in lakes and ponds",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Passage par des conduites",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, il est passé dans l'eau potable de Cape Cod (Massachusetts), de la fin des années 1960 au début des années 1980, depuis le revêtement intérieur en vinyle de certaines conduites en ciment.",
+   "source": "OMS (IPCS), CICAD n° 68, Tetrachloroethene, 2006 (inchem.org)",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad68.htm",
+   "citation": "from an inner vinyl liner that was present in certain cement pipes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "L'Union européenne le classe cancérogène de catégorie 2 (« susceptible de provoquer le cancer ») et toxique à long terme pour la vie aquatique. Ce classement vise le produit pur, pas l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "602-028-00-4 tetrachloroethylene 204-825-9 127-18-4 Carc. 2 H351",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-09-01",
+   "date_fin": "",
+   "texte": "La version du règlement à cette date garde le même classement.",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20250901",
+   "citation": "602-028-00-4 tétrachloroéthylène 204-825-9 127-18-4 Carc. 2 Aquatic Chronic 2",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "Le CIRC le classe « cancérogène probable pour l'homme » (groupe 2A, volume 106). Les indications sont limitées chez l'homme, pour le cancer de la vessie, et suffisantes chez l'animal.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "as probably carcinogenic to humans (Group 2A) in Volume 106 in 2012 (IARC, 2014b), on the basis of limited evidence for cancer in humans (for bladder cancer)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "Un groupe consultatif du CIRC juge une nouvelle évaluation justifiée et la place en priorité haute.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "re-evaluation of tetrachloroethylene to be warranted. Recommendation: High priority",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020",
+   "date_fin": "",
+   "texte": "Selon l'OMS, le système nerveux est le plus sensible aux effets autres que le cancer. Chez des travailleurs exposés, elle retient une baisse de la vision des couleurs et des changements des fonctions cognitives et du temps de réaction.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Tetrachloroethene (évaluation de 2020)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/tetrachloroethene-fact-sheet-2022.pdf",
+   "citation": "The nervous system is the most sensitive organ for noncancer effects.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1995",
+   "date_fin": "",
+   "texte": "Cinq études portaient sur des personnes exposées par l'eau de boisson. Dans quatre d'entre elles, aucun cancer précis ne ressortait de façon régulière. La cinquième voyait davantage de leucémies, sur deux cas seulement.",
+   "source": "CIRC, monographies, volume 63, 1995, résumé et évaluation (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol63/tetrachloroethylene.html",
+   "citation": "In four of these, no consistent pattern of risk for any specific cancers was observed.",
+   "fiabilite": "verifie"
+  }
+ ]
+}

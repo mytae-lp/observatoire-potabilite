@@ -1,0 +1,417 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "2-Aminosulfonyl-N,N-dimethylnicotin"
+ ],
+ "nom": "ASDM",
+ "autres_noms": [
+  "2-aminosulfonyl-N,N-diméthylnicotinamide",
+  "Nicosulfuron ASDM",
+  "IN-V9367"
+ ],
+ "le": "l'ASDM",
+ "du": "de l'ASDM",
+ "question_droit": "Le nicosulfuron est-il interdit en France ?",
+ "titre": "ASDM dans l'eau du robinet : origine, limite, carte",
+ "accroche": "Nicosulfuron, maïs, nappes",
+ "note_plus": "En mai 2026, l'ARS Normandie indique que la pertinence de l'ASDM n'a pas été caractérisée.",
+ "voisines": [
+  [
+   "nicosulfuron",
+   "Nicosulfuron"
+  ],
+  [
+   "terbuthylazin-desethyl",
+   "Terbuthylazine déséthyl"
+  ],
+  [
+   "terbuthylazin",
+   "Terbuthylazine"
+  ],
+  [
+   "oxa-metolachlore",
+   "Métolachlore OXA"
+  ],
+  [
+   "dimethenamide",
+   "Diméthénamide"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ASDM est un métabolite : une substance née de la dégradation du nicosulfuron, un désherbant du maïs.",
+   "source": "Sandre, référentiel des paramètres, code 7716",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/7716.xml",
+   "citation": "Il s'agit d'un métabolite du Nicosulfuron",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se forme dans le sol à partir du nicosulfuron, dont il est un produit de dégradation majeur. Il peut ensuite gagner les nappes.",
+   "source": "Université du Hertfordshire, base PPDB, fiche de l'ASDM",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1240.htm",
+   "citation": "nicosulfuron Soil 0.852 Major fraction nicosulfuron Groundwater",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-10-01",
+   "date_fin": "",
+   "texte": "Non : le nicosulfuron, l'herbicide dont vient l'ASDM, est autorisé dans l'Union européenne jusqu'au 31 mars 2027.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 170, version consolidée du 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "170 Nicosulfuron […] ►M440 31 mars 2027 ◄ PARTIE A Seules les utilisations en tant qu’herbicide peuvent être autorisées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "En France, des désherbants au nicosulfuron sont autorisés pour les professionnels.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Professionnel;;;;nicosulfuron (Nicosulfuron) 40.0 g/L;Herbicide;Suspension concentrée;AUTORISE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "L'ASDM n'a pas d'usage propre. L'herbicide d'origine, le nicosulfuron, sert à désherber le maïs.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "nicosulfuron (Nicosulfuron) 40.0 g/L;Herbicide;Suspension concentrée;15555901;Maïs*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Millet, moha et miscanthus",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Un désherbant qui contient du nicosulfuron est aussi permis sur le millet, le moha (un fourrage) et le miscanthus (une grande graminée).",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Uniquement sur maïs, millet, miscanthus et moha.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Canne à sucre",
+   "date": "2021-09-15",
+   "date_fin": "",
+   "texte": "L'autorisation d'un désherbant au nicosulfuron sur la canne à sucre a été retirée. Dernière utilisation permise : le 15 mars 2023.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Canne à sucre*Désherbage;15/09/2021;;;Retrait;;;;;2;15/03/2022;15/03/2023",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Protection des nappes",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Pour protéger les eaux souterraines, des autorisations françaises limitent le nicosulfuron à une application tous les deux ans sur les sols qui contiennent moins de 10 % d'argile.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Pour protéger les eaux souterraines, ne pas appliquer du nicosulfuron plus d'une fois tous les deux ans sur des sols dont la teneur en argile est inférieure à 10 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-01-01",
+   "date_fin": "",
+   "texte": "Le nicosulfuron est approuvé comme herbicide. Les États doivent veiller à protéger les nappes là où le sol et le climat les rendent sensibles.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 170, version consolidée du 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "1 er janvier 2009 ►M440 31 mars 2027 […] à la protection des eaux souterraines et des eaux de surface dans des régions sensibles du point de vue du sol et des conditions climatiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-11-21",
+   "date_fin": "",
+   "texte": "L'autorisation du nicosulfuron est prolongée jusqu'au 31 mars 2027, car l'autorité européenne de sécurité des aliments a besoin de plus de temps pour son réexamen.",
+   "source": "Règlement d'exécution (UE) 2023/2592 du 21 novembre 2023, considérant 14 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32023R2592",
+   "citation": "l’Autorité a besoin de davantage de temps pour lancer une consultation publique […] à la ligne 170, «nicosulfuron», la date est remplacée par «31 mars 2027»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "Une directive fixe pour le nicosulfuron une norme des rivières et des lacs : 0,0087 µg/L en moyenne annuelle et 0,23 µg/L au maximum. Elle vise l'herbicide, pas l'ASDM, et ne vaut pas pour l'eau du robinet.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026, annexe, entrée 63",
+   "url": "https://publications.europa.eu/resource/celex/32026L0805",
+   "citation": "Nicosulfuron Pesticides – herbicide 111991-09-4 601-148-4 0,0087 8,7 × 10 -4 0,23 0,023",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-12-18",
+   "date_fin": "",
+   "texte": "Le ministère de la Santé rappelle que, par défaut, les métabolites de pesticides étaient jusque-là tous considérés comme « pertinents », donc soumis à la même limite que les pesticides.",
+   "source": "Instruction n° DGS/EA4/2020/177 du 18 décembre 2020 (copie diffusée par l'ARS Centre-Val de Loire)",
+   "url": "https://www.centre-val-de-loire.ars.sante.fr/media/72332/download",
+   "citation": "par défaut, tous les métabolites de pesticides dans les EDCH étaient considérés comme pertinents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-01-26",
+   "date_fin": "",
+   "texte": "L'Anses annonce un avis à venir pour dire si l'ASDM est « pertinent » ou non dans l'eau potable.",
+   "source": "Anses, avis 2021-SA-0020-b du 26 janvier 2022 sur la pertinence de métabolites",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "avis, à venir, concernant la détermination de la pertinence dans les EDCH du métabolite de pesticide 2-aminosulfonyl-N,N-diméthylnicotinamide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024-06",
+   "date_fin": "",
+   "texte": "Un rapport de trois inspections de l'État cite l'ASDM parmi les métabolites encore sans valeur sanitaire en France. Leur évaluation par l'Anses est alors attendue.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "ASDM, AUSN métabolites du nicosulfuron en attente de caractérisation par l'Anses et sans VST",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-05",
+   "date_fin": "",
+   "texte": "L'ARS Normandie le range parmi les métabolites dont la pertinence n'a pas été caractérisée.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "2-Aminosulfonyl-N,N- MÉTABOLITES DONT LA PERTINENCE dimethylnicotin ASDM 7716 N’A PAS ÉTÉ CARACTÉRISÉE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "L'Autriche le juge « non pertinent » pour la santé, comme l'évaluation européenne de 2007. Elle retient un maximum tolérable de 2 660 µg/L pour l'ASDM et deux métabolites voisins additionnés.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "im europäischen Bewertungsverfahren (EFSA, 2007c) schlussgefolgert, dass sie humantoxikologisch nicht relevante Metaboliten sind […] UCSN und ASDM eine MTK von in Summe 2660 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "L'Allemagne le fait figurer dans sa liste des métabolites « non pertinents ».",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "Anhang A: Nicht relevante Metaboliten […] ASDM  HMUD  UCSN  AUSN",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2024-10",
+   "date_fin": "",
+   "texte": "La Suisse le juge elle aussi « non pertinent ».",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2022",
+   "url": "https://www.bafu.admin.ch/dam/de/sd-web/7Mm4eiOOt8jg/naqua-pflanzenschutzmittel-im-grundwasser-2022.pdf",
+   "citation": "Nicosulfuron ASDM n. per. […] n. per. jugé non pertinent lors de la procédure d'homologation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₈H₁₁N₃O₃S",
+   "source": "Sandre, référentiel des paramètres, code 7716",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/7716.xml",
+   "citation": "Substance chimique de formule brute C8H11N3O3S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "229,26 g/mol",
+   "source": "PubChem (États-Unis), composé 14346876",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14346876",
+   "citation": "\"MolecularWeight\": \"229.26\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "26 g/L à 20 °C, à pH 7 : il se dissout très bien dans l'eau.",
+   "source": "Université du Hertfordshire, base PPDB, fiche de l'ASDM",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1240.htm",
+   "citation": "In water at 20 °C at pH 7 (mg l⁻¹) 26000",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "112006-75-4",
+   "source": "Sandre, référentiel des paramètres, code 7716",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/7716.xml",
+   "citation": "112006-75-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Nom chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "2-aminosulfonyl-N,N-diméthylnicotinamide. ASDM en est l'abréviation courante.",
+   "source": "Sandre, référentiel des paramètres, code 7716",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/7716.xml",
+   "citation": "2-Aminosulfonyl-N,N-dimethylnicotinamide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il dure longtemps dans le sol : au laboratoire, la moitié disparaît en 225 jours environ. Selon les sols, cela va de 71 à 689 jours.",
+   "source": "Université du Hertfordshire, base PPDB, fiche de l'ASDM",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1240.htm",
+   "citation": "DT₅₀ (typical) 225.5 […] DT₅₀ (normalised) range 71.1-689 days",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se fixe peu au sol et l'eau peut l'entraîner facilement en profondeur.",
+   "source": "Université du Hertfordshire, base PPDB, fiche de l'ASDM",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1240.htm",
+   "citation": "GUS leaching potential index 7.38 Calculated High leachability",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Vers les nappes",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "En Autriche, un calcul sur des sols et un climat défavorables prévoit 0,2 à 0,3 µg/L d'ASDM dans l'eau qui descend vers la nappe. C'est une prévision, pas une mesure.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "für die Metaboliten AUSN, UCSN und ASDM bei ungünstigen Boden- und Witterungsbedingungen mit Jahresmittelkonzentrationen von etwa 0,2 – 0,3 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "En Suisse, il a été détecté dans 13 des 256 points de nappe où il était cherché. Aucun ne dépassait 0,1 µg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2025",
+   "url": "https://www.bafu.admin.ch/dam/fr/sd-web/a2v4oGhTCQCw/NAQUA_PSM_Grundwasser_2025.xlsx",
+   "citation": "NAQUA_PSM_fr : Nicosulfuron ASDM | Nicosulfuron | 256 | 13 | 9 | 0 | 0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "En France, il a contribué à classer 5 réseaux d'eau, soit 25 600 habitants, en dépassement récurrent ou en restriction d'usage.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "2-Aminosulfonyl-N,N- dimethylnicotin 5 0,2 % 25600 0,3 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classé « peut provoquer une allergie cutanée » (H317). Ce classement décrit un danger de la substance au contact de la peau, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "2-aminosulfonyl-N,N-dimethylnicotinamide 413-440-7 112006-75-4 Skin Sens. 1 H317",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "Chez le rat, des études de 28 et 90 jours n'ont montré aucun effet, même à la plus forte dose testée : 1 000 mg par kilo et par jour.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "In den subchronischen Studien (28-Tage und 90-Tage) mit ASDM wurden keine Effekte, bis zur höchstgetesteten Dosis von 1000 mg/kg KG/Tag, beobachtet",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "À cette même dose de 1 000 mg par kilo et par jour, des fœtus de rat avaient plus souvent les uretères élargis (les conduits qui relient les reins à la vessie).",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "die Effekte auf Rattenföten (erhöhte Inzidenzen für erweiterte Harnleiter) wurden bei 1000 mg/kg KG/Tag beobachtet",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "Un test sur cellules a montré des anomalies des chromosomes. Le test mené ensuite sur la souris vivante était négatif, comme deux autres tests sur le matériel génétique.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "AMES-Test: Negativ • Genmutation in Säugerzellen: Negativ • Chromosomenabberation (in vitro): Positiv • Maus-Micronucleus-Test in vivo: Negativ",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "L'évaluation européenne de 2007 applique à l'ASDM la dose journalière admissible de l'herbicide : 2 mg par kilo de poids corporel.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "Für den Metaboliten ASDM wurde im EU-Bewertungsverfahren […] der ADI-Wert der Muttersubstanz Nicosulfuron (2 mg/kg KG/Tag) herangezogen werden kann",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026-05-19",
+   "date_fin": "",
+   "texte": "Une base universitaire britannique donne pour l'ASDM une dose journalière admissible plus basse : 1,4 mg par kilo de poids corporel, tirée selon elle de dossiers européens.",
+   "source": "Université du Hertfordshire, base PPDB, fiche de l'ASDM",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1240.htm",
+   "citation": "ADI - Acceptable Daily Intake (mg kg⁻¹ bw day⁻¹) 1.4",
+   "fiabilite": "a_verifier"
+  }
+ ]
+}

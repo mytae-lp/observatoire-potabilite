@@ -1,0 +1,350 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Ethidimuron"
+ ],
+ "nom": "Éthidimuron",
+ "autres_noms": [
+  "Sulfodiazole",
+  "1-(5-éthylsulfonyl-1,3,4-thiadiazol-2-yl)-1,3-diméthylurée"
+ ],
+ "le": "l'éthidimuron",
+ "du": "de l'éthidimuron",
+ "question_droit": "L'éthidimuron est-il interdit en France ?",
+ "titre": "Éthidimuron dans l'eau du robinet : limite, interdiction",
+ "accroche": "Voies ferrées, interdiction, nappes",
+ "voisines": [
+  [
+   "diuron",
+   "Diuron"
+  ],
+  [
+   "chlortoluron",
+   "Chlortoluron"
+  ],
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "simazine",
+   "Simazine"
+  ],
+  [
+   "glyphosate",
+   "Glyphosate"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'éthidimuron est un désherbant total : il détruit toutes les plantes sans distinction, en agissant par le sol.",
+   "source": "Parlement de Bavière (Allemagne), réponse du gouvernement régional, document 17/2838, 9 septembre 2014",
+   "url": "https://www.bayern.landtag.de/www/ElanTextAblage_WP17/Drucksachen/Schriftliche%20Anfragen/17_0002838.pdf",
+   "citation": "Ethidimuron des Präparats Ustilan ein bodenwirksames Totalherbizid",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient d'anciens désherbages. En Allemagne, il a surtout servi sur les voies ferrées, et les nappes en gardent la trace.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "relativ häufig im Grundwasser gefunden. Ethidimuron, für das es seit 1990 kein zugelassenes Pflanzenschutzmittel mehr gibt, wurde verstärkt auf Gleisanlagen eingesetzt",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Oui : l'éthidimuron n'est plus autorisé en France. La base officielle des pesticides le note « non inscrit », c'est-à-dire non approuvé.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Ethidimuron;30043-49-3;NON_INSCRITE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2003-07-25",
+   "date_fin": "",
+   "texte": "Dans toute l'Union européenne, les autorisations des produits qui en contiennent devaient être retirées au plus tard le 25 juillet 2003.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission du 20 novembre 2002, art. 2 et 3, annexe I",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "soient retirées d'ici au 25 juillet 2003 […] Ethidimuron (syn. sulfodiazole)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Voies ferrées",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il était employé pour empêcher les plantes de pousser sur les voies ferrées. Les chemins de fer allemands y étaient autorisés entre 1985 et 1989.",
+   "source": "Parlement de Bavière (Allemagne), réponse du gouvernement régional, document 17/2838, 9 septembre 2014",
+   "url": "https://www.bayern.landtag.de/www/ElanTextAblage_WP17/Drucksachen/Schriftliche%20Anfragen/17_0002838.pdf",
+   "citation": "im Zeitraum 1985 bis 1989 […] Atrazin, Simazin und Ethidimuron zur Vegetationskontrolle auf Gleisanlagen angemeldet hat und deren Einsatz von der Biologischen Bundesanstalt zugelassen war",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Terrains non cultivés",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il servait aussi à désherber entièrement des terrains sans culture, comme les allées et les abords de voies.",
+   "source": "Université du Hertfordshire, base PPDB, fiche de l'éthidimuron",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1285.htm",
+   "citation": "Non-cropped areas such as rights-of-way, railways, pathways",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "2014-09-09",
+   "date_fin": "",
+   "texte": "En Bavière, l'administration agricole locale précise qu'il n'a pas été employé dans les champs, car il ne fait pas de tri entre les plantes.",
+   "source": "Parlement de Bavière (Allemagne), réponse du gouvernement régional, document 17/2838, 9 septembre 2014",
+   "url": "https://www.bayern.landtag.de/www/ElanTextAblage_WP17/Drucksachen/Schriftliche%20Anfragen/17_0002838.pdf",
+   "citation": "Aufgrund der nicht vorhandenen Selektivität wurde Ethidimuron in der Landwirtschaft nicht eingesetzt",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mélanges de désherbants",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, il était souvent vendu en mélange avec d'autres désherbants, comme l'atrazine, le diuron ou la simazine.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "atrazine (Atrazine) 100.0 g/L | diuron (Diuron) 100.0 g/L | éthidimuron (Ethidimuron) 50.0 g/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1975-12-01",
+   "date_fin": "",
+   "texte": "Première autorisation enregistrée en France pour un désherbant à l'éthidimuron.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "éthidimuron (Ethidimuron) 70.0 %;;Poudre mouillable;RETIRE;06/02/2004;01/12/1975",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-02-06",
+   "date_fin": "",
+   "texte": "Retrait des derniers désherbants à l'éthidimuron enregistrés en France.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "éthidimuron (Ethidimuron) 175.0 g/L;;Suspension concentrée;RETIRE;06/02/2004",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-11-20",
+   "date_fin": "",
+   "texte": "L'Union européenne décide de ne pas l'inscrire sur sa liste des substances autorisées.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission du 20 novembre 2002, art. 2 et 3, annexe I",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "ne sont pas incluses comme substances actives à l'annexe I de la directive 91/414/CEE […] Ethidimuron (syn. sulfodiazole)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-12-31",
+   "date_fin": "",
+   "texte": "Date limite des délais que les États pouvaient accorder après le retrait des autorisations.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission du 20 novembre 2002, art. 2 et 3, annexe I",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "expirer au plus tard le 31 décembre 2003 […] Ethidimuron (syn. sulfodiazole)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1990",
+   "date_fin": "",
+   "texte": "En Allemagne, aucun désherbant à l'éthidimuron n'est plus autorisé depuis 1990.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "Ethidimuron, für das es seit 1990 kein zugelassenes Pflanzenschutzmittel mehr gibt",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-05",
+   "date_fin": "",
+   "texte": "Il est toujours recherché dans l'eau du robinet : il figure dans la liste de l'ARS Normandie, parmi les pesticides de la famille des urées substituées.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Ethidimuron ETDMR […] PESTICIDES UREES SUBSTITUEES",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₇H₁₂N₄O₃S₂",
+   "source": "Sandre, référentiel des paramètres, code 1763",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1763.xml",
+   "citation": "Substance chimique de formule brute C7H12N4O3S2 de la famille des urées substituées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "264,33 g/mol",
+   "source": "Jablonowski et autres, étude sur des résidus anciens de pesticides dans les sols, Environmental Toxicology and Chemistry, 2012",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3465778",
+   "citation": "Urea; thiadiazole 264.33 3.0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "3 g/L à 20 °C",
+   "source": "Jablonowski et autres, étude sur des résidus anciens de pesticides dans les sols, Environmental Toxicology and Chemistry, 2012",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3465778",
+   "citation": "Urea; thiadiazole 264.33 3.0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "0,43. Ce nombre dit si une substance préfère les graisses à l'eau : ici, elle ne s'accumule guère dans les graisses.",
+   "source": "Université du Hertfordshire, base PPDB, fiche de l'éthidimuron",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1285.htm",
+   "citation": "Log P 0.43",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "30043-49-3",
+   "source": "Sandre, référentiel des paramètres, code 1763",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1763.xml",
+   "citation": "30043-49-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Il dure très longtemps : dans un essai en plein champ, la moitié avait disparu au bout de 870 jours, soit plus de deux ans.",
+   "source": "Kasteel et autres, étude de deux herbicides en plein champ et en lysimètre, Journal of Environmental Quality, 2010 (résumé)",
+   "url": "https://doi.org/10.2134/jeq2009.0236",
+   "citation": "the field fate half-life was 870 d for ETD",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance, autre valeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une base universitaire britannique donne une durée bien plus courte : la moitié disparaîtrait du sol en 75 jours. Elle signale que cette donnée n'est pas vérifiée.",
+   "source": "Université du Hertfordshire, base PPDB, fiche de l'éthidimuron",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1285.htm",
+   "citation": "DT₅₀ (typical) 75 L3 L = Pesticide manuals and hard copy reference books / other sources 3 = Unverified data of known source",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Dans des colonnes de sol suivies deux ans et demi, une petite part, 1,7 %, a été retrouvée dans l'eau écoulée à 1,2 m de profondeur. Elle y est arrivée vite.",
+   "source": "Kasteel et autres, étude de deux herbicides en plein champ et en lysimètre, Journal of Environmental Quality, 2010 (résumé)",
+   "url": "https://doi.org/10.2134/jeq2009.0236",
+   "citation": "a leaching period of 2 1/2 yr […] Only 1.7% of the applied EDT […] in the drainage water at 1.2 m depth […] both herbicides appeared fast",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "En Allemagne, il se classait au dixième rang des pesticides les plus souvent trouvés dans les nappes entre 2013 et 2016, plus de vingt ans après la fin de son autorisation.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "10 10 Ethidimuron […] Ethidimuron, für das es seit 1990 kein zugelassenes Pflanzenschutzmittel mehr gibt",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "En France, il est l'un des pesticides qui ont fait classer des réseaux pour dépassement en 2013. Un seul réseau était concerné, avec 286 habitants.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2013 (septembre 2015)",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2012-2013_201509.pdf",
+   "citation": "ETDMR Ethidimuron 286 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classé « peut provoquer une allergie cutanée » (H317). Ce classement décrit un danger de la substance au contact de la peau, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "ethidimuron (ISO); 250-010-6 30043-49-3 Skin Sens. 1 H317",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classé aussi « très toxique pour les organismes aquatiques, entraîne des effets à long terme » (H410). Ce classement vise la vie dans l'eau, pas la santé humaine.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "Aquatic Acute 1 H400 GHS09 H410 1,3-dimethylurea",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2013-04-22",
+   "date_fin": "",
+   "texte": "La France n'a pas de valeur sanitaire maximale pour l'éthidimuron dans ce tableau officiel : aucune dose de référence n'était disponible pour la calculer.",
+   "source": "Direction générale de la santé, tableau des valeurs de l'Anses au 22 avril 2013, joint au bilan 2011-2012 de l'ARS de Basse-Normandie",
+   "url": "https://www.normandie.ars.sante.fr/media/4416/download?inline",
+   "citation": "Ethidimuron ETDMR 30043-49-3 Absence de VTR",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026-11-28",
+   "date_fin": "",
+   "texte": "Avalé en une seule fois, il est peu toxique pour le rat : la dose mortelle pour la moitié des animaux dépasse 5 000 mg par kilo. Cela ne dit rien d'une exposition longue à faible dose.",
+   "source": "Université du Hertfordshire, base PPDB, fiche de l'éthidimuron",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/1285.htm",
+   "citation": "Mammals - Acute oral LD₅₀ (mg kg⁻¹) > 5000",
+   "fiabilite": "a_verifier"
+  }
+ ]
+}

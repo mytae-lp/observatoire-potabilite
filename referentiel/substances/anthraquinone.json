@@ -1,0 +1,414 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Anthraquinone (pesticide)",
+  "Anthraquinone (HAP)"
+ ],
+ "nom": "Anthraquinone",
+ "autres_noms": [
+  "9,10-anthraquinone",
+  "Anthracène-9,10-dione"
+ ],
+ "le": "l'anthraquinone",
+ "du": "de l'anthraquinone",
+ "question_droit": "L'anthraquinone est-elle interdite en France ?",
+ "titre": "Anthraquinone dans l'eau du robinet : limite, origine",
+ "accroche": "Répulsif, conduites, interdiction",
+ "note_plus": "Dans les données de l'État, cette molécule unique porte deux étiquettes, « pesticide » et « HAP » (hydrocarbure aromatique polycyclique). Seule la première est accompagnée d'une limite de 0,1 µg/L. L'Observatoire applique la même valeur aux deux : c'est un choix qui lui est propre, et non la lecture d'un texte nommant la molécule. Environ trois dépassements sur quatre portent l'étiquette « HAP ».",
+ "voisines": [
+  [
+   "anthracene",
+   "Anthracène"
+  ],
+  [
+   "naphtalene",
+   "Naphtalène"
+  ],
+  [
+   "fluoranthene",
+   "Fluoranthène"
+  ],
+  [
+   "benzo-a-pyrene",
+   "Benzo(a)pyrène"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'anthraquinone est un composé organique proche des hydrocarbures aromatiques. Elle a servi de répulsif contre les oiseaux.",
+   "source": "Comité scientifique de l'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA), avis 03-2016 sur l'origine de l'anthraquinone, 2016",
+   "url": "https://scicom.favv-afsca.be/comitescientifique/avis/2016/_documents/Avis03-2016_Anthraquinone.pdf",
+   "citation": "L’anthraquinone et le biphényl sont des composés apparentés aux hydrocarbures aromatiques. L’anthraquinone est actif comme répulsif des oiseaux",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle peut avoir plusieurs origines : un ancien traitement répulsif, l'industrie, la combustion de plantes, de carburant ou de déchets. Certaines plantes en contiennent aussi naturellement.",
+   "source": "Comité scientifique de l'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA), avis 03-2016 sur l'origine de l'anthraquinone, 2016",
+   "url": "https://scicom.favv-afsca.be/comitescientifique/avis/2016/_documents/Avis03-2016_Anthraquinone.pdf",
+   "citation": "L'anthraquinone existe à l'état naturel dans certaines plantes […] libérée lors de la combustion de plantes, fuel ou déchets […] via l’emploi de répulsifs ou via les flux de déchets de l’industrie",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle n'est plus autorisée comme pesticide en France : la base officielle la note « non inscrite », c'est-à-dire non approuvée.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Anthraquinone;84-65-1;NON_INSCRITE;anthraquinone;",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'Union européenne, elle ne peut pas être vendue au grand public, seule ou en mélange au-delà d'une certaine teneur, en raison de son classement cancérogène.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20250901",
+   "citation": "Ne peuvent être mises sur le marché, ni utilisées […] destinés à être vendus au grand public en concentration individuelle […] Anthraquinone 606-151-00-4 201-549-0 84-65-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle enrobait des semences, notamment de maïs, pour éloigner les corbeaux. Cet usage n'est plus permis.",
+   "source": "Assemblée nationale, réponse du ministre de l'agriculture à la question écrite n° 43166, 7 décembre 2004",
+   "url": "https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE43166.pdf",
+   "citation": "semences de maïs traitées à l'anthraquinone, substance utilisée pour éloigner les corbeaux",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Aéroports",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, elle a été largement employée pour éloigner les oiseaux des pistes d'aéroport.",
+   "source": "National Toxicology Program (États-Unis), rapport technique TR 494, septembre 2005",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/lt_rpts/tr494.pdf",
+   "citation": "anthraquinone has been widely used as a bird repellent around airport runways",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Colorants",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie s'en sert comme produit de départ pour fabriquer des colorants et des pigments, notamment pour le textile.",
+   "source": "Comité scientifique de l'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA), avis 03-2016 sur l'origine de l'anthraquinone, 2016",
+   "url": "https://scicom.favv-afsca.be/comitescientifique/avis/2016/_documents/Avis03-2016_Anthraquinone.pdf",
+   "citation": "L’anthraquinone est utilisée comme intermédiaire de synthèse dans la production de colorants et de pigments (Dodd et al., 2013), utilisée dans le textile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Papier",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans la fabrication de la pâte à papier, elle accélère la séparation de la lignine et de la cellulose, les deux grands constituants du bois.",
+   "source": "Comité scientifique de l'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA), avis 03-2016 sur l'origine de l'anthraquinone, 2016",
+   "url": "https://scicom.favv-afsca.be/comitescientifique/avis/2016/_documents/Avis03-2016_Anthraquinone.pdf",
+   "citation": "C’est un accélérateur de la séparation de la lignine et de la cellulose dans l’extraction des fibres de cellulose",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Eau oxygénée",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle est utilisée dans la fabrication du peroxyde d'hydrogène, le nom chimique de l'eau oxygénée.",
+   "source": "Comité scientifique de l'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA), avis 03-2016 sur l'origine de l'anthraquinone, 2016",
+   "url": "https://scicom.favv-afsca.be/comitescientifique/avis/2016/_documents/Avis03-2016_Anthraquinone.pdf",
+   "citation": "est utilisée dans la fabrication de peroxyde d’hydrogène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Autres industries",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle sert aussi à transformer des huiles végétales et à déposer du nickel sur des pièces métalliques.",
+   "source": "Comité scientifique de l'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA), avis 03-2016 sur l'origine de l'anthraquinone, 2016",
+   "url": "https://scicom.favv-afsca.be/comitescientifique/avis/2016/_documents/Avis03-2016_Anthraquinone.pdf",
+   "citation": "catalyseur dans l’isomérisation des huiles végétales, comme accélérateur dans les processus d’électrodéposition de nickel sur les pièces métalliques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-12-07",
+   "date_fin": "",
+   "texte": "Le ministère de l'agriculture répond que son retrait « n'est pas pour le moment d'actualité ». Des fabricants l'avaient déjà ôtée de leurs traitements de semences.",
+   "source": "Assemblée nationale, réponse du ministre de l'agriculture à la question écrite n° 43166, 7 décembre 2004",
+   "url": "https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE43166.pdf",
+   "citation": "Le retrait de cette molécule n'est pas pour le moment d'actualité.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-12-15",
+   "date_fin": "2010-06-15",
+   "texte": "L'Union européenne refuse de l'inscrire sur la liste des pesticides permis. Les autorisations devaient être retirées avant le 15 juin 2009, et les stocks épuisés au plus tard le 15 juin 2010.",
+   "source": "Décision 2008/986/CE de la Commission du 15 décembre 2008",
+   "url": "https://publications.europa.eu/resource/celex/32008D0986",
+   "citation": "soient retirées avant le 15 juin 2009 […] venir à expiration au plus tard le 15 juin 2010",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-12-15",
+   "date_fin": "",
+   "texte": "Motif du refus : des raisons de penser qu'elle a des effets nocifs sur la santé, et des données manquantes qui empêchent de fixer une dose journalière admissible.",
+   "source": "Décision 2008/986/CE de la Commission du 15 décembre 2008",
+   "url": "https://publications.europa.eu/resource/celex/32008D0986",
+   "citation": "les données cruciales manquantes ne permettent pas de fixer une dose journalière admissible (DJA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2009-06-16",
+   "date_fin": "",
+   "texte": "La base officielle date du 16 juin 2009 le retrait de plusieurs produits de traitement des semences qui en contenaient.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "anthraquinone (Anthraquinone) 225.0 g/L | thirame (Thiram) 400.0 g/L;Fongicide;Suspension concentrée;RETIRE;16/06/2009",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2013-02-12",
+   "date_fin": "",
+   "texte": "L'institut allemand d'évaluation des risques (BfR) cesse de recommander son emploi pour les papiers et cartons au contact des aliments.",
+   "source": "BfR (Allemagne), avis n° 005/2013 du 12 février 2013",
+   "url": "https://www.bfr.bund.de/cm/349/bfr-removes-anthraquinone-from-its-list-of-recommandations-for-food-packaging.pdf",
+   "citation": "the BfR withdraws its recommendation for the use of anthraquinone in the manufacture of paper intended for food contact",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2015-05-18",
+   "date_fin": "",
+   "texte": "Des limites de résidus propres à l'anthraquinone s'appliquent dans les aliments : 0,02 mg/kg pour le groupe du thé, du café, des infusions et du cacao, 0,01 mg/kg pour les agrumes. Elles ne valent pas pour l'eau du robinet.",
+   "source": "Règlement (UE) n° 1146/2014 du 23 octobre 2014, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32014R1146",
+   "citation": "Anthraquinone (L) Propanil […] i) Agrumes 0,01 […] 6. THÉ, CAFÉ, INFUSIONS ET CACAO 0,02 […] Il s'applique à partir du 18 mai 2015",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-12-01",
+   "date_fin": "",
+   "texte": "Elle entre dans la liste des substances cancérogènes dont la vente au grand public est restreinte.",
+   "source": "Règlement (UE) 2018/675 du 2 mai 2018, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32018R0675",
+   "citation": "Il est applicable à partir du 1 er décembre 2018 […] Anthraquinone 606-151-00-4 201-549-0 84-65-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-05-22",
+   "date_fin": "",
+   "texte": "Elle est ajoutée à la liste des substances interdites dans les cosmétiques.",
+   "source": "Règlement (UE) 2019/831 du 22 mai 2019, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32019R0831",
+   "citation": "1603 Anthraquinone 84-65-1 201-549-0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "Un service d'eau de Saône-et-Loire rapporte deux cas : comme répulsif, l'anthraquinone relève de la limite de 0,1 µg/L ; issue des revêtements de conduites, elle n'a pas de limite appliquée. L'agence régionale de santé privilégiait cette seconde origine.",
+   "source": "Bresse Louhannaise Intercom', rapport annuel sur le prix et la qualité du service public de l'eau potable, exercice 2024",
+   "url": "https://www.bresselouhannaiseintercom.fr/contenu/uploads/2025/10/C2025_119_B-ANNEXE-pdf.pdf",
+   "citation": "il est alors considéré comme pesticide avec une Limite de Qualité à 0,1 µg/L […] Dans ce cas privilégié par l’Agence Régionale de Santé, aucune Limite de Qualité n’est appliquée.",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₄H₈O₂",
+   "source": "National Toxicology Program (États-Unis), rapport technique TR 494, septembre 2005",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/lt_rpts/tr494.pdf",
+   "citation": "Chemical Formula: C14H8O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "208,22 g/mol",
+   "source": "National Toxicology Program (États-Unis), rapport technique TR 494, septembre 2005",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/lt_rpts/tr494.pdf",
+   "citation": "Molecular Weight: 208.22",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,35 mg/L à 25 °C : elle se dissout très peu.",
+   "source": "Comité scientifique de l'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA), avis 03-2016 sur l'origine de l'anthraquinone, 2016",
+   "url": "https://scicom.favv-afsca.be/comitescientifique/avis/2016/_documents/Avis03-2016_Anthraquinone.pdf",
+   "citation": "une faible solubilité dans l’eau (1,35 mg/L à 25°C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "3,39. Ce nombre dit si une substance préfère les graisses à l'eau.",
+   "source": "Banque HSDB de la bibliothèque nationale de médecine des États-Unis, reprise par PubChem",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6780",
+   "citation": "log Kow = 3.39",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "84-65-1",
+   "source": "Règlement (UE) 2017/776 du 4 mai 2017, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32017R0776",
+   "citation": "anthraquinone 201-549-0 84-65-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les réseaux d'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, sa présence dans l'eau a été attribuée à un possible relargage d'hydrocarbures par d'anciennes conduites en acier ou en fonte, revêtues de goudron ou de bitume, combiné à l'action du désinfectant.",
+   "source": "Comité scientifique de l'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA), avis 03-2016 sur l'origine de l'anthraquinone, 2016, qui cite l'Anses (2011)",
+   "url": "https://scicom.favv-afsca.be/comitescientifique/avis/2016/_documents/Avis03-2016_Anthraquinone.pdf",
+   "citation": "attribuée à un possible relargage de certains HAPs à partir de canalisations anciennes en acier ou en fonte revêtues intérieurement de produits hydrocarbonés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mesures en Martinique",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "En 2019, l'agence régionale de santé en a trouvé des traces au robinet, à 0,020 µg/L lors d'un contrôle. Elle évoque les matériaux qui assurent l'étanchéité du réseau.",
+   "source": "ARS Martinique, dossier de presse, résultats de la recherche de pesticides au robinet en 2019",
+   "url": "https://www.martinique.ars.sante.fr/media/52101/download",
+   "citation": "Pour l’anthraquinone, sa présence peut être due aux matériaux utilisés pour le réseau de distribution pour son étanchéité.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Formation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle peut se former dans l'environnement quand certains hydrocarbures aromatiques, surtout l'anthracène, s'oxydent.",
+   "source": "Comité scientifique de l'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA), avis 03-2016 sur l'origine de l'anthraquinone, 2016",
+   "url": "https://scicom.favv-afsca.be/comitescientifique/avis/2016/_documents/Avis03-2016_Anthraquinone.pdf",
+   "citation": "L’anthraquinone peut être formée dans l’environnement à partir de certains HAPs et particulièrement d’anthracène par réaction d’oxydation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle se fixe fortement aux sols et y est peu ou pas mobile.",
+   "source": "Banque HSDB de la bibliothèque nationale de médecine des États-Unis, reprise par PubChem",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6780",
+   "citation": "If released to soil, anthraquinone is expected to have slight to no mobility",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des microbes la dégradent : dans différents sols, la moitié disparaît en 7 à 10 jours.",
+   "source": "Banque HSDB de la bibliothèque nationale de médecine des États-Unis, reprise par PubChem",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6780",
+   "citation": "has been reported for different soils with half-lives of 7-10 days",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2018-12-01",
+   "date_fin": "",
+   "texte": "Classée cancérogène de catégorie 1B, « peut provoquer le cancer » (H350). Ce classement décrit un danger de la substance, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (UE) 2017/776 du 4 mai 2017, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32017R0776",
+   "citation": "applicable à partir du 1 er décembre 2018 […] anthraquinone 201-549-0 84-65-1 Carc. 1B H350",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Classée dans le groupe 2B, « peut-être cancérogène pour l'homme » (monographie 101, publiée en 2013).",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "000084-65-1 Anthraquinone 2B 101 2013",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Chez l'animal nourri pendant 2 ans avec de l'anthraquinone, une étude américaine conclut à des cancers du rein et de la vessie chez le rat, et du foie chez la souris et la femelle du rat.",
+   "source": "National Toxicology Program (États-Unis), rapport technique TR 494, septembre 2005",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/lt_rpts/tr494.pdf",
+   "citation": "caused cancer of the kidney and urinary bladder in male and female rats and of the liver in female rats […] caused liver cancer in male and female mice",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2012-10-31",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement la juge « probablement cancérogène pour l'être humain ».",
+   "source": "EPA (États-Unis), liste des substances évaluées pour leur potentiel cancérogène, copie du centre national d'information sur les pesticides (NPIC)",
+   "url": "http://npic.orst.edu/chemicals_evaluated.pdf",
+   "citation": "Anthraquinone 84-65-1 122701 Likely to Be Carcinogenic to Humans. 10/31/2012",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "En 2012, faute de données suffisantes, l'Autorité européenne de sécurité des aliments n'a pas pu établir si la limite de 0,01 mg/kg dans les aliments protège assez les consommateurs.",
+   "source": "BfR (Allemagne), avis n° 005/2013 du 12 février 2013, qui rapporte l'avis de l'EFSA",
+   "url": "https://www.bfr.bund.de/cm/349/bfr-removes-anthraquinone-from-its-list-of-recommandations-for-food-packaging.pdf",
+   "citation": "the EFSA was unable to establish whether the permissible residue limit value in accordance with Regulation (EC) No. 396/2005 of 0.01 mg/kg of food sufficiently protects consumers",
+   "fiabilite": "verifie"
+  }
+ ]
+}

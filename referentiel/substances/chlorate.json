@@ -1,0 +1,436 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chlorates en cas de traitement pouvant en générer",
+  "Chlorate"
+ ],
+ "nom": "Chlorate",
+ "autres_noms": [
+  "Chlorates",
+  "Ion chlorate",
+  "ClO3"
+ ],
+ "le": "le chlorate",
+ "du": "du chlorate",
+ "question_droit": "Le chlorate est-il interdit ?",
+ "titre": "Chlorate dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Désinfection, limites, thyroïde",
+ "titre_molecule": "L'ion chlorate : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "note_plus": "Une seule molécule, deux limites selon le traitement de l'eau : 0,25 mg/L (250 µg/L) en général, et 0,70 mg/L (700 µg/L) quand la méthode de désinfection employée génère des chlorates. Quand les données ne disent pas quelle limite s'applique, une mesure située entre les deux n'est pas comptée comme un dépassement.",
+ "voisines": [
+  [
+   "bromates",
+   "Bromates"
+  ],
+  [
+   "chloroforme",
+   "Chloroforme"
+  ],
+  [
+   "chlorures",
+   "Chlorures"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorate est un ion fait de chlore et d'oxygène. On le trouve dans des sels, comme le chlorate de sodium, qui se séparent entièrement quand ils se dissolvent dans l'eau.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Inorganic Chlorates, juillet 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/inorganicchlorates_red.pdf",
+   "citation": "completely ionized in water, thus producing sodium (Na+) and the chlorate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Surtout de la désinfection de l'eau. Il se forme avec le dioxyde de chlore, et dans les solutions d'hypochlorite (l'eau de Javel) stockées longtemps, plus encore au chaud.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Chlorine dioxide, chlorite and chlorate (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/chlorine-dioxide-chlorite-chlorate-chemical-fact-sheet.pdf",
+   "citation": "Chlorite and chlorate are also formed during the decomposition of hypochlorite solutions that are stored for long periods, particularly at warm temperatures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il est encadré par une limite. Le texte français demande de viser la valeur la plus faible possible, sans compromettre la désinfection.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "lorsqu’une méthode de désinfection des eaux destinées à la consommation humaine qui génère des chlorates est utilisée. La valeur la plus faible possible inférieure à cette limite doit être visée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Comme désherbant, il n'est plus autorisé : la base officielle le classe « non inscrit » au niveau européen, et tous les produits français qui en contenaient y sont marqués « retirés ».",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Chlorates;;NON_INSCRITE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Désherbage",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorate de sodium tue les plantes par contact, sans faire de tri. Il a servi au bord des bâtiments, des routes et des pistes d'aéroport, et sur des terrains vagues.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Inorganic Chlorates, juillet 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/inorganicchlorates_red.pdf",
+   "citation": "industrial) areas such as rights-of-ways, building perimeters, ditch",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Coton",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Aux États-Unis, il sert à faire tomber les feuilles du cotonnier et à dessécher les plantes avant la récolte. Le riz, le maïs et le soja étaient aussi cités en 2006.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Inorganic Chlorates, juillet 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/inorganicchlorates_red.pdf",
+   "citation": "Agriculturally, it is primarily used on cotton",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Papier",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "C'est son premier emploi hors pesticides aux États-Unis : on en tire le dioxyde de chlore qui blanchit la pâte à papier.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Inorganic Chlorates, juillet 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/inorganicchlorates_red.pdf",
+   "citation": "The primary non-pesticidal use for sodium chlorate is as a precursor in chlorine dioxide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Allumettes et explosifs",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorate de sodium entre dans la fabrication de colorants, d'allumettes et d'explosifs. Il sert aussi au tannage et à la finition du cuir.",
+   "source": "OMS, Chlorite and Chlorate in Drinking-water, document de base (2005)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorateandchlorite0505.pdf",
+   "citation": "in the manufacture of dyes, matches and explosives",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Eau potable",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Le chlorate de sodium sert à produire du dioxyde de chlore, un désinfectant de l'eau qui en retire aussi des goûts et des odeurs.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Chlorine dioxide, chlorite and chlorate (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/chlorine-dioxide-chlorite-chlorate-chemical-fact-sheet.pdf",
+   "citation": "chlorate are both used in the production of chlorine dioxide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-11-10",
+   "date_fin": "",
+   "texte": "L'Union européenne refuse le chlorate comme substance active des pesticides. Elle retient notamment un niveau d'exposition inacceptable pour les personnes qui l'appliquent.",
+   "source": "Décision 2008/865/CE de la Commission du 10 novembre 2008 (JO L 307 du 18.11.2008)",
+   "url": "https://publications.europa.eu/resource/celex/32008D0865",
+   "citation": "Le chlorate n’est pas inscrit en tant que substance active à l’annexe I de la directive 91/414/CEE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-05-10",
+   "date_fin": "",
+   "texte": "Les États membres doivent avoir retiré les autorisations des pesticides au chlorate avant cette date.",
+   "source": "Décision 2008/865/CE de la Commission du 10 novembre 2008 (JO L 307 du 18.11.2008)",
+   "url": "https://publications.europa.eu/resource/celex/32008D0865",
+   "citation": "soient retirées avant le 10 mai 2009",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2010-05-10",
+   "date_fin": "",
+   "texte": "Dernière date possible pour écouler et utiliser les stocks de ces pesticides, si un État accorde un délai.",
+   "source": "Décision 2008/865/CE de la Commission du 10 novembre 2008 (JO L 307 du 18.11.2008)",
+   "url": "https://publications.europa.eu/resource/celex/32008D0865",
+   "citation": "venir à expiration au plus tard le 10 mai 2010",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2010-01-08",
+   "date_fin": "",
+   "texte": "Les derniers désherbants français au chlorate de sodium portent cette date de retrait dans la base officielle.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "chlorate de sodium (Chlorates) 80.0 %;Herbicide;Poudre soluble dans l'eau;RETIRE;08/01/2010",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "L'OMS garde une valeur guide provisoire de 0,7 mg/L. Elle indique qu'une valeur fondée sur la seule santé serait de 0,3 mg/L, mais que la tenir pourrait parfois empêcher de bien désinfecter l'eau.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Chlorine dioxide, chlorite and chlorate (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/chlorine-dioxide-chlorite-chlorate-chemical-fact-sheet.pdf",
+   "citation": "value of 0.3 mg/l could be derived from the ADI for chlorate, in some",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-02-01",
+   "date_fin": "",
+   "texte": "La Commission propose 0,25 mg/L, environ le tiers de la valeur de l'OMS. Elle s'appuie sur un avis européen de 2015 : à 0,7, l'eau pourrait surexposer des nourrissons et de jeunes enfants.",
+   "source": "Commission européenne, proposition de directive COM(2017) 753 du 1er février 2018",
+   "url": "https://publications.europa.eu/resource/celex/52017PC0753",
+   "citation": "la Commission estime justifié de fixer une valeur plus stricte de 0,25 mg/l pour le chlorate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-06-28",
+   "date_fin": "",
+   "texte": "Un règlement fixe des limites provisoires de chlorate dans les aliments : par exemple 0,05 mg/kg pour les pommes de terre et 0,7 mg/kg pour les salades. Avant, une valeur par défaut de 0,01 mg/kg valait pour tous.",
+   "source": "Règlement (UE) 2020/749 de la Commission du 4 juin 2020 (JO L 178 du 8.6.2020)",
+   "url": "https://publications.europa.eu/resource/celex/32020R0749",
+   "citation": "la LMR par défaut de 0,01 mg/kg s’applique actuellement à toutes les denrées alimentaires",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-02-01",
+   "date_fin": "",
+   "texte": "Le grand public ne peut plus acheter ni détenir du chlorate de sodium ou de potassium concentré à plus de 40 %, car il peut servir à fabriquer des explosifs.",
+   "source": "Règlement (UE) 2019/1148 du 20 juin 2019 sur les précurseurs d'explosifs, art. 5 et 23, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/02019R1148-20190711",
+   "citation": "Les précurseurs d’explosifs faisant l’objet de restrictions ne doivent pas être mis à la disposition des membres du grand public […] Chlorate de sodium (n o CAS 7775-09-9) 40 % p/p",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La limite française dans l'eau du robinet est de 0,25 mg/L, ou de 0,70 mg/L si la méthode de désinfection employée génère des chlorates.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Chlorates 0,25 mg/L La limite de qualité est fixée à 0,70 mg/L lorsqu’une méthode de désinfection",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-01-12",
+   "date_fin": "",
+   "texte": "Échéance de la directive de 2020 : à cette date, l'eau de tous les États membres doit respecter les valeurs fixées pour le chlorate, 0,25 ou 0,70 mg/L selon la désinfection.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, art. 25 et annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Au plus tard le 12 janvier 2026, les États membres prennent les mesures nécessaires […] Chlorates 0,25 mg/l Une valeur paramétrique de 0,70 mg/l est appliquée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes souterraines, la valeur de référence est de 700 µg/L, soit 0,7 mg/L.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "1752 14866-68-3 Chlorates 700 µg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "",
+   "date_fin": "",
+   "texte": "Cosmétiques : les chlorates de sodium et de potassium sont limités à 5 % dans les dentifrices et à 3 % dans les autres produits.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe III, entrée 6, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "Sodium chlorate 7775-09-9 231-887-4 a) Dentifrices b) Autres produits a) 5 % b) 3 %",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "ClO₃⁻ (ion chlorate)",
+   "source": "PubChem (NIH), fiche Chlorate ion, CID 104770",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/104770/JSON",
+   "citation": "ClO3-",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "83,45 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Chlorate ion, CID 104770",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/104770/JSON",
+   "citation": "\"String\": \"83.45\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "14866-68-3, pour l'ion chlorate. Ses sels ont chacun leur propre numéro.",
+   "source": "PubChem (NIH), fiche Chlorate ion, CID 104770",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/104770/JSON",
+   "citation": "14866-68-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Environ 1 000 g par litre d'eau à 20 °C, pour le chlorate de sodium",
+   "source": "OMS et OIT, fiche internationale de sécurité chimique ICSC 1117, chlorate de sodium, novembre 2023 (inchem.org)",
+   "url": "https://inchem.org/documents/icsc/icsc/eics1117.htm",
+   "citation": "Solubility in water, g/l at 20°C: 1000 (freely soluble)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une fois présent dans l'eau, il y reste très longtemps et il est très difficile à enlever, selon l'OMS.",
+   "source": "OMS, Chlorite and Chlorate in Drinking-water, document de base (2005)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorateandchlorite0505.pdf",
+   "citation": "Once chlorate ion is present in water, it is very persistent and",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance au champ",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Des rapports donnent de 6 mois à 5 ans dans les champs traités, selon la dose, le sol et le climat. L'agence américaine juge cette durée très incertaine.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Inorganic Chlorates, juillet 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/inorganicchlorates_red.pdf",
+   "citation": "sodium chlorate can be persistent in the field (ranging from 6 months to 5 years, depending on",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Il se fixe mal au sol et aux sédiments, et devrait passer surtout dans l'eau. Il ne s'évapore pas.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Inorganic Chlorates, juillet 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/inorganicchlorates_red.pdf",
+   "citation": "Anions do not bind readily to soil or sediment particulates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Le chlorate de sodium a peu tendance à s'accumuler dans les poissons et les autres organismes aquatiques.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Inorganic Chlorates, juillet 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/inorganicchlorates_red.pdf",
+   "citation": "partition coefficient indicates that sodium chlorate has low potential",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs dans l'eau",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Des teneurs de plus de 1 mg/L ont été rapportées avec l'hypochlorite. L'OMS les juge inhabituelles, sauf quand il est mal conservé.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Chlorine dioxide, chlorite and chlorate (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/chlorine-dioxide-chlorite-chlorate-chemical-fact-sheet.pdf",
+   "citation": "Chlorate concentrations above 1 mg/l have been reported",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-09-01",
+   "date_fin": "",
+   "texte": "L'Union européenne classe les chlorates de sodium et de potassium toxiques en cas d'ingestion, et capables de provoquer un incendie ou une explosion. Ce classement vise les sels purs, pas l'eau.",
+   "source": "Règlement délégué (UE) 2024/197 du 19 octobre 2023, annexe VI du règlement CLP",
+   "url": "https://publications.europa.eu/resource/celex/32024R0197",
+   "citation": "chlorate de sodium 231-887-4 7775-09-9 Ox. Sol. 1 Acute Tox. 3 H271 H301",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Un classement comme perturbateur endocrinien pour la santé humaine a été proposé pour le chlorate de sodium. En avril 2026, la liste le montrait encore en cours d'évaluation : ce n'est pas une reconnaissance.",
+   "source": "edlists.org, liste II, substances en cours d'évaluation, version d'avril 2026, consultée le 23 décembre 2026",
+   "url": "https://edlists.org/the-ed-lists/list-ii-substances-under-eu-investigation-endocrine-disruption",
+   "citation": "Latest update 2026/04 […] Sodium chlorate 7775-09-9 231-887-4 Yes Classification proposed 2025 CLH",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "L'agence européenne EFSA fixe une dose journalière tolérable de 3 µg par kilo de poids. L'exposition moyenne par l'alimentation la dépassait chez des nourrissons et jeunes enfants manquant un peu d'iode.",
+   "source": "Règlement (UE) 2020/749 de la Commission du 4 juin 2020 (JO L 178 du 8.6.2020)",
+   "url": "https://publications.europa.eu/resource/celex/32020R0749",
+   "citation": "elle a fixé une dose journalière tolérable (DJT) de 3 μg/kg de poids corporel par jour",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "L'OMS retient une dose journalière plus haute, jusqu'à 0,01 mg (10 µg) par kilo de poids. Elle part d'effets sur la thyroïde de rats mâles, avec une marge de sécurité de 100.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Chlorine dioxide, chlorite and chlorate (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/chlorine-dioxide-chlorite-chlorate-chemical-fact-sheet.pdf",
+   "citation": "Chlorate: 0–0.01 mg/kg bw based on a BMDL10 of 1.1 mg/kg bw per day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des désherbants au chlorate ont causé de nombreuses intoxications : sang qui transporte mal l'oxygène, douleurs, arrêt des reins. La dose mortelle chez l'adulte peut n'être que de 20 g de chlorate de sodium.",
+   "source": "OMS, Chlorite and Chlorate in Drinking-water, document de base (2005)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorateandchlorite0505.pdf",
+   "citation": "to be as low as 20 g of sodium chlorate (230 mg of chlorate per kg of body weight)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Cancer : l'agence américaine juge le chlorate de sodium probablement pas cancérogène pour l'homme aux doses qui ne dérèglent pas les hormones de la thyroïde. À forte dose, des rats mâles ont eu des tumeurs de cette glande.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Inorganic Chlorates, juillet 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/inorganicchlorates_red.pdf",
+   "citation": "not likely to be carcinogenic to humans at doses that do not alter thyroid hormone homeostasis",
+   "fiabilite": "verifie"
+  }
+ ]
+}

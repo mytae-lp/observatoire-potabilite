@@ -1,0 +1,350 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Atrazine déséthyl-2-hydroxy"
+ ],
+ "nom": "Atrazine déséthyl-2-hydroxy",
+ "autres_noms": [
+  "Atrazine 2-hydroxy-désethyl",
+  "déséthylhydroxyatrazine",
+  "DEHA"
+ ],
+ "le": "l'atrazine déséthyl-2-hydroxy",
+ "du": "de l'atrazine déséthyl-2-hydroxy",
+ "question_droit": "D'où vient l'atrazine déséthyl-2-hydroxy trouvée dans l'eau ?",
+ "titre": "Atrazine déséthyl-2-hydroxy dans l'eau du robinet",
+ "accroche": "Origine, nappes, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-2-hydroxy",
+   "Atrazine-2-hydroxy"
+  ],
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "atrazine-deisopropyl",
+   "Atrazine déisopropyl"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine déséthyl-2-hydroxy est un métabolite : une molécule née de la dégradation d'une autre, ici l'atrazine, un désherbant de la famille des triazines.",
+   "source": "Sandre, référentiel des paramètres, paramètre 3159",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/3159.xml",
+   "citation": "produit de dégradation de l'atrazine, famille des triazines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle se forme quand l'atrazine subit deux transformations : un groupe OH remplace son chlore, et elle perd un petit morceau de sa structure. On l'a trouvée dans des sols et des cours d'eau.",
+   "source": "Akinyi et al., Pest Management Science, 2026 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13569205/",
+   "citation": "is a hydroxylated atrazine derivative that has undergone both hydroxylation and dealkylation, and has been previously reported in soils, streams",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ce n'est pas un produit que l'on vend ou que l'on interdit. L'atrazine, dont elle vient, est interdite en France depuis 2003, mais elle ou ses métabolites causent encore des dépassements dans l'eau du robinet.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2024 (décembre 2025)",
+   "url": "https://sante.gouv.fr/sites/sante-gouv/files/files-spip/pdf/bilan_qualite_pesticides_2024.pdf",
+   "citation": "L’atrazine, bien que son utilisation soit interdite en France depuis 2003, et/ou ses métabolites sont toujours à l’origine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Classée métabolite « pertinent » : elle est donc soumise à la même limite de qualité qu'un pesticide dans l'eau du robinet.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Atrazine déséthyl-2-hydroxy ADET2 3159 MÉTABOLITES PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine déséthyl-2-hydroxy n'a pas d'usage propre. Sa molécule mère, l'atrazine, a servi à désherber surtout le maïs, le sorgho et la canne à sucre.",
+   "source": "Cattley et al., Lancet Oncology, 2025 : résumé du groupe de travail du CIRC, monographie vol. 140 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729129",
+   "citation": "used primarily in corn, sorghum, and sugarcane cultivation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Voies ferrées et sols revêtus",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine a aussi désherbé des terrains non cultivés, comme les voies ferrées et les surfaces revêtues.",
+   "source": "OMS, document de référence « Atrazine and Its Metabolites in Drinking-water » (WHO/HSE/WSH/10.01/11/Rev/1)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/atrazine-background-document.pdf",
+   "citation": "use for weed control on non-crop land, such as railway lines and paved areas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Forêt",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine a également servi de désherbant en forêt.",
+   "source": "OMS/IPCS, Health and Safety Guide n° 47 : atrazine, 1990",
+   "url": "https://inchem.org/documents/hsg/hsg/hsg047.htm",
+   "citation": "It is also used in forestry",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-10-28",
+   "date_fin": "2003-09-30",
+   "texte": "Retrait des produits contenant de l'atrazine, la molécule mère, pour tous les usages. Les stocks pouvaient être utilisés jusqu'au 30 septembre 2003.",
+   "source": "Avis du ministère de l'agriculture, JO n° 275 du 27 novembre 2001 (copie Ineris/AIDA)",
+   "url": "https://aida.ineris.fr/reglementation/avis-271101-relatif-detenteurs-dautorisation-mise-marche-distributeurs-utilisateurs",
+   "citation": "contenant de l'atrazine, de la cyanazine et de la simazine pour tous les usages agricoles et non agricoles […] jusqu'au 30 septembre 2003 pour l'utilisation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "L'Europe refuse d'autoriser l'atrazine, la molécule mère. Rien ne démontrait que l'atrazine et ses produits de dégradation resteraient sous 0,1 µg/L dans les eaux souterraines.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), considérant 9",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "concentrations of the active substance and its breakdown products will not exceed 0,1 µg/l in ground",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Entrée en vigueur de l'arrêté qui définit un métabolite pertinent : il agit comme le pesticide d'origine, ou il fait peser un risque sanitaire sur les consommateurs.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Un métabolite de pesticide est jugé pertinent pour les eaux destinées à la consommation humaine s’il y a lieu de considérer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-07",
+   "date_fin": "",
+   "texte": "Règle générale rappelée par une agence régionale de santé : un métabolite que l'Anses n'a pas encore évalué est classé pertinent par défaut.",
+   "source": "ARS Grand Est, eaux potables et pesticides, foire aux questions, version 4, juillet 2023",
+   "url": "https://www.grand-est.ars.sante.fr/media/97664/download",
+   "citation": "métabolite pertinent ou non encore évalué par l’ANSES (donc classé pertinent par défaut)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-08-28",
+   "date_fin": "",
+   "texte": "Valeur sanitaire maximale : aucune trouvée pour cette molécule. Un recensement officiel compte 22 métabolites qui en ont une à cette date, et elle n'est pas dans la liste publiée.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "22 ont fait l’objet d’une détermination de Vmax",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "Elle a causé le classement de 2 réseaux de distribution en situation de non-conformité, pour 544 habitants.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2024 (décembre 2025)",
+   "url": "https://sante.gouv.fr/sites/sante-gouv/files/files-spip/pdf/bilan_qualite_pesticides_2024.pdf",
+   "citation": "Atrazine déséthyl-2-hydroxy 2 0,046 544 0,0032",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2023-07-12",
+   "date_fin": "",
+   "texte": "La Californie applique un repère de 100 µg/L dans les eaux souterraines à un groupe de molécules additionnées. L'atrazine déséthyl-2-hydroxy en fait partie.",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'atrazine et ses produits de dégradation, 12 juillet 2023",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/atrazine_degradates_risks_exposure_groundwater.pdf",
+   "citation": "and their metabolites such as ammeline and desethylhydroxyatrazine […] equal to or less than the DPR HHRL of 100 ppb, alone or in combination",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₆H₁₁N₅O",
+   "source": "Sandre, référentiel des paramètres, paramètre 3159",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/3159.xml",
+   "citation": "Substance chimique de formule brute C6H11N5O, produit de dégradation de l'atrazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "169,19 g/mol",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'atrazine et ses produits de dégradation, 12 juillet 2023",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/atrazine_degradates_risks_exposure_groundwater.pdf",
+   "citation": "(CAS): 19988-24-0 Molecular Weight: 169.19 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "-0,6, une valeur calculée et non mesurée. Négatif, ce nombre décrit une substance qui préfère l'eau aux graisses.",
+   "source": "PubChem, bibliothèque nationale de médecine des États-Unis",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/135510207",
+   "citation": "\"XLogP\": -0.6",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "19988-24-0",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Atrazine déséthyl-2-hydroxy 19988-24-0 3159",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "À ne pas confondre",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine-2-hydroxy est une autre molécule, au nom proche. Le contrôle sanitaire la suit à part, sous le code 1832.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Atrazine-2-hydroxy A2H 1832 MÉTABOLITES PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "Une étude sur 17 sols agricoles y trouve de l'atrazine déséthyl-2-hydroxy. Elle ne peut pas dire laquelle des deux transformations de l'atrazine a eu lieu en premier.",
+   "source": "Akinyi et al., Pest Management Science, 2026 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13569205/",
+   "citation": "based on our data, we cannot determine whether dealkylation or hydrolysis occurred first",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Fixation au sol",
+   "date": "1997",
+   "date_fin": "",
+   "texte": "Elle se fixe au sol, mais moins que deux molécules voisines, dont l'atrazine-2-hydroxy.",
+   "source": "Lerch, Thurman et Kruger, Environmental Science & Technology, 1997 (résumé, Institut géologique des États-Unis)",
+   "url": "https://doi.org/10.1021/es960811w",
+   "citation": "the extent of HADP mixed-mode binding to soil occurred in the following order: HA > DIHA > DEHA",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "En 2011, une campagne nationale en a mesuré dans 3,9 % des analyses d'eaux souterraines de métropole, avec un maximum de 1,17 µg/L.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "Deethylhydroxyatrazine (DEHA) 3159 19988-24-0 941 3.9% 0.05 1.17",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans une rivière",
+   "date": "1992",
+   "date_fin": "1994",
+   "texte": "Dans un petit cours d'eau agricole du Missouri, aux États-Unis, elle a été détectée dans 25 % des prélèvements entre 1992 et 1994, jusqu'à 1,9 µg/L.",
+   "source": "Lerch et al., Hydroxylated atrazine degradation products in a small Missouri stream, 1997 (résumé Europe PMC)",
+   "url": "https://europepmc.org/article/AGR/IND20578212",
+   "citation": "Frequency of HADP detection was 100% for HA, 25% for DEHA […] < 0.12-1.9 micrograms L-1 for DEHA",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet",
+   "date": "2014",
+   "date_fin": "2015",
+   "texte": "En 2014 et 2015, sur 4 903 analyses en France, les laboratoires l'ont mesurée dans 0,73 % des cas, sans dépasser 0,1 µg/L. Le maximum était de 0,069 µg/L.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Deséthyl-2-hydroxy- atrazine 4 903 36 0,73 % 0 - 0,069",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement (EPA) l'évalue avec un groupe de molécules proches, les hydroxytriazines. L'organe surtout visé par ce groupe est le rein.",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'atrazine et ses produits de dégradation, 12 juillet 2023",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/atrazine_degradates_risks_exposure_groundwater.pdf",
+   "citation": "desethylhydroxyatrazine, desisopropylhydroxyatrazine, and ammeline), are members of a hydroxytriazine CMG […] The primary toxicity target for hydroxytriazines (e.g., OIET and others) is the kidney",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "À Wuhan, en Chine, une étude l'a mesurée au robinet à 0,00168 µg/L en valeur médiane. Pour les vingt molécules étudiées, l'exposition par l'eau était faible face aux doses de référence.",
+   "source": "Pan et al., Chemosphere, 2023 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36806804/",
+   "citation": "hydroxydesethylatrazine (1.68 ng/L) […] Human exposure to the TZs via water ingestion was low compared to the reference doses",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : aucun statut réglementaire européen trouvé pour l'atrazine déséthyl-2-hydroxy. Le refus européen de l'atrazine est motivé par les eaux souterraines.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), considérant 9",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "would have an unacceptable effect on groundwater",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-11-21",
+   "date_fin": "",
+   "texte": "En 2025, le CIRC a classé l'atrazine « probablement cancérogène » (groupe 2A). Ce classement vise l'atrazine : le communiqué ne dit rien de l'atrazine déséthyl-2-hydroxy.",
+   "source": "CIRC, communiqué du 21 novembre 2025, monographies vol. 140",
+   "url": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-the-carcinogenicity-of-atrazine-alachlor-and-vinclozolin/",
+   "citation": "The Working Group evaluated both atrazine and alachlor as probably carcinogenic to humans (Group 2A)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

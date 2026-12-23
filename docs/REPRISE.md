@@ -44,8 +44,8 @@
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
 >   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 15
->   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 52 à faire,
->   4 à trancher, 4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
+>   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 45 à faire et 1 à trancher (chlore) une fois le lot 9 (dix brouillons) validé,
+>   4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
 >   grouper car elles forcent un refigeage ; PDF Anses 2021-SA-0020-a (terbuméton
 >   déséthyl) à ouvrir à la main. Détail : fin de ce fichier, « Lots 2 et 3 ».
@@ -4909,3 +4909,32 @@ Mesuré : 1 512 000 tokens d'agents, soit 151 000 par substance (relecture non c
   31/01/2029 (règlement 2026/1421) ;
 - dates à revoir : fluopicolide 31/01/2029, terbuthylazine 31/05/2027, métazachlore
   31/05/2029, cuivre 30/06/2029.
+
+### Lot 9 — 23 décembre 2026, en brouillon, à valider par Yannick
+
+Dossier `2026-12-23-8` : 2-aminosulfonyl-N,N-dimethylnicotin (affiché « ASDM »), acétochlore
+ESA, anthraquinone, atrazine déséthyl-2-hydroxy, CGA 354742, chlorate, dalapon, éthidimuron,
+terbuthylazine déséthyl, tétrachloroéthylène.
+Mesuré : 1 669 000 tokens d'agents, soit 167 000 par substance (relecture non comprise).
+Anthraquinone, chlorate et dalapon réunissent deux libellés d'un même code SANDRE : une fiche,
+deux adresses, la première fait référence (`canonical`), comme pour le PFOS.
+
+Décisions à prendre par Yannick :
+- **anthraquinone** : 750 des 999 dépassements portent le libellé « HAP », sans limite déclarée,
+  jugé à 0,1 µg/L par décision du projet (10 août 2026). Un rapport de service d'eau (2024) dit
+  qu'aucune limite n'est appliquée quand elle vient du revêtement des conduites. Changer la
+  ligne du référentiel force un refigeage : à grouper avec baryum et plomb ;
+- **dalapon** : les 52 dépassements viennent de la limite déclarée sous « Dalapon 85 »
+  (6 688 mesures), le référentiel n'en fixant aucune (décision du 11 août 2026).
+
+À reprendre :
+- avis Anses à ouvrir à la main : 2023-SA-0041-e / 2025-SA-0062-a du 30/01/2026 (il fixerait
+  une valeur sanitaire maximale pour l'ASDM, non lu) ; 2021-SA-0020-a (aussi pour l'anthraquinone) ;
+- donnée suspecte : dalapon à 1 070 µg/L, prélèvement 03900127896 (17/03/2026), présent tel quel
+  dans la base tirée de Hub'Eau ; la valeur suivante est 4,3 ;
+- tétrachloroéthylène : la limite de 10 µg/L vaut pour la somme avec le trichloroéthylène, nos
+  données la comparent à chacun ;
+- `identite_substances.csv` : CAS du CGA 354742 tranché, 1231710-75-0 (149490-60-8 est une autre molécule) ;
+- chlorate : limites de résidus à réexaminer avant le 08/06/2025, suite non trouvée ; règle
+  américaine sur le tétrachloroéthylène en réexamen (fin 2026) ;
+- dates à revoir : nicosulfuron 31/03/2027, terbuthylazine 31/05/2027, dimétachlore 31/03/2029.
