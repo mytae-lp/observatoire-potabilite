@@ -1,0 +1,473 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Fluorures mg/L"
+ ],
+ "nom": "Fluorures",
+ "autres_noms": [
+  "Ion fluorure",
+  "Fluor",
+  "F-"
+ ],
+ "le": "les fluorures",
+ "du": "des fluorures",
+ "question_droit": "L'eau du robinet est-elle fluorée en France ?",
+ "titre": "Fluorures dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Fluor, origine, limite",
+ "titre_molecule": "L'ion fluorure : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "voisines": [
+  [
+   "sulfates",
+   "Sulfates"
+  ],
+  [
+   "sodium",
+   "Sodium"
+  ],
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "magnesium",
+   "Magnésium"
+  ],
+  [
+   "potassium",
+   "Potassium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les fluorures sont la forme que prend le fluor dissous dans l'eau. Le fluor est un élément naturel de l'écorce terrestre, présent dans de nombreuses roches. À ne pas confondre avec les PFAS, une autre famille de substances.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "sous forme d’ion fluorure (F-) par dissolution au contact des roches",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, ils viennent surtout des roches que l'eau traverse. Des rejets industriels et des engrais phosphatés peuvent aussi en apporter, plus localement.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "Le fluor est un élément dont la présence dans l’eau est principalement d’origine naturelle.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2025-07-22",
+   "date_fin": "",
+   "texte": "Ni interdits, ni un pesticide : autorisés et encadrés. L'eau de boisson a une limite, et les dentifrices fluorés sont courants : environ 90 % de ceux vendus dans l'Union européenne contiennent du fluor.",
+   "source": "EFSA, « Fluoride safety: updated intake levels for all ages », 22 juillet 2025",
+   "url": "https://www.efsa.europa.eu/en/news/fluoride-safety-updated-intake-levels-all-ages",
+   "citation": "approximately 90% of toothpastes sold contain fluoride",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Hygiène dentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les fluorures entrent dans des dentifrices, bains de bouche, vernis, gels et comprimés destinés à prévenir la carie.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Fluorure (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/fluoride-chemical-fact-sheet.pdf",
+   "citation": "Fluoride is widely used in dental preparations to combat dental caries",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2008",
+   "date_fin": "",
+   "texte": "L'eau du robinet n'est pas additionnée de fluor en France, indiquait le ministère de la santé en 2008 : le fluor qu'elle contient vient surtout des roches.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "quelques pays procèdent à une fluoration artificielle de l’eau comme outil de prévention de la carie dentaire. Ce n’est pas le cas de la France",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Sel de table",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au milieu des années 1980, la France a choisi le sel fluoré, au fluorure de potassium, et des médicaments fluorés plutôt que l'ajout de fluor dans l'eau.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "au milieu des années 1980, a préféré le choix de compléments par sel fluoré (fluorure de potassium)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Ajout dans l'eau",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Certains pays ajoutent du fluor à l'eau contre la carie. Dans l'Union européenne, l'EFSA ne cite que l'Irlande (74 % de la population) et des régions d'Espagne (3 %) et du Portugal (1 %).",
+   "source": "EFSA, avis du comité scientifique adopté en 2025 (EFSA Journal 2025;23:e9478), copie de l'université de Wageningue",
+   "url": "https://edepot.wur.nl/708283",
+   "citation": "Water fluoridation in the EU is only done in Ireland (population coverage 74%) and some regions of Spain (population coverage 3%) and Portugal (population coverage 1%)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Métallurgie et verre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fluorure de calcium sert à fondre l'acier, le verre et l'émail, et à produire l'aluminium. C'est aussi la matière première de l'acide fluorhydrique.",
+   "source": "OMS/IPCS, Fluorides, Environmental Health Criteria 227, 2002",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc227.htm",
+   "citation": "Calcium fluoride is used as a flux in steel, glass and enamel production",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les engrais superphosphatés contiennent des fluorures en quantité notable, comme impureté et non comme ingrédient voulu.",
+   "source": "OMS/IPCS, Fluorides, Environmental Health Criteria 227, 2002",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc227.htm",
+   "citation": "superphosphate fertilizers, which contain significant concentrations of fluoride",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive de 1998 sur l'eau potable fixe pour les fluorures une valeur de 1,5 mg/L.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Fluoride 1,5 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184, qui régit aujourd'hui l'eau potable, retient la même valeur : 1,5 mg/L.",
+   "source": "EFSA, avis du comité scientifique adopté en 2025 (EFSA Journal 2025;23:e9478), copie de l'université de Wageningue",
+   "url": "https://edepot.wur.nl/708283",
+   "citation": "a Limit Value of 1.5 mg/L was established for fluoride in drinking water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-01-01",
+   "date_fin": "",
+   "texte": "Pour les eaux minérales naturelles, qui ont leurs propres règles, la teneur maximale est de 5 mg/L. Cette limite s'applique aux fluorures depuis le 1er janvier 2008.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, JO L 126 du 22.5.2003 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2003/126/L00034-00039.pdf",
+   "citation": "en el caso de los fluoruros y del níquel, el plazo contemplado en el apartado 1 se amplía hasta el 1 de enero de 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-11-30",
+   "date_fin": "",
+   "texte": "Le règlement sur les cosmétiques limite le fluor des dentifrices à 0,15 %, calculé en fluor.",
+   "source": "Règlement (CE) n° 1223/2009 du 30 novembre 2009, annexe III, JO L 342 du 22.12.2009 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2009/342/L00059-00209.pdf",
+   "citation": "la concentración máxima de F será del 0,15 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-03-14",
+   "date_fin": "",
+   "texte": "Une eau minérale naturelle qui dépasse 1,5 mg/L doit porter la mention « Contient plus de 1,5 mg/L de fluor : ne convient pas aux nourrissons et aux enfants de moins de 7 ans pour une consommation régulière ».",
+   "source": "Arrêté du 14 mars 2007 modifié, article 9 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-140307-relatif-criteres-qualite-eaux-conditionnees-traitements-mentions",
+   "citation": "dont la concentration en fluor est supérieure à 1,5 milligramme par litre doit comporter la mention d'étiquetage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2008",
+   "date_fin": "",
+   "texte": "Dérogations : selon le ministère de la santé en 2008, une teneur entre 1,5 et 2 mg/L pouvait être admise temporairement, avec des restrictions pour les nourrissons et les enfants. Au-dessus de 2 mg/L, aucune dérogation n'était possible.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "En cas de présence de fluor à des teneurs supérieures à 2 mg/l, aucune dérogation ne peut être accordée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 1,5 mg/L, fixée en 1984 et confirmée en 1993. Elle précise que chaque pays doit aussi tenir compte des autres apports de fluor. Son évaluation date de 2003.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Fluorure (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/fluoride-chemical-fact-sheet.pdf",
+   "citation": "the guideline value of 1.5 mg/l set in 1984 and reaffirmed in 1993",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2007-07-01",
+   "date_fin": "",
+   "texte": "En Irlande, l'eau publique additionnée de fluor doit en contenir entre 0,6 et 0,8 mg/L.",
+   "source": "Irlande, Fluoridation of Water Supplies Regulations 2007, S.I. n° 42 de 2007",
+   "url": "https://www.irishstatutebook.ie/eli/2007/si/42/made/en/print",
+   "citation": "not more than 0.8 milligrams of fluoride per litre (mg/1) of water, and not less than 0.6 milligrams",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "Aux États-Unis, le service de santé publique recommande 0,7 mg/L aux réseaux qui ajoutent du fluor. C'est une recommandation, pas une obligation.",
+   "source": "États-Unis, Service de santé publique (PHS), recommandation finale, Public Health Reports, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4547570/",
+   "citation": "PHS recommends a fluoride concentration of 0.7 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-05-07",
+   "date_fin": "",
+   "texte": "L'État américain de l'Utah interdit d'ajouter du fluor à l'eau des réseaux publics.",
+   "source": "État de l'Utah, loi H.B. 81, session 2025, texte adopté",
+   "url": "https://le.utah.gov/~2025/bills/enrolled/HB0081.pdf",
+   "citation": "A person may not add fluoride to water in, or water that will be introduced into, a public",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "En Angleterre, environ une personne sur dix reçoit une eau additionnée de fluor. L'objectif de ces réseaux est de 1,0 mg/L.",
+   "source": "Royaume-Uni, rapport de surveillance de la fluoration en Angleterre, 2026",
+   "url": "https://assets.publishing.service.gov.uk/media/69ca73b32c5db1b1db67e966/water-fluoridation-health-monitoring-report-2026.pdf",
+   "citation": "Water fluoridation schemes in England aim to achieve a level of 1.0 mg of fluoride per litre of water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-08-03",
+   "date_fin": "",
+   "texte": "La limite fédérale américaine est de 4,0 mg/L depuis 1986. L'agence américaine de l'environnement (EPA) réexamine les données de santé et a publié sa méthode de travail le 3 août 2026.",
+   "source": "EPA (États-Unis), Fluoride in Drinking Water, page mise à jour le 3 août 2026",
+   "url": "https://www.epa.gov/sdwa/fluoride-drinking-water",
+   "citation": "EPA previously set the maximum contaminant level (MCL) for fluoride at 4.0 milligrams per liter",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "F⁻ (ion fluorure)",
+   "source": "PubChem (NIH), fiche Fluoride, CID 28179",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/28179/JSON",
+   "citation": "\"String\": \"F-\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "18,998 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Fluoride, CID 28179",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/28179/JSON",
+   "citation": "\"String\": \"18.99840316\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "16984-48-8, pour l'ion fluorure. Ses sels ont chacun leur propre numéro.",
+   "source": "PubChem (NIH), fiche Fluoride, CID 28179",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/28179/JSON",
+   "citation": "\"String\": \"16984-48-8\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle dépend du sel : 964 g/L à 20 °C pour le fluorure de potassium, 42,2 g/L à 20 °C pour le fluorure de sodium.",
+   "source": "INRS, fiche toxicologique n° 191, Fluorures alcalins et alcalino-terreux, septembre 2017",
+   "url": "https://inrs.fr/dam/jcr:d9d594e0-12e7-4db2-b85e-fbf16fe8aa36/FicheTox_191.pdf",
+   "citation": "Modérement soluble dans l'eau (42,2 g/L à 20 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes profondes",
+   "date": "",
+   "date_fin": "",
+   "texte": "En Gironde, l'eau des nappes profondes est bien protégée des pollutions humaines. Mais son confinement dans la roche peut lui donner naturellement des teneurs importantes en fluor.",
+   "source": "BRGM et Département de la Gironde, L'état de l'eau souterraine en Gironde en 2018",
+   "url": "https://www.gironde.fr/sites/default/files/2019-11/20191107_BRGMQualite-eau.pdf",
+   "citation": "ce confinement au sein de l’aquifère profond peut engendrer la présence naturelle de teneurs importantes en paramètres indésirables (fer, manganèse, fluor, arsenic etc.)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Granites",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les régions de socle, faites de roches anciennes comme le granite, le BRGM indique que des teneurs naturelles de quelques mg/L sont possibles dans les eaux souterraines.",
+   "source": "BRGM, fond géochimique du bassin Rhône-Méditerranée-Corse, rapport de phase 2 (RP-54530-FR)",
+   "url": "https://www.documentation.eauetbiodiversite.fr/fr/notice/file/79388",
+   "citation": "valeurs de quelques mg/L étaient possibles en zone de socle",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs en France",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "En 2006, plus de 95,5 % des installations contrôlées restaient sous 0,5 mg/L. Les départements les plus concernés par des teneurs élevées étaient la Nièvre, l'Indre, l'Aisne et la Gironde.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "Les départements les plus concernés par des teneurs élevées en fluor sont la Nièvre, l’Indre, l’Aisne et la Gironde.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fluor est un élément : il ne se détruit pas dans l'environnement, il change seulement de forme.",
+   "source": "ATSDR (États-Unis), Public Health Statement, Fluorides",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=210&toxid=38",
+   "citation": "Fluorine cannot be destroyed in the environment",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les fluorures se fixent au sol, surtout s'il est un peu acide, et sont difficilement entraînés par l'eau de pluie.",
+   "source": "OMS/IPCS, Fluorides, Environmental Health Criteria 227, 2002",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc227.htm",
+   "citation": "Fluoride is not readily leached from soils",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le corps, environ 99 % du fluor se trouve dans les os. Il n'y est pas fixé pour toujours : il en ressort lentement.",
+   "source": "EFSA, avis du comité scientifique adopté en 2025 (EFSA Journal 2025;23:e9478), copie de l'université de Wageningue",
+   "url": "https://edepot.wur.nl/708283",
+   "citation": "approximately 99% of the body burden of fluoride is found in the bone",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2003-05-16",
+   "date_fin": "",
+   "texte": "La directive sur les eaux minérales reconnaît qu'un faible apport de fluor peut être bénéfique pour les dents, et qu'un apport global trop élevé peut nuire à la santé. C'est le motif de sa limite.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, JO L 126 du 22.5.2003 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2003/126/L00034-00039.pdf",
+   "citation": "una aportación global de flúor demasiado elevada puede generar efectos dañinos sobre la salud pública",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Pour l'OMS, les fluorures protègent de la carie à partir d'environ 0,5 mg/L dans l'eau. Une fluorose dentaire légère (taches sur l'émail) peut apparaître entre 0,9 et 1,2 mg/L, et une fluorose des os entre 3 et 6 mg/L, surtout si l'on boit beaucoup de cette eau.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Fluorure (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/fluoride-chemical-fact-sheet.pdf",
+   "citation": "Skeletal fluorosis (with adverse changes in bone structure) may be observed when drinkingwater contains 3–6 mg of fluoride per litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "Le programme américain de toxicologie (NTP) conclut, avec une confiance « modérée », qu'une exposition élevée, comme une eau à plus de 1,5 mg/L, est associée à un QI plus bas chez l'enfant. Une association ne prouve pas une cause, et les données ne permettent pas de conclure à 0,7 mg/L.",
+   "source": "National Toxicology Program (États-Unis), page Fluoride, présentation de la monographie de 2024",
+   "url": "https://ntp.niehs.nih.gov/whatwestudy/assessments/noncancer/completed/fluoride",
+   "citation": "there were insufficient data to determine if the low fluoride level of 0.7 mg/L currently recommended for U.S. community water supplies has a negative effect",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "L'EFSA relie l'apport total de fluor à des effets sur le cerveau en développement quand l'eau dépasse 1,5 mg/L. En dessous, elle juge les données trop peu cohérentes pour conclure.",
+   "source": "EFSA, avis du comité scientifique adopté en 2025 (EFSA Journal 2025;23:e9478), copie de l'université de Wageningue",
+   "url": "https://edepot.wur.nl/708283",
+   "citation": "The evidence of such associations below 1.5 mg/L was not sufficiently consistent to draw conclusions for risk assessment.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Dans le même avis, l'EFSA juge que la limite de 1,5 mg/L en vigueur dans l'Union européenne ne protège pas assez : avec les autres apports de fluor, une eau à cette teneur ferait dépasser les doses qu'elle recommande de ne pas franchir.",
+   "source": "EFSA, avis du comité scientifique adopté en 2025 (EFSA Journal 2025;23:e9478), copie de l'université de Wageningue",
+   "url": "https://edepot.wur.nl/708283",
+   "citation": "the current legal limit for drinking water (1.5 mg/L) in the EU is not sufficiently protective",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-07-22",
+   "date_fin": "",
+   "texte": "L'EFSA fixe un apport sûr de 3,3 mg par jour, toutes sources réunies, au-delà de 8 ans. Aux teneurs actuelles des eaux européennes, elle ne voit pas de problème de santé pour presque tous les âges. Exception : une fluorose dentaire légère possible entre 4 et 8 ans, si le dentifrice est avalé.",
+   "source": "EFSA, « Fluoride safety: updated intake levels for all ages », 22 juillet 2025",
+   "url": "https://www.efsa.europa.eu/en/news/fluoride-safety-updated-intake-levels-all-ages",
+   "citation": "total fluoride exposure does not exceed the new safe and tolerable upper intake",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "En Angleterre, le rapport officiel de 2026 ne trouve pas de lien entre le fluor de l'eau et les tests cognitifs à 5 ou 7 ans. Les teneurs étudiées allaient de 0,01 à 1,3 mg/L.",
+   "source": "Royaume-Uni, rapport de surveillance de la fluoration en Angleterre, 2026, résumé",
+   "url": "https://www.gov.uk/government/publications/water-fluoridation-health-monitoring-report-for-england-2026/short-summary",
+   "citation": "There was no evidence of a relationship between fluoride levels in drinking water and cognitive ability test scores in 5 or 7 year old children.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1987",
+   "date_fin": "",
+   "texte": "Le CIRC place les fluorures inorganiques utilisés dans l'eau de boisson dans le groupe 3 : « inclassables quant à leur cancérogénicité pour l'homme ». Il juge les preuves insuffisantes chez l'homme comme chez l'animal.",
+   "source": "CIRC, Supplément 7, 1987 (IPCS INCHEM)",
+   "url": "https://inchem.org/documents/iarc/suppl7/fluorides.html",
+   "citation": "FLUORIDES (INORGANIC, USED IN DRINKING-WATER) (Group 3)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

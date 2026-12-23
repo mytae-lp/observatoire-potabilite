@@ -237,7 +237,12 @@ def _seuils(f, h):
                  + (f.get("note_seuil") or "") + '</p></div>')
     else:
         if f["seuil_2016"] is not None and f["seuil_2016"] != f["seuil_2026"]:
-            b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_2016"])} {h(f["unite"])}</p><p>{h(n.capitalize())} <b>avant</b> le {BF._date_fr(f["date_applicabilite"])}.</p></div>')
+            # Avant son reclassement, un métabolite relevait de la limite des pesticides,
+            # pas d'une valeur de vigilance. Et cette limite est une extrapolation (§2.12).
+            avant = "Limite de qualité des pesticides" if f["nature"] == "vigilance" else n.capitalize()
+            extrapole = (" Pour les années antérieures à décembre 2020, c'est une extrapolation : le texte qui "
+                         "l'applique aux métabolites date de ce mois-là." if f["famille"] == "metabolite" else "")
+            b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_2016"])} {h(f["unite"])}</p><p>{h(avant)} <b>avant</b> le {BF._date_fr(f["date_applicabilite"])}.{extrapole}</p></div>')
         quand = f' depuis le {BF._date_fr(f["date_applicabilite"])}' if f["date_applicabilite"] else " aujourd'hui"
         orig = ("Valeur commune à tous les pesticides, pas propre à cette substance." if f["origine_seuil"] == "regle" else "")
         b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_2026"])} {h(f["unite"])}</p><p>{h(n.capitalize())}{quand}. {orig}</p></div>')
@@ -278,7 +283,7 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
             R.setdefault(x["rubrique"], []).append(x)
     lien = lambda u, t: f'<a href="{(prefixe if existe(u) else vitrine) + u}">{h(t)}</a>'
 
-    mot = "référence" if f["nature"] == "reference" else "limite"
+    mot = {"reference": "référence", "vigilance": "valeur"}.get(f["nature"], "limite")
     somm = [("bref", "En bref"), ("usages", "Usages"), ("droit", "Statut légal"), ("molecule", m.get("onglet_molecule") or ("Molécule" if f["famille"] != "metal" else "Élément")),
             ("nature", "Dans la nature"), ("sante", "Santé"), ("limite", mot.capitalize()), ("carte", "Carte"),
             ("communes", "Communes"), ("sources", "Sources")]

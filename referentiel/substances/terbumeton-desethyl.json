@@ -1,0 +1,351 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Terbuméton-désethyl"
+ ],
+ "nom": "Terbuméton déséthyl",
+ "autres_noms": [
+  "déséthyl-terbuméton"
+ ],
+ "le": "le terbuméton déséthyl",
+ "du": "du terbuméton déséthyl",
+ "question_droit": "Le terbuméton est-il interdit ?",
+ "titre": "Terbuméton déséthyl dans l'eau du robinet : origine, limite",
+ "accroche": "Origine, limite, manque d'études",
+ "voisines": [
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ],
+  [
+   "chloridazone-methyl-desphenyl",
+   "Chloridazone méthyl desphényl"
+  ],
+  [
+   "chloridazone-desphenyl",
+   "Chloridazone desphényl"
+  ],
+  [
+   "chlorothalonil-r417888",
+   "Chlorothalonil R417888"
+  ],
+  [
+   "chlorothalonil-r471811",
+   "Chlorothalonil R471811"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le terbuméton déséthyl est un métabolite : une molécule née de la dégradation d'une autre, ici le terbuméton, un désherbant de la famille des triazines.",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "Le déséthyl-terbuméton est un métabolite de la SA terbuméton, herbicide de la famille des triazines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient d'un désherbant employé sur la vigne. L'usage intensif du terbuméton a laissé ce produit et ses principaux métabolites dans les rivières et les nappes, selon une étude menée sur des sols de vignoble.",
+   "source": "Étude « Sorption of the Herbicide Terbumeton and its Metabolites onto Soils », Environmental Chemistry, 2006 (résumé Crossref)",
+   "url": "https://doi.org/10.1071/EN05060",
+   "citation": "has resulted in its widespread presence, together with its main metabolites, in surface- and groundwater",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ce n'est pas un produit que l'on vend ou que l'on interdit. Le terbuméton, dont il vient, n'est plus autorisé : la base officielle française le donne « non inscrit », et les trois produits qui y figurent sont retirés.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Terbumeton;33693-04-8;NON_INSCRITE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Classé métabolite « pertinent » : il est donc soumis à la même limite de qualité qu'un pesticide dans l'eau du robinet.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, juin 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Terbuméton-désethyl TERBMDE MÉTABOLITES PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vigne",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le terbuméton déséthyl n'a pas d'usage propre. Sa molécule mère, le terbuméton, a servi en France à désherber les vignes déjà installées : c'est le seul usage inscrit pour les trois produits de la base officielle.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Vigne*Désherbage*Cult. Installées;02/04/1998",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "En mélange",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, le terbuméton était vendu mélangé à un autre désherbant voisin, la terbuthylazine : les trois produits de la base officielle contiennent les deux.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "terbumeton (Terbumeton) 166.0 g/L | terbuthylazine (Terbuthylazine) 334.0 g/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1971-12-01",
+   "date_fin": "",
+   "texte": "Première autorisation d'un produit au terbuméton, la molécule mère, encore présent dans la base officielle.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "RETIRE;02/04/1998;01/12/1971",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1998-04-02",
+   "date_fin": "",
+   "texte": "Retrait des trois produits au terbuméton inscrits dans la base officielle française, cinq ans avant l'échéance européenne.",
+   "source": "Anses, base E-Phy, données ouvertes au 15 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "RETIRE;02/04/1998;01/12/1976",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'Anses, elle, situe en 2003 le retrait des autorisations des produits au terbuméton, en renvoyant au règlement européen de 2002. La base des produits donne 1998.",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "dont les autorisations d’utilisation des produits la contenant ont été retirées en 2003",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-11-20",
+   "date_fin": "",
+   "texte": "L'Europe refuse d'inscrire le terbuméton sur sa liste des substances autorisées. Le même texte écarte de nombreux autres pesticides.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002), art. 2 et annexe I",
+   "url": "https://www.legislation.gov.uk/eur/2002/2076/pdfs/eur_20022076_adopted_en.pdf",
+   "citation": "The active substances listed in Annex I to this Regulation […] Terbumeton",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-07-25",
+   "date_fin": "",
+   "texte": "Date limite donnée aux États pour retirer les autorisations des produits contenant du terbuméton. Un délai d'écoulement des stocks pouvait courir jusqu'au 31 décembre 2003 au plus tard.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002), art. 2 et 3, annexe I",
+   "url": "https://www.legislation.gov.uk/eur/2002/2076/pdfs/eur_20022076_adopted_en.pdf",
+   "citation": "Annex I to this Regulation are withdrawn by 25 July 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Faute de valeur sanitaire maximale, le repère qui sert à gérer un dépassement, l'eau a été restreinte pour la boisson et la cuisine dans 8 réseaux de l'Aube, de la Côte-d'Or, de la Marne et de l'Yonne : 3 130 habitants concernés, en raison du terbuméton déséthyl.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2013 (septembre 2015)",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2012-2013_201509.pdf",
+   "citation": "en particulier pour le terbuméton-deséthyl (8 UDI, alimentant 3 130 habitants,",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "À cette date, l'Anses indique qu'aucune valeur sanitaire maximale n'existe pour le terbuméton déséthyl : il n'y a pas non plus de valeur toxicologique de référence.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252, annexe 3, qui renvoie à l'avis du 22 avril 2013",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "30125-64-5 Absence de VTR et de Vmax [d]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-02-04",
+   "date_fin": "",
+   "texte": "L'Anses classe le terbuméton déséthyl « pertinent » pour l'eau potable, faute de données : rien ne permet d'écarter une activité de pesticide ni un effet sur les gènes. Ce n'est pas un danger démontré.",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "métabolite « pertinent pour les EDCH », faute de données suffisantes d’une part sur l’activité « pesticide »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2021-11-29",
+   "date_fin": "",
+   "texte": "L'Anses rend un avis consacré aux valeurs sanitaires maximales de plusieurs molécules, dont le terbuméton déséthyl. Nous n'avons pas pu le lire : la valeur retenue n'est pas reprise ici.",
+   "source": "Anses, avis 2021-SA-0020-b sur la pertinence de métabolites, qui cite l'avis du 29 novembre 2021 (saisine 2021-SA-0020-a)",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "Avis de l’Anses du 29 novembre 2021 relatif à la détermination de valeurs sanitaires maximales",
+   "fiabilite": "verifie",
+   "secondaire": false
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₈H₁₅N₅O",
+   "source": "PubChem (bibliothèque nationale de médecine, États-Unis), fiche 185719",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/185719",
+   "citation": "C8H15N5O",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "197,24 g/mol",
+   "source": "PubChem (bibliothèque nationale de médecine, États-Unis), fiche 185719",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/185719",
+   "citation": "197.24",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,93",
+   "source": "Kaune et al., Journal of Chromatography A, 1998, cité par PubChem, fiche 185719",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/185719",
+   "citation": "1.93",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "30125-64-5",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "numéro CAS 30125-64-5 dont la structure chimique est la suivante",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "À ne pas confondre",
+   "date": "",
+   "date_fin": "",
+   "texte": "La terbuthylazine déséthyl porte un numéro CAS presque identique, 30125-63-4, mais c'est une autre molécule, issue d'un autre désherbant.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Terbuthylazin déséthyl 30125-63-4 2045",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Sur cinq sols de Champagne testés en laboratoire, il se déplace avec l'eau plus facilement que le terbuméton. Plus le sol est riche en matière organique, moins il est entraîné.",
+   "source": "Conrad et al., Chemosphere, 2006 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16674993/",
+   "citation": "TED was more mobile than TER, possibly because of its higher polarity",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Vers les nappes",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Dans la même étude, 8 à 17 % du terbuméton déséthyl reste dans le sol. Les auteurs y voient une explication possible d'un passage très lent vers les nappes, étalé sur des années.",
+   "source": "Conrad et al., Chemosphere, 2006 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16674993/",
+   "citation": "very slow transfer over the years towards the groundwater",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aucune durée propre au terbuméton déséthyl n'a été trouvée. Pour sa molécule mère, une base universitaire indique que la moitié disparaît du sol en 300 jours environ, sans préciser les conditions de mesure.",
+   "source": "Université du Hertfordshire, base PPDB, fiche « Terbumeton », mise à jour du 11 mai 2026",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/622.htm",
+   "citation": "(Unknown measurement conditions) DT₅₀ (typical) 300",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet, 2014 et 2015",
+   "date": "2014",
+   "date_fin": "2015",
+   "texte": "Il a été mesuré dans 438 analyses sur 13 237, et a dépassé 0,1 µg/L dans 41 d'entre elles. La plus forte valeur était de 0,6 µg/L.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Deséthyl-terbuméton 13 237 438 3,31 % 41 0,31 % 0,600",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet, 2024",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "Il est l'une des molécules à l'origine d'une situation de non-conformité dans 13 unités de distribution, qui alimentent 10 839 habitants, plus de vingt ans après l'échéance européenne de retrait du terbuméton.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2024 (décembre 2025)",
+   "url": "https://sante.gouv.fr/sites/sante-gouv/files/files-spip/pdf/bilan_qualite_pesticides_2024.pdf",
+   "citation": "Terbuméton-désethyl 13 0,30 10839 0,06",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020-02-04",
+   "date_fin": "",
+   "texte": "L'Anses n'a trouvé aucune donnée toxicologique sur le terbuméton déséthyl. Les seules données connues portent sur ses propriétés physiques et chimiques et sur sa présence dans l'environnement.",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "Il n’a pas été identifié de donnée toxicologique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020-02-04",
+   "date_fin": "",
+   "texte": "Aucune étude n'a été trouvée sur ses effets possibles sur les gènes. L'Anses ne peut donc pas conclure, ni dans un sens ni dans l'autre.",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "aucune étude de génotoxicité du déséthyl-terbuméton n’a été identifiée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le terbuméton, la molécule mère, est classé nocif en cas d'ingestion et très toxique pour la vie aquatique. Ce classement porte sur le produit pur, pas sur l'eau du robinet ni sur son métabolite.",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, entrée 613-066-00-6, version d'origine (JO L 353, 31.12.2008)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "terbumeton (ISO); 251-637-8 33693-04-8 Acute Tox. 4 (*) H302",
+   "fiabilite": "verifie"
+  }
+ ]
+}

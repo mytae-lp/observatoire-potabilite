@@ -1,0 +1,428 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Baryum"
+ ],
+ "nom": "Baryum",
+ "autres_noms": [
+  "Ba"
+ ],
+ "le": "le baryum",
+ "du": "du baryum",
+ "question_droit": "Quelle est la norme du baryum dans l'eau potable ?",
+ "titre": "Baryum dans l'eau du robinet : norme, origine et carte",
+ "accroche": "Origine, usages, référence",
+ "note_plus": "Cette valeur de 0,70 mg/L est une référence de qualité, et non une limite ; c'était une limite de qualité jusqu'en août 2017.",
+ "voisines": [
+  [
+   "fer-total",
+   "Fer"
+  ],
+  [
+   "aluminium-total-g-l",
+   "Aluminium"
+  ],
+  [
+   "manganese-total",
+   "Manganèse"
+  ],
+  [
+   "selenium",
+   "Sélénium"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le baryum est un métal blanc argenté. Dans la nature, on le trouve dans des minéraux, surtout la barytine, qui est du sulfate de baryum.",
+   "source": "IRSN, fiche Baryum 133 et environnement, 17 juillet 2002",
+   "url": "https://irsn.fr/sites/default/files/2024-08/Baryum_Ba133_v1.pdf",
+   "citation": "Le baryum est un métal blanc argenté, malléable … On le rencontre dans de nombreux minéraux tels que : la … baryte (BaSO4)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, il vient d'abord des roches. Les rejets industriels et d'autres activités humaines en ajoutent.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Baryum",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/barium-fact-sheet-2022.pdf",
+   "citation": "Barium in water comes … primarily from natural sources, although barium also enters the environment from … industrial emissions and anthropogenic uses",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le baryum n'est pas interdit. Dans l'eau du robinet, la France lui fixe une référence de qualité de 0,70 mg/L.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, partie II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "RÉFÉRENCES DE QUALITÉ … Baryum … 0,70 … mg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le carbonate de baryum, ancienne mort-aux-rats, a dû être retiré des produits biocides vendus dans l'Union européenne.",
+   "source": "Règlement (CE) n° 2032/2003 du 4 novembre 2003, article 4 et annexe III, JO L 307 du 24.11.2003 (version espagnole)",
+   "url": "https://www.boe.es/doue/2003/307/L00001-00096.pdf",
+   "citation": "cancelar las autorizaciones … recogidas en el anexo III … Carbonato de bario",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Forages pétroliers",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est le grand débouché de la barytine. Aux États-Unis, plus de 90 % de celle qui est vendue sert à alourdir les boues de forage des puits de pétrole et de gaz.",
+   "source": "USGS, Mineral Commodity Summaries 2025, Barite (États-Unis)",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-barite.pdf",
+   "citation": "more than 90% of the barite sold in the United States is used as a weighting agent in fluids used in the … drilling of oil and natural gas wells",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médecine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sulfate de baryum sert de produit de contraste pour les radios : il rend le tube digestif visible. Il ne se dissout pas dans l'eau.",
+   "source": "INRS, fiche toxicologique n° 125, Baryum et composés, mise à jour 2012",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_125-2.pdf",
+   "citation": "Diagnostic médical et agent de contraste en radiologie (sulfate)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Verre et céramique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des composés du baryum entrent dans la fabrication du verre, des briques, des céramiques, des émaux et de la porcelaine.",
+   "source": "INRS, fiche toxicologique n° 125, Baryum et composés, mise à jour 2012",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_125-2.pdf",
+   "citation": "Industries de la briqueterie, de la céramique, des émaux et de la porcelaine (chlorure, nitrate, sulfate, carbonate)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Feux d'artifice",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des sels de baryum servent en pyrotechnie. Le chlorate de baryum, par exemple, donne des feux de Bengale verts.",
+   "source": "Programme international sur la sécurité chimique (IPCS), PIM G004F, Baryum et sels de baryum, 1990",
+   "url": "https://inchem.org/documents/pims/chemical/pimg004f.htm",
+   "citation": "sert en pyrotechnie (feux de … Bengale verts)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mort-aux-rats",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le carbonate de baryum a été employé dans des appâts contre les rats. Des intoxications collectives ont eu lieu quand ce produit a été pris pour de la farine.",
+   "source": "Programme international sur la sécurité chimique (IPCS), PIM G004F, Baryum et sels de baryum, 1990",
+   "url": "https://inchem.org/documents/pims/chemical/pimg004f.htm",
+   "citation": "alimentaires collectives après utilisation de sels de baryum … raticides pris pour de la farine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Peintures, plastiques, caoutchouc",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sulfate et le carbonate de baryum entrent dans des peintures, des matières plastiques et des caoutchoucs.",
+   "source": "INRS, fiche toxicologique n° 125, Baryum et composés, mise à jour 2012",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_125-2.pdf",
+   "citation": "Industries des peintures, matières plastiques et caoutchouc (sulfate, carbonate)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La première directive sur l'eau potable donne au baryum un niveau guide de 100 µg/L, sans fixer de concentration maximale.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau C (version espagnole, page numérisée)",
+   "url": "https://www.boe.es/doue/1980/229/L00011-00029.pdf",
+   "citation": "42 Bario … Nivel guía 100",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1990-04-10",
+   "date_fin": "",
+   "texte": "Le droit français reprend cette valeur de 100 µg/L parmi les « autres références de qualité ». La dépasser n'est pas dépasser une limite.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-2 issue du décret n° 90-330 du 10 avril 1990 (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Autres références de qualité des eaux destinées à la consommation humaine … La teneur en baryum est supérieure à 100 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-07-25",
+   "date_fin": "",
+   "texte": "Les autorisations des pesticides agricoles contenant du polysulfure de baryum ou du fluosilicate de baryum doivent être retirées au plus tard à cette date.",
+   "source": "Règlement (CE) n° 2076/2002 du 20 novembre 2002, article 2 et annexe I, JO L 319 du 23.11.2002 (version espagnole)",
+   "url": "https://www.boe.es/doue/2002/319/L00003-00011.pdf",
+   "citation": "retiradas para el 25 de julio de 2003 … Fluosilicato de bario … Polisulfuro de bario",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-01-01",
+   "date_fin": "",
+   "texte": "Les eaux minérales naturelles en bouteille ne doivent plus dépasser 1 mg de baryum par litre. Cette règle ne concerne pas l'eau du robinet.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, article 2 et annexe I, JO L 126 du 22.5.2003 (version espagnole)",
+   "url": "https://www.boe.es/doue/2003/126/L00034-00039.pdf",
+   "citation": "no más tarde del 1 de enero de … Bario                   1,0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-09-01",
+   "date_fin": "",
+   "texte": "Les États doivent annuler les autorisations des biocides contenant du carbonate de baryum. Aucun dossier n'avait été accepté pour cette substance.",
+   "source": "Règlement (CE) n° 2032/2003 du 4 novembre 2003, article 4 et annexe III, JO L 307 du 24.11.2003 (version espagnole)",
+   "url": "https://www.boe.es/doue/2003/307/L00001-00096.pdf",
+   "citation": "será el 1 de septiembre … de 2006 … Carbonato de bario",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2017-08-18",
+   "date_fin": "",
+   "texte": "Le baryum change de catégorie. Sa valeur de 0,70 mg/L quitte le tableau des limites de qualité et passe dans celui des références de qualité. Le chiffre reste le même.",
+   "source": "Arrêté du 4 août 2017, article 3, JO du 17 août 2017 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/28349",
+   "citation": "Limites de qualité des eaux destinées à la consommation humaine », la ligne suivante est supprimée : … Baryum … est insérée la ligne suivante : … Baryum",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 1996, l'OMS retenait une valeur guide de 0,7 mg/L.",
+   "source": "OMS/IPCS, CICAD n° 33, Barium and barium compounds, 2001",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad33.htm",
+   "citation": "a guideline value of 0.7 mg barium/litre was established (WHO, 1996)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "La valeur guide de l'OMS est de 1,3 mg/L, d'après une évaluation de 2016. Elle est calculée pour protéger les reins.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Baryum",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/barium-fact-sheet-2022.pdf",
+   "citation": "Guideline value             1.3 mg/l … Assessment date             2016",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, la limite fédérale est de 2 mg/L. L'agence y associe une hausse de la tension artérielle.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Barium 2 2 Increase in blood pressure",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive en vigueur sur l'eau potable ne fixe aucune valeur pour le baryum : il ne figure pas dans son annexe de paramètres. La valeur française est donc une règle nationale.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, JO L 435 du 23.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "ANEXO I … Parámetros químicos",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole et numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ba, 56",
+   "source": "Programme international sur la sécurité chimique (IPCS), PIM G004F, Baryum et sels de baryum, 1990",
+   "url": "https://inchem.org/documents/pims/chemical/pimg004f.htm",
+   "citation": "Symbole: Ba … Numéro atomique: 56",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-39-3",
+   "source": "INERIS, choix de valeur toxicologique de référence, Baryum, décembre 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-39-3%20--%20Baryum%20--%20Choix%20VTR.pdf",
+   "citation": "N° CAS : 7440-39-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "137,327 g/mol",
+   "source": "PubChem (NIH), élément 56",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/56/JSON",
+   "citation": "137.327(7)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle dépend du composé. Le chlorure de baryum se dissout dans l'eau, le carbonate presque pas, et le sulfate est insoluble.",
+   "source": "INRS, fiche toxicologique n° 125, Baryum et composés, mise à jour 2012",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_125-2.pdf",
+   "citation": "Insoluble dans l'eau et l'éthanol, pratiquement insoluble dans les acides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les roches",
+   "date": "",
+   "date_fin": "",
+   "texte": "On trouve le baryum notamment dans les roches volcaniques et granitiques, les grès, les schistes et le charbon.",
+   "source": "ATSDR, profil toxicologique du baryum, 2007 (États-Unis)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HE20_500-PURL-gpo30871/pdf/GOVPUB-HE20_500-PURL-gpo30871.pdf",
+   "citation": "especially in igneous rocks, sandstone, shale, and coal",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes françaises",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le bassin Rhône-Méditerranée et Corse, le BRGM signale du baryum d'origine naturelle dans les eaux, en terrain calcaire comme dans les massifs anciens. Il cite le sud des Vosges et l'est de Valence, avec une confiance faible à moyenne.",
+   "source": "BRGM, rapport RP-54663-FR, fond géochimique du bassin Rhône-Méditerranée et Corse, 2006",
+   "url": "https://www.documentation.eauetbiodiversite.fr/fr/notice/file/79384",
+   "citation": "baryum (dans les carbonates comme dans les régions de socle) … à l'est de Valence, un risque de fond géochimique élevé",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "La quantité de baryum dissous dépend surtout des sulfates présents : les deux se combinent en sulfate de baryum, qui ne se dissout pas.",
+   "source": "OMS/IPCS, CICAD n° 33, Barium and barium compounds, 2001",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad33.htm",
+   "citation": "barium ion concentration is controlled by the amount of sulfate ion in the water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les sols",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le baryum bouge peu dans les sols. Il y forme des composés peu solubles et se fixe fortement sur les argiles.",
+   "source": "IRSN, fiche Baryum 133 et environnement, 17 juillet 2002",
+   "url": "https://irsn.fr/sites/default/files/2024-08/Baryum_Ba133_v1.pdf",
+   "citation": "est aisément précipité en tant que sulfate et … carbonate, fortement absorbé par les argiles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les aliments",
+   "date": "",
+   "date_fin": "",
+   "texte": "La nourriture est la première source d'apport. La plupart des aliments en contiennent peu, sauf les noix du Brésil : 150 à 300 mg pour 100 g.",
+   "source": "IRSN, fiche Baryum 133 et environnement, 17 juillet 2002",
+   "url": "https://irsn.fr/sites/default/files/2024-08/Baryum_Ba133_v1.pdf",
+   "citation": "à l’exception des noix du Brésil (150-300 mg pour … 100 g) le contenu en baryum de la plupart des denrées est relativement faible",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorure de baryum est classé toxique en cas d'ingestion. Les autres sels sont en général classés nocifs. Le sulfate de baryum est exclu de ce classement de groupe.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, JO L 353 du 31.12.2008 (version espagnole)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "barium salts, with the exception of barium … barium chloride                          233-788-1 10361-37-2    Acute Tox. 3 (*)    H301",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "À forte dose, les composés solubles provoquent vomissements et diarrhée, font chuter le potassium du sang, montent la tension et dérèglent le cœur et les muscles.",
+   "source": "OMS/IPCS, CICAD n° 33, Barium and barium compounds, 2001",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad33.htm",
+   "citation": "ingestion of high levels of soluble barium compounds may cause gastroenteritis (vomiting, diarrhoea, abdominal pain), hypopotassaemia, hypertension, cardiac arrhythmias",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez l'animal qui en boit longtemps, le rein est l'organe le plus sensible. Un comité scientifique européen en a tiré une dose tolérable de 0,2 mg par kilo de poids et par jour.",
+   "source": "SCHER, comité scientifique de la Commission européenne, avis sur la dose journalière tolérable de baryum, 22 mars 2012",
+   "url": "https://ec.europa.eu/health/scientific_committees/environmental_risks/docs/scher_o_161.pdf",
+   "citation": "a TDI of 0.2 mg barium/kg bw/day is derived",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Deux études sur des habitants buvant une eau riche en baryum se contredisent. L'une ne trouve pas d'écart de tension, l'autre trouve plus de décès par maladies du cœur et des vaisseaux. Le comité européen juge leurs défauts trop importants pour conclure à une cause.",
+   "source": "SCHER, comité scientifique de la Commission européenne, avis sur la dose journalière tolérable de baryum, 22 mars 2012",
+   "url": "https://ec.europa.eu/health/scientific_committees/environmental_risks/docs/scher_o_161.pdf",
+   "citation": "They gave contrasting results … data cannot be used to establish a causal relationship",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS indique qu'aucune preuve ne montre que le baryum provoque des cancers ou abîme les gènes.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Baryum",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/barium-fact-sheet-2022.pdf",
+   "citation": "There is no evidence that barium is carcinogenic or genotoxic",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Fin 2015, l'INERIS indiquait que le CIRC n'avait pas évalué le baryum.",
+   "source": "INERIS, choix de valeur toxicologique de référence, Baryum, décembre 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-39-3%20--%20Baryum%20--%20Choix%20VTR.pdf",
+   "citation": "Non évalué par l’IARC",
+   "fiabilite": "verifie"
+  }
+ ]
+}

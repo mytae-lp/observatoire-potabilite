@@ -1,0 +1,449 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Arsenic"
+ ],
+ "nom": "Arsenic",
+ "autres_noms": [
+  "As"
+ ],
+ "le": "l'arsenic",
+ "du": "de l'arsenic",
+ "question_droit": "Quelle est la limite d'arsenic dans l'eau du robinet ?",
+ "titre": "Arsenic dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Origine, limite, santé",
+ "note_plus": "Cette limite s'applique depuis le 25 décembre 2003. Elle était de 50 µg/L auparavant.",
+ "voisines": [
+  [
+   "fer-total",
+   "Fer"
+  ],
+  [
+   "aluminium-total-g-l",
+   "Aluminium"
+  ],
+  [
+   "manganese-total",
+   "Manganèse"
+  ],
+  [
+   "selenium",
+   "Sélénium"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'arsenic est un élément naturel de la croûte terrestre, présent surtout dans les roches. Il existe sous une forme dite inorganique, très toxique, et sous des formes organiques, moins nocives.",
+   "source": "OMS, aide-mémoire « Arsenic », consulté le 23 décembre 2026",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/arsenic",
+   "citation": "Inorganic arsenic compounds (such as those found in water) are highly toxic while organic arsenic compounds (such as those found in seafood) are less harmful to health.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, il vient presque toujours des roches, surtout anciennes ou volcaniques, comme dans le Massif central et les Vosges. Certaines activités industrielles peuvent aussi en apporter.",
+   "source": "Assemblée nationale, réponse du ministère de l'Environnement à la question n° 89267, JO du 1er novembre 2016",
+   "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE89267.pdf",
+   "citation": "La quasi-totalité de la contamination de l'eau à l'arsenic est d'origine naturelle.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Fortement restreint, mais pas totalement interdit. Dans l'Union européenne, deux de ses oxydes ne peuvent plus être utilisés sans autorisation. L'emploi pour traiter le bois est limité, sans être complètement interdit.",
+   "source": "INRS, fiche toxicologique n° 192, Arsenic et composés minéraux, édition octobre 2023",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_192-1.pdf",
+   "citation": "Des dispositions réglementaires en ont limité les applications à partir du milieu des années 2000, mais leur emploi n’est pas complètement interdit.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdit comme pesticide en France pour son dernier usage agricole, la vigne : l'arsénite de sodium n'est pas une substance approuvée dans l'Union européenne.",
+   "source": "Assemblée nationale, réponse du ministère de l'Agriculture à la question n° 12717, JO du 19 mars 2013",
+   "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE12717.pdf",
+   "citation": "Toute utilisation de l'arsénite de sodium est donc interdite.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture (passé)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des composés de l'arsenic ont servi de pesticides dans les vignes et les vergers, jusqu'en 1973 pour la plupart. L'arsénite de sodium est resté employé sur la vigne jusqu'au début des années 2000.",
+   "source": "Service statistique du ministère de l'Environnement (SDES), « Arsenic et mercure dans les sols », décembre 2021",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/media/4965/download?inline",
+   "citation": "comme pesticide dans les vignobles et en arboriculture jusqu’en 1973 pour la plupart, jusqu’en 2000 pour l’arsénite de sodium (viticulture)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bois traité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des mélanges de cuivre, de chrome et d'arsenic, appelés CCA, ont protégé les bois d'extérieur contre les champignons. Leurs applications sont limitées depuis le milieu des années 2000.",
+   "source": "INRS, fiche toxicologique n° 192, Arsenic et composés minéraux, édition octobre 2023",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_192-1.pdf",
+   "citation": "ont été employés comme xyloprotecteurs pour le traitement des bois extérieurs",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Électronique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'arséniure de gallium, un composé d'arsenic et de gallium, sert à fabriquer des semi-conducteurs.",
+   "source": "INRS, fiche toxicologique n° 192, Arsenic et composés minéraux, édition octobre 2023",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_192-1.pdf",
+   "citation": "Fabrication de semi-conducteurs à substrat d’arséniure de gallium [AsGa]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Métaux et verre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ajouté au plomb des batteries, il améliore leur résistance à la corrosion. Il durcit aussi des alliages de cuivre ou de plomb, et a servi à décolorer le verre.",
+   "source": "INRS, fiche toxicologique n° 192, Arsenic et composés minéraux, édition octobre 2023",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_192-1.pdf",
+   "citation": "alliage plomb-antimoine-arsenic utilisé pour la fabrication de batteries électriques (l'arsenic améliore la résistance à la corrosion électrique)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "2002-03-05",
+   "date_fin": "",
+   "texte": "Le trioxyde d'arsenic est un médicament contre une leucémie rare, la leucémie aiguë promyélocytaire. Il est autorisé dans l'Union européenne depuis le 5 mars 2002, chez l'adulte.",
+   "source": "Agence européenne des médicaments, fiche publique du médicament au trioxyde d'arsenic, consultée le 23 décembre 2026",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trisenox",
+   "citation": "marketing authorisation valid throughout the European Union for Trisenox on 5 March 2002",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est présent dans les aliments sans être un additif : les plantes en tirent du sol et de l'eau. En Europe, le riz, les autres céréales et l'eau potable sont les principaux apports d'arsenic inorganique, selon l'EFSA.",
+   "source": "EFSA, Update of the risk assessment of inorganic arsenic in food, EFSA Journal 2024;22:e8488 (PubMed Central)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794945/",
+   "citation": "the main contributors to the dietary exposure to iAs (LB) were ‘Rice’, ‘Rice‐based products’, ‘Grains and grain‐based products (no rice)’ and ‘Drinking water’",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe la teneur maximale en arsenic de l'eau destinée à la consommation humaine à 50 µg/L.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Arsenic : 50 µg/l (As).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive 98/83/CE fixe la valeur à 10 µg/L pour l'arsenic. Les États ont cinq ans après son entrée en vigueur pour la respecter.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, article 14 et annexe I, JO L 330 du 5.12.1998 (version espagnole)",
+   "url": "https://www.boe.es/doue/1998/330/L00032-00054.pdf",
+   "citation": "Arse´ nico                               10            µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret n° 2001-1220 reprend dans le droit français la valeur européenne de 10 µg/L, sans la rendre applicable tout de suite.",
+   "source": "Sénat, réponse du ministère de l'Écologie à la question de M. Vidal, JO Sénat du 2 octobre 2003",
+   "url": "https://www.senat.fr/questions/base/2003/qSEQ030407226.html",
+   "citation": "La transposition en droit français, à travers le décret 2001-1220 du 20 décembre 2001, a repris cette exigence.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "La nouvelle limite, cinq fois plus basse, devient applicable. Jusqu'au 24 décembre 2003, l'ancienne limite du décret de 1989 restait en vigueur.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, articles 4 et 50 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "les limites et références de qualité définies au I et au II de l'article 2 du présent décret sont applicables à compter du 25 décembre 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-01-12",
+   "date_fin": "",
+   "texte": "La nouvelle directive sur l'eau potable garde 10 µg/L. Les États devaient l'appliquer au plus tard le 12 janvier 2023.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I et article 24, JO L 435 du 23.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "Arsénico 10 μg/l […] a más tardar el 12 de enero de 2023 las disposiciones legales, reglamentarias",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-11-08",
+   "date_fin": "",
+   "texte": "Les produits à l'arsénite de sodium, utilisés sur la vigne, sont retirés du marché, sans délai pour écouler les stocks. Motif : leurs propriétés cancérogènes et l'exposition des utilisateurs.",
+   "source": "Assemblée nationale, réponse du ministère de l'Agriculture à la question n° 12717, JO du 19 mars 2013",
+   "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE12717.pdf",
+   "citation": "L'utilisation des préparations à base d'arsénite de soude a été interdite le 8 novembre 2001 en raison des risques pour la santé des utilisateurs.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-06-30",
+   "date_fin": "",
+   "texte": "Le bois traité à l'arsenic est interdit dans les logements et partout où la peau le toucherait souvent. Des usages professionnels restent admis, comme certains ponts ou poteaux électriques. Les États devaient l'appliquer au plus tard à cette date.",
+   "source": "Directive 2003/2/CE du 6 janvier 2003, JO L 4 du 9.1.2003 (version espagnole)",
+   "url": "https://www.boe.es/doue/2003/004/L00009-00011.pdf",
+   "citation": "en construcciones residenciales o domésticas, con independencia de su finalidad",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-03-26",
+   "date_fin": "",
+   "texte": "La limite d'arsenic inorganique dans le riz blanc baisse à 0,15 mg/kg. De nouvelles limites visent aussi les laits infantiles, les aliments pour bébés et les jus de fruits.",
+   "source": "Règlement (UE) 2023/465 du 3 mars 2023, JO L 68 du 6.3.2023 (version espagnole)",
+   "url": "https://www.boe.es/doue/2023/068/L00051-00054.pdf",
+   "citation": "El presente Reglamento entrará en vigor a los veinte días de su publicación […] 0,15 0,25 0,25 0,30",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-10-08",
+   "date_fin": "",
+   "texte": "Des limites d'arsenic inorganique s'appliquent aux poissons et fruits de mer : jusqu'à 1,5 mg/kg pour la langoustine.",
+   "source": "Règlement (UE) 2025/1891 du 17 septembre 2025, JO L du 18.9.2025 (version espagnole)",
+   "url": "https://www.boe.es/doue/2025/1891/L00001-00004.pdf",
+   "citation": "8 de octubre de 2025 por lo que respecta a los límites máximos de arsénico inorgánico establecidos en",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS retient 10 µg/L, valeur dite provisoire. Elle tient compte de la difficulté à retirer l'arsenic de l'eau et à le mesurer, et non d'un seuil sans effet.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Arsenic, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/arsenic-fact-sheet-2022.pdf",
+   "citation": "The guideline value is designated as provisional on the basis of treatment performance and analytical achievability.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-12-01",
+   "date_fin": "",
+   "texte": "Le Danemark applique 5 µg/L au robinet et précise que cette exigence est plus sévère que celle de la directive européenne. L'arrêté en vigueur s'applique depuis le 1er décembre 2025.",
+   "source": "Danemark, arrêté BEK n° 1272 du 31 octobre 2025 sur la qualité de l'eau, annexe 1 b et article 48 (texte danois)",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Arsen (As)                  µg/L             5          Note 2 […] der er tale om strengere krav end, hvad der er angivet i direktivet",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "As",
+   "source": "PubChem (NIH), élément 33",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/33/JSON",
+   "citation": "\"String\": \"As\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "33",
+   "source": "PubChem (NIH), élément 33",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/33/JSON",
+   "citation": "\"RecordNumber\": 33",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-38-2",
+   "source": "INRS, fiche toxicologique n° 192, Arsenic et composés minéraux, édition octobre 2023",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_192-1.pdf",
+   "citation": "Arsenic Métalloïdes 7440-38-2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "74,92 g/mol",
+   "source": "INRS, fiche toxicologique n° 192, Arsenic et composés minéraux, édition octobre 2023",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_192-1.pdf",
+   "citation": "74,92 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'élément pur est presque insoluble : 10 mg/L à 20 °C. Ses composés vont de presque insolubles à très solubles.",
+   "source": "INRS, fiche toxicologique n° 192, Arsenic et composés minéraux, édition octobre 2023",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_192-1.pdf",
+   "citation": "Insoluble dans l'eau (10 mg/L à 20 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les eaux naturelles",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS relève en général entre 1 et 2 µg/L dans les eaux naturelles. Les teneurs peuvent être bien plus fortes dans les nappes proches de roches volcaniques ou de minerais.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Arsenic, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/arsenic-fact-sheet-2022.pdf",
+   "citation": "Levels in natural waters generally range between 1 and 2 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau des Alpes-Maritimes",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "L'agence régionale de santé l'y juge exclusivement naturel : l'eau dissout des roches des hautes vallées de la Tinée et de la Vésubie.",
+   "source": "ARS Provence-Alpes-Côte d'Azur, F. Dassonville, « Arsenic dans les eaux destinées à la consommation humaine », 2012",
+   "url": "https://paca.ars.sante.fr/media/4561/download",
+   "citation": "mesuré dans les eaux destinées à la consommation humaine est ainsi exclusivement d’origine naturelle",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les sols français",
+   "date": "2021-12",
+   "date_fin": "",
+   "texte": "Les teneurs les plus élevées sont dans le Massif central et le nord-est. La géologie domine ; d'anciennes mines, l'industrie et des pesticides y ont aussi contribué.",
+   "source": "Service statistique du ministère de l'Environnement (SDES), « Arsenic et mercure dans les sols », décembre 2021",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/media/4965/download?inline",
+   "citation": "Les teneurs les plus élevées s’observent dans le Massif central et dans le nord-est de la France.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les sols, il se déplace peu, car il se fixe à l'argile et à la matière organique. Dans l'eau, il peut repartir des sédiments quand les minéraux qui le retiennent se dissolvent.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Arsenic et ses dérivés inorganiques, v4, 2010",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-38-2%20--%20arsenic%20--%20FDTE.pdf",
+   "citation": "La mobilité de l'arsenic dans les sols est assez limitée (adsorption sur l'argile, les hydroxydes et la matière organique)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est un élément chimique : il ne disparaît pas, il change seulement de forme.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Arsenic et ses dérivés inorganiques, v4, 2010",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-38-2%20--%20arsenic%20--%20FDTE.pdf",
+   "citation": "De par sa nature, l’arsenic est persistent dans l’environnement.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'arsenic est classé toxique en cas d'ingestion et par inhalation, et très toxique pour les organismes aquatiques. Ce classement décrit un danger, pas l'effet d'une dose bue dans l'eau.",
+   "source": "INERIS, portail Substances chimiques, fiche Arsenic, classification vérifiée le 4 juillet 2025",
+   "url": "https://substances.ineris.fr/substance/7440-38-2",
+   "citation": "Classification harmonisée selon réglement 1272/2008 ou CLP Mentions de danger H301 H331 H400 H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le trioxyde d'arsenic, un de ses composés, est classé cancérogène avéré pour l'humain (catégorie 1A).",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, JO L 353 du 31.12.2008 (version espagnole)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "diarsenic trioxide;                      215-481-4 1327-53-3  Carc. 1A            H350",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "L'arsenic et ses composés inorganiques sont dans le groupe 1 : cancérogènes pour l'homme (volume 100C). Le CIRC juge aussi cancérogène l'arsenic de l'eau de boisson, rappelle l'OMS.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123 (monographie vol. 100C, 2012)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Arsenic and inorganic arsenic compounds                        1 23, Sup 7,    2012",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-01",
+   "date_fin": "",
+   "texte": "L'EFSA retient un repère de 0,06 µg par kilo de poids et par jour, lié au cancer de la peau. L'exposition par l'alimentation et l'eau en Europe en est proche ou le dépasse : elle y voit une préoccupation de santé.",
+   "source": "EFSA, Update of the risk assessment of inorganic arsenic in food, EFSA Journal 2024;22:e8488 (PubMed Central)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794945/",
+   "citation": "Despite the uncertainties, the CONTAM Panel concludes that these MOEs raise a health concern",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une forte exposition pendant des années peut provoquer des lésions de la peau, puis des cancers de la peau, de la vessie et des poumons. Les premiers signes apparaissent après environ cinq ans.",
+   "source": "OMS, aide-mémoire « Arsenic », consulté le 23 décembre 2026",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/arsenic",
+   "citation": "These occur after a minimum exposure of approximately five years and may be a precursor to skin cancer.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-12-07",
+   "date_fin": "",
+   "texte": "Dans des pays comme le Bangladesh, l'Inde ou le Chili, des nappes sont naturellement très chargées. L'OMS décrit des populations exposées à 100 µg/L ou plus, dix fois la limite appliquée en France.",
+   "source": "OMS, aide-mémoire « Arsenic », consulté le 23 décembre 2026",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/arsenic",
+   "citation": "millions of people around the world are exposed to arsenic at concentrations much higher than the guideline value (100 μg/L or greater)",
+   "fiabilite": "verifie"
+  }
+ ]
+}
