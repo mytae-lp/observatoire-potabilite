@@ -4755,7 +4755,7 @@ neuf porte `"brouillon": true` jusqu'à la relecture de Yannick.
 
 Le process est en place : commande `/lot-substances`, script `outils/lot_substances.py`,
 liste versionnée `referentiel/substances/_liste.csv` (elle remplace celle hors git).
-Lot 2 (`2026-12-23-1`) en brouillon, à relire par Yannick : fer, manganèse, radon 222,
+Lot 2 (`2026-12-23-1`) validé par Yannick, à publier : fer, manganèse, radon 222,
 chloridazone desphényl et méthyl desphényl. Lot 3 (`2026-12-23-2`) en recherche :
 aluminium, bentazone, sulfates, atrazine déséthyl et déséthyl déisopropyl.
 
