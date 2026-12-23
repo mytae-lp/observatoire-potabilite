@@ -30,9 +30,9 @@
 > - **Ensuite** : article de blog du 04 (notes privées, `data/etudes/dossier_04/`),
 >   puis dossiers 08, 02, 05, 07 (à recadrer), 03, 06.
 
-> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL.** 28 substances
-> validées par Yannick sur 118. **Le soir, lot 6 (10 substances) en brouillon, à relire
-> par Yannick** : voir « Lot 6 » en fin de fichier.
+> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL.** 38 substances
+> validées par Yannick sur 118, aucun brouillon en attente. Le lot 6 (10 substances),
+> validé le soir, est poussé, **ni construit ni publié** : voir « Lot 6 » en fin de fichier.
 > - **Publication en cours, 13 substances** (pilotes, lots 1 et 2) : construites et
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
@@ -4846,11 +4846,11 @@ métolachlore OXA, terbuméton déséthyl. À reprendre :
 - la page d'une substance en valeur de vigilance dit « limite de qualité des pesticides »
   pour l'avant, et signale l'extrapolation d'avant décembre 2020 (§2.12).
 
-### Lot 6 — 23 décembre 2026, en brouillon
+### Lot 6 — 23 décembre 2026, validé
 
 Dossier `2026-12-23-5` : ammonium, chlorure de vinyle, chlortoluron, diméthénamide,
 dimétachlore, alachlore ESA, métolachlore NOA 413173, flufénacet, oxadixyl, propyzamide.
-Pages relues, **pas encore validées par Yannick**.
+Validé par Yannick, pour une publication suivante.
 
 **Méthode changée à sa demande** : les substances voisines vont par deux au même agent, et
 `outils/textes_communs.py` sort d'abord ce que les lots passés ont déjà téléchargé.
