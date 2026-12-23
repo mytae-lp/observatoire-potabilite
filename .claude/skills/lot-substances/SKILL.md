@@ -26,6 +26,7 @@ par `ListAgents` et sur le serveur qu'aucune autre session ne construit ni ne pu
    script choisit (dépassements d'abord, deux métabolites au plus), lit les chiffres
    sur le serveur et affiche le dossier du lot. Une substance « à trancher » porte
    plusieurs libellés : vérifier qu'ils désignent la MÊME mesure avant de la prendre.
+   Plusieurs lots peuvent tourner ensemble : ajouter `--lot <date-n>` aux étapes 4 et 5.
 3. Un agent `general-purpose`, `model: opus`, en arrière-plan, par substance. Deux
    substances sœurs (métabolites d'une même molécule) vont au même agent. Le message :
 

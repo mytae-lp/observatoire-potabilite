@@ -55,6 +55,7 @@ def liste():
     import dossier_page as DP
     faites = {l for d in fiches().values() for l in d["libelles"]}
     longs = {l for _s, l, _o in DP.publiables()}
+    en_cours = {r["substance"] for _d, l in lots() for r in l}
     with open("referentiel/identite_substances.csv", encoding="utf-8-sig") as fh:
         meres = {r["libelle_norm"] for r in csv.DictReader(fh, delimiter=";") if r["molecule_mere"]}
     out = []
@@ -65,21 +66,35 @@ def liste():
             r["metabolite"] = r["famille"] == "metabolite" or r["substance"] in meres
             r["etat"] = ("faite" if faites & set(r["libelles"]) else
                          "dossier long" if longs & set(r["libelles"]) else
+                         "en cours" if r["substance"] in en_cours else
                          "à trancher" if len(r["libelles"]) > 1 else "à faire")
             out.append(r)
     return sorted(out, key=lambda r: (-int(r["depassements"]), -int(r["communes_trouvee"])))
 
 
-def lot_courant():
-    d = sorted(glob.glob(LOTS + "/*/lot.json"), key=os.path.getmtime)
-    if not d:
-        sys.exit("aucun lot préparé : commencer par --preparer")
-    return os.path.dirname(d[-1]).replace(os.sep, "/"), lire(d[-1])
+def lots(nom=None, ouverts=True):
+    """[(dossier, substances)] : le lot nommé, ou tous ceux qui restent à intégrer.
+    Plusieurs lots peuvent être en cours à la fois."""
+    out = []
+    for p in sorted(glob.glob(LOTS + "/*/lot.json")):
+        d = os.path.dirname(p).replace(os.sep, "/")
+        l = lire(p)
+        fini = all(os.path.exists(f'{FICHES}/{r["slug"]}.json') for r in l)
+        if os.path.basename(d) == nom or (nom is None and not (ouverts and fini)):
+            out.append((d, l))
+    return out
+
+
+def un_lot(nom, ouverts=True):
+    l = lots(nom, ouverts)
+    if len(l) != 1:
+        sys.exit("préciser --lot : " + (", ".join(os.path.basename(d) for d, _l in l) or "aucun lot ne correspond"))
+    return l[0]
 
 
 def etat():
     L = liste()
-    for e in ("faite", "dossier long", "à trancher", "à faire"):
+    for e in ("faite", "en cours", "dossier long", "à trancher", "à faire"):
         l = [r["substance"] for r in L if r["etat"] == e]
         print(f"{e} ({len(l)}) : {', '.join(l[:12])}{' …' if len(l) > 12 else ''}")
     print("en brouillon :", ", ".join(k for k, d in fiches().items() if d.get("brouillon")) or "aucune")
@@ -115,7 +130,7 @@ def preparer(n, noms):
             sys.exit(f"hors de la liste : {', '.join(inconnus)}")
         choix = [par[x.lower()] for x in noms]
         for r in choix:
-            if r["etat"] in ("faite", "dossier long"):
+            if r["etat"] in ("faite", "dossier long", "en cours"):
                 sys.exit(f'{r["substance"]} : {r["etat"]}')
     else:
         # Au plus deux métabolites par lot : le grand public cherche d'abord les autres.
@@ -163,12 +178,11 @@ def _original(p):
     return t + re.sub(r"(?s)<[^>]+>", " ", t)
 
 
-def verifier():
+def verifier(nom=None):
     """Ce qui bloque : un fait non sourcé ou un extrait introuvable. Un nombre
     du texte introuvable dans l'original est signalé, à relire à la main."""
-    d, lot = lot_courant()
     bloque = 0
-    for r in lot:
+    for d, r in [(d, r) for d, l in lots(nom, nom is None) for r in l]:
         p = f'{d}/{r["slug"]}.json'
         if not os.path.exists(p):
             print(f'== {r["slug"]} : PAS RENDU')
@@ -203,10 +217,10 @@ def verifier():
     return bloque
 
 
-def integrer():
-    if verifier():
+def integrer(nom):
+    d, lot = un_lot(nom)
+    if verifier(os.path.basename(d)):
         sys.exit("intégration refusée")
-    d, lot = lot_courant()
     import dossier_page as DP
     noms = {f["libelles"][0]: f["nom"] for f in fiches().values()}
     L = sorted(liste(), key=lambda r: -int(r["communes_trouvee"]))
@@ -227,12 +241,12 @@ def integrer():
         print("intégrée, en brouillon :", r["slug"])
 
 
-def apercu(ouvrir):
+def apercu(ouvrir, nom):
     import duckdb
     import fiche_substance as F
     import referencement as RF
     import test_sorties as T
-    d, lot = lot_courant()
+    d, lot = un_lot(nom, ouverts=False)
     c = duckdb.connect()
     for p in glob.glob(d + "/donnees/*.parquet"):
         c.execute(f"CREATE TABLE {os.path.basename(p)[:-8]} AS SELECT * FROM read_parquet('{p}')".replace("\\", "/"))
@@ -240,7 +254,8 @@ def apercu(ouvrir):
     depts = F.B.departements_publies()
     rep = F.DP.repertoire(c, version)
     dedans = {f["libelle"] for f in rep}
-    fs = [f for f in F.charger(brouillons=True) if f["libelles"][0] in dedans]
+    du_lot = {r["libelles"][0] for r in lot}
+    fs = [f for f in F.charger(brouillons=True) if f["libelles"][0] in dedans & du_lot]
     pages = F.pages(c, version, rep, F.B.h, depts, {v[0] for f in fs for v in f["voisines"]}, fs)
     os.makedirs(APERCU + "/substance", exist_ok=True)
     shutil.copytree("site/public/assets", APERCU + "/assets", dirs_exist_ok=True)
@@ -297,16 +312,17 @@ if __name__ == "__main__":
     for o in ("verifier", "integrer", "apercu", "valider"):
         g.add_argument("--" + o, action="store_true")
     p.add_argument("--ouvrir", action="store_true", help="avec --apercu : ouvrir dans Brave")
+    p.add_argument("--lot", metavar="AAAA-MM-JJ-N", help="le lot visé, s'il y en a plusieurs en cours")
     a = p.parse_args()
     if a.etat:
         etat()
     elif a.preparer or a.substances:
         preparer(a.preparer, [x.strip() for x in (a.substances or "").split(",") if x.strip()])
     elif a.verifier:
-        sys.exit(1 if verifier() else 0)
+        sys.exit(1 if verifier(a.lot) else 0)
     elif a.integrer:
-        integrer()
+        integrer(a.lot)
     elif a.apercu:
-        apercu(a.ouvrir)
+        apercu(a.ouvrir, a.lot)
     elif a.valider:
         valider()
