@@ -32,12 +32,12 @@
 
 > **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL.** 38 substances
 > validées par Yannick sur 118, aucun brouillon en attente. Le lot 6 (10 substances),
-> validé le soir, est poussé, **ni construit ni publié** : voir « Lot 6 » en fin de fichier.
+> validé à 14 h 25, est poussé, **ni construit ni publié** : voir « Lot 6 » en fin de fichier.
 > - **Publication en cours, 13 substances** (pilotes, lots 1 et 2) : construites et
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
-> - **Publication suivante, 15 substances** (lots 3, 4, 5) : validées et poussées,
+> - **Publication suivante, 25 substances** (lots 3 à 6) : validées et poussées,
 >   **ni construites ni publiées**. À faire après la première, avec l'accord de
 >   Yannick : `git pull` puis `build_site.py --sans-fiches` sur le VPS (52 min mesurées).
 > - **File d'attente** : (1) vérifier en ligne les 14 pages, `sitemap.xml` et
