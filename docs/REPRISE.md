@@ -30,21 +30,21 @@
 > - **Ensuite** : article de blog du 04 (notes privées, `data/etudes/dossier_04/`),
 >   puis dossiers 08, 02, 05, 07 (à recadrer), 03, 06.
 
-> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL (mis à jour à 20 h 35).** 58 substances
+> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL (mis à jour dans la soirée, lot 9 validé).** 68 substances
 > validées par Yannick sur 118, aucun brouillon en attente. Le lot 6 (10 substances),
 > validé à 14 h 25, est poussé, **ni construit ni publié** : voir « Lot 6 » en fin de fichier.
 > - **Publication en cours, 13 substances** (pilotes, lots 1 et 2) : construites et
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
-> - **Publication suivante, 45 substances** (lots 3 à 8) : validées et poussées,
+> - **Publication suivante, 55 substances** (lots 3 à 9) : validées et poussées,
 >   **ni construites ni publiées**. À faire après la première, avec l'accord de
 >   Yannick : `git pull` puis `build_site.py --sans-fiches` sur le VPS (52 min mesurées).
 > - **File d'attente** : (1) vérifier en ligne les 14 pages, `sitemap.xml` et
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
 >   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 15
->   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 45 à faire et 1 à trancher (chlore) une fois le lot 9 (dix brouillons) validé,
+>   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 45 à faire et 1 à trancher (chlore),
 >   4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
 >   grouper car elles forcent un refigeage ; PDF Anses 2021-SA-0020-a (terbuméton
@@ -4910,7 +4910,7 @@ Mesuré : 1 512 000 tokens d'agents, soit 151 000 par substance (relecture non c
 - dates à revoir : fluopicolide 31/01/2029, terbuthylazine 31/05/2027, métazachlore
   31/05/2029, cuivre 30/06/2029.
 
-### Lot 9 — 23 décembre 2026, en brouillon, à valider par Yannick
+### Lot 9 — 23 décembre 2026, validé par Yannick, ni construit ni publié
 
 Dossier `2026-12-23-8` : 2-aminosulfonyl-N,N-dimethylnicotin (affiché « ASDM »), acétochlore
 ESA, anthraquinone, atrazine déséthyl-2-hydroxy, CGA 354742, chlorate, dalapon, éthidimuron,
