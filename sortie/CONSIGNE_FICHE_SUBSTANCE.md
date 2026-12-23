@@ -26,6 +26,16 @@ une date de détail à replier.
 | `nature` | persistance, mobilité, dégradation, accumulation | 3 à 5 |
 | `sante` | `cle` = Droit européen, Littérature scientifique, CIRC | 3 à 6 |
 
+Cas particuliers :
+- **Métabolite** : dire d'abord de quelle molécule il vient. Il n'a pas d'usage
+  propre : `usage` décrit la molécule mère, en le disant. Statut de la mère et
+  statut de pertinence du métabolite sont deux faits distincts, chacun daté.
+- **Radioactivité** : `titre_molecule` et `onglet_molecule` remplacent « molécule ».
+  Donner la période, l'unité (becquerel) et ce qu'elle mesure.
+- **Élément naturel** : la part géologique et la part humaine, sourcées séparément.
+- `note_seuil`, `note_plus`, `note_futur` : une phrase, si la valeur demande une
+  précision (référence de qualité et non limite, exception, endroit où elle vaut).
+
 ## Les règles
 
 1. **Source officielle d'abord** : texte de droit, OMS, FAO/OMS, Anses, INERIS,

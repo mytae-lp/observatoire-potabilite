@@ -1,0 +1,119 @@
+substance;libelles_source;codes;famille;communes_trouvee;communes_cherchee;depassements
+Sodium;Sodium;1375;mineral;14733;14739;35
+Calcium;Calcium;1374;mineral;14717;14719;0
+Magnésium;Magnésium;1372;mineral;14671;14717;0
+Potassium;Potassium;1367;mineral;14415;14727;0
+Nitrates (en NO3);Nitrates (en NO3);1340;nitrates;14410;14800;1596
+Chlorures;Chlorures;1337;mineral;14344;14371;49
+Sulfates;Sulfates;1338;mineral;14311;14401;416
+Baryum;Baryum;1396;metal;13748;14728;162
+Chlore;Chlore total|Chlore libre|Chlore combiné;1399|1398|1755;desinfection;13569;14863;0
+Fluorures mg/L;Fluorures mg/L;7073;mineral;13042;14602;131
+Chlorodibromométhane;Chlorodibromométhane;1158;;12565;14099;0
+Dichloromonobromométhane;Dichloromonobromométhane;1167;;11785;14099;0
+Hydrogénocarbonates;Hydrogénocarbonates;1327;mineral;11434;11529;0
+Bore mg/L;Bore mg/L;1362;metalloide;10960;14576;11
+Bromoforme;Bromoforme;1122;;10370;14099;0
+Chloroforme;Chloroforme;1135;;10293;14155;51
+Fer total;Fer total;1393;metal;10286;15072;743
+Aluminium total µg/l;Aluminium total µg/l;1370;metal;9457;14797;487
+Chlorothalonil R471811;Chlorothalonil R471811;8865;metabolite;7130;13982;5426
+Arsenic;Arsenic;1369;metal;5999;14589;146
+Manganèse total;Manganèse total;1394;metal;5825;14762;708
+Atrazine déséthyl;Atrazine déséthyl;1108;metabolite;5633;15864;2514
+ESA metolachlore;ESA metolachlore;6854;metabolite;4827;15201;4471
+Cuivre;Cuivre;1392;metal;4601;5874;7
+Acide dibromoacétique;Acide dibromoacétique;5426;sous-produit desinfection;3909;7421;0
+Sélénium;Sélénium;1385;metal;3784;14535;393
+Anthraquinone;Anthraquinone (pesticide)|Anthraquinone (HAP);2013;pesticide;3514;13803;999
+Atrazine;Atrazine;1107;pesticide;3454;15864;112
+ESA metazachlore;ESA metazachlore;6895;metabolite;3368;14817;296
+Uranium en µg/l;Uranium en µg/l;1361;metal;3329;9465;7
+Chloridazone méthyl desphényl;Chloridazone méthyl desphényl;6379;metabolite;3084;14252;6531
+Atrazine déséthyl déisopropyl;Atrazine déséthyl déisopropyl;1830;pesticide;3075;15434;1768
+Ammonium (en NH4);Ammonium (en NH4);1335;mineral;3071;14580;60
+Chloridazone desphényl;Chloridazone desphényl;6378;metabolite;3035;14438;11570
+CGA 369873;CGA 369873;7727;metabolite;3019;11522;99
+Chlorothalonil R417888;Chlorothalonil R417888;7717;metabolite;2785;13108;1400
+Acide dichloroacétique;Acide dichloroacétique;1481;sous-produit desinfection;2764;7729;0
+Chrome total;Chrome total;1389;metal;2570;10035;0
+Plomb;Plomb;1382;metal;2498;5997;70
+Chlorure de vinyl monomère;Chlorure de vinyl monomère;1753;;2457;14981;70
+Activité Radon 222;Activité Radon 222;2060;radiologique;2326;4105;732
+Nickel;Nickel;1386;metal;2206;5838;34
+Acide sulfonique de perfluorooctane (PFOS);Acide sulfonique de perfluorooctane (PFOS);6561;PFAS;1998;11113;0
+Bromates;Bromates;1751;sous-produit desinfection;1990;12503;314
+Acide perfluoropentanoïque (PFPEA);Acide perfluoropentanoïque (PFPEA);5979;PFAS;1939;11113;0
+Orthophosphates (en PO4);Orthophosphates (en PO4);1433;;1903;2346;0
+Perfluorohexane sulfonate (PFHXS);Perfluorohexane sulfonate (PFHXS);6830;PFAS;1786;11113;0
+Chlorate;Chlorates en cas de traitement pouvant en générer|Chlorate;1752;;1761;2922;27
+Acide perfluorobutanoïque (PFBA);Acide perfluorobutanoïque (PFBA);5980;PFAS;1759;11113;0
+Acide trichloroacétique;Acide trichloroacétique;1546;sous-produit desinfection;1747;7422;0
+OXA metazachlore;OXA metazachlore;6894;metabolite;1741;14821;75
+Cyanures totaux;Cyanures totaux;1390;mineral;1660;14575;0
+Acide perfluorohexanoïque (PFHXA);Acide perfluorohexanoïque (PFHXA);5978;PFAS;1567;11113;0
+Dalapon;Dalapon spd|Dalapon 85;2094;pesticide;1539;2691;52
+Acide perfluoro-octanoïque (PFOA);Acide perfluoro-octanoïque (PFOA);5347;PFAS;1412;11113;0
+Acide bromoacétique;Acide bromoacétique;5427;sous-produit desinfection;1371;7427;0
+Acide sulfonique de perfluorobutane (PFBS);Acide sulfonique de perfluorobutane (PFBS);6025;PFAS;1354;11113;0
+2-Aminosulfonyl-N,N-dimethylnicotin;2-Aminosulfonyl-N,N-dimethylnicotin;7716;pesticide;1334;8119;26
+Nitrites (en NO2);Nitrites (en NO2);1339;nitrites;1329;14312;3
+OXA metolachlore;OXA metolachlore;6853;metabolite;1267;14971;194
+Métolachlore;Métolachlore;1221;pesticide;1229;15673;265
+Simazine;Simazine;1263;pesticide;1130;15864;13
+Atrazine-2-hydroxy;Atrazine-2-hydroxy;1832;pesticide;1062;15769;25
+Acide perfluoroheptanoïque (PFHPA);Acide perfluoroheptanoïque (PFHPA);5977;PFAS;991;11113;0
+Oxadixyl;Oxadixyl;1666;pesticide;977;15561;130
+Fluoranthène *;Fluoranthène *;1191;organique;975;2407;0
+CGA 354742;CGA 354742;6381;metabolite;875;11455;10
+Tétrachloroéthylène-1,1,2,2;Tétrachloroéthylène-1,1,2,2;1272;;873;14959;7
+ESA alachlore;ESA alachlore;6800;metabolite;868;14423;169
+Atrazine déséthyl-2-hydroxy;Atrazine déséthyl-2-hydroxy;3159;pesticide;850;15479;6
+2,6 Dichlorobenzamide;2,6 Dichlorobenzamide;2011;metabolite;842;15606;82
+Cadmium;Cadmium;1388;metal;817;10036;2
+Flufenacet ESA;Flufenacet ESA;6864;metabolite;806;14595;162
+Metolachlor NOA 413173;Metolachlor NOA 413173;7729;metabolite;777;14213;165
+Mercure;Mercure;1387;metal;753;14570;0
+Antimoine;Antimoine;1376;metal;752;10043;27
+Bentazone;Bentazone;1113;pesticide;725;15819;448
+Naphtalène;Naphtalène;1517;organique;719;2495;0
+Métazachlore;Métazachlore;1670;pesticide;696;15673;203
+Silicates (en mg/L de SiO2);Silicates (en mg/L de SiO2);1342;mineral;653;658;0
+Phosphate de tributyle;Phosphate de tributyle;1847;organique;642;6936;0
+Métaldéhyde;Métaldéhyde;1796;pesticide;635;15453;215
+Atrazine-déisopropyl;Atrazine-déisopropyl;1109;pesticide;624;15792;25
+Chlortoluron;Chlortoluron;1136;pesticide;622;15792;101
+Terbuméton-désethyl;Terbuméton-désethyl;2051;metabolite;602;15214;190
+Biphényle;Biphényle;1584;organique;574;8873;2
+Activité Tritium (3H);Activité Tritium (3H);2098;radiologique;559;14073;0
+Imidaclopride;Imidaclopride;1877;pesticide;559;15860;29
+Bisphénol A;Bisphénol A;2766;organique;549;9702;0
+Trichloroéthylène;Trichloroéthylène;1286;;532;14958;0
+Carbonates;Carbonates;1328;mineral;529;11440;0
+Glyphosate;Glyphosate;1506;pesticide;526;15630;61
+Monobutylétain cation;Monobutylétain cation;2542;organique;504;1467;0
+AMPA;AMPA;1907;metabolite;479;15630;86
+Chloridazone;Chloridazone;1133;pesticide;477;15278;4
+Terbuthylazin déséthyl;Terbuthylazin déséthyl;2045;pesticide;460;15859;23
+Flufenacet;Flufenacet;1940;pesticide;457;15638;92
+Propyzamide;Propyzamide;1414;pesticide;446;15662;83
+Ethidimuron;Ethidimuron;1763;pesticide;409;14999;6
+Phénantrène;Phénantrène;1524;organique;400;752;0
+Diméthénamide;Diméthénamide;1678;pesticide;379;15673;72
+ESA acetochlore;ESA acetochlore;6856;metabolite;359;14362;8
+Hexazinone;Hexazinone;1673;pesticide;333;15310;1
+Diméthénamide ESA;Diméthénamide ESA;6865;metabolite;330;11114;3
+Perchlorate;Perchlorate;6219;mineral;330;522;0
+Acide monochloroacétique;Acide monochloroacétique;1465;sous-produit desinfection;322;7450;0
+Flufénacet OXA;Flufénacet OXA;6863;pesticide;319;11921;35
+Activité Radium 226;Activité Radium 226;1964;radiologique;311;379;0
+Dimétachlore;Dimétachlore;2546;pesticide;300;15664;110
+Quinmerac;Quinmerac;2087;pesticide;300;15153;41
+Tétrachlorure de carbone;Tétrachlorure de carbone;1276;organique;298;4405;0
+Activité Uranium 234;Activité Uranium 234;2549;radiologique;289;380;0
+Hydroxyterbuthylazine;Hydroxyterbuthylazine;1954;pesticide;279;15798;1
+Diuron;Diuron;1177;pesticide;271;15792;12
+Terbuthylazin;Terbuthylazin;1268;pesticide;271;15836;14
+Activité Uranium 238;Activité Uranium 238;2899;radiologique;270;380;0
+Chlorothalonil-4-hydroxy;Chlorothalonil-4-hydroxy;7715;pesticide;264;9721;9
+Fluorène;Fluorène;1623;organique;261;763;0
