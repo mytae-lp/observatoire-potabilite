@@ -1,0 +1,436 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Nickel"
+ ],
+ "nom": "Nickel",
+ "autres_noms": [
+  "Ni"
+ ],
+ "le": "le nickel",
+ "du": "du nickel",
+ "question_droit": "Le nickel est-il interdit dans les bijoux ?",
+ "titre": "Nickel dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Robinets, allergie, limite",
+ "voisines": [
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "cuivre",
+   "Cuivre"
+  ],
+  [
+   "antimoine",
+   "Antimoine"
+  ],
+  [
+   "arsenic",
+   "Arsenic"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nickel est un métal blanc brillant, très répandu dans la croûte terrestre. Il sert surtout à fabriquer de l'acier inoxydable et d'autres alliages.",
+   "source": "INERIS, portail Substances chimiques, fiche Nickel, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-02-0",
+   "citation": "Le nickel est un métal ubiquitaire, très répandu dans la croûte terrestre.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il vient d'abord des métaux que l'eau touche, comme des robinets nickelés ou chromés et des pièces en acier inoxydable. Il peut aussi venir du sous-sol ou d'une pollution.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Nickel, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/nickel-fact-sheet-2022.pdf",
+   "citation": "The primary source of nickel in drinking-water is leaching from metals that are in contact with drinking-water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé, mais encadré. L'Union européenne limite le nickel que peuvent libérer les bijoux, les montres et les boutons portés contre la peau. Le métal reste largement utilisé.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 27, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "si le taux de libération du nickel qui se dégage des parties de ces articles entrant en contact direct et prolongé avec la peau est supérieur à 0,5 μ g par centimètre carré et par semaine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Acier inoxydable",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est un ingrédient courant de l'acier inoxydable, qui en contient 8 à 12 %. Il améliore la résistance du métal à la corrosion et à la chaleur.",
+   "source": "INERIS, portail Substances chimiques, fiche Nickel, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-02-0",
+   "citation": "les aciers inoxydables (contenant 8 à 12 % Ni)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alliages et outils",
+   "date": "",
+   "date_fin": "",
+   "texte": "Mélangé à d'autres métaux, il entre dans des pièces de monnaie, des outils, des ustensiles de cuisine et des pièces pour l'aéronautique.",
+   "source": "INRS, fiche toxicologique n° 68, Nickel et composés, édition janvier 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_68-1.pdf",
+   "citation": "notamment pour la fabrication de pièces de monnaie, d'outils, de pièces",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Robinetterie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des composés du nickel servent au nickelage, qui dépose une fine couche de métal sur un objet. La robinetterie dite « nickel-chrome » en est un exemple.",
+   "source": "INERIS, portail Substances chimiques, fiche Nickel, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-02-0",
+   "citation": "d'usage important notamment pour la fabrication de robinetterie en « nickel-chrome »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Batteries",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'hydroxyde de nickel est présent dans des batteries rechargeables, dites nickel-cadmium et nickel-hydrure.",
+   "source": "INRS, fiche toxicologique n° 68, Nickel et composés, édition janvier 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_68-1.pdf",
+   "citation": "L'hydroxyde de nickel est présent dans les batteries rechargeables Nickel-Cadmium et Nickel-Hydrures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Objets du quotidien",
+   "date": "",
+   "date_fin": "",
+   "texte": "On en trouve dans des bijoux, des boutons et des pièces de monnaie. Ces contacts répétés avec la peau expliquent la fréquence de l'allergie au nickel.",
+   "source": "INRS, fiche toxicologique n° 68, Nickel et composés, édition janvier 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_68-1.pdf",
+   "citation": "quotidienne qui contiennent du nickel (bijoux, boutons, pièces de monnaie, ustensiles divers...)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nickel accélère certaines réactions chimiques, par exemple pour transformer des huiles et des graisses ou retirer le soufre de produits pétroliers.",
+   "source": "INRS, fiche toxicologique n° 68, Nickel et composés, édition janvier 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_68-1.pdf",
+   "citation": "Catalyse en chimie organique (hydrogénation d'huiles et de graisses, désulfuration de produits pétroliers",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La première directive sur l'eau potable fixe une concentration maximale de 50 µg/L. Les États ont cinq ans pour s'y conformer.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau D, JO L 229 du 30.8.1980 (version anglaise)",
+   "url": "https://publications.europa.eu/resource/celex/31980L0778",
+   "citation": "50 Nickel Ni pg/1 50",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe la teneur maximale en nickel de l'eau destinée à la consommation humaine à 50 µg/L.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Nickel : 50 µg/l (Ni).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "Une nouvelle directive abaisse la valeur à 20 µg/L.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Nickel 20 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Les limites de la directive européenne de 1998, reprises par un décret de 2001, deviennent applicables en France.",
+   "source": "Assemblée nationale, réponse du gouvernement à la question écrite n° 10298, JO du 14 avril 2003",
+   "url": "https://questions.assemblee-nationale.fr/q12/12-10298QE.htm",
+   "citation": "nickel de l'eau potable applicable à partir du 25 décembre 2003 […] pour les paramètres arsenic, antimoine, nickel et sélénium des limites de qualité identiques à celles établies par la directive",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-01-01",
+   "date_fin": "",
+   "texte": "Les eaux minérales naturelles ont aussi un plafond de 20 µg/L. Pour le nickel, le délai pour s'y conformer courait jusqu'au 1er janvier 2008.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, annexe I, JO L 126 du 22.5.2003 (legislation.gov.uk)",
+   "url": "https://legislation.gov.uk/eudr/2003/40/pdfs/eudr_20030040_adopted_en.pdf",
+   "citation": "in the case of fluorides and nickel, the deadline referred to above is extended until 1 January 2008",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive en vigueur sur l'eau potable garde 20 µg/L. Elle prévoit de prélever l'eau au robinet du consommateur, sans la faire couler avant.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I et annexe II",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "en particulier le cuivre, le plomb et le nickel, sont prélevés au robinet des consommateurs sans faire couler l’eau au préalable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté qui refond les limites de l'eau potable garde 20 µg/L pour le nickel.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Nickel 20 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-11-04",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes souterraines, la valeur de référence est aussi de 20 µg/L.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "1386 7440-02-0 Nickel 20 (1) µg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-12-22",
+   "date_fin": "",
+   "texte": "Dans les rivières et les lacs, la norme de qualité annuelle passera à 2 µg/L, comptés sur la part que les êtres vivants peuvent absorber. L'objectif de bon état est fixé au 22 décembre 2033.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026, articles et annexe sur les eaux de surface, JO L du 20.4.2026",
+   "url": "https://publications.europa.eu/resource/celex/32026L0805",
+   "citation": "pour lesquelles des NQE révisées sont fixées, avec effet à compter du 22 décembre 2027 […] Nickel et ses composés Métaux 7440-02-0 231-111-4 2 ( 12 )",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2021",
+   "date_fin": "",
+   "texte": "L'OMS garde une valeur guide de 70 µg/L. Son évaluation de 2021 aurait permis 80 µg/L, un écart jugé trop faible pour changer la valeur.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Nickel, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/nickel-fact-sheet-2022.pdf",
+   "citation": "Although the 2021 risk assessment supports a health-based value of […] based on this TDI, the guideline value was retained at 70",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ni",
+   "source": "PubChem (NIH), élément 28",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/28/JSON",
+   "citation": "\"Ni\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "28",
+   "source": "PubChem (NIH), élément 28",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/28/JSON",
+   "citation": "\"RecordNumber\": 28",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-02-0",
+   "source": "INRS, fiche toxicologique n° 68, Nickel et composés, édition janvier 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_68-1.pdf",
+   "citation": "7440-02-0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "58,69 g/mol",
+   "source": "INRS, fiche toxicologique n° 68, Nickel et composés, édition janvier 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_68-1.pdf",
+   "citation": "58,69 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité du métal",
+   "date": "",
+   "date_fin": "",
+   "texte": "Presque insoluble : 1,13 mg/L dans une eau à 37 °C.",
+   "source": "INRS, fiche toxicologique n° 68, Nickel et composés, édition janvier 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_68-1.pdf",
+   "citation": "Insoluble dans l'eau (1,13 mg/L à 37 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité des sels",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle peut être élevée : le chlorure de nickel se dissout à 642 g/L à 20 °C.",
+   "source": "INRS, fiche toxicologique n° 68, Nickel et composés, édition janvier 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_68-1.pdf",
+   "citation": "Soluble dans l'eau (642 g/L à 20 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nickel de certaines nappes vient des roches. Le BRGM décrit une teneur naturelle élevée, avec un niveau de confiance moyen, dans l'est du Massif central, au nord de Lyon.",
+   "source": "BRGM, rapport RP-54663-FR, fond géochimique du bassin Rhône-Méditerranée et Corse, 2006",
+   "url": "https://www.documentation.eauetbiodiversite.fr/fr/notice/file/79384",
+   "citation": "au nord de Lyon, un fond géochimique élevé en arsenic pour les eaux de surface et en […] nickel, baryum et fluor pour les eaux souterraines a été identifié avec un niveau de confiance moyen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part humaine",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, la source principale de nickel dans l'environnement est humaine : elle est liée aux activités industrielles.",
+   "source": "INERIS, portail Substances chimiques, fiche Nickel, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-02-0",
+   "citation": "En France, la source principale de nickel dans l'environnement est une source anthropique, liée aux activités industrielles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Passage dans l'eau du robinet",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'eau de boisson contient en général moins de 10 µg/L. Mais des pièces de plomberie peuvent parfois en libérer beaucoup plus, jusqu'à 500 µg/L, selon une synthèse de l'OMS de 1991.",
+   "source": "OMS/IPCS, Nickel, Environmental Health Criteria 108, 1991",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc108.htm",
+   "citation": "Drinking-water generally contains less than 10 […] nickel/litre, but occasionally nickel may be released from the plumbing fittings, resulting in concentrations of up to 500",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les sols, le nickel se fixe surtout sur des oxydes de fer, d'aluminium ou de manganèse. Il se déplace plus facilement quand le sol est acide.",
+   "source": "INERIS, portail Substances chimiques, fiche Nickel, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-02-0",
+   "citation": "La mobilité du nickel augmente aux pH faibles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule peu dans les espèces aquatiques testées et ne semble pas se concentrer le long de la chaîne alimentaire. Les études disponibles sont souvent courtes.",
+   "source": "INERIS, portail Substances chimiques, fiche Nickel, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-02-0",
+   "citation": "une faible bioconcentration du nickel chez les différentes espèces testées et le fait qu’apparemment le nickel ne se bio-amplifierait pas le long de la chaîne trophique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nickel métal est classé cancérogène suspecté (catégorie 2). Il est aussi classé pour l'allergie de la peau et pour des effets graves sur les organes en cas d'exposition répétée.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, texte consolidé au 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "nickel 231-111-4 7440-02-0 Carc. 2 STOT RE 1 Skin Sens. 1 H351 H372** H317",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "Les composés du nickel sont classés cancérogènes pour l'homme (groupe 1) quand ils sont inhalés. L'OMS relève qu'il manque des preuves d'un effet cancérogène par la bouche.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Nickel, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/nickel-fact-sheet-2022.pdf",
+   "citation": "IARC concluded that inhaled nickel compounds are carcinogenic to humans (Group 1) […] there is a lack of evidence of a carcinogenic risk from oral exposure",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1990",
+   "date_fin": "",
+   "texte": "Le nickel métal est classé à part, dans le groupe 2B : peut-être cancérogène pour l'homme.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "007440-02-0 Nickel, metallic and alloys 2B Sup 7, 49 1990",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est l'allergène le plus courant pour la peau. Environ 4 % des hommes et 16 % des femmes y sont sensibilisés, selon l'INRS.",
+   "source": "INRS, fiche toxicologique n° 68, Nickel et composés, édition janvier 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_68-1.pdf",
+   "citation": "sensibilisation au nickel est élevée (de l’ordre de 4 % chez les hommes et de 16 % chez les femmes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020",
+   "date_fin": "",
+   "texte": "Chez une personne déjà allergique, avaler du nickel peut faire réapparaître de l'eczéma. Pour un verre d'eau bu à jeun, l'agence européenne EFSA ne voit pas de sujet d'inquiétude.",
+   "source": "EFSA, mise à jour de l'évaluation du nickel dans les aliments et l'eau de boisson, EFSA Journal 2020;18(11):6268",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643711/",
+   "citation": "eczematous flare‐up reactions in the skin of nickel‐sensitised individuals […] an acute scenario regarding consumption of a glass of water on an empty stomach do not raise a health concern",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020",
+   "date_fin": "",
+   "texte": "L'EFSA fixe un repère de santé : 13 µg par kilo de poids corporel et par jour, toutes sources réunies. Chez les jeunes enfants, les apports les plus élevés le dépassent souvent.",
+   "source": "EFSA, mise à jour de l'évaluation du nickel dans les aliments et l'eau de boisson, EFSA Journal 2020;18(11):6268",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643711/",
+   "citation": "was selected as the reference point for the establishment of a tolerable daily intake (TDI) of 13 μg/kg bw […] generally exceeded the TDI in toddlers and in other children",
+   "fiabilite": "verifie"
+  }
+ ]
+}

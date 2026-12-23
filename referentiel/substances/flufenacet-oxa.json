@@ -1,0 +1,401 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Flufénacet OXA"
+ ],
+ "nom": "Flufénacet OXA",
+ "autres_noms": [
+  "Flufenacet OXA",
+  "Flufénacet oxalate",
+  "FOE oxalate",
+  "M1"
+ ],
+ "le": "le flufénacet OXA",
+ "du": "du flufénacet OXA",
+ "question_droit": "Le flufénacet est-il interdit en France ?",
+ "titre": "Flufénacet OXA dans l'eau du robinet : limite, carte",
+ "accroche": "Métabolite d'un herbicide interdit",
+ "note_plus": "C'est la limite des pesticides, appliquée par défaut : la pertinence du flufénacet OXA n'était pas évaluée en France en mai 2026.",
+ "voisines": [
+  [
+   "flufenacet",
+   "Flufénacet"
+  ],
+  [
+   "flufenacet-esa",
+   "Flufénacet ESA"
+  ],
+  [
+   "esa-alachlore",
+   "Alachlore ESA"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un métabolite, c'est-à-dire un produit de dégradation, du flufénacet, un désherbant. À ne pas confondre avec deux autres produits de la même molécule : le flufénacet ESA et l'acide trifluoroacétique (TFA).",
+   "source": "Sandre, fiche du paramètre 6863 « Flufénacet OXA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6863.xml",
+   "citation": "Métabolite du Thiafluamide de code Sandre n°1940",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le flufénacet épandu sur les champs se transforme dans le sol. Le flufénacet OXA est l'un des trois principaux produits qui se forment alors : jusqu'à 26 % du produit appliqué, au laboratoire.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "forming the major (> 10% applied radioactivity [AR]) metabolites FOE oxalate, FOE sulfonic acid (both max. 26% AR) and trifluoroacetic acid",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-05",
+   "date_fin": "",
+   "texte": "La pertinence du flufénacet OXA n'a pas été évaluée en France, selon une liste officielle de mai 2026. Dans l'attente, un métabolite est traité par défaut comme « pertinent », donc jugé comme un pesticide.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Flufénacet OXA […] N’A PAS ÉTÉ CARACTÉRISÉE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère est interdite. L'Union européenne n'a pas renouvelé l'autorisation du flufénacet, et le dernier délai possible pour utiliser les stocks a pris fin le 10 décembre 2026. L'interdiction porte sur le désherbant, pas sur l'OXA, qui se forme quand le désherbant se dégrade.",
+   "source": "Règlement d'exécution (UE) 2025/910 du 20 mai 2025, art. 1 et 5",
+   "url": "https://publications.europa.eu/resource/celex/32025R0910",
+   "citation": "n’est pas renouvelée […] expire au plus tard le 10 décembre 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Blé, orge et seigle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le flufénacet OXA n'a pas d'usage propre. La molécule mère, le flufénacet, désherbait les céréales. En France, les dernières autorisations ont été retirées le 10 décembre 2025.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Blé*Désherbage;10/12/2025;;;Retrait […] Orge*Désherbage;10/12/2025;;;Retrait […] Seigle*Désherbage;10/12/2025;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pomme de terre",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère désherbait aussi la pomme de terre, avec des produits retirés le 24 mai 2025.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Pomme de terre*Désherbage;24/05/2025;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Riz",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère désherbait aussi le riz, jusqu'au même retrait que pour les céréales.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Riz*Désherbage;10/12/2025;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-01-01",
+   "date_fin": "",
+   "texte": "La molécule mère, le flufénacet, entre sur la liste européenne des substances autorisées, seulement comme herbicide. Les États doivent veiller aux eaux souterraines dans les régions sensibles.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 65 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "doivent accorder une attention particulière à la protection des eaux souterraines, lorsque la substance active est appliquée dans des régions sensibles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "L'Autriche retient une concentration maximale tolérable de 6,7 µg/L dans l'eau potable pour la somme du flufénacet ESA et du flufénacet OXA. Elle juge le flufénacet OXA non pertinent pour la santé. Faute de données propres, elle raisonne par ressemblance avec l'ESA.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "Zu Flufenacet-Säure liegen keine toxikologischen Daten vor […] ein humantoxikologisch nicht relevanter Metabolit ist […] in Summe 6,7 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-02-04",
+   "date_fin": "",
+   "texte": "L'Anses se prononce sur le flufénacet ESA, l'autre métabolite, qu'elle classe « pertinent ». Sa réponse porte sur trois métabolites, et le flufénacet OXA n'en fait pas partie.",
+   "source": "Anses, avis du 4 février 2020, saisine 2018-SA-0134-b",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2018SA0134-b.pdf",
+   "citation": "métabolites de pesticides suivants : CGA 354742 du diméthachlore, flufénacet ESA et déséthyl-terbuméton",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-12-18",
+   "date_fin": "",
+   "texte": "Une instruction du ministère de la Santé fait entrer le tri « pertinent » ou « non pertinent » dans la pratique. Un métabolite que l'Anses n'a pas classé est tenu pour pertinent dans l'attente. Cette règle est générale : le texte ne nomme pas le flufénacet OXA.",
+   "source": "Instruction n° DGS/EA4/2020/177 du 18 décembre 2020 (copie diffusée par l'ARS Centre-Val de Loire)",
+   "url": "https://www.centre-val-de-loire.ars.sante.fr/media/72332/download",
+   "citation": "soit parce qu’ils ont été classés par l’Anses soit, par défaut, dans l’attente du classement",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-07",
+   "date_fin": "",
+   "texte": "L'ARS Grand Est range le flufénacet OXA dans sa catégorie « P », qui réunit les métabolites pertinents et ceux qui ne sont pas encore évalués.",
+   "source": "ARS Grand Est, eaux potables et pesticides, foire aux questions, version 4, juillet 2023",
+   "url": "https://www.grand-est.ars.sante.fr/media/97664/download",
+   "citation": "FLUFENACET OXA P […] P : métabolite pertinent ou non encore évalué",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2024-09-27",
+   "date_fin": "",
+   "texte": "L'agence européenne EFSA ne peut pas conclure sur la pertinence du flufénacet OXA dans les eaux souterraines : il manque des données sur ce que les consommateurs absorbent en tout.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "The groundwater relevance assessment for FOE oxalate, FOE sulfonic acid and trifluoroacetic acid could not be finalised",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-06-10",
+   "date_fin": "",
+   "texte": "L'autorisation du flufénacet n'est pas renouvelée. Les deux motifs concernent la molécule mère, jugée perturbateur endocrinien, et un autre métabolite, le TFA, qui peut atteindre les eaux souterraines.",
+   "source": "Règlement d'exécution (UE) 2025/910 du 20 mai 2025, considérants 9 et 10",
+   "url": "https://publications.europa.eu/resource/celex/32025R0910",
+   "citation": "satisfaisait aux critères pour être considéré comme un perturbateur endocrinien […] un risque que le métabolite «acide trifluoroacétique»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-12-10",
+   "date_fin": "",
+   "texte": "Date limite donnée aux États pour retirer les autorisations de tous les produits au flufénacet.",
+   "source": "Règlement d'exécution (UE) 2025/910 du 20 mai 2025, art. 4",
+   "url": "https://publications.europa.eu/resource/celex/32025R0910",
+   "citation": "au plus tard le 10 décembre 2025",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-12-10",
+   "date_fin": "2026-12-10",
+   "texte": "Délai accordé pour écouler les stocks de flufénacet : vente possible jusqu'au 10 juin 2026, utilisation jusqu'au 10 décembre 2026.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Retrait;0.6;L/ha;;;1;10/06/2026;10/12/2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-02-03",
+   "date_fin": "",
+   "texte": "Le ministère de l'agriculture retient une autre date : il écrit que le flufénacet est « interdit depuis le 10 juin 2025 », jour où le règlement européen est entré en vigueur.",
+   "source": "Assemblée nationale, réponse du ministère de l'agriculture à la question écrite n° 2153, JO du 3 février 2026",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE2153.pdf",
+   "citation": "Le flufénacet est donc interdit depuis le 10 juin 2025 avec",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-02-09",
+   "date_fin": "",
+   "texte": "L'Anses fixe pour la première fois une valeur sanitaire maximale pour le flufénacet OXA : 8,8 µg/L, la même que pour la molécule mère. C'est un repère de santé pour gérer un dépassement, pas une limite légale.",
+   "source": "La France Agricole, 13 février 2026, d'après l'avis de l'Anses mis en ligne le 9 février 2026",
+   "url": "https://www.lafranceagricole.fr/pollution/article/894687/l-anses-etablie-de-nouvelles-valeurs-sanitaires-pour-l-eau-potable-sur-plusieurs",
+   "citation": "Celle-ci est établie à 8,8 µg/l, tout comme pour le flufénacet, pour laquelle l’Anses a fait une mise à jour, et ces deux métabolites : le flufénacet OXA et flufénacet ESA",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2021",
+   "date_fin": "",
+   "texte": "En Allemagne, une étude de 2021 cite une valeur d'orientation de 1 µg/L pour le flufénacet OXA comme pour l'ESA. La liste officielle de mars 2026, relue pour cette fiche, ne nomme que l'ESA.",
+   "source": "Ulrich et al., Environmental Science and Pollution Research, 2021 : bassin de la Kielstau, nord de l'Allemagne (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8357661",
+   "citation": "1 μg L −1 for F-ESA/F-OA (UBA 2020b )",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₁H₁₂FNO₃",
+   "source": "Sandre, fiche du paramètre 6863 « Flufénacet OXA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6863.xml",
+   "citation": "C11H12FNO3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "225,22 g/mol",
+   "source": "PubChem (NIH, États-Unis), composé 16212222",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/16212222",
+   "citation": "225.22",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "201668-31-7",
+   "source": "Sandre, fiche du paramètre 6863 « Flufénacet OXA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6863.xml",
+   "citation": "201668-31-7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Autres noms",
+   "date": "",
+   "date_fin": "",
+   "texte": "Flufénacet oxalate, FOE oxalate ou M1 dans les dossiers européens.",
+   "source": "Sandre, fiche du paramètre 6863 « Flufénacet OXA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6863.xml",
+   "citation": "FOE oxalate […] Flufenacet oxalate (M1)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "PFAS ou non",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'EFSA ne le signale pas comme PFAS, alors qu'elle le fait pour la molécule mère et pour certains de ses autres métabolites. Le flufénacet OXA garde un atome de fluor, mais pas le groupe trifluorométhyle du flufénacet.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "some of its metabolites (those indicated with an * in Appendix D ) […] FOE oxalate, M01 [(4‐fluorophenyl)(propan‐2‐yl)amino](oxo)acetic acid",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au laboratoire, sa persistance dans le sol va de faible à modérée. Elle est plus courte que celle du TFA, un autre métabolite, jugée très élevée.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "which exhibited low to moderate, low to high and very high persistence, respectively",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très mobile dans le sol : l'eau de pluie peut l'entraîner vers les nappes.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "FOE sulfonic acid, FOE oxalate, FOE trifluoroethanesulfonic acid and trifluoroacetic acid all exhibited very high mobility",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Vers les nappes : calculs",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon les calculs européens, il dépasse 0,1 µg/L dans l'eau qui descend vers les nappes dans 4 situations sur 9, pour les traitements d'automne les plus dosés. Ce sont des calculs, pas des mesures.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "For metabolite FOE oxalate this situation was predicted for 4/9 FOCUS scenarios for autumn applications at 240 and 160 g/ha",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Rivières et nappes",
+   "date": "2015",
+   "date_fin": "2016",
+   "texte": "Dans un bassin agricole du nord de l'Allemagne, il a atteint 0,45 µg/L dans les eaux de drainage et de ruisseau, et 0,04 µg/L dans un puits peu profond. L'ESA y montait bien plus haut.",
+   "source": "Ulrich et al., Environmental Science and Pollution Research, 2021 : bassin de la Kielstau, nord de l'Allemagne (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8357661",
+   "citation": "0.45 μg F-OA L-1, and 4.67 μg F-ESA L-1 […] Flufenacet-OA … 0.04",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "En France, le ministère de la Santé lui attribue le classement en non-conformité d'une zone de distribution en 2024, soit 3 810 habitants.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2024 (décembre 2025)",
+   "url": "https://sante.gouv.fr/sites/sante-gouv/files/files-spip/pdf/bilan_qualite_pesticides_2024.pdf",
+   "citation": "Flufénacet OXA 1 0,023 3810 0,022",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-09-27",
+   "date_fin": "",
+   "texte": "L'EFSA juge peu probable que le flufénacet OXA abîme les gènes.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "Metabolite FOE oxalate (M01) is not a rat metabolite. It is unlikely to be genotoxic.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-09-27",
+   "date_fin": "",
+   "texte": "Chez l'animal, il est moins absorbé que la molécule mère et vite éliminé, sans être transformé.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "It is less bioavailable than the parent and it is rapidly excreted from rats/mammals without undergoing metabolic conversion",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-09-27",
+   "date_fin": "",
+   "texte": "L'EFSA juge peu probable qu'il soit plus toxique que la molécule mère. Faute de valeur propre, elle propose de lui appliquer la dose journalière admissible du flufénacet.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2024, 22(9):8997",
+   "url": "https://doi.org/10.2903/j.efsa.2024.8997",
+   "citation": "ADI for parent flufenacet might be used as it is considered unlikely to be of higher toxicity than flufenacet",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-06-10",
+   "date_fin": "",
+   "texte": "La molécule mère, le flufénacet, est considérée comme un perturbateur endocrinien, par son effet sur la thyroïde. Cette conclusion porte sur le désherbant, pas sur l'OXA.",
+   "source": "Règlement d'exécution (UE) 2025/910 du 20 mai 2025, considérant 9",
+   "url": "https://publications.europa.eu/resource/celex/32025R0910",
+   "citation": "considéré comme un perturbateur endocrinien pour l’homme et les organismes non ciblés en ce qui concerne la modalité T (thyroïde)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

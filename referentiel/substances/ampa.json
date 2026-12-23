@@ -1,0 +1,441 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "AMPA"
+ ],
+ "nom": "AMPA",
+ "autres_noms": [
+  "Acide aminométhylphosphonique"
+ ],
+ "le": "l'AMPA",
+ "du": "de l'AMPA",
+ "question_droit": "Le glyphosate, d'où vient l'AMPA, est-il interdit ?",
+ "titre": "AMPA dans l'eau du robinet : origine, seuil, carte",
+ "accroche": "Origine, seuil, reclassement de 2025",
+ "note_plus": "C'est une valeur indicative, pas une limite de qualité : l'Anses classe l'AMPA « non pertinent » depuis juin 2025.",
+ "voisines": [
+  [
+   "glyphosate",
+   "Glyphosate"
+  ],
+  [
+   "metolachlor-noa-413173",
+   "Métolachlore NOA 413173"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un métabolite, c'est-à-dire un produit de dégradation. C'est le principal résidu du glyphosate, un désherbant, dans le sol et dans l'eau. Son nom complet est acide aminométhylphosphonique.",
+   "source": "OMS, Environmental Health Criteria 159, 1994",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc159.htm",
+   "citation": "The major metabolite in soil and water is AMPA.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "De deux origines : le glyphosate, et les phosphonates, des additifs de lessives et d'eaux de refroidissement. En trouver dans l'eau ne prouve donc pas, à soi seul, un emploi de désherbant.",
+   "source": "RIVM (Pays-Bas), rapport 601501018 sur l'AMPA, 2003",
+   "url": "https://www.rivm.nl/bibliotheek/rapporten/601501018.pdf",
+   "citation": "One of the parent compounds is glyphosate, that is used as a herbicide. Other important parent compounds are phosphonates, ingredients of detergents and coolants.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2025-06",
+   "date_fin": "",
+   "texte": "L'AMPA est classé « non pertinent » en France depuis juin 2025. Il n'est donc plus jugé comme un pesticide dans l'eau du robinet : la limite de qualité des pesticides ne s'applique plus à lui.",
+   "source": "Eau et produits phytosanitaires en Auvergne-Rhône-Alpes, page « Glyphosate et métabolites », consultée le 23 décembre 2026 ; pour l'année du classement : ministère de la Santé, bilan des pesticides 2024",
+   "url": "https://eauetphyto-aura.fr/1506-2/",
+   "citation": "L’AMPA a été classé, en juin 2025, non pertinent pour les eaux destinées à la consommation humaine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère, le glyphosate, reste autorisée. Au 23 décembre 2026, des herbicides au glyphosate sont autorisés en France, tous réservés aux professionnels.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "glyphosate (Glyphosate) 360.0 g/L;Herbicide;Concentré soluble;AUTORISE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Désherbage agricole",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'AMPA n'a pas d'usage propre. La molécule mère, le glyphosate, sert surtout à désherber avant le semis.",
+   "source": "Commission européenne, page « Glyphosate », consultée le 23 décembre 2026",
+   "url": "https://food.ec.europa.eu/plants/pesticides/approval-active-substances-safeners-and-synergists/renewal-approval/glyphosate_en",
+   "citation": "are typically applied before crops are sown to control weeds",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Voies ferrées",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère sert aussi à désherber les voies, pour la sécurité de la circulation des trains.",
+   "source": "Commission européenne, page « Glyphosate », consultée le 23 décembre 2026",
+   "url": "https://food.ec.europa.eu/plants/pesticides/approval-active-substances-safeners-and-synergists/renewal-approval/glyphosate_en",
+   "citation": "may be used in non-cultivated areas such as railways to ensure the safety of the train traffic",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Lessives",
+   "date": "",
+   "date_fin": "",
+   "texte": "Seconde origine : des phosphonates ajoutés aux lessives contre le calcaire et pour stabiliser les agents de blanchiment. Certains donnent de l'AMPA en se dégradant.",
+   "source": "RIVM (Pays-Bas), rapport 601501018 sur l'AMPA, 2003",
+   "url": "https://www.rivm.nl/bibliotheek/rapporten/601501018.pdf",
+   "citation": "in household detergents is to prevent formation of calcium salts and to stabilise bleaching agents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Eaux de refroidissement",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des phosphonates empêchent aussi le tartre dans les circuits de refroidissement. L'un d'eux, l'ATMP, figure parmi les substances qui donnent de l'AMPA.",
+   "source": "RIVM (Pays-Bas), rapport 601501018 sur l'AMPA, 2003",
+   "url": "https://www.rivm.nl/bibliotheek/rapporten/601501018.pdf",
+   "citation": "Phosphonates in coolants are used to prevent scaling in cooling systems",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Nettoyage industriel",
+   "date": "",
+   "date_fin": "",
+   "texte": "En Allemagne, l'administration de l'eau cite aussi les eaux de chaudière et les nettoyants industriels et professionnels parmi les emplois des phosphonates qui peuvent former de l'AMPA.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "in Kesselspeisewässern sowie in industriellen und gewerblichen Reinigern eingesetzt werden",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Part de chaque origine",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Aux Pays-Bas, une estimation de 2003 attribuait au glyphosate environ 63 tonnes par an d'AMPA rejeté dans les rivières, et 7 tonnes aux phosphonates.",
+   "source": "RIVM (Pays-Bas), rapport 601501018 sur l'AMPA, 2003",
+   "url": "https://www.rivm.nl/bibliotheek/rapporten/601501018.pdf",
+   "citation": "about 7 ton of AMPA is emitted yearly to the surface water from the use of various phosphonates and about 63 ton/year is emitted to surface water from the use of glyphosate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-12-16",
+   "date_fin": "2033-12-15",
+   "texte": "L'autorisation du glyphosate, molécule mère, est renouvelée pour dix ans, jusqu'au 15 décembre 2033, comme herbicide seulement.",
+   "source": "Règlement d'exécution (UE) 2023/2660, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32023R2660",
+   "citation": "16 décembre 2023 […] 15 décembre 2033 […] Seules les utilisations en tant qu’herbicide peuvent être autorisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-16",
+   "date_fin": "",
+   "texte": "Le Tribunal de l'Union européenne rejette le recours de trois associations lié à ce renouvellement. L'autorisation du glyphosate reste en vigueur.",
+   "source": "Tribunal de l'UE, 16 décembre 2026, T-399/24, points 1 et 17 et dispositif",
+   "url": "https://publications.europa.eu/resource/celex/62024TJ0399",
+   "citation": "1) Le recours est rejeté.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2017-01-01",
+   "date_fin": "",
+   "texte": "Les personnes publiques, comme l'État et les communes, n'ont plus le droit d'utiliser la plupart des pesticides dans les espaces publics, dont le glyphosate. Des exceptions sont prévues par la loi.",
+   "source": "Ministère de l'agriculture, réponse à la question écrite n° 16361, JO du 6 août 2019 (art. L. 253-7 du code rural)",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE16361.pdf",
+   "citation": "vigueur le 1er janvier 2017 pour les personnes publiques",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-01-01",
+   "date_fin": "",
+   "texte": "La vente, l'utilisation et la détention de produits au glyphosate, molécule mère, sont interdites aux particuliers.",
+   "source": "Ministère de l'agriculture, réponse à la question écrite n° 16361, JO du 6 août 2019 (art. L. 253-7 du code rural)",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE16361.pdf",
+   "citation": "Depuis le 1er janvier 2019, la mise sur le marché, la délivrance, l'utilisation et la détention des produits",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-12-18",
+   "date_fin": "",
+   "texte": "Une instruction du ministère de la Santé fait entrer le tri « pertinent » ou « non pertinent » dans la pratique. Jusque-là, tous les métabolites étaient comptés comme pertinents. Elle cite l'AMPA parmi ceux qui dépassent la limite des pesticides.",
+   "source": "Instruction n° DGS/EA4/2020/177 du 18 décembre 2020 (copie diffusée par l'ARS Centre-Val de Loire)",
+   "url": "https://www.centre-val-de-loire.ars.sante.fr/media/72332/download",
+   "citation": "déséthylterbuméton, l’AMPA, et le desméthylnorflurazon […] Jusqu’à présent, tous les métabolites de pesticides étaient considérés par défaut comme pertinents dans les EDCH",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-01-26",
+   "date_fin": "",
+   "texte": "L'Anses annonce un avis à venir sur l'AMPA : son classement et sa valeur sanitaire maximale, un repère de santé qui sert à gérer un dépassement.",
+   "source": "Anses, avis 2021-SA-0020-b du 26 janvier 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "la détermination de VMAX ainsi que la pertinence dans les EDCH du métabolite de pesticide acide aminométhylphosphonique (AMPA)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Un arrêté inscrit 0,9 µg/L comme « valeur indicative » pour chaque métabolite non pertinent. Ce n'est pas une limite de qualité. L'AMPA n'en relève que depuis son classement de 2025.",
+   "source": "Arrêté du 11 janvier 2007 modifié par l'arrêté du 30 décembre 2022, annexe I, partie III (texte consolidé, AIDA-Ineris)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Métabolites de pesticides non pertinents (1) , par substance individuelle 0,9 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-06",
+   "date_fin": "",
+   "texte": "L'Anses classe l'AMPA « non pertinent » pour l'eau du robinet. Il est jugé séparément du glyphosate, qui reste un pesticide soumis à la limite de qualité.",
+   "source": "Eau et produits phytosanitaires en Auvergne-Rhône-Alpes, page « Glyphosate et métabolites », consultée le 23 décembre 2026 ; pour l'année du classement : ministère de la Santé, bilan des pesticides 2024",
+   "url": "https://eauetphyto-aura.fr/1506-2/",
+   "citation": "L’AMPA a été classé, en juin 2025, non pertinent pour les eaux destinées à la consommation humaine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-07-27",
+   "date_fin": "",
+   "texte": "Pour juger l'état des rivières, un arrêté fixe à 452 µg/L la norme de l'AMPA en moyenne annuelle. Elle protège la vie aquatique et ne s'applique pas à l'eau du robinet.",
+   "source": "Arrêté du 27 juillet 2018, JO du 30 août 2018 ; valeur inchangée dans le texte consolidé, base AIDA",
+   "url": "https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/am_27_07_18_methodes.pdf",
+   "citation": "1907 AMPA X X X X X X X X 452",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-12-01",
+   "date_fin": "",
+   "texte": "Le Danemark range aussi l'AMPA parmi les produits de dégradation « non pertinents » dans son arrêté sur l'eau potable.",
+   "source": "Danemark, arrêté BEK n° 1272 du 31 octobre 2025, annexe 2 et article 48 (texte danois)",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Nedbrydningsprodukter - Ikkerelevante […] AMPA (Aminomethylphosphorsyre) […] træder i kraft den 1. december 2025",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "Une directive fixe une norme européenne des métabolites non pertinents dans les nappes, sans nommer l'AMPA : 1 µg/L chacun par défaut, 5 µg/L au plus si l'État le justifie. Elle prend effet le 22 décembre 2027 et ne vise pas l'eau du robinet.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026 (JO L, 20.4.2026), annexe I modifiée de la directive 2006/118/CE",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj/fra",
+   "citation": "substances numérotées de 3 à 8 à l’annexe I de la présente directive prennent effet à compter du 22 décembre 2027 […] norme de qualité par défaut de 1 μg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "CH₆NO₃P",
+   "source": "INERIS, portail Substances chimiques, fiche AMPA",
+   "url": "https://substances.ineris.fr/substance/1066-51-9",
+   "citation": "CH6NO3P",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "111,04 g/mol",
+   "source": "INERIS, portail Substances chimiques, fiche AMPA",
+   "url": "https://substances.ineris.fr/substance/1066-51-9",
+   "citation": "111.04 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très soluble dans l'eau, comme le glyphosate. La source ne donne pas de valeur chiffrée.",
+   "source": "OMS, Environmental Health Criteria 159, 1994",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc159.htm",
+   "citation": "polarity, and are therefore highly water soluble",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log Kow)",
+   "date": "",
+   "date_fin": "",
+   "texte": "−2,17 : la substance va dans l'eau, très peu dans les graisses.",
+   "source": "INERIS, portail Substances chimiques, fiche AMPA",
+   "url": "https://substances.ineris.fr/substance/1066-51-9",
+   "citation": "Coefficient de partage octanol/eau (Log Kow) -2.17",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "1066-51-9. À ne pas confondre avec une autre molécule appelée elle aussi AMPA (CAS 74341-63-2), qui agit sur un récepteur du cerveau et porte le même sigle.",
+   "source": "Département de la santé du Minnesota (États-Unis), valeurs repères pour l'AMPA dans l'eau",
+   "url": "https://www.health.mn.gov/communities/environment/risk/docs/guidance/gw/ampasumm.pdf",
+   "citation": "AMPA (CAS# 1066-51-9), the glyphosate metabolite/degradate, is not to be confused with AMPA, the neurotoxic agent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, sa persistance va de modérée à très élevée en laboratoire. Elle est plus forte que celle du glyphosate. Les essais en plein champ n'ont pas permis de la chiffrer de façon fiable.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2023, 21(7):8164",
+   "url": "https://doi.org/10.2903/j.efsa.2023.8164",
+   "citation": "metabolite AMPA (max. 42% AR), which exhibited moderate to very high persistence […] reliable AMPA dissipation rates could not be estimated from the available field studies",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se fixe aux particules du sol : l'EFSA le classe entre faiblement mobile et immobile.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2023, 21(7):8164",
+   "url": "https://doi.org/10.2903/j.efsa.2023.8164",
+   "citation": "Glyphosate and AMPA both exhibited characteristics between having low mobility and being immobile in soil.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Transport vers les rivières",
+   "date": "",
+   "date_fin": "",
+   "texte": "Fixé aux particules fines, il est peu entraîné vers les nappes. Il rejoint surtout les rivières quand la pluie ruisselle et emporte la terre.",
+   "source": "Eau et produits phytosanitaires en Auvergne-Rhône-Alpes, page « Glyphosate et métabolites », consultée le 23 décembre 2026",
+   "url": "https://eauetphyto-aura.fr/1506-2/",
+   "citation": "entraînées avec les particules fines présentes dans les ruissellements de surface",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux usées",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "Dans les rivières européennes, le glyphosate et l'AMPA varient au fil de l'année comme les traceurs d'eaux usées. Des chercheurs y voient le signe d'une origine urbaine importante, encore discutée.",
+   "source": "Schwientek et coll., Water Research, 2024 (résumé, Europe PMC)",
+   "url": "https://doi.org/10.1016/j.watres.2024.122140",
+   "citation": "correlating with patterns of wastewater markers such as pharmaceuticals",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumulerait peu dans les organismes aquatiques. Cette conclusion repose sur une seule valeur, calculée par un modèle et non mesurée.",
+   "source": "INERIS, portail Substances chimiques, fiche AMPA",
+   "url": "https://substances.ineris.fr/substance/1066-51-9",
+   "citation": "Ce résultat suggère que la bioconcentration de l'AMPA chez les organismes aquatiques est faible.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-07-06",
+   "date_fin": "",
+   "texte": "L'Autorité européenne de sécurité des aliments (EFSA) juge peu probable que l'AMPA abîme les gènes.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2023, 21(7):8164",
+   "url": "https://doi.org/10.2903/j.efsa.2023.8164",
+   "citation": "The metabolites AMPA, N‐methyl AMPA and N‐acetyl AMPA were concluded as unlikely to be genotoxic",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-07-06",
+   "date_fin": "",
+   "texte": "L'EFSA applique à l'AMPA la dose journalière admissible du glyphosate : 0,5 mg par kilo de poids et par jour. C'est la quantité qu'on peut avaler chaque jour, toute la vie, sans effet attendu.",
+   "source": "EFSA, conclusions de l'examen par les pairs, EFSA Journal 2023, 21(7):8164",
+   "url": "https://doi.org/10.2903/j.efsa.2023.8164",
+   "citation": "The acceptable daily intake (ADI) is 0.5 mg/kg bw per day […] similar qualitative and quantitative toxicological profile to glyphosate and the TRVs of glyphosate were concluded as applicable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Les experts de la FAO et de l'OMS retiennent une dose admissible plus haute, de 0 à 1 mg par kilo de poids et par jour. Elle vaut pour le glyphosate, l'AMPA et deux autres résidus additionnés.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), monographies toxicologiques 2016",
+   "url": "https://inchem.org/documents/jmpr/jmpmono/v2016pr01.pdf",
+   "citation": "The Meeting reaffirmed the group ADI for the sum of glyphosate, AMPA, N-acetyl- glyphosate and N-acetyl-AMPA of 0–1 mg/kg bw",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Les mêmes experts jugent peu probable que l'AMPA avalé abîme les gènes. Les essais sur cellules sont partagés : certains positifs, d'autres négatifs.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), monographies toxicologiques 2016",
+   "url": "https://inchem.org/documents/jmpr/jmpmono/v2016pr01.pdf",
+   "citation": "The Meeting concluded that AMPA is unlikely to be genotoxic in vivo by the oral route. […] results were reported in studies of chromosome aberrations and DNA damage for AMPA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS n'a pas fixé de valeur guide pour l'AMPA dans l'eau : elle juge les teneurs habituelles très inférieures à celles qui poseraient un problème de santé. Son calcul donne un repère de 0,9 mg/L, pour l'AMPA seul ou avec le glyphosate.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche « Glyphosate and AMPA » (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/glyphosate-and-ampa-fact-sheet-2022.pdf",
+   "citation": "A health-based value of 0.9 mg/l can be derived […] the establishment of a formal guideline value for glyphosate and AMPA is not deemed necessary",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2015-03",
+   "date_fin": "",
+   "texte": "Le CIRC classe la molécule mère, le glyphosate, « probablement cancérogène pour l'être humain » (groupe 2A). Ce classement ne porte pas sur l'AMPA. Il décrit un danger, pas une probabilité selon la dose.",
+   "source": "CIRC, questions-réponses sur le glyphosate, 1er mars 2016",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2018/11/QA_Glyphosate.pdf",
+   "citation": "In March 2015, IARC classified glyphosate as “probably carcinogenic to humans” (Group 2A).",
+   "fiabilite": "verifie"
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Antimoine"
+ ],
+ "nom": "Antimoine",
+ "autres_noms": [
+  "Sb"
+ ],
+ "le": "l'antimoine",
+ "du": "de l'antimoine",
+ "question_droit": "L'antimoine est-il interdit dans les plastiques ?",
+ "titre": "Antimoine dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Plomberie, plastique, limite",
+ "voisines": [
+  [
+   "arsenic",
+   "Arsenic"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "nickel",
+   "Nickel"
+  ],
+  [
+   "selenium",
+   "Sélénium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'antimoine est un élément naturel gris argenté, proche des métaux. On le trouve surtout dans un minerai appelé stibine, et il est assez peu abondant.",
+   "source": "INERIS, Données technico-économiques sur l'antimoine et ses principaux composés, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-36-0%20--%20Antimoine%20--%20FTE.pdf",
+   "citation": "métalloïde ubiquitaire que l’on trouve généralement sous forme minérale de stibine (Sb2S3) dans la nature en relative faible abondance",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, sa source la plus courante semble être la plomberie : tuyaux et raccords en métal, selon l'OMS. Il peut aussi venir des roches ou de l'industrie.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Antimoine (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/antimony-fact-sheet-2022.pdf",
+   "citation": "the most common source of antimony in drinking-water appears to be dissolution from metal plumbing and fittings",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé, mais encadré. Le trioxyde d'antimoine peut servir à fabriquer des plastiques alimentaires. L'Union européenne limite ce qui passe dans l'aliment à 0,04 mg d'antimoine par kilo.",
+   "source": "Règlement (UE) n° 10/2011, annexes I et II, texte consolidé au 18 novembre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0010-20261118",
+   "citation": "trioxyde d’antimoine oui non non […] Antimoine non 0,04",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Retardateur de flamme",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est son usage principal, environ 45 à 60 % du total. Il aide des plastiques et des textiles à résister au feu.",
+   "source": "INERIS, Données technico-économiques sur l'antimoine et ses principaux composés, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-36-0%20--%20Antimoine%20--%20FTE.pdf",
+   "citation": "Il est principalement utilisé en tant que retardateur de flamme (≈45-60%) dans l’industrie plastique et textile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Batteries",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il durcit le plomb des batteries dites plomb-acide. Cela représentait environ 30 % des usages en 2018, une part en déclin.",
+   "source": "INERIS, Données technico-économiques sur l'antimoine et ses principaux composés, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-36-0%20--%20Antimoine%20--%20FTE.pdf",
+   "citation": "On le retrouve aussi en grande partie (≈30%) dans les batteries Plomb-acide bien qu’il s’agisse d’un usage en déclin",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bouteilles en plastique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un composé de l'antimoine sert à accélérer la fabrication du PET, le plastique de nombreuses bouteilles et de fibres textiles.",
+   "source": "INRS, fiche toxicologique n° 198, Trioxyde de diantimoine, édition juin 2017",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_198-1.pdf",
+   "citation": "catalyseur chimique de plastiques dans la fabrication du polyéthylène téréphtalate (PET)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Munitions et alliages",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il rend d'autres métaux plus durables. On le trouve dans des munitions, des soudures, des tôles et des tuyaux.",
+   "source": "INERIS, Données technico-économiques sur l'antimoine et ses principaux composés, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-36-0%20--%20Antimoine%20--%20FTE.pdf",
+   "citation": "batteries plomb-acide et dans une moindre mesure dans les munitions, tôles, tuyaux",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Verre, céramique et peinture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à rendre opaques ou à colorer des verres, des céramiques et des émaux. Il sert aussi de pigment dans des peintures.",
+   "source": "INRS, fiche toxicologique n° 198, Trioxyde de diantimoine, édition juin 2017",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_198-1.pdf",
+   "citation": "opacifiant et/ou pigment pour verres, céramiques et émaux",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des médicaments à base d'antimoine soignent certaines maladies dues à des parasites, comme la leishmaniose.",
+   "source": "CIRC, questions et réponses sur le volume 131 des monographies, 7 avril 2022",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2022/04/Mono-131-QA.pdf",
+   "citation": "Pentavalent antimony is used mainly in antileishmanial drugs",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La première directive sur l'eau potable fixe une concentration maximale de 10 µg/L. Les États ont cinq ans pour s'y conformer.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau D, JO L 229 du 30.8.1980 (version anglaise)",
+   "url": "https://publications.europa.eu/resource/celex/31980L0778",
+   "citation": "52 Antimony Sb µg/1 10",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe la teneur maximale en antimoine de l'eau destinée à la consommation humaine à 10 µg/L.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Antimoine : 10 µg/l (Sb).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "Une nouvelle directive abaisse la valeur à 5 µg/L.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Antimony 5,0 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Les limites de la directive européenne de 1998, reprises par un décret de 2001, deviennent applicables en France.",
+   "source": "Assemblée nationale, réponse du gouvernement à la question écrite n° 10298, JO du 14 avril 2003",
+   "url": "https://questions.assemblee-nationale.fr/q12/12-10298QE.htm",
+   "citation": "nickel de l'eau potable applicable à partir du 25 décembre 2003 […] pour les paramètres arsenic, antimoine, nickel et sélénium des limites de qualité identiques à celles établies par la directive",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-05-16",
+   "date_fin": "",
+   "texte": "Les eaux minérales naturelles reçoivent leur propre plafond : 5 µg/L d'antimoine.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, annexe I, JO L 126 du 22.5.2003 (legislation.gov.uk)",
+   "url": "https://legislation.gov.uk/eudr/2003/40/pdfs/eudr_20030040_adopted_en.pdf",
+   "citation": "Antimony 0,0050",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-02-01",
+   "date_fin": "",
+   "texte": "L'OMS avait recommandé de relever la valeur européenne de 5 à 20 µg/L. La Commission propose alors de garder la valeur la plus stricte.",
+   "source": "Commission européenne, proposition de directive COM(2017) 753, exposé des motifs, 1er février 2018",
+   "url": "https://publications.europa.eu/resource/celex/52017PC0753",
+   "citation": "relèvement de 5 à 20 μg/l […] Par conséquent, les valeurs initiales, plus strictes, ont été maintenues dans l’annexe I de la directive",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive finalement adoptée relève la valeur à 10 µg/L. Les États devaient l'appliquer au plus tard le 12 janvier 2023.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I et article 24 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "Antimony 10 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La limite de qualité dans l'eau du robinet est fixée à 10 µg/L par l'arrêté du 30 décembre 2022.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Antimoine 10 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-11-04",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes souterraines, la valeur de référence reste de 5 µg/L.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "1376 7440-36-0 Antimoine 5 (1) µg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 20 µg/L, issue d'une évaluation de 2003.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Antimoine (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/antimony-fact-sheet-2022.pdf",
+   "citation": "Guideline value 0.02 mg/l (20",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les États-Unis appliquent une limite plus basse, de 0,006 mg/L, soit 6 µg/L.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Antimony 0.006 0.006",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sb",
+   "source": "PubChem (NIH), élément 51",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/51/JSON",
+   "citation": "\"Sb\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "51",
+   "source": "PubChem (NIH), élément 51",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/51/JSON",
+   "citation": "\"RecordNumber\": 51",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-36-0",
+   "source": "INERIS, Données technico-économiques sur l'antimoine et ses principaux composés, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-36-0%20--%20Antimoine%20--%20FTE.pdf",
+   "citation": "numéro CAS 7440-36-0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "121,76 g/mol",
+   "source": "PubChem (NIH), élément 51",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/51/JSON",
+   "citation": "\"121.760\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité du trioxyde",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très faible : environ 20 mg/L à 20 °C pour le trioxyde d'antimoine, la forme la plus utilisée.",
+   "source": "INRS, fiche toxicologique n° 198, Trioxyde de diantimoine, édition juin 2017",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_198-1.pdf",
+   "citation": "très faiblement soluble dans l'eau (de l'ordre de 20 mg/L à 20 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Certaines roches en apportent à l'eau. Dans les Alpes, le BRGM décrit une teneur naturelle élevée à Belledonne et dans le Beaufortain, avec un niveau de confiance élevé.",
+   "source": "BRGM, rapport RP-54663-FR, fond géochimique du bassin Rhône-Méditerranée et Corse, 2006",
+   "url": "https://www.documentation.eauetbiodiversite.fr/fr/notice/file/79384",
+   "citation": "Pour le Massif de Belledonne et le Beaufortain un fond géochimique en arsenic et en antimoine a été identifié avec un niveau de confiance élevé",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part humaine",
+   "date": "",
+   "date_fin": "",
+   "texte": "La plupart des rejets viennent d'activités humaines et passent par l'air : mines, métallurgie, charbon, freins des véhicules, incinération des déchets.",
+   "source": "INERIS, Données technico-économiques sur l'antimoine et ses principaux composés, 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/7440-36-0%20--%20Antimoine%20--%20FTE.pdf",
+   "citation": "La plupart des rejets dans l’environnement sont majoritairement atmosphériques et d’origine anthropogénique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Passage depuis les bouteilles",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'eau de certaines bouteilles en plastique peut contenir un peu plus d'antimoine. Selon l'agence américaine ATSDR, on ne connaît pas d'effet sur la santé à ces niveaux.",
+   "source": "ATSDR (États-Unis), ToxFAQs, Antimony, consulté le 23 décembre 2026",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=331&toxid=58",
+   "citation": "Drinking water from some plastic water bottles may contain higher levels of antimony, but these levels are not known to cause health effects.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'antimoine est un élément chimique : il ne se dégrade pas, il change seulement de forme.",
+   "source": "INERIS, portail Substances chimiques, fiche Antimoine, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-36-0",
+   "citation": "L'antimoine, en tant qu'élément chimique, ne peut pas être dégradé.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les spécialistes ne sont pas d'accord. Certains le jugent très mobile dans les sols, d'autres très modérément.",
+   "source": "INERIS, portail Substances chimiques, fiche Antimoine, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-36-0",
+   "citation": "Ces mêmes auteurs sont en revanche d’avis partagés sur la plus ou moins grande mobilité de l’antimoine dans les sols",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le trioxyde d'antimoine est classé cancérogène suspecté (catégorie 2).",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, texte consolidé au 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "trioxyde d'antimoine 215-175-0 1309-64-4 Carc. 2 H351",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "L'antimoine trivalent, une des deux formes chimiques courantes, est classé probablement cancérogène pour l'homme (groupe 2A). Les indices chez l'humain portent sur le poumon.",
+   "source": "CIRC, questions et réponses sur le volume 131 des monographies, 7 avril 2022",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2022/04/Mono-131-QA.pdf",
+   "citation": "Trivalent antimony was classified as probably carcinogenic to humans (Group 2A) on the basis of limited evidence for cancer in humans (for cancer of the lung)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "L'autre forme, l'antimoine pentavalent, est inclassable (groupe 3), faute de données suffisantes.",
+   "source": "CIRC, questions et réponses sur le volume 131 des monographies, 7 avril 2022",
+   "url": "https://www.iarc.who.int/wp-content/uploads/2022/04/Mono-131-QA.pdf",
+   "citation": "Pentavalent antimony was not classifiable as to its carcinogenicity to humans (Group 3)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS n'a pas de données indiquant un effet cancérogène de l'antimoine avalé. Les indices viennent de composés inhalés.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Antimoine (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/antimony-fact-sheet-2022.pdf",
+   "citation": "some evidence for the carcinogenicity of certain antimony compounds by inhalation, there are no data to indicate carcinogenicity by the oral route",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "La forme de l'antimoine change sa toxicité. Celui que libèrent les matériaux dans l'eau serait surtout pentavalent, la forme la moins toxique, selon l'OMS.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Antimoine (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/antimony-fact-sheet-2022.pdf",
+   "citation": "form of the antimony(V) oxo-anion, which is the less toxic form",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS fixe un repère de santé : 6 µg par kilo de poids corporel et par jour. Il vient d'une étude sur des rats, qui mangeaient et grossissaient moins.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Antimoine (évaluation de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/antimony-fact-sheet-2022.pdf",
+   "citation": "body weight, based on a NOAEL of 6.0 mg/kg body weight per day for decreased body weight gain and reduced food and water intake",
+   "fiabilite": "verifie"
+  }
+ ]
+}

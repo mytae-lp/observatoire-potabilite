@@ -1,0 +1,432 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chlorures"
+ ],
+ "nom": "Chlorures",
+ "autres_noms": [
+  "Ion chlorure",
+  "Cl⁻"
+ ],
+ "le": "les chlorures",
+ "du": "des chlorures",
+ "question_droit": "Les chlorures sont-ils interdits dans l'eau ?",
+ "titre": "Chlorures dans l'eau du robinet : origine, goût et carte",
+ "accroche": "Sel, goût salé, référence de qualité",
+ "titre_molecule": "L'ion chlorure : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "note_plus": "Cette valeur est une référence de qualité, pas une limite sanitaire : le texte français l'accompagne de la seule note « Les eaux ne doivent pas être corrosives », et l'OMS ne propose pas de valeur guide fondée sur la santé.",
+ "voisines": [
+  [
+   "sodium",
+   "Sodium"
+  ],
+  [
+   "sulfates",
+   "Sulfates"
+  ],
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "magnesium",
+   "Magnésium"
+  ],
+  [
+   "potassium",
+   "Potassium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorure est la forme que prend l'élément chlore dans les sels. On le trouve dans la nature lié au sodium (le sel de cuisine), au potassium ou au calcium.",
+   "source": "OMS, Chloride in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chloride.pdf",
+   "citation": "Chlorides are widely distributed in nature as salts of sodium (NaCl), potassium (KCl), and calcium (CaCl2).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les chlorures de l'eau viennent de sources naturelles, des eaux usées, de rejets industriels, du sel de déneigement emporté par la pluie et des entrées d'eau de mer dans les nappes.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Chloride (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/chloride-fact-sheet-2022.pdf",
+   "citation": "Chloride in drinking-water originates from natural sources, sewage and industrial effluents, urban runoff containing de-icing salt and saline intrusion.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "À ne pas confondre : le chlore",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlore est le désinfectant ajouté à l'eau potable et aux piscines. Dans l'eau, il se transforme en acide hypochloreux et en hypochlorites : ce n'est pas l'ion chlorure du sel.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Chloride (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/chloride-fact-sheet-2022.pdf",
+   "citation": "In water, chlorine reacts to form hypochlorous acid and hypochlorites.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "À ne pas confondre : les chlorites",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les chlorites contiennent aussi de l'oxygène et peuvent naître de certaines désinfections de l'eau. Le droit français les suit à part, avec leur propre limite de qualité.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "lorsqu'une méthode de désinfection des eaux destinées à la consommation humaine qui génère des chlorites est utilisée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Ni interdits, ni soumis à une limite sanitaire dans l'eau du robinet : les chlorures y ont une référence de qualité. Le texte l'accompagne d'une seule note : « Les eaux ne doivent pas être corrosives ».",
+   "source": "Arrêté du 30 décembre 2022, JO du 31 décembre 2022 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/40771",
+   "citation": "Chlorures 250 mg/ L Les eaux ne doivent pas être corrosives.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sel ajouté par l'industrie, à table ou pour conserver les aliments est la première source de chlorure de l'alimentation occidentale.",
+   "source": "EFSA, valeurs nutritionnelles de référence pour le chlorure, EFSA Journal 2019;17(9):5779",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/",
+   "citation": "Sodium chloride added during industrial food processing, discretionary use or food preservation is the major source of dietary chloride in Western diets.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorure de sodium sert à fabriquer de la soude, du chlore, du chlorite de sodium et de l'hypochlorite de sodium.",
+   "source": "OMS, Chloride in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chloride.pdf",
+   "citation": "Sodium chloride is widely used in the production of industrial chemicals such as caustic soda, chlorine, sodium chlorite, and sodium hypochlorite.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Routes en hiver",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "En France, le chlorure de sodium représente plus de 99,5 % des produits solides de déneigement. Le Cerema compte en moyenne 750 kg de sel par kilomètre de route et par an.",
+   "source": "Cerema, Impact du sel sur l'environnement, Journées techniques route, 2024",
+   "url": "https://jtr.univ-gustave-eiffel.fr/fileadmin/contributeurs/JTR/Annee_2024/presentations/S6_2-Phillipe_Impact-sel-environnement.pdf",
+   "citation": "routier utilisation par an de 750kg/km en moyenne",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorure de potassium sert à produire des engrais.",
+   "source": "OMS, Chloride in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chloride.pdf",
+   "citation": "Potassium chloride is used in the production of fertilizers",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorure de sodium à 0,9 % est une solution pour perfusion. Elle sert notamment à traiter la déshydratation et à diluer d'autres médicaments.",
+   "source": "Base de données publique des médicaments, chlorure de sodium 0,9 %, solution pour perfusion",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62669247/extrait",
+   "citation": "Rééquilibration ionique par apport de chlorure et de sodium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La directive de 1980 donne aux chlorures un simple niveau guide de 25 mg/L, sans concentration maximale. Elle note que des effets pourraient apparaître au-dessus d'environ 200 mg/L.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau B (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1980/778/pdfs/eudr_19800778_adopted_en.pdf",
+   "citation": "Approximate concentration above which…effects might occur: 200 mg/1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret du 3 janvier 1989, dans sa version modifiée, impose au plus 200 mg/L de chlorures dans l'eau du robinet. Le décret du 20 décembre 2001 l'a abrogé.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-1, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Pour les substances suivantes, les valeurs des concentrations doivent être inférieures ou égales aux valeurs indiquées ci-après : Chlorures : \"200 mg/l (Cl)\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive de 1998 classe les chlorures parmi les paramètres indicateurs, à 250 mg/L. Sa note précise que l'eau ne doit pas être agressive.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie C (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Chloride 250 mg/l Note 1…Note 1: The water should not be aggressive.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret du 20 décembre 2001 crée les références de qualité, distinctes des limites. Ce sont des valeurs indicatives, pour suivre les installations d'eau et évaluer les risques pour la santé.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (copie FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "satisfaire à des références de qualité, valeurs indicatives établies à des fins de suivi des installations de production et de distribution d'eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-06-18",
+   "date_fin": "",
+   "texte": "Une eau minérale naturelle peut porter la mention « chlorurée » si elle contient plus de 200 mg/L de chlorures.",
+   "source": "Directive 2009/54/CE du 18 juin 2009, annexe III (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2009/54/data.html",
+   "citation": "Contains chloride Chloride content greater than 200 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive de 2020 garde 250 mg/L, comme paramètre indicateur. La note change de mot : l'eau ne doit pas être « corrosive », et non plus « agressive ».",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "Chloride 250 mg/l The water should not be corrosive.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Les valeurs des paramètres indicateurs servent à la surveillance et au déclenchement d'éventuelles mesures.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "the values shall be set only for monitoring purposes and for the sake of ensuring that the requirements set out in Article 14 are met",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Pour l'eau brute, avant traitement, les chlorures ont une limite de qualité de 200 mg/L. Elle est plus basse que la référence de 250 mg/L fixée au robinet.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Chlorures 200 mg/ L Chrome total 50 µg/ L",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes, la valeur seuil nationale est de 250 mg/L. Une autre valeur est à définir localement si la géologie apporte des chlorures ou si la nappe est sous influence marine.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "à définir localement pour les nappes dont le contexte géologique influence ce paramètre ou pour les nappes sous influence marine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'OMS ne propose pas de valeur guide fondée sur la santé pour les chlorures : ils ne posent pas de problème de santé aux teneurs trouvées dans l'eau de boisson.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Chloride (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/chloride-fact-sheet-2022.pdf",
+   "citation": "No health-based guideline value is proposed for chloride in drinking-water.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, l'agence de l'environnement (EPA) range les chlorures dans ses normes secondaires, à 250 mg/L, pour leur goût salé.",
+   "source": "EPA (États-Unis), Secondary Drinking Water Standards",
+   "url": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals",
+   "citation": "Chloride 250 mg/L salty taste",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "Cl⁻ (ion chlorure)",
+   "source": "EFSA, valeurs nutritionnelles de référence pour le chlorure, EFSA Journal 2019;17(9):5779",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/",
+   "citation": "is the predominant anion in intracellular fluid and one of the most important extracellular anions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "35,45 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Chloride, CID 312",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/312/JSON",
+   "citation": "35.45",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "16887-00-6, pour l'ion chlorure. Ses sels ont chacun leur propre numéro.",
+   "source": "PubChem (NIH), fiche Chloride, CID 312",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/312/JSON",
+   "citation": "16887-00-6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle dépend du sel. À froid, un litre d'eau dissout 357 g de chlorure de sodium et 745 g de chlorure de calcium.",
+   "source": "OMS, Chloride in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chloride.pdf",
+   "citation": "357 391…745 1590",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Des roches à la nappe",
+   "date": "",
+   "date_fin": "",
+   "texte": "En s'altérant, les roches libèrent des chlorures dans les sols et dans l'eau. L'ion chlorure est très mobile : l'eau l'emporte jusqu'aux bassins fermés ou à la mer.",
+   "source": "OMS, Chloride in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chloride.pdf",
+   "citation": "Chlorides are leached from various rocks into soil and water by weathering. The chloride ion is highly mobile and is transported to closed basins or oceans.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Près de la mer",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Sur le littoral, l'eau de mer peut entrer dans les nappes. C'est un phénomène naturel, que les pompages peuvent amplifier. Les chlorures servent à le suivre, car le sel domine dans l'eau de mer.",
+   "source": "Onema et BRGM, Quels outils pour caractériser l'intrusion saline, 2013 (OFB)",
+   "url": "https://ofb.gouv.fr/sites/ofb-gouv-fr/files/pdf/2013_B004.pdf",
+   "citation": "La mesure régulière des chlorures (le chlorure de sodium étant le sel majoritaire de l'eau de mer)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part humaine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sel de déneigement, les engrais minéraux, les décharges, les fosses septiques, les élevages, les rejets industriels et l'irrigation apportent aussi des chlorures.",
+   "source": "OMS, Chloride in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chloride.pdf",
+   "citation": "run-off containing road de-icing salts, the use of inorganic fertilizers, landfill leachates, septic",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Sel des routes",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "En Suisse, plus de 15 % des stations de mesure des nappes en zone urbanisée dépassent 40 mg/L de chlorure, contre 4 % dans tout le pays. L'office de l'environnement l'attribue au sel d'épandage des chaussées.",
+   "source": "Office fédéral de l'environnement (Suisse), Éléments majeurs dans les eaux souterraines",
+   "url": "https://www.bafu.admin.ch/fr/elements-majeurs-dans-les-eaux-souterraines",
+   "citation": "elles résultent de l’infiltration des eaux de chaussées contenant du sel d’épandage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs dans les eaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon l'OMS, les eaux non polluées contiennent souvent moins de 10 mg/L de chlorures, et parfois moins de 1 mg/L.",
+   "source": "OMS, Chloride in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chloride.pdf",
+   "citation": "Chloride levels in unpolluted waters are often below 10 mg/litre and sometimes below 1 mg/litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "Selon l'OMS, aucune toxicité du chlorure n'a été observée chez l'homme, sauf quand le corps élimine mal le sel, comme dans l'insuffisance cardiaque congestive.",
+   "source": "OMS, Chloride in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chloride.pdf",
+   "citation": "Chloride toxicity has not been observed in humans except in the special case of impaired sodium chloride metabolism",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'hypertension associée à la consommation de sel semble liée au sodium plutôt qu'au chlorure, d'après l'OMS.",
+   "source": "OMS, Chloride in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chloride.pdf",
+   "citation": "hypertension associated with sodium chloride intake appears to be related to the sodium rather than the chloride ion",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-09",
+   "date_fin": "",
+   "texte": "L'EFSA nuance ce point : des travaux suggèrent que la hausse de tension due au sel suppose la présence du sodium et du chlorure ensemble.",
+   "source": "EFSA, valeurs nutritionnelles de référence pour le sodium, EFSA Journal 2019;17(9):5778",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009309/",
+   "citation": "relies on the concomitant presence of both sodium and chloride",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-09",
+   "date_fin": "",
+   "texte": "Le chlorure est utile au corps : il participe à l'équilibre de l'eau et de l'acidité, aux muscles et aux nerfs. L'EFSA juge sûr et suffisant un apport total de 3,1 g par jour pour un adulte, surtout par les aliments.",
+   "source": "EFSA, valeurs nutritionnelles de référence pour le chlorure, EFSA Journal 2019;17(9):5779",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009052/",
+   "citation": "3.1 g/day for adults including pregnant and lactating women",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "Le goût devient perceptible au-dessus d'environ 250 mg/L, selon le sel en cause. Trop de chlorures accélère aussi la corrosion des tuyaux en métal, ce qui peut augmenter les métaux dans l'eau.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Chloride (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/chloride-fact-sheet-2022.pdf",
+   "citation": "Excessive chloride concentrations increase rates of corrosion of metals in the dis- tribution system",
+   "fiabilite": "verifie"
+  }
+ ]
+}

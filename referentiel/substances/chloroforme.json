@@ -1,0 +1,436 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chloroforme"
+ ],
+ "nom": "Chloroforme",
+ "autres_noms": [
+  "Trichlorométhane",
+  "CHCl3"
+ ],
+ "le": "le chloroforme",
+ "du": "du chloroforme",
+ "question_droit": "Le chloroforme est-il interdit ?",
+ "titre": "Chloroforme dans l'eau du robinet : origine, limite et carte",
+ "accroche": "Chloration, origine, limite",
+ "note_plus": "La limite porte sur la somme de quatre trihalométhanes (chloroforme, bromoforme, dibromochlorométhane et bromodichlorométhane), pas sur le chloroforme seul. Les dépassements comptés ici sont ceux où il franchit cette valeur à lui seul. Le texte demande de viser la valeur la plus faible possible, sans compromettre la désinfection.",
+ "voisines": [
+  [
+   "chlorodibromomethane",
+   "Chlorodibromométhane"
+  ],
+  [
+   "dichloromonobromomethane",
+   "Dichloromonobromométhane"
+  ],
+  [
+   "bromoforme",
+   "Bromoforme"
+  ],
+  [
+   "bromates",
+   "Bromates"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chloroforme, ou trichlorométhane, est un liquide incolore qui s'évapore facilement, à l'odeur d'éther.",
+   "source": "INERIS, fiche Chloroforme, surveillance dans l'air autour des installations classées",
+   "url": "https://www.ineris.fr/sites/default/files/contribution/Documents/7_CHLOROFORME%20v1.pdf",
+   "citation": "est un liquide incolore, volatil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Surtout de la chloration. Le chlore qui désinfecte l'eau réagit avec la matière organique naturelle qu'elle contient et forme des trihalométhanes. Le chloroforme est le plus courant d'entre eux.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Trihalométhanes (évaluation de 2004)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/trihalomethanes-chemical-fact-sheet.pdf",
+   "citation": "Chloroform is the most common THM and the prin-",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2009-06-27",
+   "date_fin": "",
+   "texte": "Vente au grand public interdite dans l'Union européenne, pur ou dans un mélange qui en contient 0,1 % ou plus. L'industrie peut encore l'employer.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 32, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20250901",
+   "citation": "destinés à la vente au grand public et/ou aux applications conduisant à une diffusion",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il est encadré avec trois substances voisines : la limite porte sur leur somme. Le texte demande la valeur la plus faible possible, sans compromettre la désinfection.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "La valeur la plus faible possible inférieure à cette valeur doit être visée sans pour autant compromettre la désinfection",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Froid et plastiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert surtout à fabriquer le HCFC-22, un gaz réfrigérant qui est aussi la matière première de plastiques fluorés comme le PTFE. En 2004, l'OMS y rattachait 90 à 95 % de son emploi dans l'Union européenne.",
+   "source": "OMS (IPCS), CICAD n° 58, Chloroform, 2004 (inchem.org)",
+   "url": "https://www.inchem.org/documents/cicads/cicads/cicad58.htm",
+   "citation": "this accounts for 90-95% of its use in the European Union",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médecine",
+   "date": "1847",
+   "date_fin": "",
+   "texte": "Il a servi à endormir les patients : cet emploi est décrit dès 1847. Il a été abandonné, en raison notamment d'atteintes du foie relativement fréquentes.",
+   "source": "OMS (IPCS), Environmental Health Criteria 163, Chloroform, 1994 (inchem.org)",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc163.htm",
+   "citation": "chloroform was described as early as 1847",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médicaments et cosmétiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est entré dans la composition de médicaments et de cosmétiques. Dès 1994, l'OMS notait que beaucoup de pays l'y interdisaient.",
+   "source": "OMS (IPCS), Environmental Health Criteria 163, Chloroform, 1994 (inchem.org)",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc163.htm",
+   "citation": "In many countries the use of chloroform is banned as an ingredient (active or inactive) in human drug and cosmetic products",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Solvant",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il dissout les graisses, les huiles, le caoutchouc, les cires et les résines. L'OMS cite aussi le nettoyage et les extincteurs.",
+   "source": "OMS (IPCS), CICAD n° 58, Chloroform, 2004 (inchem.org)",
+   "url": "https://www.inchem.org/documents/cicads/cicads/cicad58.htm",
+   "citation": "as a solvent for fats, oils, rubber, alkaloids, waxes, gutta-percha, and resins",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a été homologué aux États-Unis comme fumigant, un gaz insecticide, pour les céréales stockées : orge, maïs, avoine, riz, seigle, sorgho et blé.",
+   "source": "OMS (IPCS), Environmental Health Criteria 163, Chloroform, 1994 (inchem.org)",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc163.htm",
+   "citation": "insecticidal fumigant for stored barley, corn, oats, popcorn, rice, rye, sorghum and wheat",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive 98/83/CE fixe 100 µg/L pour la somme de quatre trihalométhanes : chloroforme, bromoforme, dibromochlorométhane et bromodichlorométhane. Une étape à 150 µg/L est prévue entre cinq et dix ans après son entrée en vigueur.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie B, note 10 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "The specified compounds are: chloroform, bromoform, dibromochloromethane, bromodichloromethane.[…]The parametric value for total THMs from five years after the entry into force of this Directive until 10 years after its entry into force is 150",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Première étape en France : 150 µg/L pour les trihalométhanes, du 25 décembre 2003 au 25 décembre 2008. La valeur vise le groupe, pas le chloroforme seul.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "trihalométhanes : 150 micro g/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2008-12-25",
+   "date_fin": "",
+   "texte": "La limite prévue par le décret de 2001 s'applique aux trihalométhanes à compter du 25 décembre 2008. L'étape à 150 µg/L prend fin.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "pour les paramètres bromates et trihalométhanes, à compter du 25 décembre 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 garde 100 µg/L pour la somme des quatre. Elle demande aux États de viser plus bas si possible, sans compromettre la désinfection.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Il s’agit de la somme des concentrations des composés spécifiés suivants: le chloroforme, le bromoforme, le dibromochlorométhane et le bromodichlorométhane",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-06-27",
+   "date_fin": "",
+   "texte": "L'annexe XVII du règlement REACH interdit le chloroforme à la vente au grand public et dans les usages qui le dispersent, comme le nettoyage des surfaces et des tissus, dès 0,1 % du poids. Au-delà, l'emballage porte « Réservé aux installations industrielles ».",
+   "source": "Règlement (CE) n° 552/2009 du 22 juin 2009, annexe XVII de REACH, entrées 32 à 38, JO L 164 du 26.6.2009",
+   "url": "https://publications.europa.eu/resource/celex/32009R0552",
+   "citation": "à des concentrations égales ou supérieures à 0,1 % en poids, si les substances ou les mélanges sont destinés à la vente au grand public",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-07-11",
+   "date_fin": "",
+   "texte": "Le chloroforme figure sur la liste des substances interdites dans les cosmétiques, à l'annexe II du règlement européen.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe II, entrée 366, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "366 Chloroforme 67-66-3 200-663-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "Rivières, lacs et autres eaux de surface : la norme de qualité européenne est de 2,5 µg/L de trichlorométhane en moyenne sur l'année. Elle protège les milieux et ne s'applique pas à l'eau du robinet.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026 (JO L, 20.4.2026), normes de qualité environnementale, entrée 32",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj/fra",
+   "citation": "Trichlorométhane Substances industrielles 67-66-3 200-663-8 2,5 2,5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 300 µg/L pour le chloroforme seul. Elle l'a relevée parce qu'il est moins employé qu'en 1993 : la part de l'exposition attribuée à l'eau passe de 50 % à 75 %.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Trihalométhanes (évaluation de 2004)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/trihalomethanes-chemical-fact-sheet.pdf",
+   "citation": "Chloroform: 0.3 mg/l (300 µg/l)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1998",
+   "date_fin": "",
+   "texte": "La valeur guide précédente de l'OMS pour le chloroforme était de 200 µg/L.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "the guideline value is 200 µg/litre",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-10-31",
+   "date_fin": "",
+   "texte": "Danemark : dès que l'eau brute dépasse 1 µg/L de chloroforme, l'origine doit être recherchée. S'il est naturel, une teneur plus haute peut être admise, jusqu'à 10 µg/L.",
+   "source": "Danemark, arrêté BEK n° 1272 du 31 octobre 2025 sur la qualité de l'eau, annexe 1, note 11 (texte danois)",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Hvis indholdet er naturligt, kan der tillades en højere værdi dog maksimalt 10 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : la limite est de 80 µg/L pour le total des trihalométhanes. Pour le chloroforme seul, l'agence fédérale fixe un objectif de santé non contraignant de 70 µg/L.",
+   "source": "EPA, National Primary Drinking Water Regulations (page à jour au 31 août 2026)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "chloroform (0.07 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1976-06-29",
+   "date_fin": "",
+   "texte": "États-Unis : un cosmétique qui contient du chloroforme comme ingrédient est jugé non conforme à la loi fédérale. Des traces laissées par la fabrication ne sont pas visées.",
+   "source": "Code of Federal Regulations, titre 21, § 700.18 (eCFR, version à jour au 21 décembre 2026)",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-G/part-700/subpart-B/section-700.18",
+   "citation": "Any cosmetic product containing chloroform as an ingredient is adulterated",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "CHCl₃",
+   "source": "INERIS, fiche Chloroforme, surveillance dans l'air autour des installations classées",
+   "url": "https://www.ineris.fr/sites/default/files/contribution/Documents/7_CHLOROFORME%20v1.pdf",
+   "citation": "CHCl3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "119,37 g/mol",
+   "source": "PubChem (NIH), fiche Chloroform, CID 6212",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6212/JSON",
+   "citation": "\"String\": \"119.37\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "67-66-3",
+   "source": "CIRC, monographie vol. 73, 1999, résumé et évaluation (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol73/73-05.html",
+   "citation": "CAS No. : 67-66-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Entre 7,5 et 9,3 g par litre d'eau à 25 °C",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "7.5–9.3 g/litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Volatilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il passe facilement de l'eau et du sol à l'air : à l'équilibre, plus de 99 % devraient se retrouver dans l'atmosphère.",
+   "source": "OMS (IPCS), CICAD n° 58, Chloroform, 2004 (inchem.org)",
+   "url": "https://www.inchem.org/documents/cicads/cicads/cicad58.htm",
+   "citation": "greater than 99% is expected to partition to the atmosphere",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans une nappe souterraine, il s'évapore peu et se dégrade lentement, voire pas du tout : il peut y persister. En rivière, des modèles estiment que la moitié part en 1,5 jour.",
+   "source": "OMS (IPCS), CICAD n° 58, Chloroform, 2004 (inchem.org)",
+   "url": "https://www.inchem.org/documents/cicads/cicads/cicad58.htm",
+   "citation": "means that chloroform may be quite persistent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il ne s'accumule pas de façon notable dans les organismes aquatiques. Les poissons étudiés en éliminent la moitié en moins d'un jour.",
+   "source": "OMS (IPCS), CICAD n° 58, Chloroform, 2004 (inchem.org)",
+   "url": "https://www.inchem.org/documents/cicads/cicads/cicad58.htm",
+   "citation": "Chloroform does not bioaccumulate to any significant extent in aquatic organisms",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des algues marines et des sols en produisent aussi. Une synthèse de 2003 attribue à la nature environ 90 % des émissions mondiales ; une autre équipe estime les parts naturelle et humaine à peu près égales.",
+   "source": "OMS (IPCS), CICAD n° 58, Chloroform, 2004 (inchem.org)",
+   "url": "https://www.inchem.org/documents/cicads/cicads/cicad58.htm",
+   "citation": "about 90% of these emissions were natural in origin",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau chlorée",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa formation augmente avec la quantité de chlore et de matière organique, la température et le pH. Les teneurs sont en général plus fortes en été qu'en hiver.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "with concentrations generally being greater in summer than in winter",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2015-01-01",
+   "date_fin": "",
+   "texte": "L'Union européenne le classe cancérogène de catégorie 2 (« susceptible de provoquer le cancer ») et toxique pour la reproduction de catégorie 2 (« susceptible de nuire au fœtus »). Elle le classe aussi toxique par inhalation. Ce classement vise le produit pur, pas l'eau.",
+   "source": "Règlement (UE) n° 944/2013 du 2 octobre 2013, annexe VI du règlement CLP, JO L 261 du 3.10.2013",
+   "url": "https://publications.europa.eu/resource/celex/32013R0944",
+   "citation": "chloroform; trichloromethane 200-663-8 67-66-3 Carc. 2 H351 GHS06 H351 Repr. 2 H361d",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "L'effet le plus constant chez l'animal est une atteinte du foie. L'OMS fonde sa valeur guide sur des kystes du foie, observés chez des chiens qui en ont avalé pendant 7,5 ans.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Trihalométhanes (évaluation de 2004)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/trihalomethanes-chemical-fact-sheet.pdf",
+   "citation": "confidence limit for 5% incidence of hepatic cysts",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "Avec l'eau chlorée, on n'est pas exposé seulement en buvant : le chloroforme se respire aussi sous la douche et dans l'air intérieur, et passe par la peau.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Trihalométhanes (évaluation de 2004)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/trihalomethanes-chemical-fact-sheet.pdf",
+   "citation": "uals may be exposed during showering to elevated concentrations from chlorinated tap water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Comme anesthésique, il a causé des morts par troubles de la respiration et du cœur. Les doses respirées étaient de 12 à 73 g par mètre cube d'air.",
+   "source": "OMS (IPCS), CICAD n° 58, Chloroform, 2004 (inchem.org)",
+   "url": "https://www.inchem.org/documents/cicads/cicads/cicad58.htm",
+   "citation": "this practice was discontinued because it caused deaths due to respiratory and cardiac arrhythmias and failure",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "Le CIRC classe le chloroforme « peut-être cancérogène pour l'homme » (groupe 2B) : preuves suffisantes chez l'animal, insuffisantes chez l'homme.",
+   "source": "CIRC, monographie vol. 73, 1999, résumé et évaluation (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol73/73-05.html",
+   "citation": "Chloroform is possibly carcinogenic to humans (Group 2B)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "Un groupe consultatif du CIRC recommande, en priorité haute, d'évaluer ensemble les sous-produits de désinfection de l'eau, dont les trihalométhanes. C'est une recommandation, pas un nouveau classement du chloroforme.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "HAAs and THMs and some of the halogenated by-products resulting from drinking-water disinfection may be considered for joint evaluation",
+   "fiabilite": "verifie"
+  }
+ ]
+}

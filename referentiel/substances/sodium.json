@@ -1,0 +1,431 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Sodium"
+ ],
+ "nom": "Sodium",
+ "autres_noms": [
+  "Ion sodium",
+  "Na⁺"
+ ],
+ "le": "le sodium",
+ "du": "du sodium",
+ "question_droit": "Le sodium est-il interdit dans l'eau ?",
+ "titre": "Sodium dans l'eau du robinet : origine, goût et carte",
+ "accroche": "Sel, goût, référence de qualité",
+ "titre_molecule": "L'élément sodium : symbole, masse, solubilité",
+ "onglet_molecule": "L'élément",
+ "note_plus": "Cette valeur est une référence de qualité, pas une limite sanitaire : l'OMS ne propose pas de valeur guide fondée sur la santé pour le sodium de l'eau, et relie 200 mg/L au goût.",
+ "voisines": [
+  [
+   "chlorures",
+   "Chlorures"
+  ],
+  [
+   "sulfates",
+   "Sulfates"
+  ],
+  [
+   "potassium",
+   "Potassium"
+  ],
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "magnesium",
+   "Magnésium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sodium est un élément chimique très abondant dans la croûte terrestre. Dans la nature, il n'existe pas à l'état pur : on le trouve dans des sels, surtout le chlorure de sodium, le sel de cuisine.",
+   "source": "PubChem (NIH), élément Sodium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/11/JSON",
+   "citation": "It is most commonly found in the form of sodium chloride.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sodium de l'eau vient des dépôts minéraux, des entrées d'eau de mer et des embruns, des eaux usées et du sel de déneigement.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "Saline intrusion, mineral deposits, seawater spray, sewage effluents, and salt used in road de-icing can all contribute significant quantities of sodium to water.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "À ne pas confondre : le sel",
+   "date": "2026-05-11",
+   "date_fin": "",
+   "texte": "Le sel de cuisine contient du sodium et du chlorure. Un gramme de sel apporte 400 mg de sodium.",
+   "source": "OMS, aide-mémoire Réduction de l'apport en sodium, 11 mai 2026",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+   "citation": "1 gram of salt is equivalent to 400 mg of sodium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Ni interdit, ni soumis à une limite sanitaire dans l'eau du robinet : le sodium y a une référence de qualité de 200 mg/L.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Sodium 200 mg/ L Sulfates 250 mg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie ajoute du sodium aux aliments, surtout sous forme de sel. Des additifs en contiennent aussi, comme le bicarbonate de sodium des pâtisseries ou le nitrate de sodium des viandes transformées.",
+   "source": "EFSA, valeurs nutritionnelles de référence pour le sodium, EFSA Journal 2019;17(9):5778",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009309/",
+   "citation": "such as sodium bicarbonate in fine bakery wares or sodium nitrate in processed meat",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des sels de sodium servent à adoucir l'eau, à la désinfecter, à limiter la corrosion et à régler l'acidité.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "Sodium salts are used in water treatment, including softening, disinfection, corrosion control, pH adjustment, and coagulation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les sels de sodium servent dans les industries du papier, du verre, du savon, de la pharmacie et de la chimie.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "in the paper, glass, soap, pharmaceutical, chemical, and food industries",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Routes en hiver",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "Aux États-Unis, le déneigement des routes absorbe environ 41 % du sel consommé, et l'industrie chimique 39 % des ventes.",
+   "source": "USGS, Mineral Commodity Summaries 2025, Salt",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-salt.pdf",
+   "citation": "Highway deicing accounted for about 41% of total salt consumed.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Énergie",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "Le sodium métallique liquide a refroidi le réacteur nucléaire Superphénix, en Isère, arrêté définitivement en 1997.",
+   "source": "ASN, rapport annuel 2022, réacteur Superphénix (version anglaise)",
+   "url": "https://regulation-oversight.asnr.fr/annual_report/2022gb/46/",
+   "citation": "1,200 MWe sodium-cooled industrial prototype is situated at Creys",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorure de sodium à 0,9 % est une solution pour perfusion. Elle sert notamment à traiter la déshydratation et à diluer d'autres médicaments.",
+   "source": "Base de données publique des médicaments, chlorure de sodium 0,9 %, solution pour perfusion",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62669247/extrait",
+   "citation": "Rééquilibration ionique par apport de chlorure et de sodium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La directive de 1980 fixe un niveau guide de 20 mg/L et une concentration maximale : 175 mg/L à partir de 1984, puis 150 mg/L à partir de 1987. Une part des mesures pouvait dépasser ces valeurs.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau B (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1980/778/pdfs/eudr_19800778_adopted_en.pdf",
+   "citation": "13 Sodium Na mg/1 20 175",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "Ces valeurs de 1980 s'appuyaient sur un groupe de travail de l'OMS, qui visait une baisse progressive de la consommation de sel à 6 g par jour.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau B (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1980/778/pdfs/eudr_19800778_adopted_en.pdf",
+   "citation": "progressive reduction of the current total…daily salt intake to 6 g",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret du 3 janvier 1989, dans sa version modifiée, impose au plus 150 mg/L de sodium, une valeur à respecter dans 80 % des cas. Le décret du 20 décembre 2001 l'a abrogé.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-1, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Sodium : 150 mg/l (Na) avec un percentile de 80",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive de 1998 classe le sodium parmi les paramètres indicateurs et porte la valeur à 200 mg/L.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie C (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Sodium 200 mg/l Taste Acceptable to consumers",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret du 20 décembre 2001 crée les références de qualité, distinctes des limites. Ce sont des valeurs indicatives, pour suivre les installations d'eau et évaluer les risques pour la santé.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (copie FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "satisfaire à des références de qualité, valeurs indicatives établies à des fins de suivi des installations de production et de distribution d'eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-06-18",
+   "date_fin": "",
+   "texte": "Une eau minérale naturelle peut porter la mention « sodique » au-dessus de 200 mg/L de sodium. La mention « convient pour un régime pauvre en sodium » est réservée aux eaux qui en ont moins de 20 mg/L.",
+   "source": "Directive 2009/54/CE du 18 juin 2009, annexe III (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2009/54/data.html",
+   "citation": "Suitable for a low-sodium diet Sodium content less than 20 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive de 2020 garde 200 mg/L. Les valeurs des paramètres indicateurs servent à la surveillance et au déclenchement d'éventuelles mesures.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "Sodium 200 mg/l Taste Acceptable to consumers and no abnormal change",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Pour l'eau brute, avant traitement, la valeur de 200 mg/L est au contraire une limite de qualité.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Sodium 200 mg/ L Somme des substances alkylées per et polyfluorées",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes, la valeur seuil nationale est de 200 mg/L. Une autre valeur est à définir localement si la géologie apporte du sodium ou si la nappe est sous influence marine.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "1375 7440-23-5 Sodium 200 (1) mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'OMS ne propose pas de valeur guide fondée sur la santé pour le sodium de l'eau. Elle signale qu'au-dessus de 200 mg/L, le goût peut devenir inacceptable.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Sodium (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/sodium-fact-sheet-2022.pdf",
+   "citation": "concentrations in excess of 200 mg/l may give rise to unacceptable taste",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Na. Dans l'eau, le sodium est un ion chargé, Na⁺.",
+   "source": "EFSA, valeurs nutritionnelles de référence pour le sodium, EFSA Journal 2019;17(9):5778",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009309/",
+   "citation": "Sodium exists as the electrolyte Na",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "22,99 g/mol",
+   "source": "PubChem (NIH), élément Sodium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/11/JSON",
+   "citation": "22.98976928",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-23-5, pour l'élément. Ses sels ont chacun leur propre numéro.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "Sodium 7440-23-5 Na",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le métal pur réagit violemment avec l'eau. Le chlorure de sodium s'y dissout : 357 g par litre à 0 °C.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "reacts 357 soluble",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine dans les roches",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les sels de sodium sont en général très solubles. L'eau les entraîne des sols et des roches vers les nappes et les rivières.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "Sodium salts are generally highly soluble in water and are leached from the terrestrial environment to groundwater and surface water.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "L'ion sodium est soluble et mobile, mais il se fixe facilement aux particules du sol, contrairement au chlorure.",
+   "source": "Cerema, Impact du sel sur l'environnement, Journées techniques route, 2024",
+   "url": "https://jtr.univ-gustave-eiffel.fr/fileadmin/contributeurs/JTR/Annee_2024/presentations/S6_2-Phillipe_Impact-sel-environnement.pdf",
+   "citation": "Na+ : Soluble, mobile, se fixe facilement aux particules du sol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Adoucissement de l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Retirer le calcaire de l'eau à la maison peut y ajouter du sodium, jusqu'à plus de 300 mg/L. L'OMS note que les teneurs sont en général bien plus basses.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "Domestic water softeners can give levels of over 300 mg/litre, but much lower ones are usually found",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Produits de traitement",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les produits de traitement de l'eau, comme l'hypochlorite de sodium, peuvent ensemble amener le sodium jusqu'à 30 mg/L.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "can together result in sodium levels as high as 30 mg/litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs dans les eaux",
+   "date": "2019-09",
+   "date_fin": "",
+   "texte": "Dans 579 échantillons d'eau du robinet de 30 pays d'Europe, la teneur médiane était de 9,5 mg/L. Les eaux minérales en bouteille allaient de 1 à 1 419 mg/L.",
+   "source": "EFSA, valeurs nutritionnelles de référence pour le sodium, EFSA Journal 2019;17(9):5778",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009309/",
+   "citation": "sodium concentrations in tap water sampled in 30 European countries was",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le classement européen des dangers vise le sodium métallique : au contact de l'eau, il dégage un gaz inflammable et il brûle la peau. Cette entrée décrit le métal pur, pas les sels dissous dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "7440-23-5 sodium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "Selon l'OMS, on ne peut pas conclure fermement à un lien entre le sodium de l'eau de boisson et l'hypertension. L'eau n'apporte en général qu'une petite part du sodium de l'alimentation.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Sodium (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/sodium-fact-sheet-2022.pdf",
+   "citation": "No firm conclusions can be drawn concerning the possible association between sodium in drinking-water and the occurrence of hypertension.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026-05-11",
+   "date_fin": "",
+   "texte": "Pour toute l'alimentation, l'OMS recommande aux adultes moins de 2 000 mg de sodium par jour, soit moins de 5 g de sel. Ce repère vise le total des apports : ce n'est pas une valeur pour l'eau.",
+   "source": "OMS, aide-mémoire Réduction de l'apport en sodium, 11 mai 2026",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+   "citation": "For adults, WHO recommends less than 2000 mg/day of sodium (equivalent to less than 5 g/day salt)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-09",
+   "date_fin": "",
+   "texte": "Le sodium est utile au corps : il règle le volume d'eau et aide les cellules à absorber des substances. L'EFSA juge sûr et suffisant un apport total de 2,0 g par jour pour un adulte.",
+   "source": "EFSA, valeurs nutritionnelles de référence pour le sodium, EFSA Journal 2019;17(9):5778",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009309/",
+   "citation": "a sodium intake of 2.0 g/day represents a level of sodium for which there is sufficient confidence in a reduced risk of CVD in the general adult population",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "Le seuil de goût dépend du sel : environ 20 mg/L pour le carbonate de sodium, 150 mg/L pour le chlorure de sodium et 420 mg/L pour le bicarbonate de sodium.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "the threshold values are about 20 mg/litre for sodium carbonate, 150 mg/litre for sodium chloride",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'OMS juge peu probable que le sodium seul provoque des cancers.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "It is unlikely that sodium alone is carcinogenic.",
+   "fiabilite": "verifie"
+  }
+ ]
+}

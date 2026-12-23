@@ -1,0 +1,408 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Quinmerac"
+ ],
+ "nom": "Quinmérac",
+ "autres_noms": [
+  "Quinmerac",
+  "acide 7-chloro-3-méthylquinoléine-8-carboxylique",
+  "BAS 518 H"
+ ],
+ "le": "le quinmérac",
+ "du": "du quinmérac",
+ "question_droit": "Le quinmérac est-il interdit en France ?",
+ "titre": "Quinmérac dans l'eau du robinet : limite, statut",
+ "accroche": "Usages, autorisation, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ],
+  [
+   "atrazine-2-hydroxy",
+   "Atrazine-2-hydroxy"
+  ],
+  [
+   "oxadixyl",
+   "Oxadixyl"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le quinmérac est la substance active d'un désherbant de synthèse, dont le nom chimique est acide 7-chloro-3-méthylquinoléine-8-carboxylique. Le droit européen ne l'autorise que comme herbicide.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 311 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "Acide 7-chloro-3-méthylquinoléine-8-carboxylique ≥ 980 g/kg 1 er mai 2011 30 avril 2021 PARTIE A Seules les utilisations en tant qu’herbicide peuvent être autorisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des traitements agricoles : en France, il entre dans des désherbants pour le colza et la betterave, où il est mélangé à une ou deux autres substances.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "métamitrone (Metamitron) 571.0 g/L | quinmérac (Quinmerac) 71.0 g/L;Herbicide;Suspension concentrée;15055911;Betterave industrielle et fourragère*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé comme herbicide dans l'Union européenne jusqu'au 31 mai 2029, par prolongation : le réexamen de la substance n'est pas terminé.",
+   "source": "Règlement d'exécution (UE) 2026/2348, considérant 45 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32026R2348",
+   "citation": "à la ligne 311 relative au quinmérac, la date est remplacée par celle du «31 mai 2029»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, des herbicides au quinmérac restent autorisés au 23 décembre 2026, tous réservés aux professionnels.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Professionnel;;;;quinmérac (Quinmerac) 100.0 g/L | napropamide (Napropamide) 500.0 g/L;Herbicide;Suspension concentrée;AUTORISE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Colza et plantes voisines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du colza et d'autres cultures à graines oléagineuses, comme la navette, la moutarde et le lin.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Uniquement sur cultures d'hiver de colza, de navette, de lin et de moutarde.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Betterave",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de la betterave industrielle, dont on tire le sucre, et de la betterave fourragère, cultivée pour les animaux.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "15055911;Betterave industrielle et fourragère*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Tournesol",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du tournesol, avec certains produits seulement.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "15905901;Tournesol*Désherbage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Semences",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de cultures destinées à produire des semences : radis, fleurs, poireau, chou et oignon.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Uniquement sur radis, cultures florales, poireau, chou et oignon.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Herbes visées",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sur le colza, des pays européens l'autorisent contre des herbes annuelles à feuilles larges et contre des graminées, dont le vulpin des champs.",
+   "source": "EFSA, avis motivé sur les limites de résidus du quinmérac, EFSA Journal 2020, 18(10):6257",
+   "url": "https://doi.org/10.2903/j.efsa.2020.6257",
+   "citation": "Annual monocotyledonous weeds, annual dicotyledonous weeds, blackgrass, windgrass, annual bluegrass",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1993-06-01",
+   "date_fin": "",
+   "texte": "Date de première autorisation la plus ancienne inscrite dans la base E-Phy pour un herbicide au quinmérac encore autorisé : le 1er juin 1993.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "métazachlore (Metazachlor) 400.0 g/L | quinmérac (Quinmerac) 100.0 g/L;Herbicide;Suspension concentrée;AUTORISE;;01/06/1993",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-12-05",
+   "date_fin": "",
+   "texte": "La Commission décide de ne pas inscrire le quinmérac sur la liste européenne, car le demandeur avait renoncé à soutenir son dossier. Il dépose ensuite une nouvelle demande, et la décision est levée pour le quinmérac par la directive de 2010.",
+   "source": "Directive 2010/89/UE",
+   "url": "https://publications.europa.eu/resource/celex/32010L0089",
+   "citation": "la non-inscription du quinmérac a été décidée par la décision 2008/934/CE[…]La ligne concernant le quinmérac à l’annexe de la décision 2008/934/CE est supprimée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-05-01",
+   "date_fin": "2021-04-30",
+   "texte": "Première inscription sur la liste européenne des substances autorisées dans les pesticides, jusqu'au 30 avril 2021.",
+   "source": "Directive 2010/89/UE",
+   "url": "https://publications.europa.eu/resource/celex/32010L0089",
+   "citation": "≥ 980 g/kg 1 er mai 2011 30 avril 2021",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-05-01",
+   "date_fin": "",
+   "texte": "L'autorisation demande aux États une attention particulière aux eaux souterraines dans les régions où le sol ou le climat les rend sensibles.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 311 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "à la protection des eaux souterraines, lorsque la substance active est appliquée dans des régions sensibles du point de vue du sol et/ou des conditions climatiques, — à l’exposition",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-10-11",
+   "date_fin": "2024-04-30",
+   "texte": "Première prolongation de l'autorisation, de trois ans, jusqu'au 30 avril 2024.",
+   "source": "Règlement d'exécution (UE) 2018/1260",
+   "url": "https://publications.europa.eu/resource/celex/32018R1260",
+   "citation": "À l'entrée 311 relative au quinmérac, dans la sixième colonne intitulée «Expiration de l'approbation», la date est remplacée par la date du «30 avril 2024»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-12",
+   "date_fin": "2024-07-31",
+   "texte": "Deuxième prolongation, jusqu'au 31 juillet 2024.",
+   "source": "Règlement d'exécution (UE) 2020/2007",
+   "url": "https://publications.europa.eu/resource/celex/32020R2007",
+   "citation": "à l’entrée n o 311, «Quinmérac», la date du 30 avril 2024 est remplacée par celle du 31 juillet 2024",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2024-05-20",
+   "date_fin": "2026-12-31",
+   "texte": "Troisième prolongation, jusqu'au 31 décembre 2026.",
+   "source": "Règlement d'exécution (UE) 2024/1206",
+   "url": "https://publications.europa.eu/resource/celex/32024R1206",
+   "citation": "À la ligne 311 relative au quinmérac, la date mentionnée dans la sixième colonne intitulée «Expiration de l’approbation» est remplacée par celle du «31 décembre 2026»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-10-29",
+   "date_fin": "2029-05-31",
+   "texte": "Quatrième prolongation, de vingt-neuf mois, jusqu'au 31 mai 2029. L'État chargé de l'évaluation n'a pas achevé son travail ; il prévoit de rendre son projet de rapport en décembre 2026.",
+   "source": "Règlement d'exécution (UE) 2026/2348, considérant 45 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32026R2348",
+   "citation": "en décembre 2026. […] la durée de la prolongation de la période d’approbation devrait être fixée à vingt-neuf mois, expirant le 31 mai 2029",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-04-22",
+   "date_fin": "",
+   "texte": "L'Anses retient une valeur sanitaire maximale de 240 µg/L pour l'eau du robinet. C'est un repère de santé, qui sert à gérer un dépassement ; il ne remplace pas la limite réglementaire.",
+   "source": "Direction générale de la santé, tableau des valeurs de l'Anses au 22 avril 2013, joint au bilan 2011-2012 de l'ARS de Basse-Normandie",
+   "url": "https://www.normandie.ars.sante.fr/media/4416/download?inline",
+   "citation": "QUINMR     90717-03-6   0,08                 EFSA 2010, base de données UE ; Journal de    10           240     [g]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2012-01-01",
+   "date_fin": "2012-12-31",
+   "texte": "En 2012, cinq réseaux d'eau, soit 3 531 habitants, figurent parmi les réseaux classés non conformes à cause du quinmérac par le ministère chargé de la santé.",
+   "source": "Direction générale de la santé, bilan de la qualité de l'eau au robinet vis-à-vis des pesticides en 2011-2012, décembre 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2011-2012_201312.pdf",
+   "citation": "QUINMR     Quimerac                        3531         5                    0,4%",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Au 23 décembre 2026, conditions d'emploi en vigueur pour protéger les eaux souterraines : pas plus d'une année sur deux, sur trois ou sur quatre sur la même parcelle, selon le produit et la culture.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "quinmérac  plus d'une fois tous les 2 ans[…]quinmérac plus d'une année sur trois[…]quinmérac plus d'une fois tous les quatre ans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₁H₈ClNO₂",
+   "source": "Sandre, fiche du paramètre 2087",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/parametre/2087.xml",
+   "citation": "Substance chimique de formule brute C11H8ClNO2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "221,64 g/mol",
+   "source": "PubChem, fiche 91749",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/91749",
+   "citation": "\"MolecularWeight\": \"221.64\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "107 000 mg/L à 20 °C, à pH 7, selon une base universitaire britannique : il se dissout très facilement.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/578.htm",
+   "citation": "Solubility - In water at 20 °C at pH 7 (mg l⁻¹) 107000",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "−1,41 à 20 °C, à pH 7. Une valeur négative indique une préférence pour l'eau plutôt que pour les graisses.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/578.htm",
+   "citation": "Octanol-water partition coefficient at pH 7, 20 °C P 3.89 X 10 -02 Calculated - Log P -1.41",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "90717-03-6",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 311 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "Quinmérac N o CAS: 90717-03-6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans un sol en plein champ, il faut jusqu'à 193 jours pour que 90 % du quinmérac disparaisse, selon les études de l'évaluation européenne.",
+   "source": "EFSA, avis motivé sur les limites de résidus du quinmérac, EFSA Journal 2020, 18(10):6257",
+   "url": "https://doi.org/10.2903/j.efsa.2020.6257",
+   "citation": "The field DT 90 reported in the soil degradation studies evaluated in the framework of the peer review was 193 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se fixe peu à la terre. Cette fixation augmente quand le sol est plus acide.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/578.htm",
+   "citation": "K foc range 6.2-126.0 mL g⁻¹, 1 / n range 0.81-0.96, Soils=15 pH sensitivity Yes - adsorption increases with decreasing pH",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se transforme notamment en BH 518-2 et BH 518-5, deux autres substances. Dans des sols et sous un climat défavorables, un calcul autrichien leur attribue environ 0,6 et 3 µg/L en moyenne annuelle dans l'eau qui descend vers la nappe.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "BH518-2 und BH518-5 bei ungünstigen Boden- und Witterungsbedingungen mit Jahresmittelkonzentrationen von etwa 0,6 bzw. 3 µg/l im grundwassernahen Sickerwasser",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines",
+   "date": "",
+   "date_fin": "",
+   "texte": "En Allemagne, de 2013 à 2016, il a été recherché dans 4 554 points d'eau souterraine. Il est resté sous la limite de quantification des laboratoires, la plus petite valeur qu'ils savent chiffrer, dans 4 540 d'entre eux et dépassait 0,1 µg/L dans 2.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019, annexe C",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "Quinmerac\n\n13\n\n4.554\n\n4.540\n\n12\n\n2\n\n0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2014-12-01",
+   "date_fin": "",
+   "texte": "Fin 2014, il n'a pas de classement de danger harmonisé, c'est-à-dire commun à toute l'Union européenne.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "Für Quinmerac besteht keine harmonisierte Einstufung und Kennzeichnung",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-02-21",
+   "date_fin": "",
+   "texte": "Pour les aliments, l'Union européenne compte ensemble le quinmérac et deux de ses produits de dégradation, le BH 518-2 et le BH 518-4. Cette règle s'applique depuis le 21 février 2023.",
+   "source": "Règlement (UE) 2022/1321",
+   "url": "https://publications.europa.eu/resource/celex/32022R1321",
+   "citation": "Quinmérac (somme du quinmérac et de ses métabolites BH 518-2 et BH 518-4 exprimés en quinmérac)[…]applicable à partir du 21 février 2023",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dose journalière admissible retenue dans l'évaluation européenne : 0,08 mg par kilo de poids corporel et par jour. C'est un repère de santé pour une absorption répétée chaque jour.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "der ADI-Wert von Quinmerac (0,08 mg/kg KG/Tag)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2020, l'EFSA calcule que les résidus dans les aliments représentent au plus 3 % de la dose journalière admissible, chez les jeunes enfants néerlandais. Ce calcul ne porte pas sur l'eau du robinet.",
+   "source": "EFSA, avis motivé sur les limites de résidus du quinmérac, EFSA Journal 2020, 18(10):6257",
+   "url": "https://doi.org/10.2903/j.efsa.2020.6257",
+   "citation": "The highest chronic exposure was calculated for Dutch toddler, representing 3% of the acceptable daily intake (ADI)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

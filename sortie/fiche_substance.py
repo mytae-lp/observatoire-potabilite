@@ -229,6 +229,12 @@ def carte(depts, h, prefixe):
             f'est trouvée, par département">{"".join(o)}</svg><div class="leg">{leg}</div></div>')
 
 
+def _quand(d):
+    """« 2025-06 » -> « juin 2025 » : une date connue au mois près reste au mois près."""
+    a, _, m = str(d or "").partition("-")
+    return f"{BF.MOIS[int(m) - 1]} {a}" if len(m) == 2 else BF._date_fr(d)
+
+
 def _seuils(f, h):
     b = []
     n = DP.NATURE_EN_CLAIR.get(f["nature"], "")
@@ -320,7 +326,7 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
 
         def pas(x):
             c = {"France": "fr", "International": "int"}.get(x["cle"], "ue")
-            d = BF._date_fr(x["date"]) + (f' → {BF._date_fr(x["date_fin"])}' if x.get("date_fin") else "")
+            d = _quand(x["date"]) + (f' → {_quand(x["date_fin"])}' if x.get("date_fin") else "")
             return (f'<li class="{c}"><b class="d">{d}</b><span class="ou">{h(x["cle"])}</span><p>{_fait(x, src, h)}</p></li>')
         a(frise([x for x in R["statut"] if not x.get("secondaire")]))
         reste = [x for x in R["statut"] if x.get("secondaire")]

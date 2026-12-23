@@ -4868,3 +4868,23 @@ Mesuré : 163 000 tokens par substance en paire, 242 000 pour une substance seul
   alors que l'OMS retient 0,3 µg/L. À grouper avec baryum et plomb (refigeage) ;
 - ammonium : date du passage de 0,5 à 0,10 mg/L en France non établie ;
 - dates à revoir : propyzamide 30/11/2027, chlortoluron 30/06/2028, dimétachlore 31/03/2029.
+
+### Lot 7 — 23 décembre 2026, en brouillon, à valider par Yannick
+
+Dossier `2026-12-23-6` : AMPA, antimoine, atrazine-2-hydroxy, chloroforme, chlorures,
+flufénacet ESA, flufénacet OXA, nickel, quinmérac, sodium. Rien de construit ni publié.
+Mesuré : 1 757 000 tokens d'agents, soit 176 000 par substance (relecture non comprise).
+
+`sortie/fiche_substance.py` : une date connue au mois s'affiche « juin 2025 » et non plus
+« 2025-06 ». Vaut aussi pour les pages déjà validées, à la prochaine construction.
+`note_seuil` ne s'affiche que pour une substance SANS limite propre : sinon, `note_plus`.
+
+À reprendre :
+- avis Anses à ouvrir à la main (contrôle anti-robot) : 2023-SA-0041-e et 2025-SA-0062-a
+  (flufénacet ESA et OXA, 8,8 µg/L lu dans la presse, `a_verifier`), 2023-SA-0041-d (AMPA) ;
+- chloroforme : la base le compare seul aux 100 µg/L de la SOMME des quatre trihalométhanes
+  (valeur déclarée). Les 51 dépassements sont donc un minimum ; la page le dit ;
+- atrazine-2-hydroxy : date de l'avis Anses de pertinence non trouvée ;
+- quinmérac : valeur sanitaire de 240 µg/L datée de 2013, révision non vérifiée ;
+- `identite_substances.csv` : réévaluation du flufénacet encore dite « en cours » (6864, 1940) ;
+- date à revoir : quinmérac 31/05/2029.
