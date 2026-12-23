@@ -30,21 +30,21 @@
 > - **Ensuite** : article de blog du 04 (notes privées, `data/etudes/dossier_04/`),
 >   puis dossiers 08, 02, 05, 07 (à recadrer), 03, 06.
 
-> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL.** 38 substances
+> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL.** 48 substances
 > validées par Yannick sur 118, aucun brouillon en attente. Le lot 6 (10 substances),
 > validé à 14 h 25, est poussé, **ni construit ni publié** : voir « Lot 6 » en fin de fichier.
 > - **Publication en cours, 13 substances** (pilotes, lots 1 et 2) : construites et
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
-> - **Publication suivante, 25 substances** (lots 3 à 6) : validées et poussées,
+> - **Publication suivante, 35 substances** (lots 3 à 7) : validées et poussées,
 >   **ni construites ni publiées**. À faire après la première, avec l'accord de
 >   Yannick : `git pull` puis `build_site.py --sans-fiches` sur le VPS (52 min mesurées).
 > - **File d'attente** : (1) vérifier en ligne les 14 pages, `sitemap.xml` et
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
 >   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 15
->   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 72 à faire,
+>   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 62 à faire,
 >   4 à trancher, 4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
 >   grouper car elles forcent un refigeage ; PDF Anses 2021-SA-0020-a (terbuméton
@@ -4869,7 +4869,7 @@ Mesuré : 163 000 tokens par substance en paire, 242 000 pour une substance seul
 - ammonium : date du passage de 0,5 à 0,10 mg/L en France non établie ;
 - dates à revoir : propyzamide 30/11/2027, chlortoluron 30/06/2028, dimétachlore 31/03/2029.
 
-### Lot 7 — 23 décembre 2026, en brouillon, à valider par Yannick
+### Lot 7 — 23 décembre 2026, validé par Yannick
 
 Dossier `2026-12-23-6` : AMPA, antimoine, atrazine-2-hydroxy, chloroforme, chlorures,
 flufénacet ESA, flufénacet OXA, nickel, quinmérac, sodium. Rien de construit ni publié.
