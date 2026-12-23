@@ -127,7 +127,9 @@ def pages(con, version, rep, h, depts=None, slugs=(), fiches=None):
         # La règle de famille se lit dans une vue de la base entière.
         f = dict(calc[lib], slug=par[lib]["slug"], origine_seuil=par[lib]["origine_seuil"],
                  note_seuil=m.get("note_seuil"), note_futur=m.get("note_futur"))
-        if m.get("note_plus"):
+        if m.get("note_plus") and not m.get("libelle_a_part"):
+            f["note_plus"] = m["note_plus"]
+        elif m.get("note_plus"):
             part = par.get(m.get("libelle_a_part"))
             f["note_plus"] = m["note_plus"].replace("{n}", _n(part["mesures"])) if part else None
         d = q("SELECT a.dept, COUNT(DISTINCT code_insee) cherchee, COUNT(DISTINCT code_insee) "
@@ -276,8 +278,9 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
             R.setdefault(x["rubrique"], []).append(x)
     lien = lambda u, t: f'<a href="{(prefixe if existe(u) else vitrine) + u}">{h(t)}</a>'
 
+    mot = "référence" if f["nature"] == "reference" else "limite"
     somm = [("bref", "En bref"), ("usages", "Usages"), ("droit", "Statut légal"), ("molecule", m.get("onglet_molecule") or ("Molécule" if f["famille"] != "metal" else "Élément")),
-            ("nature", "Dans la nature"), ("sante", "Santé"), ("limite", "Limite"), ("carte", "Carte"),
+            ("nature", "Dans la nature"), ("sante", "Santé"), ("limite", mot.capitalize()), ("carte", "Carte"),
             ("communes", "Communes"), ("sources", "Sources")]
     vides = {"usages": "usage", "droit": "statut", "nature": "nature", "sante": "sante"}
     a('<nav class="somm" aria-label="Sommaire">' + "".join(f'<a href="#{i}">{t}</a>' for i, t in somm if i not in vides or R.get(vides[i])) + '</nav>')
@@ -332,7 +335,7 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
     cartes("sante", "sante", f"{Le} et la santé : trois registres distincts",
            '<p>Un classement européen, une étude et un avis du CIRC ne répondent pas à la même question. Aucun ne se déduit des autres.</p>')
 
-    a(f'<section id="limite"><h2>Quelle limite pour {le} dans l\'eau potable ?</h2>{_seuils(f, h)}</section>')
+    a(f'<section id="limite"><h2>Quelle {mot} pour {le} dans l\'eau potable ?</h2>{_seuils(f, h)}</section>')
 
     a(f'<section id="carte"><h2>Où trouve-t-on {du} dans l\'eau du robinet ?</h2><p>Part des communes où l\'on en a trouvé au moins une fois, <b>parmi celles où l\'on en a cherché</b>. '
       'Les laboratoires n\'ont pas tous la même finesse de mesure : un écart entre deux départements peut venir de là. « Détectable dès » donne la limite de quantification médiane.</p><div class="deux">')

@@ -4750,3 +4750,21 @@ neuf porte `"brouillon": true` jusqu'à la relecture de Yannick.
   limite vaut en amont des installations privées, le robinet restant à 10 (arrêté
   du 30/12/2022). Décision de Yannick, car la modifier force un refigeage ;
 - glyphosate : arrêts du Tribunal de l'UE de novembre et décembre 2026, pourvois à suivre.
+
+### Lots 2 et 3 — 23 décembre 2026
+
+Le process est en place : commande `/lot-substances`, script `outils/lot_substances.py`,
+liste versionnée `referentiel/substances/_liste.csv` (elle remplace celle hors git).
+Lot 2 (`2026-12-23-1`) en brouillon, à relire par Yannick : fer, manganèse, radon 222,
+chloridazone desphényl et méthyl desphényl. Lot 3 (`2026-12-23-2`) en recherche :
+aluminium, bentazone, sulfates, atrazine déséthyl et déséthyl déisopropyl.
+
+À reprendre :
+- manganèse : avis Anses 2016-SA-0203 non lu (site protégé). Les 60 µg/L viennent
+  de l'ARS Mayotte, astérisque gardé, date retirée. L'arrêt du Tribunal sur le
+  mancozèbe (29/10/2025), lu dans une copie, a été retiré ;
+- chloridazones : valeurs sanitaires 11 et 110 µg/L lues chez deux ARS, l'avis
+  Anses 2023-SA-0041-b reste à lire et à indexer ;
+- radon : quatre usages viennent d'une version ATSDR de 2008 soumise à commentaires ;
+- le fer, le manganèse et le radon ont une référence de qualité : la page titre
+  « Quelle référence » et non « Quelle limite ».

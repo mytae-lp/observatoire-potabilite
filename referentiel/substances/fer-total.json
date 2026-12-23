@@ -1,0 +1,428 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Fer total"
+ ],
+ "nom": "Fer",
+ "autres_noms": [
+  "Fe",
+  "Fer total"
+ ],
+ "le": "le fer",
+ "du": "du fer",
+ "question_droit": "Le fer dans l'eau du robinet est-il dangereux ?",
+ "titre": "Fer dans l'eau du robinet : eau rouge, origine et carte",
+ "accroche": "Origine, usages, eau rouge",
+ "note_plus": "Ces 200 µg/L sont une référence de qualité, liée au confort et au fonctionnement des installations : ce n'est pas une limite sanitaire.",
+ "mis_a_jour": "2026-12-23",
+ "voisines": [
+  [
+   "selenium",
+   "Sélénium"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "baryum",
+   "Baryum"
+  ],
+  [
+   "aluminium-total-g-l",
+   "Aluminium total µg/l"
+  ],
+  [
+   "arsenic",
+   "Arsenic"
+  ]
+ ],
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fer est un métal, l'un des plus abondants de la croûte terrestre. C'est aussi un élément dont le corps humain a besoin, en petite quantité.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Fer (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/iron-fact-sheet-2022.pdf",
+   "citation": "Iron is one of the most abundant metals in Earth's crust.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a deux origines dans l'eau du robinet. Il est naturellement présent dans les eaux douces, et il peut venir des sels de fer employés au traitement ou de la corrosion des tuyaux en acier et en fonte.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Fer (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/iron-fact-sheet-2022.pdf",
+   "citation": "as a result of the use of iron coagulants or the corrosion of steel and cast iron pipes during water distribution",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Encadré par une référence de qualité, et non par une limite. La valeur de 200 µg/L figure dans la partie « Références de qualité » de l'arrêté français, pas dans celle des limites.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, partie II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Fer 200 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les limites de qualité servent à dire si une eau est conforme. Les références de qualité, dont celle du fer, signalent plutôt un traitement qui fonctionne mal ou une gêne pour le consommateur.",
+   "source": "Santé.fr (service public), « Eau du robinet - Grand Est », consulté le 23 décembre 2026",
+   "url": "https://www.sante.fr/node/1904335",
+   "citation": "Elles peuvent mettre en évidence un dysfonctionnement du traitement et être à l’origine d’inconfort ou de désagrément pour le consommateur (ex : couleur, température, fer...)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Acier et métallurgie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Allié au carbone, au manganèse, au chrome ou au nickel, le fer donne les aciers.",
+   "source": "PubChem (NIH), fiche Iron (CID 23925), données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/23925/JSON",
+   "citation": "Alloyed with carbon, manganese, chromium, nickel and other elements to form steels",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Canalisations d'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fer est un matériau de construction. Il sert notamment à fabriquer des tuyaux d'eau potable.",
+   "source": "OMS, « Iron in Drinking-water », document de référence des Directives, 1996, réédité en 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/iron-bd.pdf",
+   "citation": "Iron is used as constructional material, inter alia for drinking-water pipes.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Certains sels de fer servent de coagulants : ils rassemblent les fines particules en suspension, qui peuvent alors être séparées de l'eau.",
+   "source": "OMS, « Iron in Drinking-water », document de référence des Directives, 1996, réédité en 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/iron-bd.pdf",
+   "citation": "Various iron salts are used as coagulants in water treatment.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Peintures et plastiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les oxydes de fer, de la même famille que la rouille, sont des pigments pour les peintures et les plastiques.",
+   "source": "OMS, « Iron in Drinking-water », document de référence des Directives, 1996, réédité en 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/iron-bd.pdf",
+   "citation": "Iron oxides are used as pigments in paints and plastics.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les oxydes et hydroxydes de fer sont des colorants alimentaires. Ils portent le code E 172 dans la liste européenne des additifs.",
+   "source": "Règlement (UE) n° 1129/2011 du 11 novembre 2011, JO L 295 du 12.11.2011 (version espagnole)",
+   "url": "https://www.boe.es/doue/2011/295/L00001-00177.pdf",
+   "citation": "E 172 Óxidos e hidróxidos de hierro",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sulfate ferreux, un sel de fer, est un médicament. Il soigne l'anémie due à un manque de fer.",
+   "source": "ANSM, résumé des caractéristiques d'un médicament au sulfate ferreux, mis à jour le 14 janvier 2016",
+   "url": "https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0273903.htm",
+   "citation": "Traitement curatif de l’anémie par carence martiale.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le phosphate ferrique, un composé du fer, est une substance active autorisée dans les produits phytosanitaires de l'Union européenne. Il a d'abord été réservé à la lutte contre les limaces et escargots.",
+   "source": "Règlement d'exécution (UE) 2015/1166 du 15 juillet 2015, JO L 188 du 16.7.2015 (version espagnole)",
+   "url": "https://www.boe.es/doue/2015/188/L00034-00036.pdf",
+   "citation": "Procede, por lo tanto, no mantener la restricción a los usos como molusquicida.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret range le fer parmi les « substances indésirables » et fixe une limite de qualité de 200 µg/L. Le nombre est le même qu'aujourd'hui, mais c'était alors une limite.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Fer : 200 µg/l (Fe).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable inscrit le fer à 200 µg/L dans sa partie C, celle des paramètres indicateurs.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie C, JO L 330 du 5.12.1998 (version espagnole)",
+   "url": "https://www.boe.es/doue/1998/330/L00032-00054.pdf",
+   "citation": "Hierro 200 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Les références de qualité deviennent applicables, à côté des limites. Le décret du 20 décembre 2001 les définit comme des valeurs indicatives, qui servent à suivre les installations et à évaluer les risques pour la santé.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, articles 2 et 4 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "satisfaire à des références de qualité, valeurs indicatives établies à des fins de suivi des installations de production et de distribution d'eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La nouvelle directive garde 200 µg/L pour le fer, toujours parmi les paramètres indicateurs.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, JO L 435 du 23.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "Hierro 200 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La même directive précise ce que sont ces paramètres : ils n'ont pas d'effet direct sur la santé publique, mais aident à vérifier que les installations fonctionnent bien.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, JO L 435 du 23.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "Los parámetros indicadores no tienen una incidencia directa en la salud pública.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS ne propose pas de valeur guide pour le fer. Elle juge qu'il ne pose pas de problème de santé aux niveaux trouvés dans l'eau de boisson, mais qu'il peut rendre l'eau moins acceptable.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Fer (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/iron-fact-sheet-2022.pdf",
+   "citation": "No guideline value for iron in drinking-water is proposed.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2016-01-01",
+   "date_fin": "",
+   "texte": "L'autorisation du phosphate ferrique en agriculture est renouvelée comme substance « à faible risque ». Elle court jusqu'au 31 décembre 2030.",
+   "source": "Règlement d'exécution (UE) 2015/1166 du 15 juillet 2015, JO L 188 du 16.7.2015 (version espagnole)",
+   "url": "https://www.boe.es/doue/2015/188/L00034-00036.pdf",
+   "citation": "procede renovar la aprobación del fosfato férrico como sustancia de bajo riesgo",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Les annexes de l'arrêté du 11 janvier 2007 sont réécrites pour appliquer la directive de 2020. Le fer y reste une référence de qualité, à 200 µg/L.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, partie II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Fer 200 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Fe",
+   "source": "PubChem (NIH), fiche Iron (CID 23925), données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/23925/JSON",
+   "citation": "\"Fe\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "26",
+   "source": "PubChem (NIH), élément 26",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/26/JSON",
+   "citation": "\"RecordNumber\": 26",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7439-89-6",
+   "source": "PubChem (NIH), fiche Iron (CID 23925), données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/23925/JSON",
+   "citation": "7439-89-6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "55,845 g/mol",
+   "source": "PubChem (NIH), élément 26",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/26/JSON",
+   "citation": "55.845(2)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité du métal",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fer métallique ne se dissout pas dans l'eau, chaude ou froide. Il se dissout dans les acides.",
+   "source": "PubChem (NIH), fiche Iron (CID 23925), données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/23925/JSON",
+   "citation": "INSOL IN HOT & COLD WATER, ALKALI, ALC, ETHER; SOL IN ACIDS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fer vient des roches. Dans les nappes profondes, isolées de la surface, il reste dissous et l'eau est naturellement ferrugineuse.",
+   "source": "BRGM et Département de la Gironde, « L'état de l'eau souterraine en Gironde en 2018 », 2019",
+   "url": "https://www.gironde.fr/sites/default/files/2019-11/20191107_BRGMQualite-eau.pdf",
+   "citation": "Les nappes captives isolées des échanges avec la surface sont en conditions réductrices : leur eau est ferrugineuse.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau rouge ou trouble",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dissous, le fer ne se voit pas. Au contact de l'oxygène, il devient insoluble et forme un dépôt couleur de rouille.",
+   "source": "OMS, « Iron in Drinking-water », document de référence des Directives, 1996, réédité en 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/iron-bd.pdf",
+   "citation": "iron(II) salts are unstable and are precipitated as insoluble iron(III) hydroxide, which settles out as a rust-coloured silt",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Goût",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans une eau minéralisée, l'OMS cite un seuil de goût de 120 µg/L. En dessous de 300 µg/L, le goût ne se remarque en général pas.",
+   "source": "OMS, « Iron in Drinking-water », document de référence des Directives, 1996, réédité en 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/iron-bd.pdf",
+   "citation": "the taste threshold value was 0.12 mg/litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Taches",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au-dessus de 300 µg/L, le fer tache le linge et les sanitaires.",
+   "source": "OMS, « Iron in Drinking-water », document de référence des Directives, 1996, réédité en 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/iron-bd.pdf",
+   "citation": "Laundry and sanitary ware will stain at iron concentrations above 0.3 mg/litre.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dépôts dans les tuyaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fer favorise le développement de bactéries dites « ferrobactéries ». Elles laissent un dépôt visqueux dans les conduites.",
+   "source": "OMS, « Iron in Drinking-water », document de référence des Directives, 1996, réédité en 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/iron-bd.pdf",
+   "citation": "Iron also promotes undesirable bacterial growth (\"iron bacteria\") within a waterworks and distribution system",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2012-12-14",
+   "date_fin": "",
+   "texte": "Le droit européen autorise à écrire, sur un aliment qui en contient assez, que le fer contribue à la formation normale des globules rouges et de l'hémoglobine.",
+   "source": "Règlement (UE) n° 432/2012 du 16 mai 2012, JO L 136 du 25.5.2012 (version espagnole)",
+   "url": "https://www.boe.es/doue/2012/136/L00001-00040.pdf",
+   "citation": "El hierro contribuye a la for­mación normal de glóbulos rojos y de hemoglobina.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fer est indispensable : il permet au sang de transporter l'oxygène. L'EFSA fixe l'apport de référence à 11 mg par jour pour les hommes et les femmes ménopausées, et à 16 mg pour les autres femmes adultes.",
+   "source": "EFSA, avis scientifique sur l'apport maximal tolérable en fer, EFSA Journal 2024;22(6):e8819",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11167337/",
+   "citation": "11 mg/day for males and postmenopausal women and 16 mg/day for premenopausal women",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'alimentation est la première source de fer. Une eau à 300 µg/L en apporterait environ 0,6 mg par jour, contre 10 à 14 mg pour les aliments, selon l'OMS.",
+   "source": "OMS, « Iron in Drinking-water », document de référence des Directives, 1996, réédité en 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/iron-bd.pdf",
+   "citation": "Drinking-water containing 0.3 mg/litre would contribute about 0.6 mg to the daily intake.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-06-12",
+   "date_fin": "",
+   "texte": "Un excès de fer accumulé dans le corps abîme des organes, dont le foie. L'EFSA n'a pas pu fixer d'apport maximal, mais retient 40 mg par jour, toutes sources confondues, comme niveau sûr pour les adultes. Les personnes atteintes d'hémochromatose, une maladie génétique, y sont plus sensibles.",
+   "source": "EFSA, avis scientifique sur l'apport maximal tolérable en fer, EFSA Journal 2024;22(6):e8819",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11167337/",
+   "citation": "a safe level of intake for iron of 40 mg/day for adults (including pregnant and lactating women) was established",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS a calculé qu'une eau à environ 2 mg/L (2 000 µg/L) ne présente pas de danger pour la santé. Le goût et l'aspect de l'eau changent en général en dessous de cette valeur.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Fer (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/iron-fact-sheet-2022.pdf",
+   "citation": "gives a value of about 2 mg/l, which does not present a … hazard to health",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "La liste du CIRC consultée (volumes 1 à 123) ne mentionne pas le fer de l'eau. Ses classements visent autre chose : le travail en fonderie de fer et d'acier (groupe 1, cancérogène), le composé fer-dextran (groupe 2B, peut-être cancérogène) et l'oxyde ferrique (groupe 3, inclassable).",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Iron and steel founding (occupational exposure during) 1 34, Sup 7, 100F 2012 … Iron-dextran complex 2B 2, Sup 7 1987 … Ferric oxide 3 1, Sup 7 1987",
+   "fiabilite": "verifie"
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Activité Radon 222"
+ ],
+ "nom": "Radon",
+ "autres_noms": [
+  "Radon 222",
+  "Rn 222"
+ ],
+ "le": "le radon",
+ "du": "du radon",
+ "question_droit": "Y a-t-il une limite de radon dans l'eau ?",
+ "titre": "Radon dans l'eau du robinet : référence, origine et carte",
+ "accroche": "Origine, santé, référence",
+ "titre_molecule": "Le radon 222 : période, unité, origine",
+ "onglet_molecule": "L'élément",
+ "note_plus": "100 Bq/L est une référence de qualité, pas une limite : la dépasser déclenche un examen, et elle ne vaut en France que pour les eaux d'origine souterraine.",
+ "voisines": [
+  [
+   "activite-tritium-3h",
+   "Activité Tritium (3H)"
+  ],
+  [
+   "activite-radium-226",
+   "Activité Radium 226"
+  ],
+  [
+   "activite-uranium-234",
+   "Activité Uranium 234"
+  ],
+  [
+   "activite-uranium-238",
+   "Activité Uranium 238"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le radon est un gaz radioactif naturel, sans odeur ni couleur. Il apparaît quand le radium, lui-même issu de l'uranium des roches, se désintègre.",
+   "source": "DGS, guide sur le contrôle du radon dans l'eau, note d'information du 4 avril 2018",
+   "url": "https://aida.ineris.fr/sites/aida/files/gesdoc/97120/Note20180404_CircLEGIFRANCE26042018_1.pdf",
+   "citation": "depuis les grains de minéraux dans lesquels il est produit par désintégration du radium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se forme partout dans les sols, et davantage dans les sous-sols granitiques et volcaniques. Quand le sous-sol est gorgé d'eau, le radon s'y dissout et l'eau le transporte.",
+   "source": "DGS, guide sur le contrôle du radon dans l'eau, note d'information du 4 avril 2018",
+   "url": "https://aida.ineris.fr/sites/aida/files/gesdoc/97120/Note20180404_CircLEGIFRANCE26042018_1.pdf",
+   "citation": "saturés en eau, le radon se dissout dans l’eau qui ensuite le transporte",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Encadré par une référence de qualité de 100 Bq/L, et non par une limite. La dépasser déclenche un examen au cas par cas.",
+   "source": "DGS, guide sur le contrôle du radon dans l'eau, note d'information du 4 avril 2018",
+   "url": "https://aida.ineris.fr/sites/aida/files/gesdoc/97120/Note20180404_CircLEGIFRANCE26042018_1.pdf",
+   "citation": "La valeur de 100 Bq/L est, au sens réglementaire, une référence de qualité et non une limite de qualité",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical (passé)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Du radon enfermé dans de petites capsules d'or a été implanté dans des tumeurs, aux États-Unis dès 1914. D'autres éléments radioactifs l'ont remplacé pour l'essentiel.",
+   "source": "ATSDR, profil toxicologique du radon, version soumise à commentaires, 2008",
+   "url": "https://webarchive.library.unt.edu/eot2008/20090114204353/http:/www.atsdr.cdc.gov/toxprofiles/tp145-c5.pdf",
+   "citation": "The radon was encapsulated in gold seeds and then implanted into the site of malignancy.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Thermalisme",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des bains et des grottes riches en radon ont servi de cure, notamment en Europe. L'agence sanitaire américaine ATSDR juge qu'aucune preuve assez convaincante n'en établit l'effet.",
+   "source": "ATSDR, profil toxicologique du radon, version soumise à commentaires, 2008",
+   "url": "https://webarchive.library.unt.edu/eot2008/20090114204353/http:/www.atsdr.cdc.gov/toxprofiles/tp145-c5.pdf",
+   "citation": "As there is no sufficiently convincing evidence to support the therapeutic effects of radon",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Géologie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le radon qui sort du sol, ou celui mesuré dans l'eau souterraine, renseigne sur les mouvements de la croûte terrestre. Son emploi pour prévoir les séismes a été étudié.",
+   "source": "ATSDR, profil toxicologique du radon, version soumise à commentaires, 2008",
+   "url": "https://webarchive.library.unt.edu/eot2008/20090114204353/http:/www.atsdr.cdc.gov/toxprofiles/tp145-c5.pdf",
+   "citation": "The emission of radon from soil and the concentration measured in groundwater appear to be good indicators of crustal activity.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traceur",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à repérer des fuites et à mesurer des débits. Il sert aussi à localiser certains polluants huileux dans le sous-sol.",
+   "source": "ATSDR, profil toxicologique du radon, version soumise à commentaires, 2008",
+   "url": "https://webarchive.library.unt.edu/eot2008/20090114204353/http:/www.atsdr.cdc.gov/toxprofiles/tp145-c5.pdf",
+   "citation": "as a tracer in leak detection, for flow-rate measurement",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Météorologie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Mesurer le radon de l'air extérieur aide à suivre le déplacement des masses d'air.",
+   "source": "Los Alamos National Laboratory, tableau périodique, Radon",
+   "url": "https://www.lanl.gov/science-engineering/periodic-table/element/radon",
+   "citation": "Meteorologists can also use measurements of outdoor radon to track air masses",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Aucun usage courant",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le radon n'a pas d'usage commercial, sauf pour étalonner les appareils qui le mesurent.",
+   "source": "ATSDR, déclaration de santé publique sur le radon",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=405&toxid=71",
+   "citation": "Radon has no commercial uses other than as a radiation standard for calibrating radon monitoring equipment",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Une recommandation de la Commission propose une valeur de référence au-delà de 100 Bq/L dans l'eau. Au-dessus de 1000 Bq/L, elle juge justifié d'agir.",
+   "source": "IRSN, Radon dans l'eau : aspects réglementaires, mai 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-reglementation.pdf",
+   "citation": "pour les concentrations supérieures à 1000 Bq/l1, les mesures correctives sont jugées justifiées",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-22",
+   "date_fin": "",
+   "texte": "La directive 2013/51/Euratom fixe 100 Bq/L pour le radon dans l'eau. C'est une valeur « paramétrique » : au-dessus, l'État évalue s'il faut agir.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "above which Member States shall assess whether the presence of radioactive substances in water intended for human consumption poses a risk",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-22",
+   "date_fin": "",
+   "texte": "Chaque État peut retenir un niveau plus élevé, à condition de rester sous 1 000 Bq/L.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "The level set by a Member State may be higher than 100 Bq/l but lower than 1 000 Bq/l.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2015-12-19",
+   "date_fin": "",
+   "texte": "La France retient 100 Bq/L comme référence de qualité pour le radon. L'arrêté entre en vigueur le lendemain de sa publication du 18 décembre 2015.",
+   "source": "Arrêté du 9 décembre 2015 modifiant plusieurs arrêtés relatifs aux eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-091215-modifiant-plusieurs-arretes-relatifs-eaux-destinees-a-consommation",
+   "citation": "Radon 100 Bq/ L Uniquement pour les eaux d'origine souterraine … le texte entre en vigueur le lendemain de sa publication",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2015-12-19",
+   "date_fin": "",
+   "texte": "Le radon n'est recherché que dans les eaux d'origine souterraine, hors eaux minérales naturelles. La valeur européenne ne porte pas cette restriction.",
+   "source": "Arrêté du 12 mai 2004 modifié, contrôle radiologique des eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-120504-fixant-modalites-controle-qualite-radiologique-eaux-destinees-a",
+   "citation": "la mesure du radon pour les eaux d'origine souterraine, à l'exclusion des eaux minérales naturelles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-12-31",
+   "date_fin": "",
+   "texte": "L'arrêté qui fixe les valeurs de l'eau potable, dans sa version modifiée fin 2022, garde 100 Bq/L et la mention des eaux souterraines.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Radon 100 Bq/ L Uniquement pour les eaux d'origine souterraine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-04-04",
+   "date_fin": "",
+   "texte": "Le ministère demande une première mesure du radon au plus tard fin 2019 pour les réseaux de plus de 500 habitants, fin 2020 pour les plus petits.",
+   "source": "DGS, guide sur le contrôle du radon dans l'eau, note d'information du 4 avril 2018",
+   "url": "https://aida.ineris.fr/sites/aida/files/gesdoc/97120/Note20180404_CircLEGIFRANCE26042018_1.pdf",
+   "citation": "pour les systèmes de production/distribution alimentant plus de 500 habitants, au plus tard le 31 décembre 2019",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-07-01",
+   "date_fin": "",
+   "texte": "Dans l'air des bâtiments, le niveau de référence est de 300 Bq/m³ en moyenne sur l'année. Il se compte par mètre cube d'air : il ne se compare pas aux 100 Bq/L de l'eau.",
+   "source": "Décret n° 2018-434 du 4 juin 2018, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2018-434-040618-portant-diverses-dispositions-matiere-nucleaire",
+   "citation": "le niveau de référence de l'activité volumique moyenne annuelle en radon est fixé à 300 Bq. m-3 dans les immeubles bâtis",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-07-01",
+   "date_fin": "",
+   "texte": "Chaque commune est classée dans l'une des trois zones de potentiel radon. Ce classement décrit le sous-sol, pas l'eau du robinet.",
+   "source": "Arrêté du 27 juin 2018, zones à potentiel radon, JORF du 30 juin 2018",
+   "url": "https://www.haute-marne.gouv.fr/index.php/contenu/telechargement/13476/91967/file/Arr%C3%AAt%C3%A9_du_27_juin_2018_version_initiale.pdf",
+   "citation": "le texte fixe la répartition des communes entre les trois zones à potentiel radon",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2018-12-20",
+   "date_fin": "",
+   "texte": "L'OMS ne donne pas de valeur guide pour le radon dans l'eau. Elle recommande d'agir d'abord sur l'air intérieur.",
+   "source": "OMS, présentation des directives sur l'eau de boisson et le radon, 20 décembre 2018",
+   "url": "https://iaea.org/sites/default/files/18/12/who_radon_water_2018.pdf",
+   "citation": "The WHO GDWQ do not provide a guidance level for radon",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Rn, et ²²²Rn pour le radon 222",
+   "source": "Los Alamos National Laboratory, tableau périodique, Radon",
+   "url": "https://www.lanl.gov/science-engineering/periodic-table/element/radon",
+   "citation": "Radon 86 222 Rn",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "86",
+   "source": "Los Alamos National Laboratory, tableau périodique, Radon",
+   "url": "https://www.lanl.gov/science-engineering/periodic-table/element/radon",
+   "citation": "Atomic Number 86",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "14859-67-7",
+   "source": "ATSDR, fiche ToxFAQs sur le radon",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=406&toxid=71",
+   "citation": "CAS#: 10043-92-2 and 14859-67-7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Période",
+   "date": "",
+   "date_fin": "",
+   "texte": "3,82 jours : au bout de ce temps, la moitié du radon s'est transformée en d'autres éléments.",
+   "source": "IRSN, Radon dans l'eau : caractéristiques physiques, mai 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-caracteristiques.pdf",
+   "citation": "son principal isotope est le radon-222, qui a une durée de vie de 3,82 jours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Unité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le becquerel (Bq). Un becquerel correspond à une désintégration par seconde. Dans l'eau, on compte en becquerels par litre.",
+   "source": "IRSN, Radon dans l'eau : caractéristiques physiques, mai 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-caracteristiques.pdf",
+   "citation": "1 Bq représente 1 désintégration nucléaire spontanée par seconde.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se dissout dans l'eau, et d'autant moins que l'eau est chaude.",
+   "source": "IRSN, Radon dans l'eau : caractéristiques physiques, mai 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-caracteristiques.pdf",
+   "citation": "La solubilité du radon dans l’eau décroît lorsque la température de l’eau augmente",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégazage",
+   "date": "",
+   "date_fin": "",
+   "texte": "À l'air libre, le radon quitte vite l'eau. Le stockage, le transport et l'usage de l'eau en font baisser la teneur.",
+   "source": "IRSN, Radon dans l'eau : caractéristiques physiques, mai 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-caracteristiques.pdf",
+   "citation": "A l’air libre, le radon dissous dans l’eau est facilement volatil ; il en résulte un dégazage rapide vers l’atmosphère.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans le réseau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa concentration ne peut que baisser entre le point de mise en distribution et le robinet.",
+   "source": "DGS, guide sur le contrôle du radon dans l'eau, note d'information du 4 avril 2018",
+   "url": "https://aida.ineris.fr/sites/aida/files/gesdoc/97120/Note20180404_CircLEGIFRANCE26042018_1.pdf",
+   "citation": "La concentration en radon dans l’eau ne pouvant que décroître tout au long du réseau de distribution de l’eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux de surface et souterraines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Rivières et lacs en portent très peu, en général bien moins de 1 Bq/L. Les eaux souterraines vont de 1 à 50 Bq/L dans les roches sédimentaires, et de 50 à 1 000 Bq/L dans le granite.",
+   "source": "IRSN, Radon dans l'eau : caractéristiques physiques, mai 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-caracteristiques.pdf",
+   "citation": "50 Bq.l-1 pour les roches sédimentaires, et de 50 à 1 000 Bq.l-1 pour les roches granitiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se transforme en éléments solides, eux aussi radioactifs, puis en plomb stable.",
+   "source": "IRSN, Radon dans l'eau : caractéristiques physiques, mai 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-caracteristiques.pdf",
+   "citation": "toute une série d’éléments solides, eux-mêmes radioactifs, qui se termine par du plomb stable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "La directive juge justifié d'agir au-dessus de 1 000 Bq/L, pour des raisons de protection contre les rayonnements.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "without further consideration, where radon concentrations exceed 1 000 Bq/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'air intérieur est la voie d'exposition principale. L'eau y contribue un peu : selon l'ONU (UNSCEAR), 10 Bq/L dans l'eau ajoutent environ 1 Bq/m³ à l'air du bâtiment.",
+   "source": "DGS, guide sur le contrôle du radon dans l'eau, note d'information du 4 avril 2018",
+   "url": "https://aida.ineris.fr/sites/aida/files/gesdoc/97120/Note20180404_CircLEGIFRANCE26042018_1.pdf",
+   "citation": "une valeur de 10 Bq/L de radon dans l’eau de distribution conduirait à une augmentation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Respirer du radon pendant des années augmente la fréquence du cancer du poumon. L'effet est bien plus fort chez les fumeurs.",
+   "source": "OMS, aide-mémoire Radon, 25 janvier 2023",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/radon-and-health",
+   "citation": "Radon is much more likely to cause lung cancer in people who smoke.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pour l'eau bue, les études n'ont pas confirmé de lien avec le cancer de l'estomac.",
+   "source": "OMS, aide-mémoire Radon, 25 janvier 2023",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/radon-and-health",
+   "citation": "epidemiological studies have not confirmed an association between consumption of drinking-water containing radon and an increased risk of stomach cancer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Cancérogène certain pour l'homme (groupe 1) depuis 1987, pour le cancer du poumon. Ce classement s'appuie surtout sur des travailleurs qui l'ont respiré, pas sur l'eau bue.",
+   "source": "DGS, guide sur le contrôle du radon dans l'eau, note d'information du 4 avril 2018",
+   "url": "https://aida.ineris.fr/sites/aida/files/gesdoc/97120/Note20180404_CircLEGIFRANCE26042018_1.pdf",
+   "citation": "Cette classification s’appuie essentiellement sur les études épidémiologiques et le suivi de cohortes de travailleurs exposés au radon via l’inhalation.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "La liste de décembre 2026 maintient le radon 222 et les éléments qu'il produit parmi les causes établies du cancer du poumon.",
+   "source": "CIRC, classifications par localisation de cancer, volumes 1 à 143, version du 14 décembre 2026",
+   "url": "https://mondo.iarc.who.int/dash/assets/Classifications_by_cancer_site.pdf",
+   "citation": "Radon−222 and its decay products",
+   "fiabilite": "verifie"
+  }
+ ]
+}

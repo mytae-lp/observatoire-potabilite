@@ -1,0 +1,396 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chloridazone méthyl desphényl"
+ ],
+ "nom": "Chloridazone méthyl desphényl",
+ "autres_noms": [
+  "Méthyl-desphényl-chloridazone",
+  "MDPC",
+  "Métabolite B1"
+ ],
+ "le": "la chloridazone méthyl desphényl",
+ "du": "de la chloridazone méthyl desphényl",
+ "question_droit": "Pourquoi en trouve-t-on si la chloridazone est interdite ?",
+ "titre": "Chloridazone méthyl desphényl dans l'eau : limite, carte",
+ "accroche": "Origine, limite, santé",
+ "voisines": [
+  [
+   "chlorothalonil-r471811",
+   "Chlorothalonil R471811"
+  ],
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ],
+  [
+   "esa-metolachlore",
+   "ESA metolachlore"
+  ],
+  [
+   "esa-metazachlore",
+   "ESA metazachlore"
+  ],
+  [
+   "chloridazone-desphenyl",
+   "Chloridazone desphényl"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le second métabolite de la chloridazone recherché dans l'eau. Un métabolite est ce que devient un pesticide en se dégradant ; la chloridazone était un désherbant.",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "La MDPC est un métabolite de la SA chloridazone, herbicide de la famille des diazines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des champs de betteraves désherbés à la chloridazone, des années 1960 jusqu'à la fin de 2020. Le désherbant se dégrade dans le sol ou dans l'eau et laisse cette molécule.",
+   "source": "ARS Hauts-de-France, recherche des métabolites de la chloridazone dans l'eau du robinet",
+   "url": "https://www.hauts-de-france.ars.sante.fr/recherche-des-metabolites-de-la-chloridazone-dans-leau-du-robinet",
+   "citation": "un pesticide utilisé principalement dans la culture des betteraves des années 1960 jusqu’à fin 2020",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2024-11",
+   "date_fin": "",
+   "texte": "Sa molécule mère, la chloridazone, n'est plus vendue dans l'Union européenne depuis décembre 2018 et n'est plus utilisée en France.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "La chloridazone n’est plus autorisée à être commercialisée sur le marché de l’Union européenne depuis décembre 2018",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-12-19",
+   "date_fin": "",
+   "texte": "La chloridazone méthyl desphényl est classée « pertinente » : l'eau du robinet lui applique la même règle qu'aux pesticides.",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "le métabolite méthyl-desphényl-chloridazone est considéré comme un métabolite « pertinent pour les EDCH »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "La chloridazone méthyl desphényl ne sert à rien par elle-même. Seule la molécule mère était employée, comme désherbant, surtout sur la betterave.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "la CLDZ est essentiellement ciblée sur les cultures de betterave",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Fourrage et sucre",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "En Allemagne, la chloridazone a été autorisée dès 1964, surtout sur les betteraves fourragères et sucrières.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "bereits seit 1964 Bestandteil von zugelassenen Pflanzenschutzmitteln […] werden hauptsächlich im Futter- und Zuckerrübenanbau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Condition d'emploi",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'Europe demandait une vigilance particulière pour les nappes là où le sol ou le climat les rend vulnérables.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, entrée 185 (JO L 153, 11.6.2011, version espagnole recopiée par le BOE)",
+   "url": "https://www.boe.es/doue/2011/153/L00001-00186.pdf",
+   "citation": "la protección de las aguas subterráneas, cuando la sustancia activa se aplique en regiones con suelos y/o condiciones climáticas vulnerables",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-05-25",
+   "date_fin": "",
+   "texte": "Le règlement européen vise ce métabolite sous le nom « B1 » : dans les zones vulnérables, les États devaient au besoin surveiller les nappes pour l'y chercher.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, entrée 185 (JO L 153, 11.6.2011, version espagnole recopiée par le BOE)",
+   "url": "https://www.boe.es/doue/2011/153/L00001-00186.pdf",
+   "citation": "controlar la posibilidad de contaminación de las aguas subterráneas por los metabolitos B y B1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-12-31",
+   "date_fin": "",
+   "texte": "Fin de l'approbation de la chloridazone, la molécule mère.",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "dont l’autorisation a pris fin le 31 décembre 2018",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-10",
+   "date_fin": "",
+   "texte": "Retrait par l'Anses de 6 autorisations de mise sur le marché de produits à base de chloridazone.",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "En octobre 2019, l’Anses a procédé au retrait de 6 autorisations de mise sur le marché et 1 permis de commerce parallèle",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-12-31",
+   "date_fin": "",
+   "texte": "Fin de l'utilisation des stocks de chloridazone. La vente s'était arrêtée le 30 juin 2020.",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "La fin de vente et de distribution a été fixée au 30 juin 2020. La fin d’utilisation des stocks de produits a été fixée au 31 décembre 2020",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-04-23",
+   "date_fin": "",
+   "texte": "L'Anses propose une première fois de classer la chloridazone méthyl desphényl « pertinente ».",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "Ce métabolite de la chloridazone a été proposé « pertinent dans les EDCH » par l’Agence, des doutes subsistant sur son potentiel génotoxique.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2021-01",
+   "date_fin": "",
+   "texte": "Dans les Hauts-de-France, elle entre au contrôle sanitaire de l'eau du robinet. Avant cette date, elle n'y était pas recherchée.",
+   "source": "ARS Hauts-de-France, recherche des métabolites de la chloridazone dans l'eau du robinet",
+   "url": "https://www.hauts-de-france.ars.sante.fr/recherche-des-metabolites-de-la-chloridazone-dans-leau-du-robinet",
+   "citation": "Dès janvier 2021, l’ARS Hauts de France a intégré ces deux métabolites dans la liste des substances recherchées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-12-19",
+   "date_fin": "",
+   "texte": "Second avis de l'Anses, propre à cette molécule : deux nouvelles études n'ont pas levé le doute, le classement « pertinent » est confirmé.",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "la pertinence pour les eaux destinées à la consommation humaine du métabolite méthyldesphényl-chloridazone reste justifiée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-06",
+   "date_fin": "",
+   "texte": "Une valeur sanitaire provisoire de 3 µg/L s'applique aux métabolites de la chloridazone. Le gouvernement la dit « très précautionneuse ».",
+   "source": "Assemblée nationale, question écrite n° 1745, réponse publiée le 20 décembre 2022",
+   "url": "https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE1745.pdf",
+   "citation": "la VST de 3 µg/L qui est désormais fixée pour les métabolites de la chloridazone, bien que très précautionneuse",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024-07-25",
+   "date_fin": "",
+   "texte": "L'Anses fixe sa valeur sanitaire maximale à 110 µg/L, dix fois celle de la chloridazone desphényl (11 µg/L). Ce n'est pas la limite réglementaire, qui est bien plus basse.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "une Vmax de 11 µg/L pour la chloridazone-desphényl et une Vmax de 110 µg/L pour la chloridazone méthyl desphényl",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-03-13",
+   "date_fin": "",
+   "texte": "En Allemagne, la chloridazone méthyl desphényl est « non pertinente », avec une valeur d'orientation de 3 µg/L.",
+   "source": "Umweltbundesamt (Allemagne), valeurs d'orientation pour les métabolites non pertinents, 13 mars 2026",
+   "url": "https://www.umweltbundesamt.de/system/files/document/GOW-Liste_Pestizid_nrM-20260313.pdf",
+   "citation": "B 1; CAS-Nr.: 17254-80-7 […] 3,0 pro Stoff",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "L'Autriche l'a aussi jugée « non pertinente » pour la santé humaine. D'un pays à l'autre, la même molécule ne reçoit donc pas le même classement.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "als humantoxikologisch nicht relevante Metaboliten zu bewerten",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₅H₆ClN₃O",
+   "source": "PubChem (Instituts américains de la santé), fiche 594330",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/594330",
+   "citation": "C5H6ClN3O",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "159,57 g/mol",
+   "source": "PubChem (Instituts américains de la santé), fiche 594330",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/594330",
+   "citation": "\"MolecularWeight\": \"159.57\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Nom chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "5-amino-4-chloro-2-méthyl-3(2H)-pyridazinone",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "Sa dénomination est la 5-amino-4-chloro-2-méthyl-3(2H)-pyridazinone",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "17254-80-7",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "il est identifié sous le numéro CAS n°17254-80-7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "-0,2, valeur calculée : la molécule se tient plutôt dans l'eau que dans les graisses.",
+   "source": "PubChem (Instituts américains de la santé), fiche 594330",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/594330",
+   "citation": "\"XLogP\": -0.2",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Vers la nappe",
+   "date": "2014",
+   "date_fin": "",
+   "texte": "Un calcul autrichien, fait pour la betterave à sucre avec un sol et une météo défavorables, prévoit environ 2 µg/L dans l'eau qui rejoint la nappe, contre 10 pour la chloridazone desphényl.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "mit Jahresmittelkonzentrationen von etwa 10 bzw. 2 µg/l im grundwassernahen Sickerwasser zu rechnen ist",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "Avec l'autre métabolite de la chloridazone, elle persiste longtemps dans les eaux souterraines, après l'arrêt de l'herbicide.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "Comme les métabolites du chloridazone sont toutefois très persistants dans les eaux souterraines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "Dans l'Aisne, 113 captages dépassaient 0,1 µg/L dans l'eau brute, avant traitement, dont 3 au-dessus de 3 µg/L.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "une concentration dépassant 0,1 µg/l a été mesurée sur 113 captages dont 9 à plus de 2 µg/ et 3 à plus de 3 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2013",
+   "date_fin": "2016",
+   "texte": "En Allemagne, de 2013 à 2016, elle a été trouvée dans 26 % des points d'eau souterraine contrôlés, le troisième rang des métabolites « non pertinents ». Aucun point ne dépassait 10 µg/L.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "wurde mit einer Fundrate von 26 % am dritthäufigsten von allen Metaboliten gefunden",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "En Suisse, 17 stations d'eau souterraine sur 520 dépassaient 0,1 µg/L en 2022. Aucune ne dépassait 1 µg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2022",
+   "url": "https://www.bafu.admin.ch/dam/de/sd-web/7Mm4eiOOt8jg/naqua-pflanzenschutzmittel-im-grundwasser-2022.pdf",
+   "citation": "Méthyl-desphényl-chloridazone (B1) n. per. 520 111 98 17",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-12-19",
+   "date_fin": "",
+   "texte": "La molécule mère, la chloridazone, n'est pas classée mutagène en droit européen. Ce constat ne porte pas sur le métabolite.",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "ne fait pas l’objet d’un classement pour une propriété mutagène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-12-19",
+   "date_fin": "",
+   "texte": "Les essais disponibles ne montrent pas de mutation des gènes.",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "la MDPC n’induit pas de mutation génique sur les systèmes étudiés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-12-19",
+   "date_fin": "",
+   "texte": "Un doute demeure sur des cassures ou des pertes de chromosomes : l'Anses ne peut pas exclure un effet de la chloridazone méthyl desphényl sur le matériel génétique.",
+   "source": "Anses, avis 2022-SA-0162-b du 19 décembre 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-b.pdf",
+   "citation": "il n’est pas possible d’exclure l’existence d’un potentiel génotoxique de la MDPC",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "Chez la rate gestante, à 50 mg par kilo et par jour, les petits sont plus légers et leur squelette se forme plus lentement. Pas d'effet nocif relevé à 10 mg. C'est une dose d'essai, pas une dose de l'eau.",
+   "source": "AGES et ministère autrichien de l'environnement, métabolites dans les eaux souterraines et l'eau potable, décembre 2014",
+   "url": "https://info.bml.gv.at/dam/jcr:88acecf5-ea71-4d00-9a52-ed640659c7a0/Relevanz%20von%20PSM-Wirkstoff-Metaboliten%20im%20Grund-und%20Trinkwasser.pdf",
+   "citation": "basierend auf reduziertem Körpergewicht und erhöhten Inzidenzen für skeletale Variationen bei 50 mg/kg KG/Tag",
+   "fiabilite": "verifie"
+  }
+ ]
+}

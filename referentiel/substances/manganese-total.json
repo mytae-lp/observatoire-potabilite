@@ -1,0 +1,428 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Manganèse total"
+ ],
+ "nom": "Manganèse",
+ "autres_noms": [
+  "Mn"
+ ],
+ "le": "le manganèse",
+ "du": "du manganèse",
+ "question_droit": "Quelle est la norme du manganèse dans l'eau potable ?",
+ "titre": "Manganèse dans l'eau du robinet : norme, origine et carte",
+ "accroche": "Origine, usages, référence",
+ "note_plus": "Cette valeur de 50 µg/L est une référence de qualité, établie surtout pour l'aspect, le goût et l'odeur de l'eau, et non une limite sanitaire.",
+ "voisines": [
+  [
+   "selenium",
+   "Sélénium"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "baryum",
+   "Baryum"
+  ],
+  [
+   "fer-total",
+   "Fer total"
+  ],
+  [
+   "aluminium-total-g-l",
+   "Aluminium total µg/l"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le manganèse est l'un des métaux les plus abondants de la croûte terrestre, où il accompagne souvent le fer. C'est aussi un oligo-élément : le corps en a besoin, en petite quantité.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Manganèse",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/manganese-fact-sheet-2022.pdf",
+   "citation": "Manganese is one of the most abundant metals in Earth's crust, usually occurring with iron",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, il vient le plus souvent des roches et des sols. Les activités humaines peuvent en ajouter : mines, rejets industriels, décharges.",
+   "source": "Santé Canada, document technique « Le manganèse », publié le 10 mai 2019",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-manganese.html",
+   "citation": "la présence de manganèse dans l'eau peut être de source naturelle (vieillissement climatique du sol et des roches) ou anthropique (exploitation minière, rejets industriels",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le manganèse n'est pas interdit. Des sels de manganèse sont autorisés dans l'Union européenne pour enrichir des aliments et des compléments alimentaires.",
+   "source": "EFSA, avis sur l'apport maximal tolérable en manganèse, EFSA Journal, décembre 2023",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704406/",
+   "citation": "In the EU, several manganese salts are authorised for addition to foods or use in food supplements",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le mancozèbe, un fongicide contenant du manganèse, n'est plus approuvé dans l'Union européenne.",
+   "source": "Règlement d'exécution (UE) 2020/2087 du 14 décembre 2020, JO L 423 du 15.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/423/L00050-00052.pdf",
+   "citation": "Los Estados miembros retirarán las autorizaciones de los productos fitosanitarios que contengan la sustancia activa mancoceb, a más tardar, el 4 de julio de 2021",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Acier et alliages",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est de loin son premier usage : 90 % de la production sert à préparer des alliages, surtout des aciers.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Manganèse et ses dérivés, v2.2, 2011",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1344-43-0%20--%20Oxyde%20de%20mangan%C3%A8se%20--%20FDTE.pdf",
+   "citation": "90 % de la production de manganèse est utilisée pour la préparation d'alliages",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Piles",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le dioxyde de manganèse entre dans la fabrication des piles sèches, notamment des piles alcalines.",
+   "source": "INRS, fiche toxicologique n° 52, Dioxyde de manganèse, édition 2015",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_52-1.pdf",
+   "citation": "Constituant des piles sèches, notamment des piles alcalines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le mancozèbe et le manèbe, deux fongicides contenant du manganèse, ont servi contre le mildiou et la rouille. Le sulfate de manganèse est employé comme engrais, par exemple pour la vigne et le tabac.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Manganèse et ses dérivés, v2.2, 2011",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1344-43-0%20--%20Oxyde%20de%20mangan%C3%A8se%20--%20FDTE.pdf",
+   "citation": "Il est utilisé contre le mildiou, la rouille (pommes de terre, tomates, céréales)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le permanganate, un composé du manganèse, peut être ajouté à l'eau pour son pouvoir oxydant. Le manganèse peut aussi être une impureté de certains produits de traitement.",
+   "source": "Santé Canada, document technique « Le manganèse », publié le 10 mai 2019",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-manganese.html",
+   "citation": "Le manganèse peut également être ajouté à l'eau comme oxydant (permanganate) ou peut s'y retrouver comme impureté dans les coagulants",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Carburants",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un composé du manganèse, le MMT, a été ajouté à des carburants à la place du plomb, pour augmenter l'indice d'octane.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Manganèse et ses dérivés, v2.2, 2011",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1344-43-0%20--%20Oxyde%20de%20mangan%C3%A8se%20--%20FDTE.pdf",
+   "citation": "manganèse a été utilisé à la place du plomb comme additif aux carburants pour augmenter l'indice d'octane",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les aliments sont la principale source d'apport, surtout les céréales complètes, le thé, les noix et les légumes. Une tasse de thé peut en contenir jusqu'à 500 µg.",
+   "source": "Agence régionale de santé de Mayotte, communiqué du 24 novembre 2021",
+   "url": "https://www.mayotte.ars.sante.fr/media/86919/download",
+   "citation": "les aliments constituent le principal apport (les grains entiers, le thé, les noix et les légumes sont les sources les plus importantes)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe à 50 µg/L la valeur à ne pas dépasser dans l'eau destinée à la consommation. Il range alors le manganèse parmi les « substances indésirables ».",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Manganèse : 50 µg/l (Mn).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-01-11",
+   "date_fin": "",
+   "texte": "L'arrêté sur la qualité de l'eau inscrit le manganèse parmi les références de qualité, et non parmi les limites. Il figure au tableau des paramètres chimiques et organoleptiques, avec la valeur de 50 µg/L.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, partie II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "II. Références de qualité des eaux destinées à la consommation humaine … B.  Paramètres chimiques et organoleptiques … Manganèse",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2014-01-01",
+   "date_fin": "",
+   "texte": "Le MMT, additif au manganèse, est limité dans les carburants à 2 mg de manganèse par litre. La limite était de 6 mg par litre depuis le 1er janvier 2011.",
+   "source": "Directive 2009/30/CE du 23 avril 2009, JO L 140 du 5.6.2009 (version espagnole)",
+   "url": "https://www.boe.es/doue/2009/140/L00088-00113.pdf",
+   "citation": "El límite será de 2 mg de manganeso por litro a partir del 1 de enero de 2014",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-01-31",
+   "date_fin": "",
+   "texte": "L'approbation du manèbe, un fongicide contenant du manganèse, prend fin.",
+   "source": "Règlement d'exécution (UE) 2016/2035 du 21 novembre 2016, JO L 314 du 22.11.2016 (version espagnole)",
+   "url": "https://www.boe.es/doue/2016/314/L00007-00008.pdf",
+   "citation": "113 («Maneb»), la fecha «31 de enero de 2018» se sustituye por «31 de enero de 2017»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Anses fixe une valeur sanitaire, distincte de la référence de qualité : 60 µg/L. Elle est calculée pour les enfants de 0 à 4 ans et protège toute la population. Pour les 4 à 7 ans, la valeur est de 190 µg/L.",
+   "source": "Agence régionale de santé de Mayotte, communiqué du 24 novembre 2021",
+   "url": "https://www.mayotte.ars.sante.fr/media/86919/download",
+   "citation": "a fixé une valeur protectrice pour l’ensemble de la population de 60 µg/l, se basant sur la valeur de référence pour les enfants de 0-4 ans",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2019 encore, l'OMS retenait une valeur basée sur la santé de 400 µg/L, sans en faire une recommandation formelle.",
+   "source": "Santé Canada, document technique « Le manganèse », publié le 10 mai 2019",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-manganese.html",
+   "citation": "L'Organisation mondiale de la santé a établi une valeur basée sur la santé (VBS) de 0,4 mg/L, mais a déterminé qu'il n'était pas nécessaire d'établir une recommandation formelle",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2019-05-10",
+   "date_fin": "",
+   "texte": "Santé Canada établit une concentration maximale acceptable de 120 µg/L, calculée pour les nourrissons. Il y ajoute un objectif de 20 µg/L, qui vise seulement la couleur de l'eau.",
+   "source": "Santé Canada, document technique « Le manganèse », publié le 10 mai 2019",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-manganese.html",
+   "citation": "Une concentration maximale acceptable (CMA) de 0,12 mg/L (120 µg/L) est établie pour le manganèse total dans l'eau potable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive de 2020 garde 50 µg/L pour le manganèse, toujours comme paramètre indicateur.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, JO L 435 du 23.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "Manganeso 50 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "",
+   "date_fin": "",
+   "texte": "La référence française de 50 µg/L tient surtout à l'aspect, au goût et à l'odeur de l'eau, et non à un seuil de santé.",
+   "source": "Agence régionale de santé de Mayotte, communiqué du 24 novembre 2021",
+   "url": "https://www.mayotte.ars.sante.fr/media/86919/download",
+   "citation": "fixée à 50 µg/l (référence établie sur la base de considérations essentiellement organoleptiques)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "Depuis 2021, l'OMS propose une valeur guide sanitaire de 80 µg/L, calculée pour les nourrissons nourris au biberon. Elle est dite provisoire, car l'incertitude est élevée.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Manganèse",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/manganese-fact-sheet-2022.pdf",
+   "citation": "to be protective against … neurological effects in the most sensitive subpopulation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-07-04",
+   "date_fin": "",
+   "texte": "Date limite donnée aux États pour retirer les autorisations des produits contenant du mancozèbe, dont l'approbation n'a pas été renouvelée.",
+   "source": "Règlement d'exécution (UE) 2020/2087 du 14 décembre 2020, JO L 423 du 15.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/423/L00050-00052.pdf",
+   "citation": "Los Estados miembros retirarán las autorizaciones de los productos fitosanitarios que contengan la sustancia activa mancoceb, a más tardar, el 4 de julio de 2021",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "25",
+   "source": "PubChem (NIH), élément 25",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/25/JSON",
+   "citation": "\"RecordNumber\": 25, \"RecordTitle\": \"Manganese\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7439-96-5",
+   "source": "INRS, base Biotox, Manganèse et composés",
+   "url": "https://www.inrs.fr/publications/bdd/biotox/dosage.html?refINRS=Dosage_41",
+   "citation": "Manganèse et composés (7439-96-5)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "54,938 g/mol",
+   "source": "PubChem (NIH), élément 25",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/25/JSON",
+   "citation": "54.938 043(2)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle dépend de la forme. Le manganèse dit +2, présent dans les eaux pauvres en oxygène, se dissout bien plus que la forme +4, comme le dioxyde de manganèse, insoluble.",
+   "source": "Santé Canada, document technique « Le manganèse », publié le 10 mai 2019",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-manganese.html",
+   "citation": "La solubilité du Mn(II) réduit est de plusieurs fois supérieure à celle du Mn(IV)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes profondes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une nappe profonde, isolée de la surface, peut contenir naturellement beaucoup de manganèse. Le BRGM le décrit en Gironde, avec le fer, le fluor et l'arsenic.",
+   "source": "BRGM et département de la Gironde, qualité des eaux souterraines en Gironde, 2019",
+   "url": "https://www.gironde.fr/sites/default/files/2019-11/20191107_BRGMQualite-eau.pdf",
+   "citation": "naturelle de teneurs importantes en paramètres … indésirables (fer, manganèse, fluor, arsenic etc.)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Quand l'oxygène manque",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans une eau pauvre en oxygène ou acide, le manganèse se dissout et passe plus facilement dans l'eau. Cela arrive plus souvent dans les nappes que dans les rivières.",
+   "source": "Santé Canada, document technique « Le manganèse », publié le 10 mai 2019",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-manganese.html",
+   "citation": "les conditions réductrices ou anoxiques (manque d'oxygène) sont plus fréquentes dans les eaux souterraines que dans les eaux de surface",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les canalisations",
+   "date": "",
+   "date_fin": "",
+   "texte": "Même à faible teneur, il peut se déposer dans les tuyaux, puis se détacher par à-coups. L'eau peut alors se colorer.",
+   "source": "Santé Canada, document technique « Le manganèse », publié le 10 mai 2019",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-manganese.html",
+   "citation": "peuvent s'accumuler dans le réseau de distribution et provoquer périodiquement des taux élevés de manganèse dans l'eau du robinet",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les sols",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le manganèse est très peu mobile dans les sols, qui le retiennent fortement.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Manganèse et ses dérivés, v2.2, 2011",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/1344-43-0%20--%20Oxyde%20de%20mangan%C3%A8se%20--%20FDTE.pdf",
+   "citation": "Le manganèse et ses dérivés sont très peu mobiles dans le sol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable précise que les paramètres indicateurs, dont le manganèse, n'ont pas d'incidence directe sur la santé publique. Ils servent à surveiller les installations et la qualité de l'eau.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, JO L 435 du 23.12.2020 (version espagnole)",
+   "url": "https://www.boe.es/doue/2020/435/L00001-00062.pdf",
+   "citation": "Los parámetros indicadores no tienen una incidencia directa en la salud pública",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au travail, respirer longtemps de l'air chargé en manganèse (mines, soudage) peut provoquer le manganisme, une maladie du système nerveux qui a des points communs avec la maladie de Parkinson.",
+   "source": "EFSA, avis sur l'apport maximal tolérable en manganèse, EFSA Journal, décembre 2023",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704406/",
+   "citation": "In the occupational setting (e.g. mining, welding), inhalation of air contaminated with manganese has been found to cause neurotoxic effects",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des études ont cherché un lien entre le manganèse de l'eau et le développement des enfants. L'une d'elles a mesuré 6,2 points de QI d'écart entre les enfants les moins exposés et les plus exposés.",
+   "source": "Santé Canada, document technique « Le manganèse », publié le 10 mai 2019",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-manganese.html",
+   "citation": "Une différence de 6,2 points a été observée entre le QI des enfants des quintiles inférieur",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'EFSA juge que ces études sur l'eau ne permettent que des conclusions limitées : les autres apports sont mal mesurés et d'autres causes restent possibles.",
+   "source": "EFSA, avis sur l'apport maximal tolérable en manganèse, EFSA Journal, décembre 2023",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704406/",
+   "citation": "limited conclusions can be drawn from these studies due to the insufficient characterisation of manganese dietary exposure",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pour les adultes, l'EFSA retient un apport suffisant de 3 mg par jour et un niveau sûr de 8 mg par jour, toutes sources comprises. Ce niveau va de 2 à 7 mg par jour pour les autres groupes.",
+   "source": "EFSA, avis sur l'apport maximal tolérable en manganèse, EFSA Journal, décembre 2023",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704406/",
+   "citation": "A safe level of intake of 8 mg/day was established for adults ≥ 18 years (including pregnant and lactating women) and ranged between 2 and 7 mg/day for other population groups",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2019, Santé Canada indiquait que le CIRC n'avait pas encore évalué si le manganèse peut provoquer des cancers.",
+   "source": "Santé Canada, document technique « Le manganèse », publié le 10 mai 2019",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-manganese.html",
+   "citation": "le Centre International de Recherche sur le Cancer (CIRC) n'a pas encore évalué la cancérogénicité du manganèse",
+   "fiabilite": "verifie"
+  }
+ ]
+}

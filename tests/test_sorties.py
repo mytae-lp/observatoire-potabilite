@@ -269,7 +269,7 @@ def comparaison_anonyme(texte):
     for phrase in _phrases(texte):
         bas = phrase.lower()
         for mot in COMPARAISONS_VAGUES:
-            for m in re.finditer(re.escape(mot), bas):
+            for m in re.finditer(r"(?<!\w)" + re.escape(mot), bas):
                 fenetre = bas[max(0, m.start() - 12):m.end() + 12]
                 if any(i in fenetre for i in IDIOMES):
                     continue
