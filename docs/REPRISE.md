@@ -1,5 +1,24 @@
 # Reprise — état au 8 août 2026
 
+> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL.** 28 substances
+> validées par Yannick sur 118, aucun brouillon en attente.
+> - **Publication en cours, 13 substances** (pilotes, lots 1 et 2) : construites et
+>   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
+>   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
+>   heure `sitemap.xml` répond 404 en ligne.
+> - **Publication suivante, 15 substances** (lots 3, 4, 5) : validées et poussées,
+>   **ni construites ni publiées**. À faire après la première, avec l'accord de
+>   Yannick : `git pull` puis `build_site.py --sans-fiches` sur le VPS (52 min mesurées).
+> - **File d'attente** : (1) vérifier en ligne les 14 pages, `sitemap.xml` et
+>   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
+>   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
+>   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 15
+>   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 82 à faire,
+>   4 à trancher, 4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
+> - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
+>   grouper car elles forcent un refigeage ; PDF Anses 2021-SA-0020-a (terbuméton
+>   déséthyl) à ouvrir à la main. Détail : fin de ce fichier, « Lots 2 et 3 ».
+
 > **22 décembre 2026, 19 h — DOSSIER 01 : étude des retraits et de la LQ,
 > outillage en place, rien de publié.** Trois scripts d'étude, lecture seule :
 > `src/etude_retraits_quantifies.py` (lancé sur le VPS à 17 h 10),
