@@ -1,0 +1,438 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Diuron"
+ ],
+ "nom": "Diuron",
+ "autres_noms": [
+  "3-(3,4-dichlorophényl)-1,1-diméthylurée",
+  "Diurone"
+ ],
+ "le": "le diuron",
+ "du": "du diuron",
+ "question_droit": "Le diuron est-il interdit en France ?",
+ "titre": "Diuron dans l'eau du robinet : limite, interdiction",
+ "accroche": "Usages, interdiction, façades",
+ "voisines": [
+  [
+   "chlortoluron",
+   "Chlortoluron"
+  ],
+  [
+   "simazine",
+   "Simazine"
+  ],
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "glyphosate",
+   "Glyphosate"
+  ],
+  [
+   "metazachlore",
+   "Métazachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le diuron est un désherbant de synthèse de la famille des urées substituées. Il agit sur la photosynthèse, le mécanisme qui nourrit la plante de lumière.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "est un herbicide de la famille chimique des urées1 substituées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Ineris ne lui connaît pas de source naturelle. Il vient du désherbage passé, dans les champs, les villes et sur les voies ferrées, et de son emploi contre les algues dans des revêtements de façade.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "Pour cette substance aucune source naturelle n’a été identifiée.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdit comme désherbant en France depuis le 13 décembre 2008.",
+   "source": "Service de l'observation et des statistiques (SOeS), les pesticides dans les milieux aquatiques, données 2007, Études & documents n° 26, juillet 2010",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/pesticides_2007_201007.pdf",
+   "citation": "est totalement interdit depuis le 13 décembre 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Hors désherbage, il figure au programme européen d'examen des biocides (liste dans sa version de juin 2022) pour deux emplois : protéger les revêtements, comme les peintures, et protéger les matériaux de construction.",
+   "source": "Règlement délégué (UE) n° 1062/2014, annexe II, ligne 235, version consolidée du 19 juin 2022 ; types définis à l'annexe V du règlement (UE) n° 528/2012",
+   "url": "https://publications.europa.eu/resource/celex/02014R1062-20220619",
+   "citation": "235 Diurone DK 206-354-4 330-54-1 x x",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des lentilles, de la canne à sucre, de la banane et de l'ananas et, en mélange avec d'autres substances, de la vigne et des vergers. Ces usages ne sont plus permis en France.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "à l’exception du désherbage des lentilles, de la canne à sucre, de la banane et de l’ananas […] sur les cultures de pommier, poirier- cognassier-nashi et vigne",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Villes et jardins",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des jardins, cours, trottoirs, parcs et bords de routes, avant son interdiction.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "soit pour un usage urbain ou bien encore pour un usage domestique (jardins, cours, trottoirs, parcs, bordures de voiries et voies ferrées)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Voies ferrées",
+   "date": "2001",
+   "date_fin": "",
+   "texte": "Près de 70 tonnes ont été épandues sur les voies ferrées françaises en 2001, soit environ 20 % des ventes nationales.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "près de 70 tonnes de diuron (soit ~20% des quantités vendues au niveau national) ont été épandues en 2001",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Façades",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ajouté à des peintures et enduits extérieurs, il empêche les algues de pousser sur les façades. C'est un emploi biocide, réglementé à part des désherbants.",
+   "source": "Projet ReactiveCity (Strasbourg), brochure « Vers une sortie des biocides de façades », vers 2025",
+   "url": "https://switch.unistra.fr/websites/eost/switch/1.RECHERCHE/ReactiveCity/Brochure_biocides_ReacticeCity.pdf",
+   "citation": "Le diuron, un autre biocide fréquemment utilisé en façade",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bateaux",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "En 2007, l'Ineris cite aussi les peintures « antifouling », qui empêchent les organismes aquatiques de se fixer sur les coques.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "biocide2 (notamment pour les peintures antifouling)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2002-04-05",
+   "date_fin": "2003-06-30",
+   "texte": "Retrait des produits où le diuron est la seule substance active, sauf pour les lentilles, la canne à sucre, la banane et l'ananas. Dernière utilisation permise : le 30 juin 2003.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "la date limite d’utilisation des spécialités concernées est fixée au 30 juin 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2002-05-19",
+   "date_fin": "",
+   "texte": "Hors agriculture, son emploi devient interdit chaque année du 1er novembre au 1er mars.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "interdit l’utilisation des produits phytopharmaceutiques contenant du diuron, en utilisation non agricole, entre le 1er novembre et le 1er mars",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2007-06-13",
+   "date_fin": "2008-12-13",
+   "texte": "L'Union européenne refuse de l'inscrire sur sa liste. Les autorisations devaient être retirées avant le 13 décembre 2007, et les stocks épuisés au plus tard le 13 décembre 2008.",
+   "source": "Décision 2007/417/CE de la Commission du 13 juin 2007",
+   "url": "https://publications.europa.eu/resource/celex/32007D0417",
+   "citation": "doit être le plus court possible et expirer au plus tard le 13 décembre 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2008-12-13",
+   "date_fin": "",
+   "texte": "Interdiction totale comme désherbant.",
+   "source": "Service de l'observation et des statistiques (SOeS), les pesticides dans les milieux aquatiques, données 2007, Études & documents n° 26, juillet 2010",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/pesticides_2007_201007.pdf",
+   "citation": "est totalement interdit depuis le 13 décembre 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-10-01",
+   "date_fin": "2018-09-30",
+   "texte": "Après une nouvelle demande, l'Union européenne l'inscrit finalement comme herbicide, à 0,5 kg par hectare au plus.",
+   "source": "Directive 2008/91/CE de la Commission du 29 septembre 2008, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32008L0091",
+   "citation": "1 er octobre 2008 30 septembre 2018 PARTIE A Ne peut être utilisé que comme herbicide à des taux ne dépassant pas 0,5 kg/ha",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-05-28",
+   "date_fin": "2020-09-30",
+   "texte": "Dernière prolongation trouvée de cette autorisation, jusqu'au 30 septembre 2020.",
+   "source": "Règlement d'exécution (UE) 2019/707 du 7 mai 2019, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32019R0707",
+   "citation": "à l'entrée 192 consacrée à la diurone, dans la sixième colonne intitulée «Expiration de l'approbation», la date est remplacée par la date du «30 septembre 2020»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Au 23 décembre 2026, la base officielle des pesticides note le diuron comme substance non inscrite, c'est-à-dire non approuvée.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Diuron;330-54-1;NON_INSCRITE;diuron;",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2024-06-11",
+   "date_fin": "2030-12-31",
+   "texte": "Le programme européen d'examen des biocides, où figure le diuron, est prolongé jusqu'au 31 décembre 2030 au plus tard.",
+   "source": "Règlement délégué (UE) 2024/1398, art. 1",
+   "url": "https://publications.europa.eu/resource/celex/32024R1398",
+   "citation": "dans le but de le mener à bien le 31 décembre 2030 au plus tard",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-08-12",
+   "date_fin": "",
+   "texte": "La directive 2013/39/UE maintient le diuron parmi les substances prioritaires pour les rivières et les lacs. Norme : 0,2 µg/L en moyenne annuelle et 1,8 µg/L au maximum. Elle ne vaut pas pour l'eau du robinet.",
+   "source": "Directive 2013/39/UE du 12 août 2013, annexes I et II",
+   "url": "https://publications.europa.eu/resource/celex/32013L0039",
+   "citation": "(13) Diuron 330-54-1 0,2 0,2 1,8 1,8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "La directive (UE) 2026/805 abaisse cette norme des rivières et des lacs à 0,049 µg/L en moyenne annuelle et 0,27 µg/L au maximum. Elle prendra effet le 22 décembre 2027.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026, annexe, entrée 13",
+   "url": "https://publications.europa.eu/resource/celex/32026L0805",
+   "citation": "(13) Diuron Pesticides – herbicide 330-54-1 206-354-4 0,049 0,0049 0,27 0,054",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₉H₁₀Cl₂N₂O",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "Le diuron (C9H10Cl2N2O)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "233,09 g/mol",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/260.htm",
+   "citation": "Molecular mass (Da) 233.09",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "42 mg/L",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "soluble dans l’eau à hauteur de 42 mg.L-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau, autre valeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "35,6 mg/L à 20 °C, à pH 7, selon une base universitaire britannique.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/260.htm",
+   "citation": "In water at 20 °C at pH 7 (mg l⁻¹) 35.6",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,87 à 20 °C, à pH 7. Ce nombre dit si une substance préfère les graisses à l'eau.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/260.htm",
+   "citation": "Log P 2.87",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "330-54-1",
+   "source": "Directive 2008/91/CE de la Commission du 29 septembre 2008, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32008L0091",
+   "citation": "Diuron N o CAS: 330-54-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, en plein champ, la moitié du diuron disparaît en 100 à 134 jours. À forte dose, des résidus peuvent rester plus d'un an.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "le diuron présente une ½ vie dans le sol de 100 à 134 jours […] les résidus peuvent persister plus d’un an",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est mobile dans le sol, et retenu davantage dans les sols riches en matière organique. L'eau l'entraîne vers les rivières par ruissellement et vers les nappes par infiltration.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "Le diuron est mobile dans le sol, néanmoins, la sorption […] dans les eaux de surface par ruissellement que dans les eaux souterraines par lessivage des sols",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau comme dans le sol, ce sont surtout des microbes qui le dégradent.",
+   "source": "Ineris, données technico-économiques sur le diuron, DRC-07-86334-03507A, 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/330-54-1%20--%20DIURON%20--%20FTE.pdf",
+   "citation": "La dégradation microbienne est la voie principale de dissipation du diuron présent dans les environnements aquatiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Lors d'une campagne nationale en 2011, il a été quantifié dans 3,7 % des 1 070 analyses d'eaux souterraines, avec un maximum de 0,18 µg/L.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des substances présentes dans les eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "Diuron 1177 330-54-1 1070 3.7% 0.02 0.18",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux de pluie en ville",
+   "date": "2021",
+   "date_fin": "",
+   "texte": "Dans un quartier récent près de Strasbourg, où l'on suivait les biocides lessivés des façades, un bassin d'eaux de pluie contenait en moyenne 297 ng/L de diuron (0,297 µg/L).",
+   "source": "Projet NAVEBGO, fiche n° 6 : quartier Adelshoffen à Schiltigheim",
+   "url": "https://www.navebgo.uni-freiburg.de/fr/material/factsheets/factsheet06-adelshoffen-fr.pdf",
+   "citation": "Des concentrations moyennes de 16 ng/L de terbutryne et de 297 ng/L de diuron ont été mesurées dans le bassin de rétention des eaux de pluie",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-09-01",
+   "date_fin": "",
+   "texte": "Classé cancérogène de catégorie 1B, « peut provoquer le cancer » (H350), avec des effets possibles sur le sang en cas d'exposition répétée (H373). Ce classement décrit un danger de la substance, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement délégué (UE) 2024/197 du 19 octobre 2023, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32024R0197",
+   "citation": "330-54-1 Carc. 1B STOT RE 2 Aquatic Acute 1 Aquatic Chronic 1 H350 H373 (système sanguin) H400 H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "2025-08-31",
+   "texte": "Classement précédent : cancérogène de catégorie 2, « susceptible de provoquer le cancer » (H351).",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "330-54-1 Carc. 2 H351",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-01-23",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement le juge « probablement cancérogène pour l'être humain ».",
+   "source": "EPA (États-Unis), liste des substances évaluées pour leur potentiel cancérogène, copie du centre national d'information sur les pesticides (NPIC)",
+   "url": "http://npic.orst.edu/chemicals_evaluated.pdf",
+   "citation": "Diuron 330-54-1 035505 Likely To Be Carcinogenic To Humans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Australie conclut autrement : elle attribue les tumeurs de la vessie observées chez le rat à un régime alimentaire particulier, et ne les juge pas transposables à l'être humain. Son repère pour l'eau de boisson est de 0,02 mg/L (20 µg/L).",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Diuron »",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/diuron",
+   "citation": "rather than to diuron alone, and are therefore not considered to be relevant to humans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Un rapport du ministère de la santé cite une valeur sanitaire maximale de 4,5 µg/L, qu'il attribue à l'OMS. Ce repère de santé est distinct de la limite de qualité.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "L’OMS fixe à 4,5 µg/L la valeur sanitaire maximale (Vmax) pour le diuron",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2013-04-22",
+   "date_fin": "",
+   "texte": "Un tableau plus récent du même ministère donne une valeur sanitaire maximale de 21 µg/L. Elle est calculée sur une dose journalière de 0,007 mg par kilo de poids corporel, retenue par l'EFSA en 2005.",
+   "source": "Direction générale de la santé, tableau des valeurs de l'Anses au 22 avril 2013, joint au bilan 2011-2012 de l'ARS de Basse-Normandie",
+   "url": "https://www.normandie.ars.sante.fr/media/4416/download?inline",
+   "citation": "330-54-1 0,007 EFSA, 2005 10 21 [a]",
+   "fiabilite": "verifie"
+  }
+ ]
+}

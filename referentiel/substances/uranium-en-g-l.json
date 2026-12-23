@@ -1,0 +1,427 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Uranium en µg/l"
+ ],
+ "nom": "Uranium",
+ "autres_noms": [
+  "U"
+ ],
+ "le": "l'uranium",
+ "du": "de l'uranium",
+ "question_droit": "Quelle est la limite d'uranium dans l'eau du robinet ?",
+ "titre": "Uranium dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Granites, reins, limite",
+ "note_plus": "Cette limite porte sur la toxicité chimique du métal, pas sur sa radioactivité. Elle existe en France depuis le 1er janvier 2023 ; avant, aucune limite n'était fixée.",
+ "voisines": [
+  [
+   "activite-radon-222",
+   "Radon"
+  ],
+  [
+   "arsenic",
+   "Arsenic"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "selenium",
+   "Sélénium"
+  ],
+  [
+   "nickel",
+   "Nickel"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'uranium est un métal lourd naturel, faiblement radioactif. La limite de cette page concerne le métal et sa toxicité chimique, pas sa radioactivité.",
+   "source": "ARS Auvergne-Rhône-Alpes, Uranium naturel dans l'eau potable en Savoie, 24 août 2026",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/uranium-naturel-dans-leau-potable-en-savoie-point-de-situation-et-recommandations-0",
+   "citation": "la concentration d'uranium dans l’eau en tant que métal (risque chimique) et non la radioactivité de l'eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est présent dans des roches, surtout les granites, et passe dans l'eau qui les traverse. Les mines, l'industrie nucléaire, le charbon et les engrais phosphatés peuvent en ajouter.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Uranium, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/uranium-fact-sheet-2022.pdf",
+   "citation": "Uranium is widespread in nature, occurring in granites and various other mineral deposits.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "Encadré : l'eau du robinet a une limite pour l'uranium, et le contrôle sanitaire le recherche comme élément chimique depuis le 1er janvier 2026.",
+   "source": "ARS Auvergne-Rhône-Alpes, Uranium naturel dans l'eau potable en Savoie, 24 août 2026",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/uranium-naturel-dans-leau-potable-en-savoie-point-de-situation-et-recommandations-0",
+   "citation": "Depuis le 1er janvier 2026, les analyses d’eau potable du contrôle sanitaire de l’ARS incluent la recherche de l’uranium naturel en tant qu’élément chimique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Énergie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert avant tout de combustible aux centrales nucléaires.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Uranium, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/uranium-fact-sheet-2022.pdf",
+   "citation": "It is used mainly as fuel in nuclear power stations.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Aviation",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'uranium appauvri, un sous-produit très dense, sert de contrepoids sur des avions et des hélicoptères.",
+   "source": "ATSDR (États-Unis), déclaration de santé publique Uranium",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=438&toxid=77",
+   "citation": "Depleted uranium is used as a counterbalance on helicopter rotors and airplane control surfaces",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Militaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'uranium appauvri entre dans des munitions capables de percer les blindages, et dans le blindage de certains véhicules.",
+   "source": "ATSDR (États-Unis), déclaration de santé publique Uranium",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=438&toxid=77",
+   "citation": "as a component of munitions to help them penetrate enemy armored vehicles, and as armor in some parts of military vehicles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Protection contre les rayonnements",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très dense, l'uranium appauvri sert aussi d'écran pour arrêter des rayonnements.",
+   "source": "ATSDR (États-Unis), déclaration de santé publique Uranium",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=438&toxid=77",
+   "citation": "as a shield to protect against ionizing radiation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il n'est pas ajouté volontairement, mais les engrais phosphatés d'origine minérale en contiennent des traces, qui s'ajoutent à celles des sols cultivés.",
+   "source": "BfR (Allemagne), questions et réponses sur l'uranium, 18 mai 2026",
+   "url": "https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/FAQ_englisch/uranium-useful-information-on-sources-of-exposure-effects-on-the-body-and-legal-regulations.pdf",
+   "citation": "Mineral-based phosphate fertilisers can lead to inputs on agricultural land.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003-12-08",
+   "date_fin": "",
+   "texte": "Les États-Unis appliquent une limite de 30 µg/L dans l'eau potable.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Uranium zero 30 ug/L as of 12/08/03",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "L'OMS recommande 15 µg/L, une valeur fondée sur la toxicité chimique et non sur la radioactivité.",
+   "source": "IRSN, note d'information « L'uranium et les risques associés », mise à jour du 24 juillet 2008",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-incidents-accidents/incident-socatri_2008/Documents/irsn_tricastin_note-information-uranium.pdf",
+   "citation": "la valeur guide est fondée sur la toxicité chimique et non sur la toxicité radiologique et est égale à 15 µg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2010-01-31",
+   "date_fin": "",
+   "texte": "L'agence sanitaire française estime qu'une exigence égale à la valeur de l'OMS, alors de 15 µg/L, pourrait être inscrite dans la réglementation.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique de l'eau du robinet en France 2008-2009, février 2011",
+   "url": "https://reseau-eau.educagri.fr/files/fichierRessource1_radioactivite_eau_0809_bilan.pdf",
+   "citation": "qui a estimé (avis du 31 janvier 2010) qu’une exigence de qualité, équivalente à la valeur guide de l’OMS, pourrait être fixée dans la réglementation française",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2011-02",
+   "date_fin": "",
+   "texte": "Aucune limite n'existe encore pour l'uranium dans l'eau potable, ni dans la directive européenne de 1998 ni dans le code de la santé publique.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique de l'eau du robinet en France 2008-2009, février 2011",
+   "url": "https://reseau-eau.educagri.fr/files/fichierRessource1_radioactivite_eau_0809_bilan.pdf",
+   "citation": "n’existe pas d’exigence de qualité pour l’uranium dans la directive 98/83/CE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'OMS relève sa valeur à 30 µg/L. Elle la dit provisoire, car la toxicité de l'uranium reste mal connue.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Uranium, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/uranium-fact-sheet-2022.pdf",
+   "citation": "The guideline value is designated as provisional because of scientific […] uncertainties surrounding uranium toxicity […] 2003, revised in 2011",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La nouvelle directive sur l'eau potable crée une valeur pour l'uranium : 30 µg/L. Les États avaient jusqu'au 12 janvier 2026 pour la faire respecter.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, article 25 et annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Au plus tard le 12 janvier 2026, les États membres prennent les mesures nécessaires […] Uranium 30 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France fixe sa première limite de qualité pour l'uranium : 30 µg/L.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, article 2 et annexe I, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Les dispositions du présent arrêté entrent en vigueur au 1er janvier 2023. […] Uranium 30 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2023-06-24",
+   "date_fin": "",
+   "texte": "L'Allemagne applique 10 µg/L au robinet, trois fois moins que la valeur européenne.",
+   "source": "Allemagne, ordonnance sur l'eau potable (Trinkwasserverordnung) du 20 juin 2023, annexe 2 (texte allemand)",
+   "url": "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_2.html",
+   "citation": "Uran 0,010",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-05-18",
+   "date_fin": "",
+   "texte": "En Allemagne, une eau minérale présentée comme adaptée aux biberons ne doit pas dépasser 2 µg/L d'uranium.",
+   "source": "BfR (Allemagne), questions et réponses sur l'uranium, 18 mai 2026",
+   "url": "https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/FAQ_englisch/uranium-useful-information-on-sources-of-exposure-effects-on-the-body-and-legal-regulations.pdf",
+   "citation": "must not exceed a uranium content of 0.002 mg per litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "L'uranium entre dans les analyses du contrôle sanitaire de l'eau potable.",
+   "source": "ARS Auvergne-Rhône-Alpes, Uranium naturel dans l'eau potable en Savoie, 24 août 2026",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/uranium-naturel-dans-leau-potable-en-savoie-point-de-situation-et-recommandations-0",
+   "citation": "Depuis le 1er janvier 2026, les analyses d’eau potable du contrôle sanitaire de l’ARS incluent la recherche de l’uranium naturel",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "U",
+   "source": "PubChem (NIH), élément 92",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/92/JSON",
+   "citation": "\"String\": \"U\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "92",
+   "source": "IRSN, note d'information « L'uranium et les risques associés », mise à jour du 24 juillet 2008",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-incidents-accidents/incident-socatri_2008/Documents/irsn_tricastin_note-information-uranium.pdf",
+   "citation": "L’uranium de numéro atomique 92",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "238,02891 u",
+   "source": "PubChem (NIH), élément 92",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/92/JSON",
+   "citation": "\"String\": \"238.02891\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-61-1",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, texte consolidé au 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "uranium 231-170-6 7440-61-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Isotopes",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'uranium naturel mélange trois formes radioactives : uranium 238 (99,3 % de la masse), uranium 235 (0,72 %) et uranium 234 (0,0055 %).",
+   "source": "IRSN, note d'information « L'uranium et les risques associés », mise à jour du 24 juillet 2008",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-incidents-accidents/incident-socatri_2008/Documents/irsn_tricastin_note-information-uranium.pdf",
+   "citation": "U-238 (99,3 % en masse), U-235 (0,72 %), U-234 (0,0055 %)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Période radioactive",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'uranium 238 perd la moitié de sa radioactivité en 4,5 milliards d'années. C'est le moins radioactif des trois.",
+   "source": "ATSDR (États-Unis), déclaration de santé publique Uranium",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=438&toxid=77",
+   "citation": "The least radioactive isotope is 238 U with a half-life of 4.5 billion years.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine naturelle",
+   "date": "2026-08-24",
+   "date_fin": "",
+   "texte": "En Savoie, l'agence régionale de santé a signalé trois dépassements de la limite depuis fin juin 2026. Elle rappelle que ce métal est naturellement présent dans certaines roches.",
+   "source": "ARS Auvergne-Rhône-Alpes, Uranium naturel dans l'eau potable en Savoie, 24 août 2026",
+   "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/uranium-naturel-dans-leau-potable-en-savoie-point-de-situation-et-recommandations-0",
+   "citation": "l'uranium est un métal naturellement présent dans certaines roches, il peut donc être retrouvé dans certaines eaux souterraines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet française",
+   "date": "2008",
+   "date_fin": "2009",
+   "texte": "En 2008 et 2009, l'IRSN a trouvé de 0,14 à 114 µg/L, et 2,22 µg/L en moyenne. Ces eaux avaient été choisies parce qu'un premier contrôle de radioactivité dépassait son repère : elles ne représentent pas toutes les eaux.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique de l'eau du robinet en France 2008-2009, février 2011",
+   "url": "https://reseau-eau.educagri.fr/files/fichierRessource1_radioactivite_eau_0809_bilan.pdf",
+   "citation": "Les valeurs se situent dans une fourchette allant de 0,14 à 114 µg/L. La valeur moyenne obtenue est de 2,22 µg/L.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Anciennes mines",
+   "date": "",
+   "date_fin": "",
+   "texte": "La France a exploité l'uranium pendant près de 50 ans, jusqu'en 2001. En comptant l'exploration et le traitement du minerai, 250 sites dans 27 départements ont été concernés, surtout autour du Massif central.",
+   "source": "IRSN, fiche n° 1, L'extraction de l'uranium en France, février 2017",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-locales/sites-miniers-uranium/Documents/irsn_mines-uranium_extraction-uranium_2017.pdf",
+   "citation": "Au total, 250 sites répartis sur 27 départements ont été concernés par ces activités",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Tout dépend de l'oxygène. Dans un milieu qui en contient, l'uranium se dissout et voyage avec l'eau. Dans un milieu qui en manque, il se fixe et bouge peu.",
+   "source": "EFSA, avis sur l'uranium dans les aliments, en particulier l'eau minérale, EFSA Journal 2009, 1018 (texte lu dans une copie intégrale)",
+   "url": "https://doi.org/10.2903/j.efsa.2009.1018",
+   "citation": "Under reductive conditions uranium occurs in insoluble form and is therefore immobile.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les sols cultivés, l'uranium apporté par les engrais phosphatés passe peu dans les récoltes.",
+   "source": "EFSA, avis sur l'uranium dans les aliments, en particulier l'eau minérale, EFSA Journal 2009, 1018 (texte lu dans une copie intégrale)",
+   "url": "https://doi.org/10.2903/j.efsa.2009.1018",
+   "citation": "it is not readily transferred from soil to crops",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'uranium est classé mortel en cas d'ingestion ou d'inhalation, et susceptible d'abîmer des organes en cas d'exposition répétée. Ce classement décrit un danger, pas l'effet d'une dose bue dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, texte consolidé au 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "Acute Tox. 2 * Acute Tox. 2 * STOT RE 2 * Aquatic Chronic 4 H330 H300 H373 ** H413",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le rein est l'organe le plus sensible. L'OMS ne voit pas de preuve claire d'effet au-dessous de 30 µg/L dans l'eau, et juge les données incertaines jusqu'à des teneurs bien plus élevées.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Uranium, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/uranium-fact-sheet-2022.pdf",
+   "citation": "there is no clear evidence of effects below an exposure concentration of 30",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2008-07-24",
+   "date_fin": "",
+   "texte": "Pour l'uranium naturel, la toxicité chimique l'emporte sur la radioactivité, selon l'IRSN.",
+   "source": "IRSN, note d'information « L'uranium et les risques associés », mise à jour du 24 juillet 2008",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-incidents-accidents/incident-socatri_2008/Documents/irsn_tricastin_note-information-uranium.pdf",
+   "citation": "La toxicité chimique est prépondérante pour de l’uranium dont l’enrichissement en U-235 est inférieur à 7%.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009-03-25",
+   "date_fin": "",
+   "texte": "Un nourrisson nourri au biberon peut recevoir jusqu'à 3 fois plus d'uranium qu'un adulte, à poids égal. L'Autorité européenne de sécurité des aliments conclut que cette exposition devrait être évitée.",
+   "source": "EFSA, avis sur l'uranium dans les aliments, en particulier l'eau minérale, EFSA Journal 2009, 1018 (texte lu dans une copie intégrale)",
+   "url": "https://doi.org/10.2903/j.efsa.2009.1018",
+   "citation": "the exposure may be up to 3 times higher than the uranium exposure of adults on the body weight basis. The CONTAM Panel concluded that such exposure in infants should be avoided.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2023-07",
+   "date_fin": "",
+   "texte": "L'uranium est nommé dans le groupe 1, cancérogène pour l'homme, au titre des éléments déposés dans le corps qui émettent des rayonnements alpha. Ce classement vise ces rayonnements ; il ne dit rien d'une dose bue dans l'eau.",
+   "source": "CIRC, agents classés par les Monographies, page mise à jour le 4 décembre 2026",
+   "url": "https://monographs.iarc.who.int/agents-classified-by-the-iarc/",
+   "citation": "creating an individual listing for uranium […] a member of the family, Radionuclides, alpha-particle-emitting, internally deposited (Group 1)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'agence américaine ATSDR écrit que ni le CIRC ni les agences américaines n'ont classé l'uranium naturel pour le cancer. La liste du CIRC, elle, nomme bien l'uranium.",
+   "source": "ATSDR (États-Unis), déclaration de santé publique Uranium",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=438&toxid=77",
+   "citation": "have classified natural uranium or depleted uranium with respect to carcinogenicity",
+   "fiabilite": "verifie"
+  }
+ ]
+}

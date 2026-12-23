@@ -1,0 +1,461 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Terbuthylazin"
+ ],
+ "nom": "Terbuthylazine",
+ "autres_noms": [
+  "Terbuthylazin",
+  "TBA",
+  "N2-tert-butyl-6-chloro-N4-éthyl-1,3,5-triazine-2,4-diamine"
+ ],
+ "le": "la terbuthylazine",
+ "du": "de la terbuthylazine",
+ "question_droit": "La terbuthylazine est-elle interdite en France ?",
+ "titre": "Terbuthylazine dans l'eau du robinet : limite, statut",
+ "accroche": "Usages, retrait et retour, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "simazine",
+   "Simazine"
+  ],
+  [
+   "terbumeton-desethyl",
+   "Terbuméton déséthyl"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "La terbuthylazine est un désherbant de la famille des triazines, comme l'atrazine. Elle bloque la photosynthèse, le mécanisme qui nourrit la plante de lumière.",
+   "source": "OMS, document de référence « Terbuthylazine (TBA) in Drinking-water » (WHO/SDE/WSH/03.04/63)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/terbuthylazine.pdf",
+   "citation": "TBA is a herbicide that belongs to the chloro-triazine family. In plants, it acts as a powerful inhibitor of photosynthesis.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle vient du désherbage. En France, au 23 décembre 2026, elle n'est autorisée que sur le maïs.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Maïs*Désherbage;07/10/2021;13;19;Autorisé;1.0;L/ha;;;1;;;Uniquement sur maïs.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisée comme herbicide dans l'Union européenne jusqu'au 31 mai 2027, avec une seule application tous les trois ans sur la même parcelle.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, partie B, ligne 16, version consolidée du 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "31 mai 2027 ◄ PARTIE A Seules les utilisations en tant qu’herbicide peuvent être autorisées. Les utilisations se limitent à une application tous les trois ans sur la même parcelle",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, un seul désherbant à la terbuthylazine est autorisé au 23 décembre 2026, pour les professionnels, en mélange avec une autre substance, la mésotrione. La base officielle date sa première autorisation du 7 octobre 2021.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "mésotrione (Mesotrione) 70.0 g/L | terbuthylazine (Terbuthylazine) 330.0 g/L;Herbicide;Suspension concentrée;AUTORISE;;07/10/2021",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du maïs, après la levée, une application au plus dans l'année. C'est le seul usage autorisé en France.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Maïs*Désherbage;07/10/2021;13;19;Autorisé;1.0;L/ha;;;1;;;Uniquement sur maïs.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Sorgho",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage du sorgho. Cet usage a été retiré en France en 2001, en même temps que celui sur le maïs.",
+   "source": "Avis du ministère de l'agriculture, JO du 27 novembre 2001 (copie Aida, Ineris)",
+   "url": "https://aida.ineris.fr/node/31133",
+   "citation": "pour les usages \" désherbage arbres d'ornement, pommiers, poiriers, maïs, sorgho \"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vigne, vergers et légumes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Jusqu'en 2003, elle servait en France, mélangée à d'autres substances, au désherbage des vignes, des arbres fruitiers et des légumes.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "Jusqu’en 2003, la terbuthylazine a été utilisée, en association avec d’autres substances actives",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Parcs et jardins",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage des parcs, des jardins et des arbres d'ornement. Ces usages ont été retirés en France en 2001.",
+   "source": "Avis du ministère de l'agriculture, JO du 27 novembre 2001 (copie Aida, Ineris)",
+   "url": "https://aida.ineris.fr/node/31133",
+   "citation": "désherbage arbres d'ornement, pommiers, poiriers, maïs, sorgho \" et \" traitements généraux désherbage parcs et jardins",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Dans le monde",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS cite aussi la pomme de terre, le pois, la canne à sucre, les agrumes, le café, le cacao, l'olivier et les pépinières forestières.",
+   "source": "OMS, document de référence « Terbuthylazine (TBA) in Drinking-water » (WHO/SDE/WSH/03.04/63)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/terbuthylazine.pdf",
+   "citation": "TBA is a selective herbicide for maize, sorghum, potatoes, peas, sugar cane, vines, fruit trees, citrus, coffee, oil palm, cocoa, olives, rubber, and forestry in tree nurseries",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-10-28",
+   "date_fin": "2003-09-30",
+   "texte": "Retrait des autorisations pour le maïs, le sorgho, les pommiers, les poiriers, les arbres d'ornement, les parcs et les jardins. Les stocks pouvaient être utilisés jusqu'au 30 septembre 2003.",
+   "source": "Avis du ministère de l'agriculture, JO du 27 novembre 2001 (copie Aida, Ineris)",
+   "url": "https://aida.ineris.fr/node/31133",
+   "citation": "jusqu'au 30 septembre 2003 pour l'utilisation. Ces mesures entrent en vigueur à la date du 28 octobre 2001",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-02-04",
+   "date_fin": "",
+   "texte": "Le Conseil d'État valide ces retraits. Le ministre voulait éviter que la terbuthylazine ne remplace l'atrazine et les triazines voisines, retirées en même temps.",
+   "source": "Conseil d'État, 4 février 2004, n° 242782",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2004-02-04/242782",
+   "citation": "le ministre justifie cette mesure par la nécessité d'éviter la susbstitution des produits dont l'autorisation est retirée par des produits à base de terbuthylazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-07-01",
+   "date_fin": "",
+   "texte": "Interdiction dans les vignes, où l'usage avait été maintenu en 2001.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "et depuis le 1er juillet 2004 dans les vignes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-12-05",
+   "date_fin": "2011-12-31",
+   "texte": "L'Union européenne décide de ne pas l'inscrire sur sa liste. Les États devaient retirer les autorisations au 31 décembre 2010 au plus tard, avec un délai possible jusqu'au 31 décembre 2011.",
+   "source": "Décision 2008/934/CE de la Commission du 5 décembre 2008, art. 1 à 3 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32008D0934",
+   "citation": "Les États membres retirent au plus tard le 31 décembre 2010 les autorisations accordées aux produits phytopharmaceutiques contenant l’une ou plusieurs des substances énumérées en annexe",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2012-01-01",
+   "date_fin": "2021-12-31",
+   "texte": "Après une nouvelle demande, l'Union européenne l'approuve finalement comme herbicide, jusqu'au 31 décembre 2021.",
+   "source": "Règlement d'exécution (UE) 2024/2781 du 31 octobre 2024, considérant 11 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32024R2781",
+   "citation": "règlement d’exécution (UE) n o 820/2011 de la Commission ( 14 ) a approuvé la substance active «terbuthylazine» jusqu’au 31 décembre 2021",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-02-01",
+   "date_fin": "",
+   "texte": "Retour sur le maïs : la presse agricole annonce le lancement d'un désherbant associant la terbuthylazine et la mésotrione.",
+   "source": "Réussir Grandes cultures, 1er février 2018",
+   "url": "https://www.reussir.fr/grandes-cultures/les-triazines-font-leur-come-back-petite-dose-sur-mais",
+   "citation": "signe le retour de cette famille de substance active en maïs",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-03-12",
+   "date_fin": "2024-12-31",
+   "texte": "Première prolongation de l'autorisation, jusqu'au 31 décembre 2024.",
+   "source": "Règlement d'exécution (UE) 2019/291 du 19 février 2019, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32019R0291",
+   "citation": "au numéro 16 relatif à la terbuthylazine, la date mentionnée dans la sixième colonne «Expiration de l'approbation» est remplacée par «31 décembre 2024»",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-06-14",
+   "date_fin": "",
+   "texte": "Conditions durcies pour protéger les consommateurs et les eaux souterraines : une application tous les trois ans sur la même parcelle, à 850 g par hectare au plus. Les États avaient jusqu'au 14 décembre 2021 pour adapter les autorisations.",
+   "source": "Règlement d'exécution (UE) 2021/824 du 21 mai 2021",
+   "url": "https://publications.europa.eu/resource/celex/32021R0824",
+   "citation": "une application tous les trois ans sur la même parcelle, à une dose maximale de 850 g de terbuthylazine par hectare",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2024-11-24",
+   "date_fin": "2027-05-31",
+   "texte": "Deuxième prolongation, de vingt-neuf mois, jusqu'au 31 mai 2027 : l'évaluation préalable au renouvellement n'est pas achevée.",
+   "source": "Règlement d'exécution (UE) 2024/2781 du 31 octobre 2024, considérant 11 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32024R2781",
+   "citation": "À la ligne 16 relative à la terbuthylazine, la date mentionnée dans la sixième colonne intitulée «Expiration de l’approbation» est remplacée par celle du «31 mai 2027»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Condition d'emploi en vigueur au 23 décembre 2026 : pas plus d'un traitement à la terbuthylazine tous les trois ans, pour protéger les organismes aquatiques et ceux du sol.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "ne pas appliquer ce produit ou tout autre produit contenant de la terbuthylazine plus d'une fois tous les 3 ans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1998",
+   "date_fin": "",
+   "texte": "L'Organisation mondiale de la santé retient une valeur guide de 7 µg/L dans l'eau de boisson. C'est un repère sanitaire, pas une limite légale.",
+   "source": "OMS, document de référence « Terbuthylazine (TBA) in Drinking-water » (WHO/SDE/WSH/03.04/63)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/terbuthylazine.pdf",
+   "citation": "a guideline value of 7 µg/litre (rounded figure) can be calculated for TBA in drinking-water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "En Suisse, son emploi est exclu pour les agriculteurs qui touchent les paiements directs de l'État, afin de protéger les eaux souterraines.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "l’interdiction d’utiliser du métazachlore, du diméthachlore, du S- métolachlore ou encore de la terbuthylazine dans le cadre des paiements directs (PER)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₉H₁₆ClN₅",
+   "source": "OMS, document de référence « Terbuthylazine (TBA) in Drinking-water » (WHO/SDE/WSH/03.04/63)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/terbuthylazine.pdf",
+   "citation": "Molecular formula: C9H16ClN5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "229,71 g/mol",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/623.htm",
+   "citation": "Molecular mass (Da) 229.71",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "8,5 mg/L à 20 °C : elle se dissout peu.",
+   "source": "OMS, document de référence « Terbuthylazine (TBA) in Drinking-water » (WHO/SDE/WSH/03.04/63)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/terbuthylazine.pdf",
+   "citation": "8.5 mg/litre at 20°C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau, autre valeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "6,6 mg/L à 20 °C, à pH 7, selon une base universitaire britannique.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/623.htm",
+   "citation": "In water at 20 °C at pH 7 (mg l⁻¹) 6.6",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "3,4 à 20 °C, à pH 7. Ce nombre dit si une substance préfère les graisses à l'eau.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/623.htm",
+   "citation": "Log P 3.4",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "5915-41-3",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, partie B, ligne 16, version consolidée du 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "Terbuthylazine N o CAS 5915-41-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, sa persistance est moyenne à élevée : la moitié disparaît en 65 à 167 jours au laboratoire, et en 10 à 148 jours en plein champ.",
+   "source": "EFSA, examen par les pairs de la terbuthylazine, EFSA Journal 2017, 15(6):4868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010187/",
+   "citation": "Terbuthylazine Medium to high persistence Single first‐order DT 50 65–167 days; 20°C, soil moisture 13–36% w/w) (Field dissipation studies: single first order DT 50 10–148 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa mobilité dans le sol est moyenne. Celle de son premier produit de dégradation, la terbuthylazine déséthyl, est élevée à très élevée.",
+   "source": "EFSA, examen par les pairs de la terbuthylazine, EFSA Journal 2017, 15(6):4868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010187/",
+   "citation": "Terbuthylazine and hydroxy‐terbuthylazine exhibited medium mobility in soils, while the mobility of desethyl‐terbuthylazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, elle se transforme surtout en terbuthylazine déséthyl et en hydroxyterbuthylazine. Ce sont d'autres substances, mesurées séparément.",
+   "source": "EFSA, examen par les pairs de la terbuthylazine, EFSA Journal 2017, 15(6):4868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010187/",
+   "citation": "metabolites desethyl‐terbuthylazine (MT1, max. 25.1% AR) and hydroxy‐terbuthylazine (MT13, max. 34.5% AR)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans des eaux naturelles, l'OMS rapporte une demi-vie d'environ 50 jours selon les travaux les plus récents de l'époque, et de plus d'un an selon des études antérieures.",
+   "source": "OMS, document de référence « Terbuthylazine (TBA) in Drinking-water » (WHO/SDE/WSH/03.04/63)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/terbuthylazine.pdf",
+   "citation": "Although studies with Rhine River and pond water gave half-lives of >1 year, newer findings indicate a half-life of approximately 50 days.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "En 2007, elle était quantifiée dans 2,4 % des analyses d'eaux souterraines françaises, et son produit de dégradation, la terbuthylazine déséthyl, dans 6,5 %.",
+   "source": "Service de l'observation et des statistiques (SOeS), les pesticides dans les milieux aquatiques, données 2007, Études & documents n° 26, juillet 2010",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/pesticides_2007_201007.pdf",
+   "citation": "terbuthylazine déséthyl, quantifiée à 6,5 %, alors que sa molécule mère la terbuthylazine ne l’est qu’à 2,4 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2017-05-04",
+   "date_fin": "",
+   "texte": "Classement européen harmonisé : nocive en cas d'ingestion (H302), effets possibles sur des organes en cas d'exposition répétée (H373), très toxique pour les organismes aquatiques avec des effets durables (H410).",
+   "source": "Règlement (UE) 2017/776 du 4 mai 2017, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32017R0776",
+   "citation": "5915-41-3 Acute Tox. 4 STOT RE 2 Aquatic Acute 1 Aquatic Chronic 1 H302 H373 H400 H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2015-06-05",
+   "date_fin": "",
+   "texte": "Le comité d'experts de l'Agence européenne des produits chimiques conclut qu'elle ne doit pas être classée « susceptible de provoquer le cancer ».",
+   "source": "Règlement d'exécution (UE) 2021/824 du 21 mai 2021",
+   "url": "https://publications.europa.eu/resource/celex/32021R0824",
+   "citation": "a adopté, le 5 juin 2015, un avis ( 5 ) confirmant que la terbuthylazine ne doit pas être classée comme «susceptible de provoquer le cancer»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1998",
+   "date_fin": "",
+   "texte": "L'OMS ne relève pas d'indice d'un effet cancérogène ou mutagène. Sa valeur guide repose sur un autre effet : une moindre prise de poids chez le rat, dans une étude de deux ans.",
+   "source": "OMS, document de référence « Terbuthylazine (TBA) in Drinking-water » (WHO/SDE/WSH/03.04/63)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/terbuthylazine.pdf",
+   "citation": "There is no evidence that TBA is carcinogenic or mutagenic.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Dose journalière admissible fixée au niveau européen : 0,004 mg par kilo de poids corporel. C'est un repère de santé pour une exposition quotidienne, tirée d'études sur le chien et le rat.",
+   "source": "EFSA, examen par les pairs de la terbuthylazine, EFSA Journal 2017, 15(6):4868",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010187/",
+   "citation": "For terbuthylazine, the ADI is 0.004 mg/kg body weight (bw) per day, based on the no observed adverse effect level (NOAEL) of the 1‐year dog and 2‐year rat studies",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2013-04-22",
+   "date_fin": "",
+   "texte": "En France, la valeur sanitaire maximale retenue est de 7 µg/L. C'est un repère de santé, distinct de la limite de qualité.",
+   "source": "Direction générale de la santé, tableau des valeurs de l'Anses au 22 avril 2013, joint au bilan 2011-2012 de l'ARS de Basse-Normandie",
+   "url": "https://www.normandie.ars.sante.fr/media/4416/download?inline",
+   "citation": "5915-41-3 0,0022 OMS, directives qualité eau de boisson, 2004 10 7 [a]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "Pour deux de ses produits de dégradation, appelés LM3 et LM6, l'EFSA manque de données pour fixer un repère de santé. Elle les juge potentiellement préoccupants pour le consommateur.",
+   "source": "EFSA, avis scientifique sur les métabolites de la terbuthylazine, EFSA Journal 2019, 17(6):5712",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009062/",
+   "citation": "metabolites LM 3 and LM 6 are of potential concern for consumer health",
+   "fiabilite": "verifie"
+  }
+ ]
+}

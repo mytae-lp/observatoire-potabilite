@@ -44,7 +44,7 @@
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
 >   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 15
->   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 62 à faire,
+>   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 52 à faire une fois le lot 8 (dix brouillons) validé,
 >   4 à trancher, 4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
 >   grouper car elles forcent un refigeage ; PDF Anses 2021-SA-0020-a (terbuméton
@@ -4888,3 +4888,24 @@ Mesuré : 1 757 000 tokens d'agents, soit 176 000 par substance (relecture non c
 - quinmérac : valeur sanitaire de 240 µg/L datée de 2013, révision non vérifiée ;
 - `identite_substances.csv` : réévaluation du flufénacet encore dite « en cours » (6864, 1940) ;
 - date à revoir : quinmérac 31/05/2029.
+
+### Lot 8 — 23 décembre 2026, en brouillon, à valider par Yannick
+
+Dossier `2026-12-23-7` : atrazine déisopropyl, bore, chlorothalonil-4-hydroxy, cuivre,
+2,6-dichlorobenzamide (BAM), diuron, métazachlore OXA, simazine, terbuthylazine, uranium.
+Mesuré : 1 512 000 tokens d'agents, soit 151 000 par substance (relecture non comprise).
+
+À reprendre :
+- avis Anses à ouvrir à la main (contrôle anti-robot) : 2021-SA-0020-a du 29/11/2021 (BAM :
+  la fiche donne la valeur sanitaire de 2008, 66 µg/L, et dit qu'elle a été réexaminée) ;
+  2023-SA-0041-e (chlorothalonil-4-hydroxy, s'il en parle) ;
+- diuron : statut biocide lu dans une liste européenne de juin 2022 ; dernière prolongation
+  européenne trouvée au 30/09/2020, règlement de non-renouvellement non trouvé ;
+- terbuthylazine : retour en France daté 2018 (presse) ou 07/10/2021 (E-Phy), les deux écrits ;
+- bore : limite de 2007 et 0,3 mg/L « nourrissons » lus chez l'INERIS, pas dans les arrêtés ;
+- uranium : monographie du CIRC non lue ; avis EFSA 2009 lu dans une copie, DOI cité ;
+- cuivre : la référence de qualité de 1 mg/L manque au référentiel des seuils ;
+- `identite_substances.csv` : fluopicolide dit « autorisé jusqu'au 31 mai 2023 », c'est
+  31/01/2029 (règlement 2026/1421) ;
+- dates à revoir : fluopicolide 31/01/2029, terbuthylazine 31/05/2027, métazachlore
+  31/05/2029, cuivre 30/06/2029.

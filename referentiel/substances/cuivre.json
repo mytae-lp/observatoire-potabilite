@@ -1,0 +1,480 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Cuivre"
+ ],
+ "nom": "Cuivre",
+ "autres_noms": [
+  "Cu"
+ ],
+ "le": "le cuivre",
+ "du": "du cuivre",
+ "question_droit": "Le cuivre est-il interdit en agriculture ?",
+ "titre": "Cuivre dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Tuyaux, vigne, limite",
+ "note_plus": "La France a deux valeurs pour le cuivre : 2 mg/L est la limite de qualité, et 1 mg/L une référence de qualité, un repère plus bas qui sert à suivre les installations.",
+ "voisines": [
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "nickel",
+   "Nickel"
+  ],
+  [
+   "fer-total",
+   "Fer"
+  ],
+  [
+   "antimoine",
+   "Antimoine"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le cuivre est un métal très répandu dans la croûte terrestre. C'est aussi un oligo-élément : le corps en a besoin en petite quantité, mais il devient toxique en quantité plus importante.",
+   "source": "INERIS, portail Substances chimiques, fiche Cuivre, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-50-8",
+   "citation": "C’est un oligo-élément indispensable à la vie en faible quantité, toxique en quantité plus importante",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il vient le plus souvent des tuyaux en cuivre des bâtiments, que l'eau attaque peu à peu.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Cuivre, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/copper-fact-sheet-2022.pdf",
+   "citation": "the primary source most often being the corrosion of interior copper plumbing",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé, mais encadré. Comme produit de traitement des cultures, le cuivre est approuvé dans l'Union européenne jusqu'au 30 juin 2029, avec un plafond de 28 kg par hectare sur sept ans.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, partie E, ligne 10, texte consolidé au 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "30 juin 2029 ◄ Seules les utilisations entraînant une application totale maximale de 28 kg de cuivre par hectare sur une période de sept ans sont autorisées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, des autorisations de produits au cuivre n'ont pas été renouvelées en juillet 2025. Ces produits restent utilisables jusqu'au 15 janvier 2027, et d'autres restent autorisés.",
+   "source": "Assemblée nationale, réponse du ministère de l'agriculture à la question écrite n° 10958, JO du 14 avril 2026",
+   "url": "https://questions.assemblee-nationale.fr/q17/17-10958QE.htm",
+   "citation": "Les produits dont l'autorisation n'a pas été renouvelée restent utilisables jusqu'au 15 janvier 2027 compte tenu des délais de grâce accordés par l'Anses",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Plomberie et bâtiment",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le cuivre et le laiton, un de ses alliages, servent à fabriquer des tuyaux d'eau et de chauffage. On en fait aussi des toitures et des gouttières.",
+   "source": "INERIS, portail Substances chimiques, fiche Cuivre, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-50-8",
+   "citation": "Les produits le mettant en œuvre sont les canalisations de plomberie, de chauffage, mais aussi les fils électriques, les tôles de cuivre pour la couverture",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Électricité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il conduit très bien le courant. On le trouve dans les fils, les câbles, les moteurs et les appareils électroniques.",
+   "source": "INERIS, portail Substances chimiques, fiche Cuivre, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-50-8",
+   "citation": "Le recours intensif au cuivre s'explique par le fait que ce métal est un excellent conducteur d'électricité",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vigne et cultures",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il protège surtout la vigne contre des champignons comme le mildiou, depuis plus d'un siècle. La bouillie bordelaise, à base de sulfate de cuivre, en est une forme.",
+   "source": "INERIS, portail Substances chimiques, fiche Cuivre, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-50-8",
+   "citation": "Depuis plus d'une centaine d'années, le cuivre est utilisé principalement en tant que fongicide (ACTA, 2014) en viticulture majoritairement (83 %)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture biologique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Plusieurs formes de cuivre, dont la bouillie bordelaise, y sont autorisées. Le plafond est de 28 kg par hectare sur sept ans.",
+   "source": "Règlement d'exécution (UE) 2021/1165 du 15 juillet 2021, annexe I (agriculture biologique)",
+   "url": "https://publications.europa.eu/resource/celex/32021R1165",
+   "citation": "seules les utilisations entraînant une application totale maximale de 28 kg de cuivre par hectare sur une période de 7 ans peuvent être autorisées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Élevage",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est ajouté en complément à l'alimentation des bovins, des porcs et des volailles.",
+   "source": "INERIS, portail Substances chimiques, fiche Cuivre, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-50-8",
+   "citation": "Dans les élevages de bovins, porcins et volailles, le cuivre est utilisé en tant que complément alimentaire",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alliages",
+   "date": "",
+   "date_fin": "",
+   "texte": "Mélangé à l'étain, il donne le bronze. Mélangé au zinc, il donne le laiton.",
+   "source": "INRS, fiche toxicologique n° 294, Cuivre et composés, édition 2013",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_294-1.pdf",
+   "citation": "alliages à base de cuivre : bronze (avec l'étain), laiton (avec le zinc)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bois et bateaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des composés du cuivre protègent le bois. D'autres entrent dans des produits contre les salissures.",
+   "source": "INRS, fiche toxicologique n° 294, Cuivre et composés, édition 2013",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_294-1.pdf",
+   "citation": "produits antisalissure (Cu, CuNCS, Cu 2O), produits de protection du bois",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La première directive sur l'eau potable donne deux niveaux guides : 100 µg/L à la sortie de l'usine et 3 000 µg/L après 12 heures dans les tuyaux.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau D, JO L 229 du 30.8.1980 (version anglaise)",
+   "url": "https://publications.europa.eu/resource/celex/31980L0778",
+   "citation": "35 Copper Cu µg/1 100 — at outlets […] 3000 — after the water has been standing for 12 hours",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe la teneur maximale en cuivre de l'eau destinée à la consommation humaine à 1 mg/L.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Cuivre : 1 mg/l (Cu).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "Une nouvelle directive fixe une valeur à respecter de 2 mg/L.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Copper 2,0 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Deux valeurs deviennent applicables : une limite de qualité de 2 mg/L et une référence de qualité de 1 mg/L.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, article 4 et annexe I-1 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "Cuivre 2,0 mg/l […] Cuivre 1 mg/l […] les limites et références de qualité définies au I et au II de l'article 2 du présent décret sont applicables à compter du 25 décembre 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-12-01",
+   "date_fin": "",
+   "texte": "L'Union européenne approuve les composés de cuivre comme produits contre les champignons et les bactéries des cultures.",
+   "source": "Directive 2009/37/CE du 23 avril 2009, article 4 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32009L0037",
+   "citation": "282 Composés de cuivre: 1 er décembre 2009 30 novembre 2016 PARTIE A Seules les utilisations en tant que bactéricide et f",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-01-01",
+   "date_fin": "",
+   "texte": "L'approbation est renouvelée avec un plafond de 28 kg par hectare sur sept ans, soit 4 kg par an en moyenne. Le but est de limiter l'accumulation dans les sols.",
+   "source": "Règlement d'exécution (UE) 2018/1981 du 13 décembre 2018, considérant 15 et annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32018R1981",
+   "citation": "28 kg/ha de cuivre sur une période de sept ans (soit une moyenne de 4 kg/ha/an) afin de réduire au minimum l'accumulation potentielle dans le sol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive en vigueur sur l'eau potable garde 2 mg/L. Elle prévoit de prélever l'eau au robinet du consommateur, sans la faire couler avant.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I et annexe II",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Cuivre 2,0 mg/l […] en particulier le cuivre, le plomb et le nickel, sont prélevés au robinet des consommateurs sans faire couler l’eau au préalable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté qui refond les normes de l'eau potable garde les deux valeurs : 2 mg/L pour la limite, 1 mg/L pour la référence.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Cuivre 2,0 mg/L […] Cuivre 1,0 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-11-04",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes souterraines, la valeur de référence est de 2 000 µg/L, soit 2 mg/L.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "1392 7440-50-8 Cuivre 2000 µg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-07-24",
+   "date_fin": "",
+   "texte": "Un règlement repousse la fin de l'approbation agricole au 30 juin 2029, le temps de terminer la réévaluation du cuivre.",
+   "source": "Règlement d'exécution (UE) 2025/1489 du 24 juillet 2025, annexe, JO L du 25.7.2025",
+   "url": "https://publications.europa.eu/resource/celex/32025R1489",
+   "citation": "à la ligne 10, «Composés de cuivre», la date est remplacée par la date du «30 juin 2029",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-12-10",
+   "date_fin": "",
+   "texte": "Le Conseil d'État rejette la demande de suspendre des décisions de l'Anses sur quatre produits au cuivre utilisés sur la vigne. Il annule une décision contraire rendue en mars 2026.",
+   "source": "Conseil d'État, décision n° 514848 du 10 décembre 2026",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/514848",
+   "citation": "L’ordonnance du juge des référés du tribunal administratif de Melun du 31 mars 2026 est annulée […] doivent être rejetées, y compris leurs conclusions à fin d’injonction",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 2 mg/L, fondée sur les troubles digestifs. Son évaluation date de 2003.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Cuivre, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/copper-fact-sheet-2022.pdf",
+   "citation": "Guideline value 2 mg/l (2000 µg/l)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Cu",
+   "source": "PubChem (NIH), élément 29",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/29/JSON",
+   "citation": "\"String\": \"Cu\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "29",
+   "source": "PubChem (NIH), élément 29",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/29/JSON",
+   "citation": "\"RecordNumber\": 29",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-50-8",
+   "source": "INRS, fiche toxicologique n° 294, Cuivre et composés, édition 2013",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_294-1.pdf",
+   "citation": "7440-50-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "63,55 g/mol",
+   "source": "INRS, fiche toxicologique n° 294, Cuivre et composés, édition 2013",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_294-1.pdf",
+   "citation": "63,55",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité du métal",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le métal lui-même est donné comme insoluble dans l'eau.",
+   "source": "INRS, fiche toxicologique n° 294, Cuivre et composés, édition 2013",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_294-1.pdf",
+   "citation": "Insoluble dans l'eau, soluble dans l'acide nitrique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité des sels",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle peut être élevée : le dichlorure de cuivre se dissout à 422 g/L à 20 °C.",
+   "source": "INRS, fiche toxicologique n° 294, Cuivre et composés, édition 2013",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_294-1.pdf",
+   "citation": "Soluble dans l'eau (422 g/L à 20 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle et part humaine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le cuivre est naturellement très répandu dans la croûte terrestre. En France, ses principales sources dans l'environnement sont le trafic et l'agriculture.",
+   "source": "INERIS, portail Substances chimiques, fiche Cuivre, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-50-8",
+   "citation": "Le cuivre est un métal ubiquitaire, très répandu dans la croûte terrestre. […] En France, les principales sources de cuivre dans l'environnement sont le trafic et l'agricul",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Passage dans l'eau du robinet",
+   "date": "",
+   "date_fin": "",
+   "texte": "La teneur varie beaucoup avec le temps que l'eau a passé dans les tuyaux. La première eau tirée en contient en général plus que l'eau qui a coulé.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 3e additif, chapitre sur l'acceptabilité",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_acceptability-aspects.pdf",
+   "citation": "first-draw water would be expected to have a higher copper concentration than a fully flushed sample",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Taches, goût et couleur",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au-dessus de 1 mg/L, le cuivre peut tacher le linge et les sanitaires. Cette fiche de l'OMS signale un goût amer au-dessus de 2,5 mg/L.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Cuivre, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/copper-fact-sheet-2022.pdf",
+   "citation": "Staining of laundry and sanitary ware occurs at copper concentrations above 1 mg/l. At levels above 2.5 mg/l, copper imparts an undesirable bitter taste to water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Goût : une autre valeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un autre chapitre de l'OMS place plus haut l'apparition d'une couleur et d'un goût amer : au-dessus de 5 mg/L.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 3e additif, chapitre sur l'acceptabilité",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_acceptability-aspects.pdf",
+   "citation": "At levels above 5 mg/l, copper also imparts a colour and an undesirable bitter taste to water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les sols",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le cuivre se fixe surtout à la matière organique du sol. Il se déplace plus facilement en sol très acide et presque plus au-delà d'un pH de 7.",
+   "source": "INERIS, portail Substances chimiques, fiche Cuivre, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-50-8",
+   "citation": "au-delà de pH=7, le cuivre n’est pratiquement plus mobile (Adriano, 1986). Dans les sols, le cuivre se fixe préférentiellement sur la matière organique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le cuivre en particules fines est classé très toxique pour la vie aquatique, avec des effets durables. Cette entrée ne comporte pas de classement pour la santé humaine.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, texte consolidé au 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "cuivre; [surface spécifique > 0,67 mm 2 /mg] 231-159-6 7440-50-8 Aquatic Acute 1 Aquatic Chronic 1 H400 H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "Trop peu de cuivre nuit à la santé, trop de cuivre aussi. L'agence européenne EFSA le décrit comme un élément nutritif indispensable.",
+   "source": "EFSA, réévaluation des valeurs sanitaires de référence du cuivre et de l'exposition, EFSA Journal 2023;21(1):7728",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9843535/",
+   "citation": "Copper is an essential micronutrient […] Both deficiency and excessive exposure to copper can have adverse health effects",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "L'EFSA fixe un repère de santé : 0,07 mg par kilo de poids corporel et par jour, toutes sources réunies. Les apports estimés ne le dépassent pas chez les adolescents et les adultes.",
+   "source": "EFSA, réévaluation des valeurs sanitaires de référence du cuivre et de l'exposition, EFSA Journal 2023;21(1):7728",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9843535/",
+   "citation": "established an Acceptable Daily Intake (ADI) of 0.07 mg/kg bw […] Dietary exposure to total copper does not exceed the HBGV in adolescents, adults, elderly and the very elderly",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "Chez les enfants, l'EFSA n'attend pas d'effet nocif aux apports estimés, car la croissance augmente leurs besoins en cuivre.",
+   "source": "EFSA, réévaluation des valeurs sanitaires de référence du cuivre et de l'exposition, EFSA Journal 2023;21(1):7728",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9843535/",
+   "citation": "Neither hepatic copper retention nor adverse effects are expected to occur from the estimated copper exposure in children due to higher nutrient requirements related to growth",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "Dissous dans l'eau à dose élevée, le cuivre peut provoquer des nausées, des vomissements et des diarrhées. Dans un essai cité par l'OMS, l'effet apparaissait entre 1 et 3 mg/L.",
+   "source": "OMS, Copper in Drinking-water, document de référence WHO/SDE/WSH/03.04/88, 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/copper.pdf",
+   "citation": "gastrointestinal symptoms (one or more of diarrhoea, nausea, abdominal pain or vomiting) […] The apparent response threshold was between 1 and 3 mg/litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "La maladie de Wilson, une maladie génétique, fait s'accumuler le cuivre dans le corps. Sans elle, l'EFSA ne relève aucun cas d'intoxication aux apports alimentaires habituels.",
+   "source": "EFSA, réévaluation des valeurs sanitaires de référence du cuivre et de l'exposition, EFSA Journal 2023;21(1):7728",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9843535/",
+   "citation": "There are no reports of copper toxicity under usual dietary exposure conditions in humans without this genetic disorder",
+   "fiabilite": "verifie"
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chlorothalonil-4-hydroxy"
+ ],
+ "nom": "Chlorothalonil-4-hydroxy",
+ "autres_noms": [
+  "4-hydroxychlorothalonil",
+  "R182281",
+  "SDS-3701"
+ ],
+ "le": "le chlorothalonil-4-hydroxy",
+ "du": "du chlorothalonil-4-hydroxy",
+ "question_droit": "Le chlorothalonil est-il interdit ?",
+ "titre": "Chlorothalonil-4-hydroxy dans l'eau : limite, carte",
+ "accroche": "Origine, limite, pertinence",
+ "note_plus": "La limite s'applique par défaut : un métabolite est traité comme « pertinent » tant que l'Anses ne l'a pas évalué.",
+ "voisines": [
+  [
+   "chlorothalonil-r471811",
+   "Chlorothalonil R471811"
+  ],
+  [
+   "chlorothalonil-r417888",
+   "Chlorothalonil R417888"
+  ],
+  [
+   "chloridazone-desphenyl",
+   "Chloridazone desphényl"
+  ],
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un métabolite, c'est-à-dire un produit de dégradation, du chlorothalonil, un fongicide (produit contre les champignons). À ne pas confondre avec le R471811 et le R417888, deux autres molécules issues du même fongicide.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "les métabolites du chlorothalonil, R471811, R 417888, 4-hydroxy-chlorothalonil. […] Le chlorothalonil est une molécule fongicide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "1996",
+   "date_fin": "",
+   "texte": "Le chlorothalonil épandu sur les cultures se transforme dans le sol. Le 4-hydroxy est le principal produit de cette dégradation, selon l'OMS.",
+   "source": "Programme international sur la sécurité chimique (OMS), Critères d'hygiène de l'environnement 183, 1996",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc183.htm",
+   "citation": "major soil degradation product is the 4-hydroxy metabolite, 4-hydroxy-2,5,6-trichloroisophthalonitrile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2024-11",
+   "date_fin": "",
+   "texte": "Le fongicide d'origine, le chlorothalonil, n'est plus utilisé en France.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "Les molécules ne sont aujourd’hui plus utilisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-05",
+   "date_fin": "",
+   "texte": "Pour l'eau du robinet, le 4-hydroxy est rangé parmi les métabolites dont la pertinence n'a pas été caractérisée. L'évaluation qui trancherait reste donc à faire.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Chlorothalonil-4-hydroxy MÉTABOLITES DONT LA PERTINENCE […] N’A PAS ÉTÉ CARACTÉRISÉE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Céréales",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le 4-hydroxy n'a pas d'usage propre. La molécule mère, le chlorothalonil, protégeait surtout les céréales, contre les maladies du blé et de l'orge.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "principalement dans le cadre de la culture des céréales (maladies du blé et de l'orge)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pomme de terre et légumes",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère servait aussi sur les pois, les féveroles, les pommes de terre et les légumes.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "mais aussi sur les protéagineux (pois, féverole), pommes de terre et légumes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Hors agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère a aussi été employée hors des champs, par exemple sur les terrains de golf.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "non agricoles (terrains de golf)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Matériaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "La molécule mère a aussi protégé des matériaux de construction. Ces emplois ne sont plus autorisés depuis les années 2009 à 2011.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "utilisé pour la protection de produits et des matériaux de construction […] ces usages ne sont plus autorisés depuis les années 2009 à 2011",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Ventes",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "En 2018, avant son interdiction, le chlorothalonil était la dixième substance pesticide la plus vendue en France.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "Il était la dixième substance la plus vendue en France en 2018, avant son interdiction",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1976-12-01",
+   "date_fin": "",
+   "texte": "Première autorisation de produits à base de chlorothalonil en France, d'après les documents consultés par trois inspections de l'État.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "au 1er décembre 1976 en France avec l’autorisation",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-04-29",
+   "date_fin": "",
+   "texte": "L'Union européenne décide de ne pas renouveler l'approbation du chlorothalonil. Parmi les motifs : plusieurs de ses métabolites attendus au-dessus de 0,1 µg/L dans les eaux souterraines. Le 4-hydroxy n'est pas dans cette liste.",
+   "source": "Règlement d'exécution (UE) 2019/677 du 29 avril 2019 (JO L 114, 30.4.2019, version espagnole recopiée par le BOE)",
+   "url": "https://www.boe.es/doue/2019/114/L00015-00017.pdf",
+   "citation": "No se renueva la aprobación de la sustancia activa clorotalonil. […] R417888, R419492, R471811, SYN507900, M3, M11, M2, M7 y M10 aparezcan por encima del valor",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-11-20",
+   "date_fin": "",
+   "texte": "Date limite donnée aux États pour retirer les autorisations des produits au chlorothalonil.",
+   "source": "Règlement d'exécution (UE) 2019/677 du 29 avril 2019 (JO L 114, 30.4.2019, version espagnole recopiée par le BOE)",
+   "url": "https://www.boe.es/doue/2019/114/L00015-00017.pdf",
+   "citation": "clorotalonil, a más tardar, el 20 de noviembre de 2019",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-02-20",
+   "date_fin": "",
+   "texte": "Fin de la vente et de la distribution des produits à base de chlorothalonil.",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "fin de vente et de distribution a été fixée au 20 février 2020",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-05-20",
+   "date_fin": "",
+   "texte": "Dernier jour pour utiliser les stocks de chlorothalonil.",
+   "source": "Anses, avis 2023-SA-0041-a et 2023-SA-0142-a du 29 avril 2024",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2023SA0142.pdf",
+   "citation": "La fin d’utilisation des stocks de produits a été fixée au 20 mai 2020",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10",
+   "date_fin": "",
+   "texte": "En Normandie, le 4-hydroxy entre dans la liste des substances recherchées par le contrôle sanitaire de l'eau, avec deux autres métabolites du chlorothalonil.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "En octobre 2023 : les métabolites du chlorothalonil, R471811, R 417888, 4-hydroxy-chlorothalonil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024-11",
+   "date_fin": "",
+   "texte": "L'agence régionale de santé de Normandie range le 4-hydroxy parmi les métabolites « pertinents ». C'est la règle par défaut : un métabolite l'est tant que l'Anses ne l'a pas évalué.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone et du chlorothalonil, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "un métabolite est classé pertinent tant qu’il n’a pas été évalué par l’ANSES […] 4-hydroxy-chlorothalonil pertinent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020-01-01",
+   "date_fin": "",
+   "texte": "La Suisse interdit le chlorothalonil, après avoir trouvé des métabolites de ce fongicide dans les eaux souterraines et l'eau potable.",
+   "source": "Office fédéral de la sécurité alimentaire (Suisse), directive 2024/1 du 22 mai 2024",
+   "url": "https://www.fr.ch/de/document/602316",
+   "citation": "die Zulassung für Produkte mit diesem Wirkstoff per 1. Januar 2020 entzogen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2024-05-22",
+   "date_fin": "",
+   "texte": "La Suisse juge « pertinents » tous les métabolites du chlorothalonil, sans les distinguer. Chacun a un maximum de 0,1 µg/L dans l'eau potable.",
+   "source": "Office fédéral de la sécurité alimentaire (Suisse), directive 2024/1 du 22 mai 2024",
+   "url": "https://www.fr.ch/de/document/602316",
+   "citation": "Für relevante Metaboliten gilt ein Höchstwert von 0,1 µg/l […] automatisch alle Metaboliten von Chlorothalonil als relevant angesehen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-05-21",
+   "date_fin": "",
+   "texte": "L'autorité sanitaire suisse maintient ces règles pour l'eau potable, après un arrêt du Tribunal administratif fédéral de mars 2026. Selon elle, l'arrêt ne tranche pas ce point.",
+   "source": "Office fédéral de la sécurité alimentaire (Suisse), position du 21 mai 2026 sur l'arrêt B-531/2020",
+   "url": "https://www.fr.ch/de/document/602321",
+   "citation": "Die mittels Weisung 2024/1 angeordneten Massnahmen […] sind weiterhin umzusetzen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₈HCl₃N₂O",
+   "source": "PubChem (Instituts américains de la santé), fiche 34217",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/34217",
+   "citation": "C8HCl3N2O",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "247,5 g/mol",
+   "source": "PubChem (Instituts américains de la santé), fiche 34217",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/34217",
+   "citation": "\"MolecularWeight\": \"247.5\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Nom chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "4-hydroxy-2,5,6-trichloroisophtalonitrile",
+   "source": "Sandre, référentiel des données sur l'eau, paramètre 7715",
+   "url": "https://id.eaufrance.fr/par/7715",
+   "citation": "4-hydroxy-2,5,6-trichloroisophtalonitrile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "28343-61-5",
+   "source": "Sandre, référentiel des données sur l'eau, paramètre 7715",
+   "url": "https://id.eaufrance.fr/par/7715",
+   "citation": "Numéro CAS 28343-61-5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,5, valeur calculée et non mesurée.",
+   "source": "PubChem (Instituts américains de la santé), fiche 34217",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/34217",
+   "citation": "\"XLogP\": 2.5",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Formation",
+   "date": "2018-01-30",
+   "date_fin": "",
+   "texte": "En laboratoire, le 4-hydroxy a représenté jusqu'à 32,2 % du chlorothalonil apporté au sol.",
+   "source": "EFSA, évaluation des risques du chlorothalonil, 30 janvier 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009683/",
+   "citation": "SDS‐3701 (R182281) (max. 32.2% AR)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2018-01-30",
+   "date_fin": "",
+   "texte": "Dans le sol, il faut de 38 à 609 jours, selon le terrain, pour que la moitié du 4-hydroxy disparaisse. Dans les mêmes essais, c'est 32 jours au plus pour la molécule mère.",
+   "source": "EFSA, évaluation des risques du chlorothalonil, 30 janvier 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009683/",
+   "citation": "Very low to moderate persistence single first‐order order and biphasic kinetics DT 50 0.44–31.6 days […] Moderate to very high persistence single first‐order DT 50 38.0–609 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "1996",
+   "date_fin": "",
+   "texte": "Des essais plus anciens, repris par l'OMS, donnent des durées plus courtes : de 6 à 43 jours, ou de 36 à 220 jours selon les études.",
+   "source": "Programme international sur la sécurité chimique (OMS), Critères d'hygiène de l'environnement 183, 1996",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc183.htm",
+   "citation": "half-lives for the 4-hydroxy metabolite of 36 days in a sandy loam and up to 220 days in clay type soil […] For SDS-3701, half-lives between 6 and 43 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2018-01-30",
+   "date_fin": "",
+   "texte": "Le 4-hydroxy est moyennement à faiblement mobile dans le sol : il descend moins facilement vers les nappes que le R417888 et le R471811, classés très mobiles.",
+   "source": "EFSA, évaluation des risques du chlorothalonil, 30 janvier 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009683/",
+   "citation": "Metabolite SDS‐3701 (R182281) exhibited medium to low soil mobility, metabolites R417888, R418503, R419492, R471811 and SYN507900 exhibited very high soil mobility",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "En Suisse, une seule station sur 237 a trouvé du 4-hydroxy dans les eaux souterraines en 2022, sans dépasser 0,1 µg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2022",
+   "url": "https://www.bafu.admin.ch/dam/de/sd-web/7Mm4eiOOt8jg/naqua-pflanzenschutzmittel-im-grundwasser-2022.pdf",
+   "citation": "Chlorothalonil R182281 n. b. 237 1 1 - -",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2019-04-29",
+   "date_fin": "",
+   "texte": "La molécule mère, le chlorothalonil, est classée cancérogène suspecté (catégorie 2). L'agence européenne EFSA a proposé un classement plus sévère (1B). Ces classements ne portent pas sur le 4-hydroxy.",
+   "source": "Règlement d'exécution (UE) 2019/677 du 29 avril 2019 (JO L 114, 30.4.2019, version espagnole recopiée par le BOE)",
+   "url": "https://www.boe.es/doue/2019/114/L00015-00017.pdf",
+   "citation": "el clorotalonil está clasificado como carcinógeno de categoría 2 […] el clorotalonil debe clasificarse como carcinógeno de categoría 1B",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "La molécule mère, le chlorothalonil, est classée « peut-être cancérogène pour l'homme » (groupe 2B). Ce classement ne porte pas sur le métabolite.",
+   "source": "CIRC, monographie volume 73, 1999",
+   "url": "https://inchem.org/documents/iarc/vol73/73-06.html",
+   "citation": "Chlorothalonil is possibly carcinogenic to humans (Group 2B)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1996",
+   "date_fin": "",
+   "texte": "Avalé en une seule fois, le 4-hydroxy est plus toxique que la molécule mère chez l'animal : la dose mortelle est de 332 mg par kilo, contre 10 000.",
+   "source": "Programme international sur la sécurité chimique (OMS), Critères d'hygiène de l'environnement 183, 1996",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc183.htm",
+   "citation": "It is more acutely toxic than chlorothalonil itself (acute oral LD 50 values are 332 and 10 000 mg/kg, respectively)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "La FAO et l'OMS fixent au 4-hydroxy sa propre dose journalière admissible, un repère de santé : 0,008 mg par kilo de poids. Celle de la molécule mère est de 0,02. Elles jugent peu probable qu'il provoque des cancers.",
+   "source": "FAO/OMS, réunion conjointe sur les résidus de pesticides (JMPR), évaluations toxicologiques 2009",
+   "url": "https://inchem.org/documents/jmpr/jmpmono/v2009pr01.pdf",
+   "citation": "SDS-3701 is unlikely to pose a carcinogenic risk to humans […] Chlorothalonil 0-0.02 mg/kg bw SDS-37011 0-0.008 mg/kg bw",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014-11-17",
+   "date_fin": "",
+   "texte": "En Europe, la dose journalière admissible du 4-hydroxy, fixée lors de l'approbation du chlorothalonil, était de 0,01 mg par kilo de poids.",
+   "source": "Anses, avis du 17 novembre 2014 sur une préparation à base de chlorothalonil (dossier 2012-0984)",
+   "url": "https://agriculture.gouv.fr/sites/minagri/files/documents/pdf/AVIS_AMAS_MIXANIL_cle0c5965.pdf",
+   "citation": "La DJA du SDS-3701, fixée lors de l'approbation du chlorothalonil, est de 0,01 mg/kg p.c./j.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2018-01-30",
+   "date_fin": "",
+   "texte": "L'agence européenne EFSA conclut autrement : faute d'essais complets, un effet du 4-hydroxy sur les gènes ne peut être ni établi ni écarté. Elle ne lui fixe donc aucune valeur de référence.",
+   "source": "EFSA, évaluation des risques du chlorothalonil, 30 janvier 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009683/",
+   "citation": "its genotoxicity potential could not be concluded, therefore, no toxicological reference values could be set",
+   "fiabilite": "verifie"
+  }
+ ]
+}

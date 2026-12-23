@@ -1,0 +1,460 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Simazine"
+ ],
+ "nom": "Simazine",
+ "autres_noms": [],
+ "le": "la simazine",
+ "du": "de la simazine",
+ "question_droit": "La simazine est-elle interdite ?",
+ "titre": "Simazine dans l'eau du robinet : limite, statut, carte",
+ "accroche": "Usages, interdiction, limite",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "atrazine-deisopropyl",
+   "Atrazine-déisopropyl"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "terbuthylazin",
+   "Terbuthylazine"
+  ],
+  [
+   "diuron",
+   "Diuron"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "La simazine est un désherbant de la famille des triazines, comme l'atrazine. La plante l'absorbe et la simazine y bloque la photosynthèse, le mécanisme qui la nourrit de lumière.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Simazine, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/simazine_red.pdf",
+   "citation": "acts by inhibiting photosynthesis within the targeted plant",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle est fabriquée par l'industrie. Elle atteint l'environnement lors de sa production et de son emploi comme désherbant.",
+   "source": "CIRC, monographies vol. 73, 1999, résumé et évaluation",
+   "url": "https://inchem.org/documents/iarc/vol73/73-20.html",
+   "citation": "Exposure to simazine occurs during its production, formulation and use as a herbicide.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdite comme désherbant en France, pour tous les usages, agricoles ou non. Les derniers stocks devaient être utilisés avant le 30 septembre 2003.",
+   "source": "Avis du ministère de l'agriculture, JO n° 275 du 27 novembre 2001 (copie Ineris/AIDA)",
+   "url": "https://aida.ineris.fr/reglementation/avis-271101-relatif-detenteurs-dautorisation-mise-marche-distributeurs-utilisateurs",
+   "citation": "de la simazine pour tous les usages agricoles et non agricoles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au 23 décembre 2026, la base officielle des pesticides la donne toujours comme non inscrite, c'est-à-dire non approuvée comme substance active.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Simazine;122-34-9;NON_INSCRITE;simazine;",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vergers et petits fruits",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, dans les années 1980 et 1990, elle a surtout désherbé des cultures fruitières comme le cassis, la framboise et la groseille. Cet usage n'est plus permis.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "sur les cultures d’arbres fruitiers (cassissiers, framboisiers, groseilliers…) à des doses importantes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vigne, maïs et autres cultures",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS cite aussi le maïs, la vigne, l'asperge, l'artichaut, les agrumes, l'olivier ou la canne à sucre. La simazine s'épand avant la levée des mauvaises herbes.",
+   "source": "OMS, document de référence « Simazine in Drinking-water » (WHO/SDE/WSH/03.04/42), 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/simazine.pdf",
+   "citation": "Simazine is a pre-emergence herbicide used to control broad-leaved and grass weeds in artichokes, asparagus, berries […] maize, oil palms, olives, orchards, ornamentals, sugar-cane",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Zones non agricoles",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle a servi à désherber des terrains non cultivés. En France, des mesures prises en 1990 et 1997 visaient à interdire cet emploi et à réduire les doses.",
+   "source": "Conseil d'État, 4 février 2004, n° 242782",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2004-02-04/242782",
+   "citation": "en vue notamment d'interdire l'emploi de l'atrazine et de la simazine dans les zones non agricoles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Gazons et pépinières",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, des produits à base de simazine sont homologués pour les gazons, les pépinières, les serres et les plantes d'ornement.",
+   "source": "EPA (États-Unis), décision provisoire de réexamen de la simazine, septembre 2020",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-09/documents/simazine_id_signed.pdf",
+   "citation": "turf, nurseries, greenhouse and ornamentals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bassins",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, elle a aussi été homologuée contre les algues des bassins d'ornement et des aquariums.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Simazine, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/simazine_red.pdf",
+   "citation": "registered for use in ornamental ponds and aquariums",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-10-28",
+   "date_fin": "2003-09-30",
+   "texte": "Le ministre de l'agriculture retire les autorisations des produits contenant de la simazine. Les stocks peuvent être vendus jusqu'au 30 septembre 2002 et utilisés jusqu'au 30 septembre 2003.",
+   "source": "Avis du ministère de l'agriculture, JO n° 275 du 27 novembre 2001 (copie Ineris/AIDA)",
+   "url": "https://aida.ineris.fr/reglementation/avis-271101-relatif-detenteurs-dautorisation-mise-marche-distributeurs-utilisateurs",
+   "citation": "jusqu'au 30 septembre 2002 pour la distribution et jusqu'au 30 septembre 2003 pour l'utilisation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-09-24",
+   "date_fin": "",
+   "texte": "Un bilan de l'État publié en 2010 donne une autre date d'interdiction d'usage : le 24 septembre 2001.",
+   "source": "Service de l'observation et des statistiques (SOeS), les pesticides dans les milieux aquatiques, données 2007, Études & documents n° 26, juillet 2010",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/pesticides_2007_201007.pdf",
+   "citation": "Simazine Herbicide 24/09/2001",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-02-04",
+   "date_fin": "",
+   "texte": "Le Conseil d'État rejette les recours contre ces retraits. Le ministre avait jugé le retrait nécessaire pour respecter la valeur de 0,1 µg/L dans l'eau.",
+   "source": "Conseil d'État, 4 février 2004, n° 242782",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2004-02-04/242782",
+   "citation": "le ministre de l'agriculture a estimé que le respect du paramètre de 0,1 µg/l mentionné ci-dessus rendait nécessaire l'abrogation des autorisations",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "La décision 2004/247/CE refuse d'inscrire la simazine parmi les substances autorisées. Motif : rien ne démontrait que la simazine et ses produits de dégradation resteraient sous 0,1 µg/L dans les eaux souterraines.",
+   "source": "Décision 2004/247/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004)",
+   "url": "https://www.legislation.gov.uk/eudn/2004/247/pdfs/eudn_20040247_adopted_en.pdf",
+   "citation": "concentrations of simazine or its breakdown products will not exceed 0,1 µg/l in groundwater",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-09-10",
+   "date_fin": "2005-09-10",
+   "texte": "Date limite pour retirer les autorisations nationales. Les États pouvaient laisser écouler les stocks jusqu'au 10 septembre 2005 au plus tard.",
+   "source": "Décision 2004/247/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004)",
+   "url": "https://www.legislation.gov.uk/eudn/2004/247/pdfs/eudn_20040247_adopted_en.pdf",
+   "citation": "containing simazine are withdrawn by 10 September 2004",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-16",
+   "date_fin": "2007-06-30",
+   "texte": "Dérogation : la Grèce, le Royaume-Uni, les Pays-Bas, l'Irlande, la Belgique et l'Espagne peuvent garder certains usages jusqu'au 30 juin 2007. La France n'est pas dans cette liste.",
+   "source": "Décision 2004/247/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004)",
+   "url": "https://www.legislation.gov.uk/eudn/2004/247/pdfs/eudn_20040247_adopted_en.pdf",
+   "citation": "may maintain in force authorisations for plant protection products containing simazine until 30 June 2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2012-07-04",
+   "date_fin": "",
+   "texte": "Le règlement (UE) n° 649/2012 sur le commerce des produits chimiques dangereux classe la simazine parmi les substances qui remplissent les conditions d'une notification à la convention de Rotterdam. Il s'applique depuis le 1er mars 2014.",
+   "source": "Règlement (UE) n° 649/2012, annexe I (JO L 201, 27.7.2012)",
+   "url": "https://www.legislation.gov.uk/eur/2012/649/pdfs/eur_20120649_adopted_en.pdf",
+   "citation": "List of chemicals qualifying for PIC notification",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-08-12",
+   "date_fin": "",
+   "texte": "La directive 2013/39/UE maintient la simazine dans la liste des substances prioritaires pour les rivières et les lacs.",
+   "source": "Directive 2013/39/UE, annexe I, entrée 29 (JO L 226, 24.8.2013)",
+   "url": "https://www.legislation.gov.uk/eudr/2013/39/pdfs/eudr_20130039_adopted_en.pdf",
+   "citation": "122-34-9 204-535-2 Simazine",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "La directive (UE) 2026/805 retire la simazine de la liste européenne commune pour les eaux de surface et la place parmi les polluants suivis par bassin.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026, note de l'entrée 29 (JO, version espagnole)",
+   "url": "https://www.boe.es/doue/2026/805/L00001-00084.pdf",
+   "citation": "La sustancia simazina se ha trasladado al anexo II, parte C.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-04-22",
+   "date_fin": "",
+   "texte": "Le ministère de la santé retient pour la simazine une valeur sanitaire maximale de 2 µg/L, un repère de santé utilisé en cas de dépassement. Elle reprend la dose de référence de l'OMS.",
+   "source": "Direction générale de la santé, tableau des valeurs de l'Anses au 22 avril 2013, joint au bilan 2011-2012 de l'ARS de Basse-Normandie",
+   "url": "https://www.normandie.ars.sante.fr/media/4416/download?inline",
+   "citation": "Simazine SMZ 122-34-9 0,00052 OMS, directives qualité eau de boisson, 2004 10 2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'Organisation mondiale de la santé retient une valeur guide de 2 µg/L, propre à la simazine. C'est un repère sanitaire, pas une limite légale.",
+   "source": "OMS, document de référence « Simazine in Drinking-water » (WHO/SDE/WSH/03.04/42), 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/simazine.pdf",
+   "citation": "gives a guideline value of 2 µg/litre (rounded figure)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020-09",
+   "date_fin": "",
+   "texte": "Aux États-Unis, une décision provisoire de réexamen maintient son homologation. Elle y sert surtout pour le maïs et les agrumes.",
+   "source": "EPA (États-Unis), décision provisoire de réexamen de la simazine, septembre 2020",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-09/documents/simazine_id_signed.pdf",
+   "citation": "are registered for use on several agricultural crops, most common of which are corn and citrus",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₇H₁₂ClN₅",
+   "source": "OMS/OIT, fiche internationale de sécurité chimique (ICSC) 0699",
+   "url": "https://inchem.org/documents/icsc/icsc/eics0699.htm",
+   "citation": "C 7 H 1 2 ClN 5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "201,7 g/mol",
+   "source": "OMS/OIT, fiche internationale de sécurité chimique (ICSC) 0699",
+   "url": "https://inchem.org/documents/icsc/icsc/eics0699.htm",
+   "citation": "Molecular mass: 201.7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "5 mg/L à 20 °C selon l'OMS",
+   "source": "OMS, document de référence « Simazine in Drinking-water » (WHO/SDE/WSH/03.04/42), 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/simazine.pdf",
+   "citation": "5 mg/litre at 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "3,5 mg/L à 20 °C selon l'agence américaine de l'environnement",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Simazine, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/simazine_red.pdf",
+   "citation": "solubility of 3.5 mg/L) in water at 20°C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,1",
+   "source": "OMS/OIT, fiche internationale de sécurité chimique (ICSC) 0699",
+   "url": "https://inchem.org/documents/icsc/icsc/eics0699.htm",
+   "citation": "log Pow: 2.1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "122-34-9",
+   "source": "OMS, document de référence « Simazine in Drinking-water » (WHO/SDE/WSH/03.04/42), 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/simazine.pdf",
+   "citation": "CAS no.: 122-34-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, la moitié de la simazine disparaît en 46 à 174 jours, selon l'OMS.",
+   "source": "OMS, document de référence « Simazine in Drinking-water » (WHO/SDE/WSH/03.04/42), 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/simazine.pdf",
+   "citation": "Its half-life in soil has been reported as 46–174 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "En laboratoire, il faut 91 jours pour en perdre la moitié, et jusqu'à 664 jours dans une eau privée d'oxygène.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Simazine, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/simazine_red.pdf",
+   "citation": "half- life of 91 days) and possibly years in oxygen-deprived aquatic systems",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle se fixe peu au sol. L'agence américaine la dit très mobile, avec un fort potentiel de passage vers les nappes, surtout dans les sols sableux.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Simazine, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/simazine_red.pdf",
+   "citation": "simazine is highly mobile and has a strong potential to leach into ground water systems",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "En 2011, une campagne nationale en a mesuré dans 6,8 % des analyses d'eaux souterraines de métropole, avec un maximum de 0,13 µg/L.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "Simazine 1263 122-34-9 1070 6.8% 0.02 0.13",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle a peu tendance à s'accumuler dans les poissons.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Simazine, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/simazine_red.pdf",
+   "citation": "Simazine also has a low potential to bioaccumulate in fish.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classement européen harmonisé : susceptible de provoquer le cancer (catégorie 2) et très toxique pour les milieux aquatiques. Il décrit un danger, pas un risque à la dose présente dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, entrée 612-088-00-3, version d'origine (JO L 353, 31.12.2008, version espagnole)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "simazine (ISO); 204-535-2 122-34-9 Carc. 2 H351",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : aucun statut réglementaire européen trouvé pour la simazine. Le refus d'inscription de 2004 est motivé par les eaux souterraines.",
+   "source": "Décision 2004/247/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004)",
+   "url": "https://www.legislation.gov.uk/eudn/2004/247/pdfs/eudn_20040247_adopted_en.pdf",
+   "citation": "would have an unacceptable effect on groundwater",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement retient un effet sur les hormones de la reproduction, commun à l'atrazine et à la simazine. Une partie des données vient d'études sur l'atrazine, celles sur la simazine étant moins nombreuses.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision for Simazine, 2006",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/simazine_red.pdf",
+   "citation": "atrazine data could be used as bridging data for simazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS part d'une étude de deux ans chez le rat, où des tumeurs de la mamelle augmentent aux doses élevées. La dose sans effet est de 0,52 mg par kilo et par jour, divisée par 1000 pour l'être humain.",
+   "source": "OMS, document de référence « Simazine in Drinking-water » (WHO/SDE/WSH/03.04/42), 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/simazine.pdf",
+   "citation": "a NOAEL of 0.52 mg/kg of body weight per day has been established for carcinogenicity and long-term toxicity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2005-04-14",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement juge la simazine « probablement pas cancérogène » pour l'être humain.",
+   "source": "EPA (États-Unis), liste des substances évaluées pour leur potentiel cancérogène, copie du centre national d'information sur les pesticides (NPIC)",
+   "url": "http://npic.orst.edu/chemicals_evaluated.pdf",
+   "citation": "Simazine 122-34-9 080807 Not Likely To Be Carcinogenic To Humans. 4/14/2005",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "Groupe 3 : inclassable quant à sa cancérogénicité pour l'être humain. Les indices sont limités chez l'animal et insuffisants chez l'être humain.",
+   "source": "CIRC, monographies vol. 73, 1999, résumé et évaluation",
+   "url": "https://inchem.org/documents/iarc/vol73/73-20.html",
+   "citation": "Simazine is not classifiable as to its carcinogenicity to humans (Group 3)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

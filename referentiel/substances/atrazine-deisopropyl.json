@@ -1,0 +1,384 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Atrazine-déisopropyl"
+ ],
+ "nom": "Atrazine déisopropyl",
+ "autres_noms": [
+  "DIA",
+  "déséthylsimazine"
+ ],
+ "le": "l'atrazine déisopropyl",
+ "du": "de l'atrazine déisopropyl",
+ "question_droit": "D'où vient l'atrazine déisopropyl trouvée dans l'eau ?",
+ "titre": "Atrazine déisopropyl dans l'eau du robinet",
+ "accroche": "Double origine, limite, santé",
+ "voisines": [
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "simazine",
+   "Simazine"
+  ],
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ],
+  [
+   "atrazine-desethyl-deisopropyl",
+   "Atrazine déséthyl déisopropyl"
+  ],
+  [
+   "atrazine-2-hydroxy",
+   "Atrazine-2-hydroxy"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine déisopropyl, ou DIA, est un métabolite : une molécule née de la dégradation d'une autre. Elle s'appelle aussi déséthylsimazine, car deux désherbants peuvent la former.",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'atrazine et ses produits de dégradation, 12 juillet 2023",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/atrazine_degradates_risks_exposure_groundwater.pdf",
+   "citation": "Deisopropylatrazine or Deethylsimazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle peut venir de l'atrazine, mais c'est surtout le principal métabolite de la simazine, un autre désherbant. La trouver dans l'eau ne suffit donc pas à dire lequel a été employé.",
+   "source": "Service de l'observation et des statistiques (SOeS), les pesticides dans les milieux aquatiques, données 2007, Études & documents n° 26, juillet 2010",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/pesticides_2007_201007.pdf",
+   "citation": "L’atrazine déisopropyl peut être un produit de transformation de l’atrazine mais c’est surtout le principal métabolite de la simazine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ce n'est pas un produit que l'on vend ou que l'on interdit. L'atrazine et la simazine, dont elle vient, sont interdites en France : leurs derniers stocks devaient être utilisés avant le 30 septembre 2003.",
+   "source": "Avis du ministère de l'agriculture, JO n° 275 du 27 novembre 2001 (copie Ineris/AIDA)",
+   "url": "https://aida.ineris.fr/reglementation/avis-271101-relatif-detenteurs-dautorisation-mise-marche-distributeurs-utilisateurs",
+   "citation": "jusqu'au 30 septembre 2002 pour la distribution et jusqu'au 30 septembre 2003 pour l'utilisation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Classée métabolite « pertinent » : elle est donc soumise à la même limite de qualité qu'un pesticide dans l'eau du robinet.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés dans le contrôle sanitaire de l'eau, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "Atrazine-déisopropyl ADSP 1109 MÉTABOLITES PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maïs, sorgho, canne à sucre",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine déisopropyl n'a pas d'usage propre. L'une de ses molécules mères, l'atrazine, a servi à désherber surtout le maïs, le sorgho et la canne à sucre.",
+   "source": "Cattley et al., Lancet Oncology, 2025 : résumé du groupe de travail du CIRC, monographie vol. 140 (copie PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729129",
+   "citation": "used primarily in corn, sorghum, and sugarcane cultivation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vergers et petits fruits",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'autre molécule mère, la simazine, a surtout désherbé en France des cultures fruitières comme le cassis, la framboise et la groseille, dans les années 1980 et 1990.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "sur les cultures d’arbres fruitiers (cassissiers, framboisiers, groseilliers…) à des doses importantes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Zones non agricoles",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'atrazine et la simazine ont aussi désherbé des terrains non cultivés. En France, des mesures prises en 1990 et 1997 visaient à interdire cet emploi.",
+   "source": "Conseil d'État, 4 février 2004, n° 242782",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2004-02-04/242782",
+   "citation": "en vue notamment d'interdire l'emploi de l'atrazine et de la simazine dans les zones non agricoles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-10-28",
+   "date_fin": "2003-09-30",
+   "texte": "Retrait des produits contenant de l'atrazine ou de la simazine, les deux molécules mères, pour tous les usages. Les stocks pouvaient être utilisés jusqu'au 30 septembre 2003.",
+   "source": "Avis du ministère de l'agriculture, JO n° 275 du 27 novembre 2001 (copie Ineris/AIDA)",
+   "url": "https://aida.ineris.fr/reglementation/avis-271101-relatif-detenteurs-dautorisation-mise-marche-distributeurs-utilisateurs",
+   "citation": "contenant de l'atrazine, de la cyanazine et de la simazine pour tous les usages agricoles et non agricoles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "L'Europe refuse d'autoriser l'atrazine. Ses produits de dégradation comptent dans ce refus : rien ne démontrait qu'ils resteraient sous 0,1 µg/L dans les eaux souterraines.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), considérant 9",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "concentrations of the active substance and its breakdown products will not exceed 0,1 µg/l in ground",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "Le même jour, elle refuse la simazine, pour le même motif : ses produits de dégradation sont visés eux aussi.",
+   "source": "Décision 2004/247/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004)",
+   "url": "https://www.legislation.gov.uk/eudn/2004/247/pdfs/eudn_20040247_adopted_en.pdf",
+   "citation": "concentrations of simazine or its breakdown products will not exceed 0,1 µg/l in groundwater",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Dans son bilan des années 2001 à 2003, le ministère de la santé retenait une valeur sanitaire maximale de 2 µg/L, la même que pour l'atrazine.",
+   "source": "Ministère de la santé, Les pesticides dans l'eau potable 2001-2003, 2005",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2001-2003_200507.pdf",
+   "citation": "L’atrazine-déisopropyl est le deuxième métabolite de l’atrazine. Comme pour l’atrazine, la valeur sanitaire maximale (Vmax) dans l’eau destinée à la consommation humaine est fixée à 2 µg/L",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-04-22",
+   "date_fin": "",
+   "texte": "La valeur sanitaire maximale passe à 60 µg/L. Ce repère de santé, utilisé en cas de dépassement, s'appuie sur la dose fixée par des experts FAO/OMS pour l'atrazine et ses métabolites.",
+   "source": "Direction générale de la santé, tableau des valeurs de l'Anses au 22 avril 2013, joint au bilan 2011-2012 de l'ARS de Basse-Normandie",
+   "url": "https://www.normandie.ars.sante.fr/media/4416/download?inline",
+   "citation": "Atrazine-déisopropyl ADSP 1007-28-9 0,02 JMPR 2007, 2009 10 60",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Entrée en vigueur de l'arrêté qui définit un métabolite pertinent : il agit comme le pesticide d'origine, ou il fait peser un risque sanitaire sur les consommateurs.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Un métabolite de pesticide est jugé pertinent pour les eaux destinées à la consommation humaine s’il y a lieu de considérer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-08-28",
+   "date_fin": "",
+   "texte": "À cette date, l'atrazine déisopropyl figure comme « pertinente » dans le classement de l'Anses, avec une valeur sanitaire maximale de 60 µg/L.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau destinée à la consommation humaine, juin 2024",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-11/Rapport%20Igas-IGEDD-CGAAER%20Les%20risques%20li%C3%A9s%20%C3%A0%20la%20pr%C3%A9sence%20de%20pesticides%20dans%20l%27eau%20destin%C3%A9e%20%C3%A0%20la%20consommation%20humaine_0.pdf",
+   "citation": "Atrazine-déisopropyl 60 Pertinent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "L'Autriche juge que l'atrazine déisopropyl garde une activité de pesticide semblable à celle de l'atrazine, d'après l'Anses.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "sont considérés comme biologiquement actifs (la deséthyl-atrazine, la desisopropyl-atrazine",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "L'Organisation mondiale de la santé retient une valeur guide de 100 µg/L pour l'atrazine et trois métabolites réunis, dont l'atrazine déisopropyl. C'est un repère sanitaire, pas une limite légale.",
+   "source": "OMS, fiche chimique « Atrazine and its metabolites », 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/atrazine-fact-sheet-2022.pdf",
+   "citation": "Atrazine and its chloro-s-triazine metabolites: 0.1 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₅H₈ClN₅",
+   "source": "Agence danoise de protection de l'environnement, Environmental Project n° 944, 2004",
+   "url": "https://www2.mst.dk/Udgiv/publications/2004/87-7614-350-3/html/kap01_eng.htm",
+   "citation": "f) C 5 H 8 ClN 5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "173,6 g/mol",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'atrazine et ses produits de dégradation, 12 juillet 2023",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/atrazine_degradates_risks_exposure_groundwater.pdf",
+   "citation": "Molecular Weight: 173.6 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,2",
+   "source": "Agence danoise de protection de l'environnement, Environmental Project n° 944, 2004",
+   "url": "https://www2.mst.dk/Udgiv/publications/2004/87-7614-350-3/html/kap01_eng.htm",
+   "citation": "d) 2.2 e) 1.5 f) 1.2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "1007-28-9",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'atrazine et ses produits de dégradation, 12 juillet 2023",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/atrazine_degradates_risks_exposure_groundwater.pdf",
+   "citation": "Chemical Abstracts Service Registry Number (CAS): 1007-28-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "En perdant une partie de sa structure, l'atrazine s'accroche moins au sol. Le passage de ce qui reste, dont l'atrazine déisopropyl, vers les eaux souterraines en est facilité.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "l’élimination des groupes alkyles (déséthyle et désisopropyle) de l’atrazine diminue l’affinité pour la matière organique du sol (donc la rétention) et facilite le transfert vers les eaux souterraines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "Une étude de 2026 la range parmi les métabolites relativement persistants de l'atrazine.",
+   "source": "Akinyi et al., Pest Management Science, 2026 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42370775/",
+   "citation": "produces the relatively persistent metabolites desethylatrazine and deisopropylatrazine",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "Un essai en pots donne au contraire une disparition rapide dans un sol de limon sableux : la moitié en 6,2 à 8,4 jours.",
+   "source": "Ecotoxicology and Environmental Safety, 2022, article 114299 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36399993/",
+   "citation": "DEA and DIA disappeared rapidly in sandy loam soil, with half-lives ranging from 6.2 to 8.4 days",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le sol, elle peut perdre un second morceau et devenir l'atrazine déséthyl déisopropyl. C'est une autre molécule, mesurée à part.",
+   "source": "Anses, avis du 30 janvier 2019, saisine 2015-SA-0252",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "désisopropyl-atrazine (DIA) puis en déséthyl- déisopropyl-atrazine (DEDIA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "En 2011, une campagne nationale en a mesuré dans 8,1 % des analyses d'eaux souterraines de métropole, avec un maximum de 0,21 µg/L.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "6-deisopropyl atrazine (DIA) 1109 1007-28-9 1068 8.1% 0.03 0.21",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "L'atrazine déisopropyl agit par le même mécanisme hormonal que l'atrazine, avec une toxicité semblable. Des experts FAO/OMS lui appliquent donc la même dose journalière admissible, commune au groupe : 0,02 mg par kilo de poids corporel au plus.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "metabolites DEA, DIA and DACT share the same mode of action as atrazine and have a similar toxicological profile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "Chez le jeune rat mâle, elle retarde la puberté à partir d'une dose équivalant à 25 mg d'atrazine par kilo et par jour. Aucune étude de longue durée n'a été menée sur elle.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "No long-term studies were performed with DEA or DIA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "Les tests n'ont pas montré d'effet sur les gènes, en laboratoire comme chez l'animal.",
+   "source": "Réunion conjointe FAO/OMS sur les résidus de pesticides (JMPR), rapport 2007",
+   "url": "https://fao.org/fileadmin/user_upload/IPM_Pesticide/JMPR/Reports/2007/ATRAZINE.pdf",
+   "citation": "DEA, DIA and DACT did not show genotoxicity in an adequate range of tests in vitro and in vivo",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Chez la rate, une dose unique très forte (60,2 mg par kilo) fait monter les hormones du stress, comme l'atrazine.",
+   "source": "Fraites et al., Toxicological Sciences, 2009 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19710361/",
+   "citation": "60.2 mg/kg DIA (a dose equimolar to the applied ATR dose)",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2004-03-10",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : aucun statut réglementaire européen trouvé pour l'atrazine déisopropyl. Les refus européens de l'atrazine et de la simazine sont motivés par les eaux souterraines.",
+   "source": "Décision 2004/248/CE de la Commission, 10 mars 2004 (JO L 78, 16.3.2004), considérant 9",
+   "url": "https://www.legislation.gov.uk/eudn/2004/248/pdfs/eudn_20040248_adopted_en.pdf",
+   "citation": "would have an unacceptable effect on groundwater",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-11-21",
+   "date_fin": "",
+   "texte": "En 2025, le CIRC a classé l'atrazine « probablement cancérogène » (groupe 2A). Ce classement vise l'atrazine : le communiqué ne dit rien de l'atrazine déisopropyl.",
+   "source": "CIRC, communiqué du 21 novembre 2025, monographies vol. 140",
+   "url": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-the-carcinogenicity-of-atrazine-alachlor-and-vinclozolin/",
+   "citation": "The Working Group evaluated both atrazine and alachlor as probably carcinogenic to humans (Group 2A)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

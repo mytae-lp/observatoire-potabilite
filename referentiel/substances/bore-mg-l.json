@@ -1,0 +1,442 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Bore mg/L"
+ ],
+ "nom": "Bore",
+ "autres_noms": [
+  "B"
+ ],
+ "le": "le bore",
+ "du": "du bore",
+ "question_droit": "Quelle est la limite de bore dans l'eau potable ?",
+ "titre": "Bore dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Roches, lessives, limite",
+ "note_plus": "La limite est de 2,4 mg/L lorsque l'eau dessalée est la principale ressource, ou dans les zones où la géologie peut donner des eaux souterraines très chargées en bore.",
+ "voisines": [
+  [
+   "arsenic",
+   "Arsenic"
+  ],
+  [
+   "selenium",
+   "Sélénium"
+  ],
+  [
+   "antimoine",
+   "Antimoine"
+  ],
+  [
+   "fluorures-mg-l",
+   "Fluorures"
+  ],
+  [
+   "baryum",
+   "Baryum"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "titre_molecule": "L’élément chimique",
+ "onglet_molecule": "Élément",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bore est un élément chimique naturel, entre le métal et le non-métal. Dans l'eau, on le trouve surtout sous forme d'acide borique et de borates, ses composés avec l'oxygène.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "Dans l’eau, le bore forme des composés chimiques stables et est principalement présent sous forme d’acide borique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les eaux souterraines, il vient surtout des roches et des sols, que l'eau dissout peu à peu. Dans les rivières, les eaux usées peuvent en ajouter.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Bore, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/boron-fact-sheet-2022.pdf",
+   "citation": "Naturally occurring boron is present in groundwater primarily as a result of leaching from rocks and soils containing borates and borosilicates.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Autorisé, mais encadré. L'acide borique et plusieurs borates ne peuvent plus être vendus au grand public au-delà d'une certaine concentration, sauf exceptions. Ils sont alors réservés aux professionnels.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 30 et appendice 6, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "dans des mélanges destinés à être vendus au grand public en concentration individuelle dans la substance ou le mélange égale ou supérieure […] Réservé aux utilisateurs professionnels",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Verre et céramique",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est le premier emploi des borates : près de la moitié sert à faire du verre et des fibres de verre. La céramique vient ensuite.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "La principale utilisation des borates est la production de verre et fibres de verre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bore est indispensable à la croissance des plantes. On en ajoute à des engrais, surtout pour le colza, la betterave, les fruits et les légumes. En trop grande quantité, il devient toxique pour elles.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "Le bore est un élément essentiel pour la croissance des plantes.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Lessives",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le perborate de sodium a servi à blanchir le linge dans les lessives en poudre. Son emploi dans les savons et détergents a très fortement diminué en Europe.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "la consommation de borates pour la production de savons et de détergents a très fortement diminué en Europe",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Nucléaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bore absorbe les neutrons. Il sert à contrôler la réaction dans les centrales nucléaires, dans les barres de contrôle ou dans l'eau du réacteur.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "est utilisé dans les centrales nucléaires pour absorber les neutrons générés par la réaction de fission de l’uranium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bois et isolants",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'acide borique et les tétraborates de disodium, des sels de bore, protègent le bois contre les insectes et les champignons. Ils ralentissent aussi le feu dans des isolants en cellulose.",
+   "source": "INRS, fiche toxicologique n° 138, Acide borique et tétraborates de disodium, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_138-1.pdf",
+   "citation": "substances actives biocides dans les produits de traitement du bois",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentation",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'acide borique (E 284) et le tétraborate de sodium (E 285) sont des conservateurs autorisés en Europe pour un seul aliment : les œufs d'esturgeon, c'est-à-dire le caviar.",
+   "source": "INRS, fiche toxicologique n° 138, Acide borique et tétraborates de disodium, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_138-1.pdf",
+   "citation": "autorisés en Europe comme conservateurs antimicrobiens uniquement dans les œufs d'esturgeon (caviar)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive 98/83/CE fixe la valeur à 1 mg/L pour le bore dans l'eau potable.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Boron 1,0 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-05-16",
+   "date_fin": "",
+   "texte": "Pour les eaux minérales naturelles, la directive 2003/40/CE liste le bore sans lui fixer de maximum. Elle renvoie la décision à un avis de l'Autorité européenne de sécurité des aliments.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, annexe I, JO L 126 du 22.5.2003 (legislation.gov.uk)",
+   "url": "https://legislation.gov.uk/eudr/2003/40/pdfs/eudr_20030040_adopted_en.pdf",
+   "citation": "The maximum limit for boron will be fixed, where necessary, following an opinion of the European Food Safety Authority",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-01-11",
+   "date_fin": "",
+   "texte": "L'arrêté sur la qualité de l'eau potable fixe la limite de bore à 1 mg/L.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "La limite de qualité du bore est fixée à 1 mg.L-1 dans les eaux destinées à la consommation humaine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-03-14",
+   "date_fin": "",
+   "texte": "Une eau minérale naturelle ne peut porter une mention sur l'alimentation des nourrissons que si elle contient au plus 0,3 mg/L de bore. Pour les autres eaux minérales naturelles, aucune limite n'est fixée.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "une limite de qualité fixée à 0,3 mg.L-1 est la condition nécessaire pour faire figurer la mention d’étiquetage relative à l’alimentation des nourrissons",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "L'OMS retient 2,4 mg/L. Elle ajoute que les autorités locales peuvent accepter davantage là où le sous-sol est naturellement riche en bore, ou pour l'eau dessalée.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Bore, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/boron-fact-sheet-2022.pdf",
+   "citation": "Guideline value 2.4 mg/l (2400 […] Assessment date […] 2009",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1998",
+   "date_fin": "",
+   "texte": "La valeur de l'OMS était bien plus basse : 0,5 mg/L, après 0,3 mg/L quelques années plus tôt.",
+   "source": "W. Kloppmann (BRGM) et coll., projet européen BOREMED, Geophysical Research Abstracts, vol. 7, 2005",
+   "url": "https://meetings.copernicus.org/www.cosis.net/abstracts/EGU05/10162/EGU05-J-10162.pdf",
+   "citation": "0.3 mg/l, 23% above 0.5 mg/l which are the former and present limits recommended by the WHO (1994, 1998)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-02-01",
+   "date_fin": "",
+   "texte": "La Commission propose de garder 1 mg/L, alors que l'OMS recommandait de passer à 2,4 mg/L. Elle rappelle que l'Autorité européenne de sécurité des aliments avait conseillé 1,5 mg/L au plus pour les eaux minérales.",
+   "source": "Commission européenne, proposition de directive COM(2017) 753, exposé des motifs, 1er février 2018",
+   "url": "https://publications.europa.eu/resource/celex/52017PC0753",
+   "citation": "le bore (relèvement de 1 à 2,4 mg/l) […] que la teneur en bore des eaux minérales naturelles ne dépasse pas 1,5 mg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La nouvelle directive porte la valeur à 1,5 mg/L. Elle prévoit 2,4 mg/L pour l'eau issue surtout du dessalement et pour les régions au sous-sol riche en bore.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Bore 1,5 mg/l Une valeur paramétrique de 2,4 mg/l est appliquée lorsque l’eau dessalée est la principale ressource",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La limite est portée à 1,5 mg/L. Une limite de 2,4 mg/L vaut lorsque l'eau dessalée est la principale ressource, ou là où la géologie peut donner des eaux souterraines très chargées en bore.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, article 2 et annexe I, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Bore 1,5 mg/L La limite de qualité est fixée à 2,4 mg/L lorsque l’eau dessalée est la principale ressource en eau utilisée ou dans les zones géographiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2023-06-24",
+   "date_fin": "",
+   "texte": "L'Allemagne a gardé 1 mg/L pour l'eau du robinet dans son ordonnance de 2023.",
+   "source": "Allemagne, ordonnance sur l'eau potable (Trinkwasserverordnung) du 20 juin 2023, annexe 2 (texte allemand)",
+   "url": "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_2.html",
+   "citation": "Bor 1,0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-05-27",
+   "date_fin": "",
+   "texte": "Le perborate de sodium ne peut plus être utilisé ni vendu sans autorisation européenne après cette date, car il est classé toxique pour la reproduction.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XIV, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "48. Perborate de sodium; acide perborique, sel de sodium; […] Toxique pour la reproduction (de catégorie 1B) 27 novembre 2021 27 mai 2023",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "B",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "Le bore, de symbole B et numéro atomique 5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "5",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "Le bore, de symbole B et numéro atomique 5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "10,81 u",
+   "source": "PubChem (NIH), élément 5",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/5/JSON",
+   "citation": "\"String\": \"10.81\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-42-8",
+   "source": "INERIS, portail Substances chimiques, fiche Bore, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-42-8",
+   "citation": "Bore CAS 7440-42-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Acide borique, la forme la plus courante dans l'eau : 50 g/L à 20 °C.",
+   "source": "INRS, fiche toxicologique n° 138, Acide borique et tétraborates de disodium, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_138-1.pdf",
+   "citation": "50 g/L (à 20 °C dans l'eau)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les eaux souterraines françaises",
+   "date": "2017",
+   "date_fin": "2019",
+   "texte": "Entre 2017 et 2019, la moitié des mesures étaient sous 14,4 µg/L et 95 % sous 89 µg/L, bien moins que 1 mg/L. Quelques eaux en contiennent beaucoup plus.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "La concentration médiane s’élève à 14,4 µg/L/ La valeur du 75ème percentile est 29,9 µg/L et la valeur du 95ème percentile est 89µg/L.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine naturelle",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Autour de la Méditerranée, le BRGM et ses partenaires ont étudié des nappes très chargées en bore. Dans tous les cas étudiés, le bore venait surtout du sous-sol ; la part des eaux usées, de l'agriculture et de l'industrie était négligeable.",
+   "source": "W. Kloppmann (BRGM) et coll., projet européen BOREMED, Geophysical Research Abstracts, vol. 7, 2005",
+   "url": "https://meetings.copernicus.org/www.cosis.net/abstracts/EGU05/10162/EGU05-J-10162.pdf",
+   "citation": "Anthropogenic B from waste water, agriculture or industry is negligible for the investigated cases and probably for most regional boron anomalies.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part humaine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les détergents, les centrales à charbon, des industries et des engrais en rejettent. Les stations d'épuration classiques en retiennent très peu.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "le niveau d’abattement des STEU conventionnelles pour le bore et ses composés est très faible",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les formes présentes dans l'eau sont très solubles et stables : le bore suit l'eau. Il peut aussi se fixer sur les argiles et la matière organique des sols.",
+   "source": "INERIS, fiche technico-économique Bore et ses composés, v1.0, janvier 2023",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/19287-45-7%20--%20diborane%20--%20FTE.pdf",
+   "citation": "les deux formes sont très solubles et stables et ne devraient pas se dégrader davantage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est un élément chimique : il ne peut pas être détruit, il change seulement de forme.",
+   "source": "ATSDR (États-Unis), déclaration de santé publique Bore",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=451&toxid=80",
+   "citation": "Boron cannot be destroyed in the environment.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'acide borique, un composé du bore, est classé toxique pour la reproduction (catégorie 1B) : il peut nuire à la fertilité et au fœtus. Ce classement décrit un danger, pas l'effet d'une dose bue dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, texte consolidé au 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "Repr. 1B H360FD GHS08 Dgr H360FD",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bore lui-même n'est pas classé toxique pour la reproduction : ce sont certains de ses composés qui le sont, comme l'acide borique et le borax.",
+   "source": "INERIS, portail Substances chimiques, fiche Bore, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-42-8",
+   "citation": "Le bore n’est pas classé mais certains dérivés du bore sont classés reprotoxiques 1b",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "À forte dose, l'acide borique et le borax abîment les testicules de rats, de souris et de chiens. Ils gênent aussi le développement des petits chez le rat, la souris et le lapin.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Bore, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/boron-fact-sheet-2022.pdf",
+   "citation": "the male reproductive tract is a consistent target of toxicity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS a bâti sa valeur sur la baisse de poids des fœtus de rat. Elle en tire une dose de repère de 0,17 mg par kilo de poids et par jour.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Bore, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/boron-fact-sheet-2022.pdf",
+   "citation": "0.17 mg/kg body weight, based on a BMDL05 of 10.3 mg/kg body weight per day for developmental toxicity (decreased fetal body weight in rats)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'INRS juge les études chez l'humain insuffisantes pour démontrer l'absence d'effet sur la fertilité ou le développement.",
+   "source": "INRS, fiche toxicologique n° 138, Acide borique et tétraborates de disodium, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_138-1.pdf",
+   "citation": "Les études de reprotoxicité chez l’Homme sont insuffisantes pour démontrer l’absence d’effet néfaste sur la fertilité ou le développement.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Le CIRC n'a pas classé le bore, selon l'état relevé par l'INERIS en 2013.",
+   "source": "INERIS, portail Substances chimiques, fiche Bore, consultée le 23 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-42-8",
+   "citation": "IARC FDTE/VTR Importer Non classé 2013",
+   "fiabilite": "verifie"
+  }
+ ]
+}

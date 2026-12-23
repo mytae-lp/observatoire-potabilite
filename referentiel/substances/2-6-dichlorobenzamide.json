@@ -1,0 +1,470 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "2,6 Dichlorobenzamide"
+ ],
+ "nom": "2,6-dichlorobenzamide",
+ "autres_noms": [
+  "BAM",
+  "M-01",
+  "AE C653711"
+ ],
+ "le": "le 2,6-dichlorobenzamide",
+ "du": "du 2,6-dichlorobenzamide",
+ "question_droit": "Les pesticides à l'origine du BAM sont-ils interdits ?",
+ "titre": "2,6-dichlorobenzamide (BAM) dans l'eau du robinet",
+ "accroche": "Origines, limite, statut",
+ "note_plus": "C'est la limite des pesticides : l'Anses classe ce métabolite « pertinent » depuis le 26 janvier 2022.",
+ "voisines": [
+  [
+   "atrazine-desethyl",
+   "Atrazine déséthyl"
+  ],
+  [
+   "chloridazone-desphenyl",
+   "Chloridazone desphényl"
+  ],
+  [
+   "terbumeton-desethyl",
+   "Terbuméton déséthyl"
+  ],
+  [
+   "ampa",
+   "AMPA"
+  ]
+ ],
+ "mis_a_jour": "2026-12-23",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le 2,6-dichlorobenzamide, souvent appelé BAM, est un métabolite : une substance née de la dégradation d'un pesticide.",
+   "source": "Anses, avis 2021-SA-0020-b, 26 janvier 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "Le 2,6-dichlorobenzamide est un métabolite commun à plusieurs SA parentes […] Il est désigné M-01 ou BAM",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Trois pesticides peuvent le former : le chlorthiamide et le dichlobénil, deux herbicides, et le fluopicolide, un fongicide. Le trouver dans l'eau ne dit donc pas, à lui seul, lequel en est l'origine.",
+   "source": "Anses, avis 2021-SA-0020-b, 26 janvier 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "Le 2,6-dichlorobenzamide est un métabolite commun à plusieurs SA parentes : […] le chlorthiamide, un herbicide […] le dichlobénil, un herbicide […] le fluopicolide, un fongicide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Le dichlobénil et le chlorthiamide ne sont plus autorisés dans les pesticides : la base française les note « non inscrits ».",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Chlorthiamid;1918-13-4;NON_INSCRITE […] Dichlobenil;1194-65-6;NON_INSCRITE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-06-30",
+   "date_fin": "2029-01-31",
+   "texte": "Le fluopicolide, lui, reste autorisé dans l'Union européenne jusqu'au 31 janvier 2029. C'est une prolongation : son réexamen n'est pas terminé.",
+   "source": "Règlement d'exécution (UE) 2026/1421 du 30 juin 2026",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1421/oj",
+   "citation": "consacrée au fluopicolide, dans la sixième colonne, intitulée «Expiration de l’approbation», la date est remplacée par la date du «31 janvier 2029»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Cours, chemins, voies ferrées",
+   "date": "1965",
+   "date_fin": "1997",
+   "texte": "Au Danemark, les herbicides au dichlobénil et au chlorthiamide ont servi dans les cours de ferme, les parcs, les cimetières, le long des routes et des voies ferrées.",
+   "source": "Agence danoise de l'environnement (Miljøstyrelsen), Miljøprojekt n° 732, 2002",
+   "url": "https://www2.mst.dk/udgiv/publikationer/2002/87-7972-324-1/pdf/87-7972-326-8.pdf",
+   "citation": "Gårdspladser til landbrugsbedrifter […] Parker/grønne områder […] Kirkegårde […] Veje (vejrabatter, fortove, stier) […] Jernbane/stationspladser",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vergers et vignes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le dichlobénil, herbicide appliqué au sol, était destiné aux cultures fruitières : fruits à noyau, raisin, baies.",
+   "source": "OMS et FAO, réunion conjointe sur les résidus de pesticides (JMPR), rapport 2014, dichlobénil",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Report2014/5.07_DICHLOBENIL__274_.pdf",
+   "citation": "herbicide for use by soil application in fruit crops, including stone fruit",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Jardins",
+   "date": "",
+   "date_fin": "2009-03-16",
+   "texte": "En France, des herbicides au dichlobénil ont été autorisés pour les jardins, jusqu'à leur retrait.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Emploi autorisé dans les jardins;;;dichlobénil (Dichlobenil) 4.0 %;Herbicide;Granulé;RETIRE;16/03/2009",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Légumes",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Le fluopicolide est autorisé en France contre le mildiou de plusieurs légumes : pomme de terre, laitue, oignon, choux, épinard.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Pomme de terre*Trt Part.Aer.*Mildiou(s) […] Laitue*Trt Part.Aer.*Mildiou(s) […] Oignon*Trt Part.Aer.*Mildiou(s) […] Choux pommés*Trt […] Epinard*Trt",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Vigne",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Le fluopicolide est aussi autorisé contre le mildiou de la vigne.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "fluopicolide (Fluopicolide) 44.4 g/kg;Fongicide;Granulé dispersable;12703203;Vigne*Trt Part.Aer.*Mildiou(s)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Semences",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Il sert enfin à traiter des semences de betterave et de crucifères à huile, comme le colza.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Betterave industrielle et fourragère*Trt Sem. […] Crucifères oléagineuses*Trt Sem. […] Uniquement sur colza et moutarde.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Condition d'emploi",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Pour protéger les nappes, l'autorisation d'un de ces fongicides limite l'emploi du fluopicolide à deux fois par an et par culture.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Pour protéger les eaux souterraines ne pas appliquer ce produit ou tout autre produit à base de fluopicolide plus de 2 fois par an et par culture",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-11-20",
+   "date_fin": "",
+   "texte": "L'Europe refuse d'inscrire le chlorthiamide sur sa liste des substances autorisées. Le même texte écarte de nombreux autres pesticides.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002, annexe I (version consolidée)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "concerning the non-inclusion of certain active substances in Annex I to that Directive […] Chlorthiamid",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-09-18",
+   "date_fin": "",
+   "texte": "L'Europe refuse le dichlobénil. Motif cité : l'exposition par l'eau potable à l'un de ses métabolites dépasserait la dose journalière admissible. Les autorisations doivent être retirées avant le 18 mars 2009.",
+   "source": "Décision 2008/754/CE de la Commission, 18 septembre 2008",
+   "url": "https://publications.europa.eu/resource/celex/32008D0754",
+   "citation": "l’exposition à travers l’eau potable est supérieure à 100 % de la DJA (dose journalière admissible) d’un métabolite concerné […] soient retirées avant le 18 mars 2009",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-04-11",
+   "date_fin": "",
+   "texte": "Après un nouvel examen, le refus du dichlobénil est confirmé. Le texte nomme cette fois le BAM, jugé très persistant, avec un risque de pollution des nappes bien au-dessus de 10 µg/L selon les modèles.",
+   "source": "Décision 2011/234/UE de la Commission, 11 avril 2011",
+   "url": "https://publications.europa.eu/resource/celex/32011D0234",
+   "citation": "le métabolite très persistant 2,6-dichlorobenzamide (BAM) à de très fortes concentrations, bien supérieures à 10 μg/l dans tous les scénarios modélisés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Lors de l'examen du fluopicolide, l'EFSA ne juge pas le BAM « pertinent » pour les eaux souterraines, même au-dessus de 0,1 µg/L.",
+   "source": "EFSA, conclusions de l'examen par les pairs du fluopicolide, EFSA Scientific Report (2009) 299",
+   "url": "https://doi.org/10.2903/j.efsa.2009.299r",
+   "citation": "M01 was not considered relevant even if it occurs in groundwater at levels above 0.1 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2010-06-01",
+   "date_fin": "2020-05-31",
+   "texte": "Première autorisation européenne du fluopicolide, seulement comme fongicide.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 297 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "1 er juin 2010 31 mai 2020 PARTIE A Seules les utilisations en tant que fongicide peuvent être autorisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-06-30",
+   "date_fin": "2029-01-31",
+   "texte": "L'autorisation du fluopicolide est encore prolongée, cette fois jusqu'au 31 janvier 2029. Son renouvellement est demandé depuis le 24 mai 2017.",
+   "source": "Règlement d'exécution (UE) 2026/1421 du 30 juin 2026",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1421/oj",
+   "citation": "La demande de renouvellement de l’approbation de la substance active «fluopicolide» a été soumise le 24 mai 2017 […] «31 janvier 2029»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2008-02-07",
+   "date_fin": "",
+   "texte": "L'Afssa, devenue l'Anses, fixe une valeur sanitaire maximale de 66 µg/L. C'est un repère de santé, pas une limite de qualité.",
+   "source": "Afssa, avis du 7 février 2008, repris dans l'avis 2015-SA-0252 de l'Anses du 30 janvier 2019, annexe",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "DSENO = 5,7 200 66 [b] […] 2008-58-4 0,022 oui […] Avis du 7 février 2008 de l’Afssa",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2021-11-29",
+   "date_fin": "",
+   "texte": "L'Anses rend un nouvel avis sur les valeurs sanitaires maximales de plusieurs pesticides et métabolites, dont le BAM. La valeur de 2008 a donc été réexaminée.",
+   "source": "Anses, avis du 29 novembre 2021, cité dans l'avis 2021-SA-0020-b du 26 janvier 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "Avis de l’Anses du 29 novembre 2021 relatif à la détermination de valeurs sanitaires maximales (VMAX) […] anthraquinone et 2,6-dichlorobenzamide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-01-26",
+   "date_fin": "",
+   "texte": "L'Anses classe le BAM « pertinent » pour l'eau potable, car un doute demeure : il pourrait garder une activité herbicide.",
+   "source": "Anses, avis 2021-SA-0020-b, 26 janvier 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "considérant les doutes relatifs à sa potentielle activité « herbicide », le 2,6-dichlorobenzamide est considéré comme un métabolite « pertinent pour les EDCH »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-05",
+   "date_fin": "",
+   "texte": "Il figure toujours parmi les métabolites « pertinents » dans la liste de l'ARS Normandie.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "2,6 Dichlorobenzamide 26DCB 2011 MÉTABOLITES PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2002",
+   "date_fin": "",
+   "texte": "Au Danemark, les herbicides au dichlobénil et au chlorthiamide, employés de 1965 à 1997, sont interdits.",
+   "source": "Agence danoise de l'environnement (Miljøstyrelsen), Miljøprojekt n° 732, 2002",
+   "url": "https://www2.mst.dk/udgiv/publikationer/2002/87-7972-324-1/pdf/87-7972-326-8.pdf",
+   "citation": "været brugt i perioden 1965 til 1997, men er nu forbudt",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-12-01",
+   "date_fin": "",
+   "texte": "Le Danemark le range parmi les métabolites « non pertinents », mais leur applique quand même une limite de 0,10 µg/L chacun dans l'eau du robinet.",
+   "source": "Arrêté danois n° 1272 du 31 octobre 2025 sur la qualité de l'eau, annexes 1 d et 2",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Ikkerelevante nedbrydningspro- µg/L 0,10 […] BAM (2,6-Dichlorbenzamid) 2008-58-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₇H₅Cl₂NO",
+   "source": "Sandre, référentiel des paramètres, code 2011",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/2011.xml",
+   "citation": "formule brute C7H5Cl2NO",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "190,02 g/mol",
+   "source": "PubChem (États-Unis), composé 16183",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/16183",
+   "citation": "190.02",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "2008-58-4",
+   "source": "Anses, avis 2021-SA-0020-b, 26 janvier 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0020-b.pdf",
+   "citation": "correspond au métabolite portant le numéro CAS 2008- 58-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,7 g/L. Il est nettement plus soluble que le dichlobénil, dont il provient.",
+   "source": "OMS et FAO, réunion conjointe sur les résidus de pesticides (JMPR), rapport 2014, dichlobénil",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Report2014/5.07_DICHLOBENIL__274_.pdf",
+   "citation": "2,6-dichlorobenzamide has a significantly higher water solubility than dichlobenil (2.7 g/L)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Affinité pour les graisses (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "0,77 : il se dissout peu dans les graisses.",
+   "source": "OMS et FAO, réunion conjointe sur les résidus de pesticides (JMPR), rapport 2014, dichlobénil",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Report2014/5.07_DICHLOBENIL__274_.pdf",
+   "citation": "The log10Pow of 2,6-dichlorobenzamide (0.77) indicates low fat solubility",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est très persistant : au laboratoire, à 20 °C, il faut de 557 à 1 831 jours pour que la moitié disparaisse du sol.",
+   "source": "EFSA, conclusions de l'examen par les pairs du fluopicolide, EFSA Scientific Report (2009) 299",
+   "url": "https://doi.org/10.2903/j.efsa.2009.299r",
+   "citation": "M-01 is of very high persistence in soil (DT50 lab 20 ºC = 557 – 1831 d)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance, autre valeur",
+   "date": "2014",
+   "date_fin": "",
+   "texte": "Les experts de l'OMS et de la FAO retiennent une durée plus courte : jusqu'à 261 jours dans le sol.",
+   "source": "OMS et FAO, réunion conjointe sur les résidus de pesticides (JMPR), rapport 2014, dichlobénil",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Report2014/5.07_DICHLOBENIL__274_.pdf",
+   "citation": "The DT50 values for 2,6-dichlorobenzamide were up to 261 days (37 weeks) in soil.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est très mobile dans le sol : il s'y fixe peu. Dans un essai en plein champ, l'eau recueillie à 120 cm de profondeur en contenait 2,9 µg/L en moyenne la troisième année.",
+   "source": "EFSA, conclusions de l'examen par les pairs du fluopicolide, EFSA Scientific Report (2009) 299",
+   "url": "https://doi.org/10.2903/j.efsa.2009.299r",
+   "citation": "M-01 and M-02 are very high mobile in soil […] reached an annual average concentration of 2.9 […] in the leachate at 120 cm depth the third year",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "En France, il a été mesuré dans 2,9 % de 1 067 analyses d'eaux souterraines, avec un maximum de 0,42 µg/L.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "2,6-dichlorobenzamide (BAM) 2011 2008-58-4 1067 2.9% 0.02 0.42 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2015",
+   "date_fin": "2024",
+   "texte": "Au Danemark, il a été trouvé dans 175 des 1 110 points de nappe suivis, soit 15,8 %. Dans 50 d'entre eux, il a dépassé 0,1 µg/L au moins une fois.",
+   "source": "GEUS (Danemark), surveillance des eaux souterraines 1989-2024, annexe 6.2, 2025",
+   "url": "https://data.geus.dk/pure-pdf/Bilag%20GRUMO%201989-2024_web.pdf",
+   "citation": "438 2,6-Dichlorbenzamid 8024 1110 175 50 15,8 4,5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-11-23",
+   "date_fin": "",
+   "texte": "Le fluopicolide, l'un des pesticides d'origine, est classé « susceptible de nuire au fœtus » (catégorie 2, H361d). Ce classement vise le fongicide, pas le BAM.",
+   "source": "Règlement délégué (UE) 2022/692, annexe, applicable au 23 novembre 2023",
+   "url": "https://publications.europa.eu/resource/celex/32022R0692",
+   "citation": "239110-15-7 Repr. 2 H361d",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014",
+   "date_fin": "",
+   "texte": "Chez le rat, davantage de tumeurs du foie ont été observées. Les experts de l'OMS et de la FAO jugent toutefois peu probable que le BAM présente un risque de cancer pour l'être humain par l'alimentation.",
+   "source": "OMS et FAO, réunion conjointe sur les résidus de pesticides (JMPR), rapport 2014, dichlobénil",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Report2014/5.07_DICHLOBENIL__274_.pdf",
+   "citation": "incidence of hepatocellular adenomas seen in females […] BAM is carcinogenic in rats. […] BAM is unlikely to pose a carcinogenic risk to humans from the diet",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014",
+   "date_fin": "",
+   "texte": "Les mêmes experts concluent qu'il provoque des malformations chez les petits du lapin, à une dose donnée à la mère de 90 mg par kilo et par jour.",
+   "source": "OMS et FAO, réunion conjointe sur les résidus de pesticides (JMPR), rapport 2014, dichlobénil",
+   "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Report2014/5.07_DICHLOBENIL__274_.pdf",
+   "citation": "malformations observed at 90 mg/kg bw per day. The Meeting concluded that BAM is teratogenic in rabbits.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1995-11-28",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement le range parmi les substances « non classables » pour le cancer (groupe D de son ancien système).",
+   "source": "EPA (États-Unis), liste des substances évaluées pour leur potentiel cancérogène, copie du NPIC",
+   "url": "http://npic.orst.edu/chemicals_evaluated.pdf",
+   "citation": "Dichlorobenzamide, 2,6- 2008-58-4 027402 Group D--Not Classifiable As To Human Carcinogenicity. 11/28/1995",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Dose journalière admissible retenue par l'EFSA : 0,05 mg par kilo de poids corporel. C'est la quantité qu'une personne peut absorber chaque jour, toute sa vie, sans effet attendu.",
+   "source": "EFSA, conclusions de l'examen par les pairs du fluopicolide, EFSA Scientific Report (2009) 299",
+   "url": "https://doi.org/10.2903/j.efsa.2009.299r",
+   "citation": "an acceptable daily intake (ADI) of 0.05 mg/kg bw/day was set for this metabolite",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2008-02-07",
+   "date_fin": "",
+   "texte": "La valeur sanitaire française de 66 µg/L repose sur une dose plus basse : 0,022 mg par kilo et par jour.",
+   "source": "Anses, avis 2015-SA-0252, 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "2008-58-4 0,022 oui",
+   "fiabilite": "verifie",
+   "secondaire": true
+  }
+ ]
+}
