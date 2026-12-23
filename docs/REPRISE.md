@@ -4784,7 +4784,7 @@ métaldéhyde, métazachlore. Lots 3 et 4 : pour une publication suivante.
 - bromates : loi californienne retirée, lue chez un cabinet d'avocats ;
 - dates à revoir : bentazone 31/10/2027, métaldéhyde 15/10/2028, métazachlore 31/05/2029.
 
-Lot 5 (`2026-12-23-4`) en brouillon, à relire par Yannick : arsenic, baryum, fluorures,
+Lot 5 (`2026-12-23-4`) validé, publication suivante avec les lots 3 et 4 : arsenic, baryum, fluorures,
 métolachlore OXA, terbuméton déséthyl. À reprendre :
 - **baryum, décision de Yannick** : l'arrêté du 4 août 2017 (art. 3, en vigueur le
   18/08/2017) l'a fait passer de limite à référence de qualité, à valeur égale
