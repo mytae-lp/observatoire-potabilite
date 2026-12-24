@@ -1,6 +1,6 @@
 # Reprise — état au 8 août 2026
 
-> **24 décembre 2026, 10 h — PUBLICATION D'ENSEMBLE TERMINÉE, ÉTAT ACTUEL (à lire en premier).**
+> **24 décembre 2026, 15 h 20 — PUBLICATION D'ENSEMBLE TERMINÉE, ÉTAT ACTUEL (à lire en premier).**
 > Tout est en ligne : rafraîchissement des 96 départements, dossier 04, cartes
 > 04/07, 13 substances enrichies, sitemap, robots, redirection du fil d'Ariane.
 > - **Envoi** : le 23/12 de 17 h 23 à 22 h, 110 271 fichiers, 278 min dont ~35 de
@@ -25,14 +25,21 @@
 >   alors que les mentions légales disaient « aucun service tiers ». L'ancien n° 5
 >   ne le voyait pas (adresse en `//`). Décision de Yannick le 24/12 : **garder et
 >   déclarer**. Textes corrigés (mentions légales, carte, contact) ; le n° 5 n'admet
->   que cette balise exacte, et seulement si la mention est là. **PAS ENCORE EN
->   LIGNE** : relecture de Yannick, puis `build_site.py --sans-fiches` et publication,
->   avec les 55 substances. À revoir par lui : base légale et représentant art. 27.
+>   que cette balise exacte, et seulement si la mention est là. **EN LIGNE depuis le
+>   24/12 à 15 h 13**, avec les 55 substances des lots 3 à 9 (commit 880d3bd).
+>   Contrôles complets passés sur le VPS avant l'envoi, 167 fichiers envoyés, 0 retiré.
+>   Vérifié en ligne : mentions, carte, contact, sitemap et les pages des 55
+>   substances (57 pages : anthraquinone et dalapon en ont deux), identiques au
+>   construit sauf `contact.php`, qui s'exécute ; le lien de refus de la mesure
+>   fonctionne (essayé dans un navigateur).
+>   À revoir par lui : base légale et représentant art. 27.
 > - **DISQUE DU VPS** : plein le 24/12 au matin, 134 Go libres à 9 h 48. Le projet
 >   n'en occupe que ~65 : **regarder `df -h /` avant toute construction ou ingestion.**
-> - **Ensuite** : 55 substances des lots 3 à 9 (accord
->   de Yannick à demander, puis `git pull` et `build_site.py --sans-fiches`) ;
->   article de blog du 04 (notes privées, `data/etudes/dossier_04/`) ; rédaction
+> - **EN COURS sur le VPS depuis 15 h 14, lancé par une autre session** :
+>   `~/publier_24_pages.sh` (lots 10 et 11, quatre pages longues). Lire la fin de
+>   `data/journal/construire-controler-publier-24-pages-2026-12-24.log` avant
+>   tout lancement ; ni `git pull` ni construction d'ici là.
+> - **Ensuite** : article de blog du 04 (notes privées, `data/etudes/dossier_04/`) ; rédaction
 >   des nouveaux points complets (essai de 3) ; dossiers 08, 02, 05, 07 (à
 >   recadrer), 03, 06.
 > - Outil : `build_site.py --fiches-depuis AAAA-MM-JJ --fils 4` et
