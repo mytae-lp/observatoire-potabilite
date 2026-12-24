@@ -1,0 +1,407 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide dibromoacétique"
+ ],
+ "nom": "Acide dibromoacétique",
+ "autres_noms": [
+  "DBAA",
+  "ADBA"
+ ],
+ "le": "l'acide dibromoacétique",
+ "du": "de l'acide dibromoacétique",
+ "question_droit": "L'acide dibromoacétique est-il réglementé dans l'eau ?",
+ "titre": "Acide dibromoacétique dans l'eau potable : origine, norme",
+ "accroche": "Chloration, origine, somme de cinq",
+ "note_seuil": "L'acide dibromoacétique n'a pas de limite à lui seul : les 60 µg/L du texte portent sur la somme de cinq acides haloacétiques.",
+ "voisines": [
+  [
+   "acide-dichloroacetique",
+   "Acide dichloroacétique"
+  ],
+  [
+   "chloroforme",
+   "Chloroforme"
+  ],
+  [
+   "bromoforme",
+   "Bromoforme"
+  ],
+  [
+   "dichloromonobromomethane",
+   "Dichloromonobromométhane"
+  ],
+  [
+   "bromates",
+   "Bromates"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'acide dibromoacétique est un acide qui contient du brome. Pur, il forme des cristaux blancs qui attirent l'humidité.",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "White deliquescent crystals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "De la désinfection de l'eau. Il se forme quand l'eau traitée contient à la fois de la matière organique et des bromures, des sels de brome présents dans la nature.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Acides acétiques bromés, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/brominated-acetic-acid-fact-sheet-2022.pdf",
+   "citation": "Brominated acetic acids are formed during disinfection of water that contains bromide ions and organic matter",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il est encadré avec quatre acides voisins : la limite de 60 µg/L porte sur leur somme. Il n'a pas de limite à lui seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, partie II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "somme des 5 paramètres suivants : acides chloroacétique, dichloroacétique, trichloroacétique, bromoacétique et dibromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Recherche",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le CIRC, l'agence du cancer de l'OMS, ne lui connaît qu'un emploi : la recherche.",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "Dibromoacetic acid is used only in research",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Fabrication",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Il n'est vendu qu'en petites quantités, pour les laboratoires de recherche.",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "Dibromoacetic acid is produced commercially only in small quantities for research purposes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Eau désinfectée",
+   "date": "",
+   "date_fin": "",
+   "texte": "On le rencontre surtout sans l'avoir voulu : c'est un sous-produit de la chloration de l'eau potable, pas un produit ajouté.",
+   "source": "National Toxicology Program (États-Unis), rapport technique TR 537, Dibromoacetic acid, 2007",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/lt_rpts/tr537.pdf",
+   "citation": "Dibromoacetic acid occurs as a by-product of chlorination of drinking water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Piscines",
+   "date": "2021",
+   "date_fin": "",
+   "texte": "L'eau désinfectée des piscines et des spas expose aussi aux acides haloacétiques. Cette observation vaut pour la famille entière.",
+   "source": "National Toxicology Program (États-Unis), Report on Carcinogens, 15e édition, 2021, acides haloacétiques",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/haloacetic_acids.pdf",
+   "citation": "exposure to disinfected water in swimming pools and spas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-02-01",
+   "date_fin": "",
+   "texte": "La Commission européenne propose d'abord 80 µg/L pour la somme de neuf acides haloacétiques, dont celui-ci.",
+   "source": "Commission européenne, proposition de directive COM(2017) 753 final du 1er février 2018, annexe I",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52017PC0753",
+   "citation": "Somme des neuf substances représentatives suivantes: l’acide chloroacétique, dichloroacétique et trichloroacétique, l’acide bromoacétique et dibromoacétique",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 fixe 60 µg/L pour la somme de cinq acides haloacétiques. Cette valeur n'est pas celle de l'acide dibromoacétique pris seul. La somme se mesure là où la désinfection peut en former.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Il est constitué de la somme des cinq substances représentatives suivantes: acide chloroacétique, dichloroacétique et trichloroacétique, et acide bromoacétique et dibromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de 60 µg/L à la somme des cinq acides, à partir du 1er janvier 2023. Elle ne porte pas sur chaque acide pris seul.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Acides haloacétiques 60 µg/L On entend la somme des 5 paramètres suivants : acides chloroacétique, dichloroacétique, trichloroacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-01-12",
+   "date_fin": "",
+   "texte": "Date limite laissée aux États membres pour que l'eau du robinet respecte la valeur européenne des acides haloacétiques, celle de la somme.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, article 25",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Au plus tard le 12 janvier 2026, les États membres prennent les mesures nécessaires … les acides haloacétiques, la microcystine-LR",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le programme de contrôle demande de mesurer les cinq acides un par un, dans le cas où un traitement susceptible de les former est utilisé.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Acides haloacétiques (par substance individuelle) … Ce paramètre n'est mesuré que dans le cas où une technique de traitement susceptible de le générer est utilisée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS ne fixe pas de valeur guide pour l'acide dibromoacétique : dans une évaluation de 2003, elle juge les données insuffisantes pour en calculer une. Cela ne dit pas qu'il est sans effet.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Acides acétiques bromés, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/brominated-acetic-acid-fact-sheet-2022.pdf",
+   "citation": "The database for dibromoacetic acid is considered inadequate for the derivation of a guideline value",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2002-01-01",
+   "date_fin": "",
+   "texte": "États-Unis : la limite est de 60 µg/L pour la somme des cinq acides. Elle s'applique depuis 2002 aux grands réseaux alimentés par des eaux de surface, et depuis 2004 aux autres.",
+   "source": "Code of Federal Regulations, titre 40, § 141.64 (eCFR, version au 1er décembre 2026)",
+   "url": "https://www.ecfr.gov/current/title-40/section-141.64",
+   "citation": "must comply with this paragraph (b)(1) beginning January 1, 2002 … Haloacetic acids (five) (HAA5) 0.060",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : l'agence fédérale le réglemente avec le groupe, mais ne lui a pas fixé d'objectif de santé individuel.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Bromoacetic acid and dibromoacetic acid are regulated with this group but have no MCLGs",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2021",
+   "date_fin": "",
+   "texte": "États-Unis : le programme national de toxicologie l'inscrit sur sa liste des substances « raisonnablement supposées » cancérogènes pour l'homme, d'après des études chez l'animal.",
+   "source": "National Toxicology Program (États-Unis), Report on Carcinogens, 15e édition, 2021, acides haloacétiques",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/haloacetic_acids.pdf",
+   "citation": "Dibromoacetic acid is reasonably anticipated to be a human carcinogen based on sufficient evidence of carcinogenicity from studies in experimental animals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-01",
+   "date_fin": "",
+   "texte": "Canada : un projet mis en consultation propose 80 µg/L pour la somme de six acides haloacétiques, dont celui-ci, au lieu de cinq.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "Le présent document propose une CMA de 0,08 mg/L (80 μg/L) pour les AHA totaux (mesurés sous forme de AHA6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₂H₂Br₂O₂",
+   "source": "Sandre (OFB), paramètre 5426, Acide dibromoacétique",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5426.xml",
+   "citation": "Substance chimique de formule brute C2H2Br2O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "217,8 g/mol",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "Relative molecular mass: 217.8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "631-64-1",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "Chem. Abstr. Serv. Reg. No.: 631-64-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très soluble : environ 2 110 g par litre d'eau à 25 °C",
+   "source": "PubChem (NIH), fiche Dibromoacetic acid, CID 12433, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/12433",
+   "citation": "In water, 2.11X10+6 mg/L at 25 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Point de fusion",
+   "date": "",
+   "date_fin": "",
+   "texte": "49 °C",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "Melting-point: 49 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le CIRC ne lui connaît pas d'origine naturelle. Les bromures dont il dépend, eux, existent naturellement dans les rivières et les nappes.",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "Dibromoacetic acid is not known to occur naturally",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Rôle des bromures",
+   "date": "",
+   "date_fin": "",
+   "texte": "Plus l'eau traitée contient de bromures, plus il s'en forme. Le CIRC relève jusqu'à 39 µg/L dans l'eau de boisson, les plus fortes teneurs venant des eaux les plus riches en bromures.",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "was up to 39 μg/L. The highest concentrations are observed in waters with the highest bromide content",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, il réagit très lentement : selon un calcul cité par Santé Canada, il en faudrait 12 ans à 15 °C pour que la moitié disparaisse par cette seule réaction.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "Les AHA comme l’AMBA, l’ADBA, l’AMCA et l’ADCA se dégradent par hydrolyse et ont des demi-vies respectives de 2, 12, 15 et 68 ans à 15 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans un sol, il devrait se déplacer très facilement avec l'eau. C'est une estimation, faite à partir de sa solubilité.",
+   "source": "PubChem (NIH), fiche Dibromoacetic acid, CID 12433, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/12433",
+   "citation": "indicates that dibromoacetic acid is expected to have very high mobility in soil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumulerait peu dans les organismes aquatiques, d'après un calcul.",
+   "source": "PubChem (NIH), fiche Dibromoacetic acid, CID 12433, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/12433",
+   "citation": "An estimated BCF of 0.17 was calculated for dibromoacetic acid … suggests the potential for bioconcentration in aquatic organisms is low",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les entreprises qui le déclarent à l'agence européenne des produits chimiques le classent comme provoquant de graves brûlures de la peau et des lésions des yeux. Cela vise le produit pur, pas l'eau.",
+   "source": "PubChem (NIH), fiche Dibromoacetic acid, CID 12433, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/12433",
+   "citation": "H314 (100%): Causes severe skin burns and eye damage [Danger Skin corrosion/irritation]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2007",
+   "date_fin": "",
+   "texte": "Des rats et des souris ont bu pendant deux ans une eau qui en contenait 50 à 1 000 mg par litre. L'étude conclut à des cancers du foie chez la souris et du poumon chez la souris mâle, à des mésothéliomes chez le rat mâle et à des leucémies chez la rate.",
+   "source": "National Toxicology Program (États-Unis), rapport technique TR 537, Dibromoacetic acid, 2007",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/lt_rpts/tr537.pdf",
+   "citation": "drinking water containing 50, 500 or 1,000 mg of dibromoacetic acid per liter … caused mesothelioma in male rats and mononuclear cell leukemia in female rats … caused liver cancer in male and female mice and lung cancer in male",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Le CIRC n'a trouvé aucune étude sur des populations humaines qui porte sur cet acide en particulier. Dans l'eau désinfectée, il est toujours mêlé à d'autres substances.",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "No epidemiological studies were identified that evaluated exposure specifically to dibromoacetic acid. This chemical occurs in mixtures in disinfected water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026-01",
+   "date_fin": "",
+   "texte": "Santé Canada calcule une valeur fondée sur la santé de 3 µg/L, d'après les tumeurs observées chez l'animal. Elle correspond à un cancer de plus pour 100 000 personnes. C'est un projet, pas une limite.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "la VBS du PCI (ADBA) est de 0,003 mg/L (3 μg/L), fondée sur les tumeurs dans plusieurs organes chez les souris et les rats à un niveau de risque de 1 × 10−5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Le CIRC le classe « peut-être cancérogène pour l'homme » (groupe 2B) : preuves suffisantes chez l'animal, insuffisantes chez l'homme.",
+   "source": "CIRC, monographie vol. 101, Dibromoacetic acid, 2013",
+   "url": "https://publications.iarc.who.int/download/mono101-023-DibromoaceticAcid.pdf",
+   "citation": "Dibromoacetic acid is possibly carcinogenic to humans (Group 2B)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "Un groupe consultatif du CIRC recommande, en priorité haute, d'évaluer les sous-produits de désinfection de l'eau, acides haloacétiques compris. Ce n'est pas un nouveau classement.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "evaluation of disinfection by-products in water, including haloacetic acids, to be warranted. Recommendation: High priority",
+   "fiabilite": "verifie"
+  }
+ ]
+}

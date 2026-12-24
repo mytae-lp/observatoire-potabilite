@@ -4985,3 +4985,16 @@ dans le texte, 1 088 dans le tableau de la copie du 16 août). CGA 369873 : date
 - Ouvert : l'avis de l'Anses est daté du 29/04/2024 mais publié le 22/05/2024 (ARS BFC), et le référentiel retient la première date ;
   avis 2021-SA-0020-a non lu.
 - Lot 11 : retiré des hydrogénocarbonates, un fait sur les eaux conditionnées qui « facilitent la digestion » (§2.2).
+
+### Lot 11 — 24 décembre 2026, EN BROUILLON, à relire par Yannick
+
+Dossier `2026-12-24-2`, dix pages relues fait par fait. Rien de construit ni publié. Yannick veut publier
+d'un coup les 65 pages validées et ce lot, après l'avoir lu (lui redemander juste avant).
+En recherche : ESA métolachlore, ESA métazachlore, CGA 369873 (dossier `2026-12-24-4`), à relire puis intégrer.
+R471811 : modèle approuvé, encore en brouillon. `--valider` valide TOUS les brouillons à la fois.
+- CGA 369873 : la date du 15/03/2019 est bonne, le numéro d'avis du référentiel est faux : 2018-SA-0228 et non
+  2019-SA-0228. À corriger avec la prochaine modification des seuils (un refigeage complet) ;
+- à recontrôler avant publication : PFHxS aux États-Unis (suppression de la limite proposée le 20/05/2026),
+  restriction européenne du chrome VI, projet d'interdiction des PFAS (lu chez un cabinet d'avocats),
+  projet canadien sur les acides haloacétiques (janvier 2026) ;
+- avis de l'Anses du 22/11/2023 sur les acides haloacétiques : non lu (anti-robot).

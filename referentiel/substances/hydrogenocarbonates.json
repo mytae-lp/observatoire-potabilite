@@ -1,0 +1,433 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Hydrogénocarbonates"
+ ],
+ "nom": "Hydrogénocarbonates",
+ "autres_noms": [
+  "Bicarbonates",
+  "Ion hydrogénocarbonate",
+  "HCO₃⁻"
+ ],
+ "le": "les hydrogénocarbonates",
+ "du": "des hydrogénocarbonates",
+ "question_droit": "Y a-t-il une limite de bicarbonates dans l'eau ?",
+ "titre": "Hydrogénocarbonates (bicarbonates) dans l'eau du robinet",
+ "accroche": "Bicarbonates, calcaire, équilibre",
+ "titre_molecule": "L'ion hydrogénocarbonate : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "note_seuil": "Le droit suit l'équilibre de l'eau, à l'équilibre calcocarbonique ou légèrement incrustante, et non une teneur en hydrogénocarbonates.",
+ "voisines": [
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "magnesium",
+   "Magnésium"
+  ],
+  [
+   "sodium",
+   "Sodium"
+  ],
+  [
+   "sulfates",
+   "Sulfates"
+  ],
+  [
+   "chlorures",
+   "Chlorures"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'hydrogénocarbonate, ou bicarbonate, est un ion : une particule chargée, dissoute dans l'eau. Il vient de l'acide carbonique, qui a perdu un proton.",
+   "source": "PubChem (NIH), fiche Bicarbonate Ion, CID 769",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/769/JSON",
+   "citation": "Hydrogencarbonate is the carbon oxoanion resulting from the removal of a proton from carbonic acid.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les hydrogénocarbonates des nappes viennent surtout des roches qui contiennent des carbonates, comme le calcaire et la dolomie.",
+   "source": "Office fédéral de l'environnement (Suisse), Éléments majeurs dans les eaux souterraines",
+   "url": "https://www.bafu.admin.ch/fr/elements-majeurs-dans-les-eaux-souterraines",
+   "citation": "les roches qui contiennent des carbonates, comme le calcaire et la dolomite, sont-elles les principales sources d’apport en hydrogénocarbonate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "À ne pas confondre : les carbonates",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "Les carbonates sont un autre ion. Le programme français d'analyses de l'eau les compte à part des hydrogénocarbonates.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses des eaux fournies par un réseau, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Carbonates Carbonates Titre alcalimétrique complet Hydrogénocarbonates Hydrogénocarbonates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté français des limites et références de qualité ne nomme pas les hydrogénocarbonates. Il demande une eau « à l'équilibre calcocarbonique ou légèrement incrustante » : elle ne dissout pas le calcaire, ou en dépose un peu.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Equilibre calcocarbonique Les eaux doivent être à l'équilibre calcocarbonique ou légèrement incrustantes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "2012-03-09",
+   "date_fin": "",
+   "texte": "Un de ses sels, le bicarbonate de sodium, est un additif alimentaire : le E 500(ii).",
+   "source": "Règlement (UE) n° 231/2012 du 9 mars 2012, spécifications des additifs alimentaires",
+   "url": "https://publications.europa.eu/resource/celex/32012R0231",
+   "citation": "E 500(ii) CARBONATE ACIDE DE SODIUM Synonymes Bicarbonate de sodium, hydrogénocarbonate de sodium, bicarbonate de soude",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une solution de bicarbonate de sodium se donne en perfusion quand le sang est trop acide, ou en cas d'intoxication au phénobarbital.",
+   "source": "Base de données publique des médicaments, bicarbonate de sodium 1,4 %, solution pour perfusion",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63058248/extrait",
+   "citation": "acidoses métaboliques (acidité élevée du sang), · intoxication par le phénobarbital",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "2015-11-17",
+   "date_fin": "",
+   "texte": "Le bicarbonate de sodium sert de fongicide, contre des moisissures de cultures horticoles et la tavelure du pommier. C'est l'usage examiné pour son approbation européenne de 2015.",
+   "source": "Règlement d'exécution (UE) 2015/2069 du 17 novembre 2015",
+   "url": "https://publications.europa.eu/resource/celex/32015R2069",
+   "citation": "en tant que fongicide pour contrôler les moisissures de certaines cultures horticoles et la tavelure du pommier",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Élevage",
+   "date": "2021-07-15",
+   "date_fin": "",
+   "texte": "Le bicarbonate de sodium figure parmi les matières premières autorisées dans l'alimentation des animaux en agriculture biologique.",
+   "source": "Règlement d'exécution (UE) 2021/1165 du 15 juillet 2021 (agriculture biologique)",
+   "url": "https://publications.europa.eu/resource/celex/32021R1165",
+   "citation": "11.4.2 Bicarbonate de sodium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Le bicarbonate de sodium fait partie des produits de traitement de l'eau cités par l'OMS. Il apporte aussi du sodium.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "water-treatment chemicals, such as sodium fluoride, sodium bicarbonate, and sodium hypochlorite",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "Pour une eau adoucie, la directive de 1980 exige une alcalinité d'au moins 30 mg/L, exprimée en hydrogénocarbonates. L'eau ne doit pas être agressive.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau F (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1980/778/pdfs/eudr_19800778_adopted_en.pdf",
+   "citation": "3 Alkalinity mg/1 HC03 30…The water should not be aggressive.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret du 3 janvier 1989, dans sa version modifiée, demande une alcalinité d'au moins 2,5 degrés français pour les eaux adoucies.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-1, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "L'alcalinité ne doit pas être inférieure à 2,5 degrés français.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret du 20 décembre 2001 inscrit les hydrogénocarbonates parmi les paramètres du programme d'analyses, avec ceux de l'équilibre calcocarbonique.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "calcul de l'équilibre calcocarbonique Carbonates (1) Carbonates Hydrogéno-carbonates (1) Hydrogéno-carbonates",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-06-18",
+   "date_fin": "",
+   "texte": "Une eau minérale naturelle peut porter la mention « bicarbonatée » au-dessus de 600 mg/L de bicarbonates. C'est une règle d'étiquetage, pas une limite pour l'eau du robinet.",
+   "source": "Directive 2009/54/CE du 18 juin 2009, annexe III (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2009/54/data.html",
+   "citation": "Contains bicarbonate Bicarbonate content greater than 600 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2015-12-08",
+   "date_fin": "",
+   "texte": "Le bicarbonate de sodium de qualité alimentaire est approuvé comme substance de base : un produit courant, admis aussi pour protéger les plantes.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, texte consolidé au 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "Hydrogénocarbonate de sodium Qualité alimentaire 8 décembre 2015",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-10-01",
+   "date_fin": "",
+   "texte": "Le bicarbonate de sodium est aussi approuvé comme substance active « à faible risque » pour protéger les plantes, jusqu'au 1er octobre 2035.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, texte consolidé au 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "Hydrogénocarbonate de sodium ≥ 990 g/kg arsenic: ≤ 3 mg/kg plomb: ≤ 2 mg/kg mercure: ≤ 1 mg/kg 1 er octobre 2020 1 er octobre 2035",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-11-01",
+   "date_fin": "",
+   "texte": "Un autre sel, le bicarbonate de potassium, est approuvé pour protéger les plantes jusqu'au 31 octobre 2036.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, texte consolidé au 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "Hydrogénocarbonate de potassium 990 g/kg 1 er novembre 2021 31 octobre 2036",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-02-01",
+   "date_fin": "",
+   "texte": "Le projet de nouvelle directive sur l'eau potable prévoyait d'informer le public sur une longue liste d'ions dissous, dont l'hydrogénocarbonate.",
+   "source": "Commission européenne, COM(2017) 753 final, annexes de la proposition de directive, 1er février 2018",
+   "url": "https://publications.europa.eu/resource/celex/52017PC0753",
+   "citation": "hydrogénocarbonate HCO 3",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Dans la directive adoptée, l'information du public sur les minéraux dissous vise le calcium, le magnésium et le potassium. L'hydrogénocarbonate n'est pas dans cette liste.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "minéraux, anions/cations dissous dans l’eau: — calcium Ca; — magnésium Mg; — potassium K",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "Les hydrogénocarbonates figurent toujours au programme d'analyses du contrôle sanitaire de l'eau, à côté du titre alcalimétrique complet (TAC).",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses des eaux fournies par un réseau, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Titre alcalimétrique complet Hydrogénocarbonates Hydrogénocarbonates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1965",
+   "date_fin": "",
+   "texte": "Pour le bicarbonate de sodium utilisé comme additif, les experts FAO/OMS n'ont pas fixé de limite à la dose journalière admissible, un repère de santé.",
+   "source": "Comité mixte FAO/OMS (JECFA), Sodium hydrogen carbonate, INS 500ii (inchem.org)",
+   "url": "https://inchem.org/documents/jecfa/jeceval/jec_2151.htm",
+   "citation": "Latest evaluation: 1965 ADI: NOT LIMITED",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "HCO₃⁻",
+   "source": "PubChem (NIH), fiche Bicarbonate Ion, CID 769",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/769/JSON",
+   "citation": "Bicarbonate Ion is a polyatomic ion whose formula is HCO3-.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "61,02 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Bicarbonate Ion, CID 769",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/769/JSON",
+   "citation": "61.017",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "71-52-3, pour l'ion. Ses sels ont chacun leur propre numéro.",
+   "source": "PubChem (NIH), fiche Bicarbonate Ion, CID 769",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/769/JSON",
+   "citation": "71-52-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle dépend du sel. Le bicarbonate de sodium est soluble dans l'eau, mais pas dans l'éthanol.",
+   "source": "Règlement (UE) n° 231/2012 du 9 mars 2012, spécifications des additifs alimentaires",
+   "url": "https://publications.europa.eu/resource/celex/32012R0231",
+   "citation": "pH Entre 8,0 et 8,6 (solution à 1 %) Solubilité Soluble dans l’eau. Insoluble dans l’éthanol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Des roches à la nappe",
+   "date": "",
+   "date_fin": "",
+   "texte": "La teneur d'une nappe dépend d'abord du gaz carbonique de l'eau qui s'infiltre, et des carbonates présents dans le sol et la roche.",
+   "source": "Office fédéral de l'environnement (Suisse), Éléments majeurs dans les eaux souterraines",
+   "url": "https://www.bafu.admin.ch/fr/elements-majeurs-dans-les-eaux-souterraines",
+   "citation": "Elle dépend en premier lieu du dioxyde de carbone présent dans les eaux d’infiltration et des carbonates présents dans le sol et l’aquifère.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part humaine",
+   "date": "",
+   "date_fin": "",
+   "texte": "En Suisse, les engrais calcaires et la construction en apportent aussi aux nappes, mais moins que les roches.",
+   "source": "Office fédéral de l'environnement (Suisse), Éléments majeurs dans les eaux souterraines",
+   "url": "https://www.bafu.admin.ch/fr/elements-majeurs-dans-les-eaux-souterraines",
+   "citation": "L’agriculture (recours aux engrais calcaires) et la construction contribuent elles aussi à la présence d’hydrogénocarbonate dans les eaux souterraines.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs dans les nappes",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "En Suisse, les nappes riches en carbonates du Plateau dépassent 300 mg/L. Celles des roches cristallines des Alpes restent sous 100 mg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), Éléments majeurs dans les eaux souterraines",
+   "url": "https://www.bafu.admin.ch/fr/elements-majeurs-dans-les-eaux-souterraines",
+   "citation": "Les concentrations les plus élevées d'hydrogénocarbonate dans les eaux souterraines, supérieures à 300 mg/l…concentrations faibles d’hydrogénocarbonate (< 100 mg/l)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Alcalinité",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'alcalinité est la capacité d'une eau à neutraliser un acide. Elle dépend notamment des bicarbonates, des carbonates et des hydroxydes.",
+   "source": "USGS (États-Unis), Alkalinity and Water",
+   "url": "https://www.usgs.gov/water-science-school/science/alkalinity-and-water",
+   "citation": "dependent on the presence of certain chemicals in the water, such as bicarbonates, carbonates, and hydroxides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Stabiliser une eau",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Pour stabiliser une eau, l'OMS indique que l'on vise en général l'équilibre des bicarbonates, avec un pH et une alcalinité adaptés.",
+   "source": "OMS, Hardness in Drinking-water, document de base, 2011",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "the target is normally to achieve bicarbonate equilibrium and suitable pH and alkalinity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Titre alcalimétrique complet",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le TAC d'une analyse d'eau compte ensemble les hydrogénocarbonates, les carbonates et les hydroxydes. Un degré français de TAC correspond à 12,2 mg/L d'hydrogénocarbonates.",
+   "source": "AgroParisTech, Chimactiv, Analyse d'une eau de source",
+   "url": "https://chimactiv.agroparistech.fr/fr/aliments/analyse-eau/theorie-illustree/4",
+   "citation": "1 °fH = 3,4 mg/L (HO - ) = 6,0 mg/L (CO 3 2- ) = 12,2 mg/L (HCO 3 - )",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau acide et tuyaux",
+   "date": "2011-12-27",
+   "date_fin": "",
+   "texte": "Une eau peu minéralisée et acide dissout davantage les métaux des tuyaux, dont le plomb. Le ministère de la santé y voit une raison de plus pour la mise à l'équilibre calcocarbonique ; il ne nomme pas les hydrogénocarbonates.",
+   "source": "Assemblée nationale, réponse du ministère chargé de la santé à la question écrite n° 37668, 27 décembre 2011",
+   "url": "https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE37668.pdf",
+   "citation": "provoque une plus forte dissolution des métaux constitutifs des canalisations…la mise à l'équilibre calco-carbonique d'autant plus importante, pour limiter ces phénomènes de dissolution",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "Dans le corps, le couple bicarbonate et gaz carbonique est le principal système qui stabilise l'acidité.",
+   "source": "Hamm et coll., Acid-Base Homeostasis, Clinical Journal of the American Society of Nephrology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4670772/",
+   "citation": "the most important buffer system is the HCO 3 − /CO 2 buffer system",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "Les reins ont le premier rôle dans le réglage du bicarbonate du corps : ils le récupèrent et en produisent de nouveau.",
+   "source": "Hamm et coll., Acid-Base Homeostasis, Clinical Journal of the American Society of Nephrology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4670772/",
+   "citation": "The kidneys have the predominant role in regulating the systemic bicarbonate concentration",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-02-07",
+   "date_fin": "",
+   "texte": "Pour les eaux très bicarbonatées, l'Académie cite un seul effet néfaste, dû au sodium qui les accompagne : trop de sodium en cas d'hypertension ou d'insuffisance cardiaque.",
+   "source": "Académie nationale de médecine, rapport sur les mentions d'étiquetage des eaux conditionnées, 7 février 2022",
+   "url": "https://www.academie-medecine.fr/wp-content/uploads/2022/03/22.2.7-Rapport-etiquetage-eaux.pdf",
+   "citation": "Le seul effet néfaste des eaux bicarbonatées fortes est l’apport excessif de sodium chez les sujets hypertendus et insuffisants cardiaques.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Un petit essai sur 17 personnes à la tension normale n'a pas vu d'effet d'une eau riche en sodium et en bicarbonate, à 500 mL par jour. Ses auteurs demandent de vérifier chez des personnes hypertendues.",
+   "source": "Essai croisé sur une eau minérale gazeuse riche en sodium et la tension, 2010 (Europe PMC)",
+   "url": "https://europepmc.org/article/MED/20545244",
+   "citation": "these results should be verified in hypertensive subjects",
+   "fiabilite": "verifie"
+  }
+ ]
+}

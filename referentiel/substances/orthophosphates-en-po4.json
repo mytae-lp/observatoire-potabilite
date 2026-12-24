@@ -1,0 +1,454 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Orthophosphates (en PO4)"
+ ],
+ "nom": "Orthophosphates",
+ "autres_noms": [
+  "Phosphates",
+  "Ion phosphate",
+  "PO4"
+ ],
+ "le": "les orthophosphates",
+ "du": "des orthophosphates",
+ "question_droit": "À quoi servent les orthophosphates dans l'eau potable ?",
+ "titre": "Orthophosphates dans l'eau du robinet : origine et rôle",
+ "accroche": "Origine, usages, eutrophisation",
+ "titre_molecule": "L'ion phosphate : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "voisines": [
+  [
+   "nitrates",
+   "Nitrates"
+  ],
+  [
+   "ammonium-en-nh4",
+   "Ammonium"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "potassium",
+   "Potassium"
+  ]
+ ],
+ "note_seuil": "Un décret de 1989 fixait 5 mg/L pour le phosphore, exprimé en P2O5 et non en PO4. Il a été abrogé en 2001.",
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'orthophosphate est un ion formé de phosphore et d'oxygène (PO4). On l'appelle aussi phosphate.",
+   "source": "Sandre, fiche du paramètre 1433, Orthophosphates (PO4)",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1433.xml",
+   "citation": "Anion de formule chimique PO4 … Phosphate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les rivières, la plus grande part du phosphore vient des engrais minéraux en excès, des élevages, de certaines pratiques de culture, de l'industrie et des stations d'épuration.",
+   "source": "Ministère de la Transition écologique (SDES), La pollution chimique des cours d'eau et des plans d'eau en France de 2000 à 2020, juin 2023",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2023-06/datalab_115_pollution_chimique_eau_juin2023.pdf",
+   "citation": "majeure partie de l’azote et du phosphore présents dans les cours d’eau provient de l’utilisation d’engrais minéraux en excès",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les phosphates ne sont pas interdits, mais leur emploi est encadré dans l'Union européenne. Les détergents pour le linge et le lave-vaisselle des particuliers ont une teneur maximale en phosphore.",
+   "source": "Règlement (UE) 2026/405 du 11 février 2026 sur les détergents et les agents de surface",
+   "url": "https://publications.europa.eu/resource/celex/32026R0405",
+   "citation": "limitations de la teneur en phosphates et autres composés du phosphore dans les détergents textiles destinés aux consommateurs",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "On en ajoute parfois à l'eau potable très douce, pour que le plomb des tuyaux s'y dissolve moins.",
+   "source": "Ministère de la Santé, page « Eau et plomb », lue le 24 décembre 2026",
+   "url": "https://sante.gouv.fr/eau-et-plomb",
+   "citation": "un traitement filmogène basé sur l’ajout d’orthophosphates, en complément de la mise à l’équilibre calco-carbonique, pour les eaux très douces",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est le premier usage. Les engrais minéraux sont produits à partir de roches phosphatées, dont environ 90 % de la production mondiale sert à fertiliser les cultures.",
+   "source": "Ministère de l'Agriculture, Centre d'études et de prospective, Analyse n° 93, novembre 2016",
+   "url": "https://agriculture.gouv.fr/telecharger/82791",
+   "citation": "les engrais minéraux, produits à partir de roches phosphatées … Environ 90 % de la production sont utilisés à des fins de fertilisation agricole",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ajoutés à une eau très douce, ils forment un film dans les tuyaux. C'est un traitement complémentaire, destiné à réduire la dissolution du plomb.",
+   "source": "Ministère de la Santé, page « Eau et plomb », lue le 24 décembre 2026",
+   "url": "https://sante.gouv.fr/eau-et-plomb",
+   "citation": "un traitement filmogène basé sur l’ajout d’orthophosphates … afin de réduire la dissolution du plomb de l’eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentation",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'acide phosphorique (E 338) et les phosphates (E 339 à E 341, E 343, E 450 à E 452) sont des additifs alimentaires. Ils règlent par exemple l'acidité ou servent d'émulsifiant.",
+   "source": "EFSA, réévaluation de l'acide phosphorique et des phosphates (E 338 à E 341, E 343, E 450 à E 452), EFSA Journal 2019, 17(6):5674",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009158",
+   "citation": "Phosphate name Acidulant Sequestrant Synergist antioxidant Emulsifier",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Lessives et détergents",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les phosphates sont aussi employés dans les détergents. Leur teneur est aujourd'hui limitée dans les produits pour le linge et le lave-vaisselle des particuliers.",
+   "source": "Règlement (CE) n° 648/2004 sur les détergents, annexe VI bis, version consolidée du 1er juin 2015",
+   "url": "https://publications.europa.eu/resource/celex/02004R0648-20150601",
+   "citation": "LIMITATIONS DE LA TENEUR EN PHOSPHATES ET AUTRES COMPOSÉS DU PHOSPHORE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médicaments et cosmétiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les phosphates entrent dans des cosmétiques et des médicaments, le plus souvent comme excipient, c'est-à-dire sans être la substance active.",
+   "source": "EFSA, réévaluation de l'acide phosphorique et des phosphates (E 338 à E 341, E 343, E 450 à E 452), EFSA Journal 2019, 17(6):5674",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009158",
+   "citation": "Phosphates are also used in cosmetic products and in medications as an active pharmaceutical ingredient, or as a counter‐ion for drugs or mostly as an excipient",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Protection des cultures",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'orthophosphate de fer, ou phosphate ferrique, est une substance active admise en agriculture biologique dans l'Union européenne.",
+   "source": "Règlement d'exécution (UE) 2021/1165 du 15 juillet 2021, annexe I (agriculture biologique)",
+   "url": "https://publications.europa.eu/resource/celex/32021R1165",
+   "citation": "Phosphate ferrique [orthophosphate (III) de fer]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La directive de 1980 fixe pour le phosphore dans l'eau potable un maximum de 5 mg/L et un niveau guide de 0,4 mg/L. Ces valeurs sont exprimées en P2O5, pas en PO4.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau C, JO L 229 du 30.8.1980 (version anglaise)",
+   "url": "https://www.legislation.gov.uk/eudr/1980/778/pdfs/eudr_19800778_adopted_en.pdf",
+   "citation": "37 Phosphorus P2Os pg/1 400 5 000",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe à 5 mg/L la valeur à ne pas dépasser pour le phosphore dans l'eau destinée à la consommation, exprimée en P2O5. Il le range parmi les « substances indésirables ». Le texte a été abrogé par un décret de 2001.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "abrogé par le Décret n° 2001-1220 du 20 décembre 2001 … Paramètres concernant des substances indésirables … Phosphore : 5 mg/l (P 2 O 5)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-07-01",
+   "date_fin": "",
+   "texte": "Les lessives contenant des phosphates, destinées au linge des ménages, ne peuvent plus être mises sur le marché.",
+   "source": "Décret n° 2007-491 du 29 mars 2007 (AIDA, INERIS ; texte abrogé depuis)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2007-491-290307-relatif-a-linterdiction-phosphates-certains-detergents",
+   "citation": "destinés au lavage du linge par les ménages est interdite à compter du 1er juillet 2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2010-01-25",
+   "date_fin": "",
+   "texte": "Pour juger l'état d'une rivière, la classe « bon » va, dans le cas général, de 0,1 à 0,5 mg/L d'orthophosphates, en PO4. Cette échelle ne sert pas à juger l'eau du robinet.",
+   "source": "Arrêté du 25 janvier 2010 modifié, état écologique des eaux de surface (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-250110-relatif-methodes-criteres-devaluation-letat-ecologique-letat-chimique",
+   "citation": "PO 4 3- (mg PO 4 3- /l) 1433 ≤0,1 ]0,1 ;0,5]",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-06-30",
+   "date_fin": "",
+   "texte": "L'Union limite le phosphore des lessives pour les particuliers : moins de 0,5 gramme dans la quantité recommandée pour un lavage.",
+   "source": "Règlement (CE) n° 648/2004 sur les détergents, annexe VI bis, version consolidée du 1er juin 2015",
+   "url": "https://publications.europa.eu/resource/celex/02004R0648-20150601",
+   "citation": "teneur totale en phosphore est égale ou supérieure à 0,5 gramme dans la quantité recommandée … 30 juin 2013",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-01-01",
+   "date_fin": "",
+   "texte": "La limite s'étend aux détergents pour lave-vaisselle des particuliers : moins de 0,3 gramme de phosphore par dose normale.",
+   "source": "Règlement (CE) n° 648/2004 sur les détergents, annexe VI bis, version consolidée du 1er juin 2015",
+   "url": "https://publications.europa.eu/resource/celex/02004R0648-20150601",
+   "citation": "égale ou supérieure à 0,3 gramme par dose normale, telle que définie à l’annexe VII, section B. 1 er janvier 2017",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2022-07-16",
+   "date_fin": "",
+   "texte": "Les engrais phosphatés vendus comme « fertilisants UE » ne peuvent pas contenir plus de 60 mg de cadmium par kilo de P2O5.",
+   "source": "Règlement (UE) 2019/1009 du 5 juin 2019, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32019R1009",
+   "citation": "(«engrais phosphaté»): 60 mg/kg d’anhydride phosphorique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-04-14",
+   "date_fin": "",
+   "texte": "Le ministère de la Santé indique que le phosphore ne fait plus l'objet d'une limite de qualité dans l'eau brute, celle qui est prélevée avant d'être rendue potable.",
+   "source": "Ministère de la Santé, note d'information n° DGS/EA4/2023/61 du 14 avril 2023",
+   "url": "https://www.normandie.ars.sante.fr/media/113499/download",
+   "citation": "les paramètres ne faisant plus l’objet d’une limite de qualité en eau brute sont les paramètres suivants … Phosphore, Salmonelles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état d'une nappe, la valeur nationale est de 0,5 mg/L d'orthophosphates. Elle ne vaut que là où la géologie n'en apporte pas elle-même, et ne juge pas l'eau du robinet.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "14265-44-2 Orthophosphates 0.5 (1) mg/l … Valeur seuil applicable uniquement aux aquifères non influencés",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2024-04-11",
+   "date_fin": "",
+   "texte": "Le phosphate naturel et le phosphore figurent sur la liste européenne des matières premières critiques.",
+   "source": "Règlement (UE) 2024/1252 du 11 avril 2024, annexe II",
+   "url": "https://publications.europa.eu/resource/celex/32024R1252",
+   "citation": "y) le phosphate naturel z) le phosphore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2029-09-23",
+   "date_fin": "",
+   "texte": "Un nouveau règlement sur les détergents s'appliquera à cette date. Il garde les mêmes limites de phosphore, et la Commission doit étudier d'ici au 23 mars 2028 s'il est possible de les abaisser.",
+   "source": "Règlement (UE) 2026/405 du 11 février 2026 sur les détergents et les agents de surface",
+   "url": "https://publications.europa.eu/resource/celex/32026R0405",
+   "citation": "inférieure à 0,5 gramme … inférieure à 0,3 gramme … applicable à partir du 23 septembre 2029 … le 23 mars 2028, la Commission évalue s’il est possible de réduire encore les valeurs limites",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "PO₄³⁻ (ion phosphate)",
+   "source": "Sandre, fiche du paramètre 1433, Orthophosphates (PO4)",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1433.xml",
+   "citation": "PO43-",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "94,971 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Phosphate, CID 1061",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/1061/JSON",
+   "citation": "\"String\": \"94.971\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "14265-44-2, pour l'ion phosphate. L'acide phosphorique et chaque sel ont le leur.",
+   "source": "PubChem (NIH), fiche Phosphate, CID 1061",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/1061/JSON",
+   "citation": "\"String\": \"14265-44-2\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les orthophosphates de sodium, de potassium et d'ammonium se dissolvent dans l'eau. La plupart des autres phosphates, dont ceux de calcium et de magnésium, s'y dissolvent peu ou pas.",
+   "source": "EFSA, réévaluation de l'acide phosphorique et des phosphates (E 338 à E 341, E 343, E 450 à E 452), EFSA Journal 2019, 17(6):5674",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009158",
+   "citation": "The sodium, potassium and ammonium orthophosphates are all water‐soluble. Most other phosphates (including magnesium and calcium) are only slightly soluble",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Trois façons de compter",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un résultat peut s'exprimer en PO4, en phosphore (P) ou en P2O5 : ces chiffres ne se comparent pas directement. Par exemple, 1 mg de P2O5 contient 0,436 mg de phosphore.",
+   "source": "Règlement (UE) 2019/1009 du 5 juin 2019 sur les fertilisants UE",
+   "url": "https://publications.europa.eu/resource/celex/32019R1009",
+   "citation": "phosphore (P) = anhydride phosphorique (P 2 O 5 ) × 0,436",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les sols",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le phosphore se fixe souvent aux particules du sol. La plupart du temps, les plantes en trouvent donc peu à leur disposition.",
+   "source": "Ministère de l'Agriculture, Centre d'études et de prospective, Analyse n° 93, novembre 2016",
+   "url": "https://agriculture.gouv.fr/telecharger/82791",
+   "citation": "la fixation sur les particules du sol souvent importante",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Vers les rivières",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'érosion et le ruissellement entraînent le phosphore en excès vers les rivières et le littoral, où il peut favoriser la végétation aquatique.",
+   "source": "Ministère de l'Agriculture, Centre d'études et de prospective, Analyse n° 93, novembre 2016",
+   "url": "https://agriculture.gouv.fr/telecharger/82791",
+   "citation": "le transfert du P excédentaire, par érosion ou ruissellement, dans les eaux de surface ou du littoral, peut favoriser le développement de la végétation aquatique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eutrophisation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Trop d'azote et de phosphore dans une eau de surface fait proliférer les algues et les plantes, et l'eau s'appauvrit en oxygène. C'est l'eutrophisation.",
+   "source": "Ministère de la Transition écologique (SDES), La pollution chimique des cours d'eau et des plans d'eau en France de 2000 à 2020, juin 2023",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2023-06/datalab_115_pollution_chimique_eau_juin2023.pdf",
+   "citation": "Il provoque de forts développements de plantes aquatiques et d’algues, des phénomènes de toxicité et un appauvrissement de l’eau en oxygène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Tendance dans les rivières",
+   "date": "2020",
+   "date_fin": "",
+   "texte": "En France, les concentrations de phosphore dans les cours d'eau ont baissé de plus de 50 % entre 2000 et 2020.",
+   "source": "Ministère de la Transition écologique (SDES), La pollution chimique des cours d'eau et des plans d'eau en France de 2000 à 2020, juin 2023",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2023-06/datalab_115_pollution_chimique_eau_juin2023.pdf",
+   "citation": "Entre 2000 et 2020, de nettes améliorations … celles du phosphore ont été réduites de plus de 50 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Une baisse qui ralentit",
+   "date": "2025-04",
+   "date_fin": "",
+   "texte": "L'Office français de la biodiversité situe la forte baisse dans les années 1990. Depuis vingt ans, il voit les concentrations stagner, et même augmenter dans certaines masses d'eau.",
+   "source": "Office français de la biodiversité, Phosphore : mieux gérer la ressource, mieux protéger les milieux aquatiques, avril 2025",
+   "url": "https://ofb.gouv.fr/doc/phosphore-mieux-gerer-la-ressource-mieux-proteger-les-milieux-aquatiques-etat-des-lieux-et",
+   "citation": "largement reculé au cours des années 1990 … depuis deux décennies, les concentrations stagnent et augmentent même dans certaines masses d’eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "L'acide phosphorique concentré est classé corrosif pour la peau. Ce classement vise l'acide à 25 % ou plus, pas les phosphates dissous dans l'eau du robinet.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "orthophosphoric acid 231-633-2 7664-38-2 Skin Corr. 1B … H314: C ≥ 25 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-06-12",
+   "date_fin": "",
+   "texte": "Le phosphate est indispensable à tous les êtres vivants. Le corps en absorbe 80 à 90 %, puis l'élimine par les reins.",
+   "source": "EFSA, réévaluation de l'acide phosphorique et des phosphates (E 338 à E 341, E 343, E 450 à E 452), EFSA Journal 2019, 17(6):5674",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009158",
+   "citation": "Phosphate is essential for all living organisms, is absorbed at 80–90% as free orthophosphate excreted via the kidney",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-06-12",
+   "date_fin": "",
+   "texte": "L'EFSA fixe un repère de santé de 40 mg de phosphore par kilo de poids et par jour, toutes sources réunies, aliments compris. Il est exprimé en phosphore, pas en PO4.",
+   "source": "EFSA, réévaluation de l'acide phosphorique et des phosphates (E 338 à E 341, E 343, E 450 à E 452), EFSA Journal 2019, 17(6):5674",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009158",
+   "citation": "group acceptable daily intake (ADI) for phosphates expressed as phosphorus of 40 mg/kg body weight (bw) per day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-06-12",
+   "date_fin": "",
+   "texte": "Ce repère ne vaut pas pour les personnes dont les reins fonctionnent nettement moins bien.",
+   "source": "EFSA, « EFSA issues new advice on phosphates », 12 juin 2019",
+   "url": "https://efsa.europa.eu/en/press/news/190612",
+   "citation": "the ADI does not apply to people with moderate to severe reduction in kidney function",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-06-12",
+   "date_fin": "",
+   "texte": "Dans les études de toxicité classiques, le seul effet néfaste notable touche les reins : des dépôts de calcium et des lésions.",
+   "source": "EFSA, réévaluation de l'acide phosphorique et des phosphates (E 338 à E 341, E 343, E 450 à E 452), EFSA Journal 2019, 17(6):5674",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009158",
+   "citation": "the only significant adverse effect of phosphates is calcification of the kidney and tubular nephropathy",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-06-12",
+   "date_fin": "",
+   "texte": "L'EFSA conclut que les phosphates étudiés n'abîment pas l'ADN et ne provoquent pas de cancer.",
+   "source": "EFSA, réévaluation de l'acide phosphorique et des phosphates (E 338 à E 341, E 343, E 450 à E 452), EFSA Journal 2019, 17(6):5674",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009158",
+   "citation": "none of the phosphates are genotoxic in vitro or in vivo and that they are not carcinogenic",
+   "fiabilite": "verifie"
+  }
+ ]
+}

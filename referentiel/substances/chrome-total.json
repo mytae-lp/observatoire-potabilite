@@ -1,0 +1,465 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chrome total"
+ ],
+ "nom": "Chrome total",
+ "autres_noms": [
+  "Cr",
+  "Chrome"
+ ],
+ "le": "le chrome",
+ "du": "du chrome",
+ "question_droit": "Le chrome VI est-il interdit dans le cuir ?",
+ "titre": "Chrome dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Chrome VI, inox, limite",
+ "note_plus": "Si le chrome total dépasse 6 µg/L, la règle française demande de mesurer aussi le chrome VI, qui a sa propre limite de 6 µg/L.",
+ "note_futur": "Cette valeur porte sur le chrome total. En France, la limite de 50 µg/L vaut jusqu'au 31 décembre 2035.",
+ "voisines": [
+  [
+   "nickel",
+   "Nickel"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "arsenic",
+   "Arsenic"
+  ],
+  [
+   "cuivre",
+   "Cuivre"
+  ],
+  [
+   "antimoine",
+   "Antimoine"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chrome est un métal très répandu dans la croûte terrestre. Il existe surtout sous deux formes, le chrome III et le chrome VI. La mesure « chrome total » ne les sépare pas.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Chrome, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/chromium-fact-sheet-2022.pdf",
+   "citation": "Chromium is widely distributed in Earth's crust. […] primarily in its trivalent (III) and hexavalent (VI) forms",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'eau du robinet en contient en général moins de 5 µg/L de chrome total. Des teneurs plus élevées peuvent venir du sous-sol ou d'une pollution d'origine humaine.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Chrome, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/chromium-fact-sheet-2022.pdf",
+   "citation": "Total chromium concentrations in drinking-water are usually low (<5 μg/l) […] elevated concentrations in areas containing natural sources or as a result of anthropogenic contamination",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Encadré, mais pas totalement interdit. Dans l'Union européenne, plusieurs composés du chrome VI ne s'utilisent qu'avec une autorisation. Une nouvelle restriction est proposée, mais elle n'était pas adoptée le 11 décembre 2026.",
+   "source": "Agence norvégienne de l'environnement (Miljødirektoratet), 11 décembre 2026 (en norvégien)",
+   "url": "https://www.miljodirektoratet.no/aktuelt/fagmeldinger/2026/desember/seksverdig-krom-restriksjonsforslag-sendt-til-eu-kommisjonen/",
+   "citation": "i dag oppført i vedlegg XIV til Reach og underlagt krav om autorisasjon […] Restriksjonen er ennå ikke vedtatt",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le cuir, le chrome VI est limité : un article qui touche la peau ne peut pas être vendu s'il en contient 3 mg/kg ou plus. Cette règle ne vise pas le chrome III.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 47, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "Les articles en cuir qui entrent en contact avec la peau ne peuvent pas être mis sur le marché s’ils contiennent du chrome (VI) dans des concentrations égales ou supérieures à 3 mg/kg",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Acier inoxydable",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est son premier usage : l'acier inoxydable absorbe environ 80 % du chrome utilisé. Le chrome rend les métaux plus durs et plus résistants à la corrosion.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "L'industrie de production de l'acier inoxydable est le plus gros consommateur de chrome (80 %) […] Il améliore la dureté des métaux et leur résistance à la corrosion",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chromage",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chromage dépose une couche de chrome sur un objet, à l'aide d'un courant électrique. Il décore, ou protège des pièces de l'usure et de la corrosion.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "Le chromage est un procédé de revêtement par électrolyse. […] Le chromage dur fournit des propriétés mécaniques anti-frottement, anticorrosion et de dureté",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Tannage du cuir",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des sels de chrome III servent à tanner le cuir, c'est-à-dire à transformer la peau en un cuir qui ne pourrit pas.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "le tannage du cuir (chrome III : sulfate chromique et sulfate de chrome basique) […] rendre le cuir imputrescible",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pigments",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des composés du chrome colorent des peintures et des plastiques. Certains jaunes sont des chromates, comme le chromate de zinc. Un vert, dit émeraude, est un oxyde de chrome III.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "le chromate de zinc (jaune) est retrouvé dans les peintures […] l'oxyde de chrome (III) (vert émeraude) est utilisé dans les cosmétiques, les savons, les plastiques et les peintures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement du bois",
+   "date": "",
+   "date_fin": "",
+   "texte": "Du chrome VI a servi à fabriquer des produits de conservation du bois, souvent avec du cuivre et de l'arsenic. L'INERIS notait en 2015 que ces mélanges semblaient de moins en moins employés.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "La fabrication de certains produits de conservation du bois implique l'utilisation de chrome (VI) […] ces formulations semblent de moins en moins employées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "On trouve du chrome dans certaines prothèses de hanche dont les deux pièces sont en métal.",
+   "source": "ATSDR (agence de santé publique des États-Unis), Public Health Statement for Chromium",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=60&toxid=17",
+   "citation": "metal-on-metal hip replacements",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La première directive sur l'eau potable fixe une concentration maximale de 50 µg/L de chrome.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau D, JO L 229 du 30.8.1980 (version anglaise)",
+   "url": "https://publications.europa.eu/resource/celex/31980L0778",
+   "citation": "48 Chromium Cr µg/1 50",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe la teneur maximale de l'eau destinée à la consommation humaine à 50 µg/L de chrome total.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Chrome total : 50 µg/l (Cr).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "Une nouvelle directive sur l'eau potable garde la valeur de 50 µg/L.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Chromium 50 μg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-05-16",
+   "date_fin": "",
+   "texte": "Les eaux minérales naturelles ont aussi un plafond, fixé à 50 µg/L de chrome.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, annexe I, JO L 126 du 22.5.2003 (legislation.gov.uk)",
+   "url": "https://legislation.gov.uk/eudr/2003/40/pdfs/eudr_20030040_adopted_en.pdf",
+   "citation": "Chromium 0,050",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le ciment est limité en chrome VI soluble : 2 mg/kg au plus, une fois hydraté. Une exception existe quand tout est fait par des machines fermées, sans contact avec la peau.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 47, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "plus de 2 mg/kg (0,0002 %) de chrome VI soluble du poids sec total du ciment […] traités exclusivement par des machines, et où il n’existe aucun risque de contact avec la peau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Les articles en cuir qui touchent la peau ne doivent plus contenir 3 mg/kg de chrome VI ou davantage. Le chrome III ajouté au tannage peut en effet se changer en chrome VI, qui provoque des allergies.",
+   "source": "Règlement (UE) n° 301/2014 du 25 mars 2014 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eur/2014/301/data.html",
+   "citation": "elicit allergic response […] can be formed in leather through the oxidation of chromium III compounds […] It shall apply from 1 May 2015 […] equal to or greater than 3 mg/kg",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-09-21",
+   "date_fin": "",
+   "texte": "Le trioxyde de chrome, un composé du chrome VI, ne peut plus être utilisé sans autorisation.",
+   "source": "INRS, fiche toxicologique n° 1, Trioxyde de chrome, édition mai 2019",
+   "url": "https://inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_1-1.pdf",
+   "citation": "le trioxyde de chrome, la date limite de demande d’autorisation a été fixée au 21 mars 2016 et la date limite d’utilisation sans autorisation a été fixée au 21 septembre 2017.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive en vigueur sur l'eau potable abaisse la valeur du chrome de 50 à 25 µg/L. Les États ont jusqu'au 12 janvier 2036 pour la respecter.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "The parametric value of 25 μg/l shall be met, at the latest, by 12 January 2036. The parametric value for chromium until that date shall be 50 μg/l.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Le chrome VI reçoit sa propre limite, 6 µg/L. Il doit être mesuré dès que le chrome total dépasse 6 µg/L.",
+   "source": "Ministère de la Santé, note d'information n° DGS/EA4/2023/61 du 14 avril 2023 (ARS Normandie)",
+   "url": "https://www.normandie.ars.sante.fr/media/113499/download",
+   "citation": "analyse de chrome VI doit être réalisée si la concentration en chrome total dépasse 6 µg/L et une limite […] à 6 µg/L pour le chrome VI, avec une mise en œuvre effective au 1er janvier 2023",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020",
+   "date_fin": "",
+   "texte": "L'OMS garde une valeur guide de 50 µg/L pour le chrome total. Elle porte sur le total, car séparer de façon fiable les deux formes dans l'eau reste difficile.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Chrome, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/chromium-fact-sheet-2022.pdf",
+   "citation": "Total chromium: 0.05 mg/l (50 µg/l) […] guideline value is for total chromium because of limitations in currently",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-11",
+   "date_fin": "",
+   "texte": "Un projet veut remplacer l'autorisation de plusieurs composés du chrome VI par une restriction. Les comités de l'agence européenne des produits chimiques le soutiennent, mais la Commission n'a pas encore décidé.",
+   "source": "Agence norvégienne de l'environnement (Miljødirektoratet), 11 décembre 2026 (en norvégien)",
+   "url": "https://www.miljodirektoratet.no/aktuelt/fagmeldinger/2026/desember/seksverdig-krom-restriksjonsforslag-sendt-til-eu-kommisjonen/",
+   "citation": "regulere bruken gjennom en restriksjon i stedet for autorisasjonsordningen […] sendt komiteenes anbefalinger til EU-kommisjonen, som kan foreslå en restriksjon",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2036-01-01",
+   "date_fin": "",
+   "texte": "La limite du chrome total passera de 50 à 25 µg/L. Celle de 50 µg/L vaut jusqu'au 31 décembre 2035.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Chrome 25 µg/L La limite de qualité est fixée à 50 µg/L jusqu’au 31 décembre 2035.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Cr",
+   "source": "PubChem (NIH), élément 24",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/24/JSON",
+   "citation": "\"Cr\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "24",
+   "source": "PubChem (NIH), élément 24",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/24/JSON",
+   "citation": "\"RecordNumber\": 24",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-47-3 (le métal)",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "Le chrome est un métal de transition 1 de numéro CAS 7440-47-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "52,00 g/mol",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "52.00 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle dépend de la forme : elle est assez importante pour les composés du chrome VI, et en général faible pour ceux du chrome III.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "La solubilité des composés du chrome (VI) est relativement importante alors que celle des composés du chrome (III) est généralement faible",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Deux formes qui se transforment",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sans oxygène, le chrome VI peut se changer en chrome III, surtout en milieu acide. Le passage inverse, du chrome III au chrome VI, est plus limité.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "le chrome (VI) peut être réduit en chrome (III) en conditions anaérobies […] L'oxydation du chrome (III) en chrome (VI) est relativement limitée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les sols, le chrome III se fixe fortement et se déplace peu. Le chrome VI, plus soluble, peut être entraîné plus en profondeur.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "donc peu mobile dans les sols […] à pH neutre ou alcalin le chrome (VI) très mobile dans les sols peut être lixivié jusqu'aux couches inférieures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "En Corse alpine, le BRGM signale du chrome d'origine naturelle dans les eaux, là où les schistes touchent des roches appelées serpentines. Il donne à ce constat un niveau de confiance faible.",
+   "source": "BRGM, rapport RP-54663-FR, fond géochimique du bassin Rhône-Méditerranée et Corse, 2006",
+   "url": "https://www.documentation.eauetbiodiversite.fr/fr/notice/file/79384",
+   "citation": "entre schistes et serpentines de la Corse alpine présentent un fond géochimique en […] chrome et nickel […] identifié avec un niveau de confiance faible",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part humaine",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, environ 94 % des rejets industriels de chrome allaient vers les eaux en 2012.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "Les émissions industrielles de chrome dans l'environnement se font de manière prépondérante vers le milieu aquatique (environ 94 % des émissions totales en France en 2012)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chrome VI se concentre peu dans les poissons. Mais leur organisme peut le changer en chrome III, et le chrome total peut alors y être environ 100 fois plus concentré que dans l'eau.",
+   "source": "INERIS, portail Substances chimiques, fiche Chrome, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-47-3",
+   "citation": "faible potentiel de bioconcentration chez le poisson […] accumulation du chrome total dans l'organisme de l'ordre de 100 fois supérieur à la concentration dans le milieu",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le trioxyde de chrome, un composé du chrome VI, est classé cancérogène avéré (catégorie 1A) et mutagène (catégorie 1B), c'est-à-dire capable d'abîmer les gènes.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XIV, entrée 16, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "Trioxyde de chrome […] 1333-82-0 Cancérogène (de catégorie 1A) Mutagène (de catégorie 1B)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "Les composés du chrome VI sont classés cancérogènes pour l'homme (groupe 1).",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Chromium (VI) compounds 1 Sup 7, 49, 100C 2012",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1990",
+   "date_fin": "",
+   "texte": "Le chrome métallique et les composés du chrome III sont dans le groupe 3 : inclassables quant à leur pouvoir cancérogène pour l'homme.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Chromium, metallic 3 Sup 7, 49 1990 016065-83-1 Chromium (III) compounds 3 49 1990",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020",
+   "date_fin": "",
+   "texte": "L'OMS précise que le classement du chrome VI repose sur l'air respiré. Pour le chrome VI avalé, les données manquent chez l'humain. Des tumeurs sont apparues chez des rats et des souris qui en buvaient, à des doses bien plus fortes que dans l'environnement.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Chrome, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/chromium-fact-sheet-2022.pdf",
+   "citation": "by the inhalation route […] carcinogenicity via the oral route are lacking […] increased incidence of tumours […] in rats and mice […] orders […] of magnitude below the lowest concentrations tested",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014",
+   "date_fin": "",
+   "texte": "Pour le chrome III, l'agence européenne EFSA fixe un repère de santé de 0,3 mg par kilo de poids corporel et par jour. Les apports par l'alimentation sont bien en dessous.",
+   "source": "EFSA, avis sur le chrome dans les aliments et l'eau de boisson, EFSA Journal 2014;12(3):3595, résumé (base AGRIS de la FAO)",
+   "url": "https://agris.fao.org/search/fr/records/67597668c7a957febdf798e5",
+   "citation": "derived a TDI of 0.3 mg/kg b.w. per day for Cr(III) […] dietary exposure across all age groups were well below the TDI",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014",
+   "date_fin": "",
+   "texte": "Pour l'eau de boisson, l'EFSA a compté tout le chrome comme du chrome VI. Elle juge la préoccupation faible pour une consommation moyenne, sauf chez les nourrissons dans son estimation la plus haute.",
+   "source": "EFSA, avis sur le chrome dans les aliments et l'eau de boisson, EFSA Journal 2014;12(3):3595, résumé (base AGRIS de la FAO)",
+   "url": "https://agris.fao.org/search/fr/records/67597668c7a957febdf798e5",
+   "citation": "considered all chromium in water as Cr(VI) […] low concern […] when considering the mean chronic exposure values with the exception of infants at the upper bound",
+   "fiabilite": "verifie"
+  }
+ ]
+}

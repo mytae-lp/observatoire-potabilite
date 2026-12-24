@@ -1,0 +1,440 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide perfluoropentanoïque (PFPEA)"
+ ],
+ "nom": "PFPeA",
+ "autres_noms": [
+  "Acide perfluoropentanoïque",
+  "Acide perfluorovalérique",
+  "Acide nonafluoropentanoïque"
+ ],
+ "le": "le PFPeA",
+ "du": "du PFPeA",
+ "question_droit": "Y a-t-il une limite pour le PFPeA ?",
+ "titre": "PFPeA dans l'eau du robinet : origine, règles et carte",
+ "accroche": "PFAS, chaîne courte, dégradation",
+ "note_seuil": "Le PFPeA compte dans la somme des 20 PFAS, qui a sa propre limite.",
+ "voisines": [
+  [
+   "acide-perfluorohexanoique-pfhxa",
+   "PFHxA"
+  ],
+  [
+   "acide-perfluorobutanoique-pfba",
+   "PFBA"
+  ],
+  [
+   "acide-perfluoro-octanoique-pfoa",
+   "PFOA"
+  ],
+  [
+   "perfluorohexane-sulfonate-pfhxs",
+   "PFHxS"
+  ],
+  [
+   "somme-de-20-substances-perfluoroalkylees-pfas",
+   "Somme des 20 PFAS"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFPeA est un PFAS. L'Anses le range parmi les acides à chaîne courte, avec quatre atomes de carbone fluorés.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "PFCA à chaîne courte […] PFPrA PFBA PFPeA PFHxA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se forme quand d'autres PFAS se dégradent. Dans un sol, un ingrédient de mousses anti-incendie, le 6:2 FTSA, a donné du PFPeA.",
+   "source": "Étude sur le 6:2 FTSA dans un sol, résumé, base HERO de l’US EPA",
+   "url": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/7486119",
+   "citation": "were produced as end products by 6:2 FTSA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Compté dans une somme",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Le PFPeA fait partie des 20 PFAS dont la somme a une limite dans l'eau du robinet : 0,10 µg/L. Cette limite vaut pour les 20 ensemble, pas pour le PFPeA seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Somme des substances alkylées per et polyfluorées […] 0,10 […] Acide perfluoropentanoïque (PFPeA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Pas de texte à son nom",
+   "date": "2026-06-22",
+   "date_fin": "",
+   "texte": "Depuis le 10 octobre 2026, une règle européenne limite un PFAS voisin, le PFHxA, dans certains produits. Elle ne nomme pas le PFPeA.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, version consolidée au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "79. Acide undécafluorohexanoïque (PFHxA), ses sels et les substances apparentées au PFHxA […] Ne doivent pas, à partir du 10 octobre 2026, être mis sur le marché",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Produit de dégradation",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Le PFPeA peut venir de la transformation d'un autre PFAS, le 4:2 FTOH.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "4:2 FTOH can be metabolized to PFBA and PFPeA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Un autre ingrédient de mousse",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le 6:2 FTAB peut se dégrader dans le sol. Il donne alors plusieurs acides, dont le PFPeA.",
+   "source": "Étude sur le 6:2 FTAB dans un sol, PMC12115925",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12115925/",
+   "citation": "6:2 FTAB could be biodegraded in soil into perfluorohexanoic acid (PFHxA), perfluoropentanoic acid (PFPeA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Objets du quotidien",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Des études en ont trouvé dans des tapis, des gants, des cuirs, des farts de ski et des textiles d'extérieur, avec deux PFAS voisins.",
+   "source": "Weatherly et al., 2023, PMC9989852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9989852/",
+   "citation": "PFHpA, PFHxA, and PFPeA have been detected in several consumer products […] carpets, gloves, nanosprays, leather, ski wax, and outdoor textiles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mousses et cosmétiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une liste d'usages reprise par PubChem le signale comme détecté dans des mousses anti-incendie et des cosmétiques. Détecté ne veut pas dire ajouté exprès.",
+   "source": "PubChem, vue complète du CID 75921",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/75921/JSON",
+   "citation": "Detected in cosmetics […] AFFF (detected)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pas enregistré en Europe",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Selon l'Anses, le PFPeA et ses sels de sodium et d'ammonium n'ont pas de dossier d'enregistrement dans le règlement européen REACH.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Le PFPeA et ses sels de sodium et d’ammonium ne font pas l’objet d’un dossier d’enregistrement selon le règlement REACh",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable cite le PFPeA parmi les PFAS à additionner. La somme ne doit pas dépasser 0,10 µg/L.",
+   "source": "Directive (UE) 2020/2184",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Somme PFAS 0,10 μg/l […] Acide perfluoropentanoïque (PFPeA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de la somme des 20 PFAS depuis le 1er janvier 2023. Le PFPeA figure dans la liste.",
+   "source": "Arrêté du 30 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Les dispositions du présent arrêté entrent en vigueur au 1er janvier 2023 […] Acide perfluoropentanoïque (PFPeA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La recherche des 20 PFAS est obligatoire dans le contrôle sanitaire de l'eau à partir de janvier 2026.",
+   "source": "Ministère chargé de la santé, Les PFAS et l’eau destinée à la consommation humaine",
+   "url": "https://sante.gouv.fr/les-pfas-et-leau-destinee-la-consommation-humaine",
+   "citation": "la recherche de 20 composés perfluorés (PFAS) est rendue obligatoire, pour la 1ère fois, à partir de janvier 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-06-20",
+   "date_fin": "",
+   "texte": "Un arrêté sur l'analyse des PFAS dans les eaux rejetées par des sites industriels cite le PFPeA dans sa liste.",
+   "source": "Arrêté du 20 juin 2023 relatif à l’analyse des PFAS dans les rejets aqueux",
+   "url": "https://aida.ineris.fr/reglementation/arrete-200623-relatif-a-lanalyse-substances-per-polyfluoroalkylees-rejets-aqueux",
+   "citation": "Acide perfluoropentanoïque",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La loi du 27 février 2025 interdit des produits contenant des PFAS, comme des cosmétiques et des farts, depuis le 1er janvier 2026. Elle vise la famille, avec des exceptions.",
+   "source": "Loi n° 2025-188 du 27 février 2025",
+   "url": "https://aida.ineris.fr/reglementation/loi-ndeg-2025-188-270225-visant-a-proteger-population-risques-lies-substances",
+   "citation": "Sont interdites, à compter du 1er janvier 2026 […] Tout produit cosmétique contenant des substances perfluoroalkylées […] Tout produit de fart",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-09-08",
+   "date_fin": "",
+   "texte": "Un décret prévoit de réduire de 70 % les rejets de PFAS dans l'eau des industriels d'ici le 27 février 2028. Il vise toute la famille.",
+   "source": "Décret n° 2025-958 du 8 septembre 2025",
+   "url": "https://aida.ineris.fr/node/44653",
+   "citation": "une diminution de 70 % d'ici le 27 février 2028",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2030-10-23",
+   "date_fin": "",
+   "texte": "À partir du 23 octobre 2030, les mousses anti-incendie ne pourront plus contenir 1 mg/L ou plus de PFAS au total, sauf exceptions.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, version consolidée au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "à partir du 23 octobre 2030 dans les mousses anti-incendie à une concentration égale ou supérieure à 1 mg/L pour la somme de toutes les PFAS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-11-19",
+   "date_fin": "",
+   "texte": "Un projet d'interdiction de toute la famille des PFAS est en cours. Un comité de l'agence européenne a rendu son avis final le 19 novembre 2026, et la Commission doit maintenant proposer un texte.",
+   "source": "Cabinet Greenberg Traurig, note du 1er décembre 2026",
+   "url": "https://www.gtlaw.com/en/insights/2026/11/eu-wide-pfas-restrictions-move-forward-under-reach-potential-implications-for-manufacturers-and-downstream-users",
+   "citation": "On Nov. 19, 2026 […] adopted its final opinion […] moves the file to the European Commission",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-12-22",
+   "date_fin": "",
+   "texte": "Pour les rivières et les lacs, une directive de 2026 compte le PFPeA dans une autre somme, avec un poids de 0,03 par rapport au PFOA. Elle s'applique à compter du 22 décembre 2027.",
+   "source": "Directive (UE) 2026/805",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj/fra",
+   "citation": "acide perfluoropentanoïque (PFPeA) (CAS 2706-90-3, UE 220-300-7) (RPF 0,03 […] avec effet à compter du 22 décembre 2027",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-10-31",
+   "date_fin": "",
+   "texte": "Au Danemark, le PFPeA compte dans une somme de 22 PFAS, limitée à 0,10 µg/L.",
+   "source": "Danemark, arrêté n° 1272 du 31 octobre 2025",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "for følgende 22 PFAS-stoffer […] PFPeA (perfluorpentansyre)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-01-12",
+   "date_fin": "",
+   "texte": "En Allemagne, le PFPeA compte dans une somme de 20 PFAS, limitée à 0,000 10 mg/L, soit 0,10 µg/L, depuis le 12 janvier 2026.",
+   "source": "Allemagne, ordonnance sur l’eau potable de 2023, annexe 2",
+   "url": "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_2.html",
+   "citation": "Summe PFAS-20 0,000 10 […] Perfluorpentansäure (PFPeA) […] Der Grenzwert gilt ab dem 12. Januar 2026",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa formule est C5HF9O2.",
+   "source": "Sandre, paramètre 5979",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5979.xml",
+   "citation": "Substance chimique de formule brute C5HF9O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa masse molaire est de 264,05 g/mol.",
+   "source": "PubChem, fiche CID 75921 (acide perfluoropentanoïque)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/2706-90-3/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularWeight\": \"264.05\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéros",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son numéro CAS est 2706-90-3.",
+   "source": "Sandre, paramètre 5979",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5979.xml",
+   "citation": "2706-90-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Forme dans l'eau",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Les acides de cette famille sont des acides forts. Dans l'environnement, ils sont surtout sous forme d'ions.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "PFCAs and PFSAs are strong acids […] they will be present in the ionic form under normal environmental conditions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité mal connue",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "L'Anses n'a trouvé que des valeurs calculées par des modèles, peu cohérentes entre elles. Elle a choisi de ne pas les présenter.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Seules des données modélisées pour les propriétés physico-chimiques sont disponibles […] elles ne sont pas présentées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Les acides de cette famille ne se dégradent pas par les microbes dans l'eau ou le sol. C'est établi pour des chaînes plus longues, et attendu aussi pour le PFPeA.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "They are neither biodegradable under aerobic or anaerobic […] but are also expected to be valid for short chain PFCAs such as PFPeA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Formation dans le sol",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans un essai en laboratoire, le PFPeA représentait 20,4 % (en moles) du 6:2 FTSA de départ après 90 jours.",
+   "source": "Étude sur le 6:2 FTSA dans un sol, résumé, base HERO de l’US EPA",
+   "url": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/7486119",
+   "citation": "20.4 mol%",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Poissons",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Les acides de quatre à sept carbones, dont fait partie le PFPeA, s'accumulent peu dans les poissons.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "The log BCFs of the C4-C7 carboxylic acids were found to be below 1 thus indicating little bioaccumulation potential",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau traitée en France",
+   "date": "2025-10-01",
+   "date_fin": "",
+   "texte": "La campagne nationale de l'Anses a trouvé deux échantillons d'eau traitée avec plus de 100 ng/L de PFPeA seul : 220 et 110 ng/L.",
+   "source": "Anses, campagne nationale 2024-2025 sur les PFAS dans l’eau, rapport d’octobre 2025",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/301746.pdf",
+   "citation": "PFPeA = 220 ng/L 414 ng/L […] PFPeA = 110 ng/L 279 ng/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "L'Anses n'a pas pu fixer de valeur de référence propre au PFPeA. Elle juge les études sur l'homme trop limitées et n'a pas de données animales.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "en l’absence de données animales, il n’est pas possible de dériver une VTR à partir de données spécifiques du PFPeA et ses sels",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "L'Anses n'a identifié aucune donnée sur le cancer pour le PFPeA, ni chez l'homme ni chez l'animal.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Aucune donnée sur la cancérogénicité du PFPeA n’a été identifiée chez l’Homme ou chez l’animal",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Le CIRC n'a pas évalué le PFPeA, selon l'Anses.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "le PFPeA et ses sels n’ont pas été évalués par le CIRC",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Une étude sur 279 femmes enceintes a trouvé du PFPeA dans le sang du cordon.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Une étude menée chez 279 femmes enceintes a montré que le PFPeA était notamment retrouvé dans le sang de cordon",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Durée dans le corps",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Sa durée dans le corps humain n'est pas connue : aucune demi-vie n'a été établie, selon une étude de 2023.",
+   "source": "Weatherly et al., 2023, PMC9989852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9989852/",
+   "citation": "no half-life has been established",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Chez la souris, une étude a mesuré un foie plus lourd de 12 % après application sur la peau d'une solution à 5 % de PFPeA. C'est une dose très forte et une étude isolée.",
+   "source": "Weatherly et al., 2023, PMC9989852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9989852/",
+   "citation": "Liver weight significantly increased following exposure to 5% PFPeA, 5% PFHxA, and 5% PFHpA (12%, 9% and 18% respectively",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Selon l'Anses, le PFPeA n'a pas de classement européen officiel de danger. Il n'est pas non plus dans les ED lists, qui suivent les perturbateurs endocriniens en Europe.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Ils ne possèdent pas d’une classification harmonisée au titre du règlement CLP […] ne sont pas présents dans les ED lists",
+   "fiabilite": "verifie"
+  }
+ ]
+}

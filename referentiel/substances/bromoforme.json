@@ -1,0 +1,412 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Bromoforme"
+ ],
+ "nom": "Bromoforme",
+ "autres_noms": [
+  "Tribromométhane",
+  "CHBr3"
+ ],
+ "le": "le bromoforme",
+ "du": "du bromoforme",
+ "question_droit": "Le bromoforme est-il dangereux dans l'eau du robinet ?",
+ "titre": "Bromoforme dans l'eau du robinet : origine, limite et carte",
+ "accroche": "Chlore, bromures, limite",
+ "note_plus": "La limite porte sur la somme de quatre trihalométhanes (chloroforme, bromoforme, dibromochlorométhane et bromodichlorométhane), pas sur le bromoforme seul. Les dépassements comptés ici sont ceux où il franchit cette valeur à lui seul. Le texte demande de viser la valeur la plus faible possible, sans compromettre la désinfection.",
+ "voisines": [
+  [
+   "chloroforme",
+   "Chloroforme"
+  ],
+  [
+   "chlorodibromomethane",
+   "Chlorodibromométhane"
+  ],
+  [
+   "dichloromonobromomethane",
+   "Dichloromonobromométhane"
+  ],
+  [
+   "bromates",
+   "Bromates"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bromoforme, ou tribromométhane, est un liquide lourd, incolore à jaune, à l'odeur sucrée. Il s'évapore facilement.",
+   "source": "ATSDR (États-Unis), ToxFAQs, Bromoform and Dibromochloromethane",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=712&toxid=128",
+   "citation": "are colorless to yellow, heavy, nonflammable, liquids with a sweet odor",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Surtout de la chloration : le chlore ajouté pour désinfecter l'eau réagit avec la matière organique naturelle. Il faut aussi des bromures, des sels de brome présents dans l'eau.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé et évaluation (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol52/05-bromoform.html",
+   "citation": "the reaction between chlorine, added during water treatment, and natural organic substances in the presence of bromide ion",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il est encadré avec trois substances voisines : la limite porte sur leur somme, pas sur le bromoforme seul. Le texte demande la valeur la plus faible possible, sans compromettre la désinfection.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "La valeur la plus faible possible inférieure à cette valeur doit être visée sans pour autant compromettre la désinfection",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médecine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi autrefois de calmant pour les enfants atteints de coqueluche. Des surdoses accidentelles ont parfois été mortelles.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "orally administered bromoform was used as a sedative for children with whooping cough",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Géologie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très dense, il sert de liquide pour séparer les minéraux lors d'essais géologiques. Il sert aussi de réactif de laboratoire.",
+   "source": "PubChem (NIH), fiche Bromoform, CID 5558",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/5558/JSON",
+   "citation": "Bromoform is used as a fluid for mineral ore separation in geological tests, as a laboratory reagent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a été employé comme solvant, comme retardateur de flamme et pour fabriquer d'autres produits chimiques. L'agence américaine ATSDR décrit aujourd'hui surtout un usage de laboratoire.",
+   "source": "ATSDR (États-Unis), ToxFAQs, Bromoform and Dibromochloromethane",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=712&toxid=128",
+   "citation": "These chemicals were used in the past as solvents and flame retardants, or to make other chemicals, but now they are used mainly as laboratory reagents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Élevage",
+   "date": "2025-10-06",
+   "date_fin": "",
+   "texte": "L'algue marine Asparagopsis en contient beaucoup. Ajoutée à la ration des vaches, elle peut réduire leurs rejets de méthane, grâce au bromoforme.",
+   "source": "Pays-Bas, NVWA (bureau BuRO), avis du 6 octobre 2025 sur l'algue Asparagopsis dans l'alimentation des ruminants",
+   "url": "https://english.nvwa.nl/documents/organisation/buro/publications/advice-buro-regarding-risks-of-bromoform-by-adding-seaweed-to-feed-for-ruminants",
+   "citation": "Seaweed of the genus Asparagopsis contains high concentrations of bromoform. That is a substance that can prevent the formation of methane in the rumen of the cow",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Centrales du littoral",
+   "date": "2021-03-18",
+   "date_fin": "",
+   "texte": "Ce n'est pas un emploi mais un sous-produit : il se forme quand on chlore l'eau de mer qui refroidit les centrales électriques côtières. Il est le principal composé issu de cette chloration.",
+   "source": "Maas et al., Atmospheric Chemistry and Physics, vol. 21, 2021",
+   "url": "https://acp.copernicus.org/articles/21/4103/2021/",
+   "citation": "Bromoform is the major by-product from chlorination of cooling water in coastal power plants",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive 98/83/CE fixe 100 µg/L pour la somme de quatre trihalométhanes : chloroforme, bromoforme, dibromochlorométhane et bromodichlorométhane. Une étape à 150 µg/L est prévue entre cinq et dix ans après son entrée en vigueur.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie B, note 10 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "The specified compounds are: chloroform, bromoform, dibromochloromethane, bromodichloromethane.[…]until 10 years after its entry into force is 150",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Première étape en France : 150 µg/L pour les trihalométhanes, du 25 décembre 2003 au 25 décembre 2008. La valeur vise le groupe, pas le bromoforme seul.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "trihalométhanes : 150 micro g/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2008-12-25",
+   "date_fin": "",
+   "texte": "La limite prévue par le décret de 2001 s'applique aux trihalométhanes à compter du 25 décembre 2008. L'étape à 150 µg/L prend fin.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "pour les paramètres bromates et trihalométhanes, à compter du 25 décembre 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 garde 100 µg/L pour la somme des quatre, dont le bromoforme. Elle demande aux États de viser plus bas si possible, sans compromettre la désinfection.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Il s’agit de la somme des concentrations des composés spécifiés suivants: le chloroforme, le bromoforme, le dibromochlorométhane et le bromodichlorométhane",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-01-01",
+   "date_fin": "",
+   "texte": "Eaux minérales et eaux de source traitées à l'air enrichi en ozone : le bromoforme y est limité à 1 µg/L à la mise en bouteille. Cette valeur ne vise pas l'eau du robinet.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, JO L 126 du 22.5.2003, annexe III (legislation.gov.uk)",
+   "url": "https://legislation.gov.uk/eudr/2003/40/pdfs/eudr_20030040_adopted_en.pdf",
+   "citation": "Bromoforms 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Eaux souterraines : la France retient une valeur seuil nationale de 100 µg/L pour le bromoforme seul. Elle sert à juger l'état des nappes, pas l'eau du robinet.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "75-25-2 Bromoforme 100 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024",
+   "date_fin": "",
+   "texte": "Air des lieux de travail : la valeur limite admise est de 5 mg par mètre cube d'air, en moyenne sur 8 heures.",
+   "source": "INERIS, Portail Substances chimiques, fiche Bromoforme (vérifiée le 3 décembre 2024)",
+   "url": "https://substances.ineris.fr/substance/75-25-2",
+   "citation": "VLEP 8h 5 mg.m -3 INRS (2024) Valeur limite admise (circulaire)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 100 µg/L pour le bromoforme seul. C'est le même chiffre que la limite européenne, mais celle-ci additionne quatre substances. L'OMS s'appuie sur une étude du foie chez le rat.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Trihalométhanes (évaluation de 2004)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/trihalomethanes-chemical-fact-sheet.pdf",
+   "citation": "Bromoform: 0.1 mg/l (100 µg/l)[…]histopathological lesions in the liver in a well-conducted and well- documented 90-day study in rats",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : la limite est de 80 µg/L pour le total des trihalométhanes. Pour le bromoforme seul, l'agence fédérale fixe un objectif de santé non contraignant de zéro.",
+   "source": "EPA, National Primary Drinking Water Regulations (page à jour au 31 août 2026)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Total Trihalomethanes ( TTHMs ) n/a 6 0.080[…]bromoform (zero)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-12-01",
+   "date_fin": "",
+   "texte": "Danemark : la limite est de 25 µg/L pour la somme des quatre trihalométhanes, dont le bromoforme. Elle s'applique aux zones desservies par une installation qui désinfecte l'eau au chlore.",
+   "source": "Danemark, arrêté BEK n° 1272 du 31 octobre 2025 sur la qualité de l'eau, annexe 1, note 23 (texte danois)",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Sum af trihalomethaner µg/L 25",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "CHBr₃",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "Bromoform 75-25-2 CHBr3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "252,73 g/mol",
+   "source": "PubChem (NIH), fiche Bromoform, CID 5558",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/5558/JSON",
+   "citation": "\"String\": \"252.73\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "75-25-2",
+   "source": "CIRC, monographie vol. 52, 1991, résumé et évaluation (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol52/05-bromoform.html",
+   "citation": "CAS No. : 75-25-2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Environ 3,2 g par litre d'eau à 30 °C",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "Water solubility (mg/litre) 3190 (30 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Densité",
+   "date": "",
+   "date_fin": "",
+   "texte": "2,90 à 20 °C : près de trois fois plus lourd que l'eau",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "Density at 20 °C (g/cm3) 2.90",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle",
+   "date": "2021-03-18",
+   "date_fin": "",
+   "texte": "Dans l'océan, de grandes algues et le plancton végétal en produisent naturellement. C'est la première source de brome organique de l'atmosphère.",
+   "source": "Maas et al., Atmospheric Chemistry and Physics, vol. 21, 2021",
+   "url": "https://acp.copernicus.org/articles/21/4103/2021/",
+   "citation": "Bromoform is also naturally produced in the ocean by macroalgae and phytoplankton and is the largest source of organic bromine to the atmosphere",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau de mer chlorée",
+   "date": "",
+   "date_fin": "",
+   "texte": "Quand on chlore de l'eau de mer, il représente la quasi-totalité des trihalométhanes formés. Les bromures de la mer orientent la réaction vers lui.",
+   "source": "Ifremer, A. Abarnou, Les rejets chlorés en mer (archive Archimer)",
+   "url": "https://archimer.ifremer.fr/doc/00000/7023/6206.pdf",
+   "citation": "La prépondérance du bromoforme sur les autres produits trihalogénés constitue une preuve supplémentaire de l'importance de la réaction d'oxydation des bromures par le chlore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau de mer dessalée",
+   "date": "1991",
+   "date_fin": "",
+   "texte": "Il est le principal composé organique halogéné (contenant du chlore ou du brome) formé quand on chlore l'eau de mer au cours du dessalement.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé et évaluation (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol52/05-bromoform.html",
+   "citation": "Bromoform is the major organohalide produced by chlorination of seawater during desalination",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Volatilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il passe de l'eau à l'air. En rivière, la moitié s'évapore en un temps estimé entre 1 heure et 24 jours.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "lives from rivers and streams are 1 h to 24 days for bromoform",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'eau seule le décompose très lentement : la moitié en 686 ans environ, selon une estimation. Sans oxygène, des bactéries dégradent les trihalométhanes bromés en quelques jours.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "brominated THMs are readily biodegraded within days[…]1000, 274 and 686 years for BDCM, DBCM and bromoform, respectively",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "L'Union européenne le classe toxique par inhalation, nocif en cas d'ingestion, irritant pour les yeux et la peau, et toxique pour la vie aquatique à long terme. Ce classement vise le produit pur, pas l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, version consolidée du 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "bromoforme; tribromométhane 200-854-6 75-25-2 Acute Tox. 3 * Acute Tox. 4 * Eye Irrit. 2 Skin Irrit. 2 Aquatic Chronic 2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "À fortes doses, il a légèrement augmenté des tumeurs rares du gros intestin chez le rat, mais aucune tumeur chez la souris. Les essais sur les gènes ne permettent pas de conclure.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "bromoform induced a small increase in relatively rare tumours of the large intestine in rats of both sexes but did not induce tumours in mice",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Avaler ou respirer une grande quantité ralentit l'activité du cerveau et endort. Cet effet disparaît en général en une journée.",
+   "source": "ATSDR (États-Unis), ToxFAQs, Bromoform and Dibromochloromethane",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=712&toxid=128",
+   "citation": "Eating or breathing a large amount of bromoform slows down the normal brain activities and causes sleepiness; this tends to go away within a day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1990-09-01",
+   "date_fin": "",
+   "texte": "L'agence américaine EPA le juge « cancérogène probable pour l'homme » (B2), d'après des essais chez l'animal. Son avis diffère de celui du CIRC.",
+   "source": "EPA, base IRIS, Bromoform (évaluation du cancer mise à jour le 1er septembre 1990)",
+   "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=214",
+   "citation": "B2 (Probable human carcinogen - based on sufficient evidence of carcinogenicity in animals)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1991",
+   "date_fin": "",
+   "texte": "Le CIRC le juge « inclassable quant à sa cancérogénicité pour l'homme » (groupe 3) : preuves limitées chez l'animal, insuffisantes chez l'homme.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé et évaluation (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol52/05-bromoform.html",
+   "citation": "Bromoform is not classifiable as to its carcinogenicity to humans (Group 3)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "Le CIRC le réévalue et le maintient dans le groupe 3.",
+   "source": "CIRC, liste alphabétique des agents classés, 2 novembre 2018",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "000075-25-2 Bromoform 3 52, 71 1999",
+   "fiabilite": "verifie"
+  }
+ ]
+}

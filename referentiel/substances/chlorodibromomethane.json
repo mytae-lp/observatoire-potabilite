@@ -1,0 +1,425 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chlorodibromométhane"
+ ],
+ "nom": "Chlorodibromométhane",
+ "autres_noms": [
+  "Dibromochlorométhane",
+  "DBCM",
+  "CHBr2Cl"
+ ],
+ "le": "le chlorodibromométhane",
+ "du": "du chlorodibromométhane",
+ "question_droit": "Le chlorodibromométhane a-t-il une limite dans l'eau ?",
+ "titre": "Chlorodibromométhane dans l'eau : origine, limite et carte",
+ "accroche": "Chlore, bromure, limite",
+ "note_plus": "La limite de 100 µg/L porte sur la somme de quatre trihalométhanes (chloroforme, bromoforme, dibromochlorométhane et bromodichlorométhane), jamais sur le chlorodibromométhane seul. Les dépassements comptés ici sont ceux où il franchit cette valeur à lui seul.",
+ "voisines": [
+  [
+   "dichloromonobromomethane",
+   "Dichloromonobromométhane"
+  ],
+  [
+   "bromoforme",
+   "Bromoforme"
+  ],
+  [
+   "chloroforme",
+   "Chloroforme"
+  ],
+  [
+   "bromates",
+   "Bromates"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un liquide lourd, incolore à jaune, à l'odeur sucrée, qui s'évapore facilement. Les textes officiels l'appellent aussi dibromochlorométhane.",
+   "source": "ATSDR (États-Unis), ToxFAQs, Bromoform and Dibromochloromethane",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=712&toxid=128",
+   "citation": "dibromochloromethane are colorless to yellow, heavy, nonflammable, liquids with a sweet odor",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "De la chloration. Le chlore qui désinfecte l'eau réagit avec la matière organique naturelle, quand l'eau contient aussi du bromure.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé et évaluation (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol52/06-chlorodibromomethane.html",
+   "citation": "reaction between chlorine, added during drinking-water treatment, and natural organic substances in the presence of bromide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Le chlorodibromométhane n'a pas de limite à lui seul dans l'eau du robinet. La limite de 100 µg/L porte sur la somme de quatre trihalométhanes, dont il fait partie.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Par total trihalomé thanes, on entend la somme de : chloroforme, bromoforme, dibro mochlorométhane et bromodichlorométhane",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Pour cette somme, le texte demande de viser la valeur la plus faible possible, sans compromettre la désinfection.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "La valeur la plus faible possible inférieure à cette valeur doit être visée sans pour autant compromettre la désinfection",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Laboratoire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aujourd'hui, il sert surtout de réactif de laboratoire. L'agence américaine ATSDR n'en signale que de petites quantités produites aux États-Unis.",
+   "source": "ATSDR (États-Unis), ToxFAQs, Bromoform and Dibromochloromethane",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=712&toxid=128",
+   "citation": "Only small quantities of bromoform and dibromochloromethane currently are produced in the United States[…]but now they are used mainly as laboratory reagents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie chimique",
+   "date": "1991",
+   "date_fin": "",
+   "texte": "Il a peu d'usages commerciaux. L'industrie l'emploie comme intermédiaire, c'est-à-dire pour fabriquer d'autres produits.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé et évaluation (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol52/06-chlorodibromomethane.html",
+   "citation": "has limited commercial use but is used industrially as a chemical intermediate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Solvant et retardateur de flamme",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi dans le passé de solvant et de retardateur de flamme, un produit qui freine le feu.",
+   "source": "ATSDR (États-Unis), ToxFAQs, Bromoform and Dibromochloromethane",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=712&toxid=128",
+   "citation": "These chemicals were used in the past as solvents and flame retardants",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Minerais",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les trihalométhanes bromés ont aussi servi de liquides pour séparer les minerais.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "as fluids for mineral ore separation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive 98/83/CE fixe 100 µg/L pour la somme de quatre trihalométhanes. Une étape à 150 µg/L est prévue entre cinq et dix ans après son entrée en vigueur.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie B, note 10 (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "chloroform, bromoform, dibromochloromethane, bromodichloromethane.[…]from five years after the entry into force of this Directive until 10 years after its entry into force is 150",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Première étape en France : 150 µg/L pour les trihalométhanes, du 25 décembre 2003 au 25 décembre 2008. La valeur vise le groupe, pas une substance seule.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "trihalométhanes : 150 micro g/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2008-12-25",
+   "date_fin": "",
+   "texte": "La limite prévue par le décret de 2001 s'applique aux trihalométhanes à compter du 25 décembre 2008. L'étape à 150 µg/L prend fin.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (FAOLEX, FAO)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "pour les paramètres bromates et trihalométhanes, à compter du 25 décembre 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 garde 100 µg/L pour la somme des quatre trihalométhanes, qu'elle nomme un par un.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Il s’agit de la somme des concentrations des composés spécifiés suivants: le chloroforme, le bromoforme, le dibromochlorométhane et le bromodichlorométhane",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Nappes souterraines : la valeur seuil nationale est de 100 µg/L pour le dibromochlorométhane seul. Elle sert à juger l'état des nappes, pas l'eau du robinet.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, annexe II, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "1158 124-48-1 Dibromochlorométhane 100 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-01-01",
+   "date_fin": "",
+   "texte": "Piscines : la même somme de quatre trihalométhanes a sa propre limite, 100 µg/L, depuis le 1er janvier 2025.",
+   "source": "Arrêté du 26 mai 2021 relatif aux limites et références de qualité des eaux de piscine, modifié le 19 décembre 2025, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/45265",
+   "citation": "bromo-dichlorométhane) 100 µg/L Applicable à compter du 1er janvier 2025",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 100 µg/L pour le dibromochlorométhane seul. À ne pas confondre avec la limite européenne de 100 µg/L, qui porte sur la somme des quatre.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Trihalométhanes (évaluation de 2004)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/trihalomethanes-chemical-fact-sheet.pdf",
+   "citation": "Dibromochloromethane (DBCM): 0.1 mg/l (100 µg/l)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "Pour un pays qui veut une norme sur les quatre ensemble, l'OMS propose un calcul : diviser chaque teneur par sa valeur guide, puis additionner. Le total ne doit pas dépasser 1. Il ne faut pas simplement additionner les valeurs guides.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Trihalométhanes (évaluation de 2004)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/trihalomethanes-chemical-fact-sheet.pdf",
+   "citation": "the following fractionation approach could be taken[…]simply add up the guideline values for the individual compounds",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : la limite est de 80 µg/L pour le total des trihalométhanes. Pour celui-ci seul, l'agence fédérale fixe un objectif de santé non contraignant de 60 µg/L.",
+   "source": "EPA, National Primary Drinking Water Regulations (page à jour au 31 août 2026)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Total Trihalomethanes ( TTHMs ) n/a 6 0.080[…]dibromochloromethane (0.06 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-01-11",
+   "date_fin": "",
+   "texte": "Canada : pour un projet de norme publié en janvier 2025, l'administration juge les données insuffisantes pour calculer une valeur propre au dibromochlorométhane.",
+   "source": "Santé Canada, avis dans la Gazette du Canada, partie I, vol. 159, n° 2, 11 janvier 2025",
+   "url": "https://gazette.gc.ca/rp-pr/p1/2025/2025-01-11/html/notice-avis-fra.html",
+   "citation": "Les données étaient insuffisantes pour calculer les VBS du DBCM et du bromoforme",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-10-31",
+   "date_fin": "",
+   "texte": "Danemark : 25 µg/L pour la somme des quatre trihalométhanes formés par la chloration.",
+   "source": "Danemark, arrêté BEK n° 1272 du 31 octobre 2025 sur la qualité de l'eau, annexe 1, note 23 (texte danois)",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Sum af trihalomethaner µg/L 25[…]som dannes ved kloring af vandets naturlige indhold af organisk stof",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "Allemagne : 0,050 mg/L, soit 50 µg/L, pour la somme des quatre trihalométhanes au robinet. L'autorité sanitaire peut admettre plus, pour un temps limité.",
+   "source": "Allemagne, ordonnance sur l'eau potable de 2023 (TrinkwV), annexe 2, partie II (texte allemand)",
+   "url": "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_2.html",
+   "citation": "Trihalogenmethane (THM) 0,050 Summe der folgenden an der Entnahmestelle für Trinkwasser[…]Das Gesundheitsamt kann befristet höhere Konzentrationen",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "CHBr₂Cl",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "Dibromochloromethane (DBCM) 124-48-1 CHBr2Cl",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "208,28 g/mol",
+   "source": "PubChem (NIH), Dibromochloromethane, CID 31296",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/124-48-1/property/MolecularWeight,MolecularFormula,IUPACName/JSON",
+   "citation": "\"MolecularWeight\": \"208.28\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "124-48-1",
+   "source": "CIRC, monographie vol. 71, 1999, résumé et évaluation (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol71/073-chldibrmeth.html",
+   "citation": "CAS No. : 124-48-1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Environ 1 g par litre d'eau (1 050 mg/L) à 30 °C",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "3190 (30 °C) 1050 (30 °C) 3320 (30 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Volatilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il passe de l'eau à l'air. En rivière, la moitié s'évapore en un temps estimé entre 0,7 heure et 16 jours.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "0.7 h to 16 days for DBCM",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sans évaporation ni bactéries, l'eau seule le décompose très lentement : la moitié en 274 ans, selon une estimation.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "estimated half-lives are 1000, 274 and 686 years for BDCM, DBCM and bromoform, respectively",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sans oxygène, des bactéries dégradent les trihalométhanes bromés en quelques jours.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "brominated THMs are readily biodegraded within days in the presence of methane-producing bacteria",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les algues marines en produisent aussi : il est un composant majeur des composés halogénés qu'elles émettent.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé et évaluation (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol52/06-chlorodibromomethane.html",
+   "citation": "It is a major component of organohalide emissions from marine algae",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "En 2011, une campagne nationale l'a mesuré jusqu'à 66 µg/L dans une eau souterraine de Lorraine.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des eaux souterraines de métropole en 2011, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "La teneur maximale est de 66 µg/L, mesurée en Lorraine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "Le CIRC le range dans le groupe 3, « inclassable quant à sa cancérogénicité pour l'homme » : indications limitées chez l'animal, aucune donnée chez l'homme disponible.",
+   "source": "CIRC, monographie vol. 71, 1999, résumé et évaluation (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol71/073-chldibrmeth.html",
+   "citation": "Chlorodibromomethane is not classifiable as to its carcinogenicity to humans (Group 3)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "Un groupe consultatif du CIRC recommande d'évaluer ensemble les sous-produits de désinfection de l'eau, dont les trihalométhanes. C'est une recommandation, pas un nouveau classement.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "some of the halogenated by-products resulting from drinking-water disinfection may be considered for joint evaluation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1990-11-01",
+   "date_fin": "",
+   "texte": "L'agence américaine EPA le classe autrement : « cancérogène possible pour l'homme », d'après des données limitées chez l'animal. Cette évaluation date de 1990.",
+   "source": "EPA (États-Unis), IRIS, Dibromochloromethane, évaluation du cancer de 1990",
+   "url": "https://iris.epa.gov/static/pdfs/0222_summary.pdf",
+   "citation": "C; possible human carcinogen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS fonde sa valeur guide sur une étude de 90 jours chez le rat, à la dose où le foie ne montrait pas d'atteinte. À forte dose, il a causé des tumeurs du foie chez la souris, pas chez le rat.",
+   "source": "OMS, Trihalomethanes in Drinking-water, document de base (WHO/SDE/WSH/03.04/64)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trihalomethanes.pdf",
+   "citation": "DBCM induced hepatic tumours in female and possibly in male mice but not in rats[…]absence of histopathological effects in the liver in a well conducted and well documented 90-day study in rats",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "On n'y est pas exposé seulement en buvant : il se respire aussi sous la douche, dans le bain ou à la piscine.",
+   "source": "ATSDR (États-Unis), ToxFAQs, Bromoform and Dibromochloromethane",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=712&toxid=128",
+   "citation": "You may breathe vapors released from chlorinated water in a swimming pool or during showering and bathing",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2017",
+   "date_fin": "",
+   "texte": "Santé publique France juge ses résultats cohérents avec les études qui relient trihalométhanes et cancer de la vessie. Son étude d'impact ne permet pas d'affirmer un lien de cause à effet. Elle porte sur le groupe, pas sur une substance seule.",
+   "source": "Santé publique France, deux rapports sur les sous-produits de la chloration et le cancer de la vessie, 2017",
+   "url": "https://www.santepubliquefrance.fr/les-actualites/2017/sante-publique-france-publie-deux-rapports-sur-les-sous-produits-de-la-chloration-de-l-eau-et-le-risque-de-cancer-de-la-vessie",
+   "citation": "ne permet pas d'affirmer avec un niveau de preuve suffisant le lien causal entre l'exposition aux THM et le cancer de la vessie",
+   "fiabilite": "verifie"
+  }
+ ]
+}

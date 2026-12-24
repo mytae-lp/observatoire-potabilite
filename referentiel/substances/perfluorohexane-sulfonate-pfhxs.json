@@ -1,0 +1,439 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Perfluorohexane sulfonate (PFHXS)"
+ ],
+ "nom": "PFHxS",
+ "autres_noms": [
+  "Acide perfluorohexane sulfonique",
+  "Perfluorohexane sulfonate"
+ ],
+ "le": "le PFHxS",
+ "du": "du PFHxS",
+ "question_droit": "Le PFHxS est-il interdit ?",
+ "titre": "PFHxS dans l'eau du robinet : origine, règles et carte",
+ "accroche": "PFAS, mousses anti-incendie, interdit",
+ "note_seuil": "Le PFHxS compte dans la somme des 20 PFAS, qui a sa propre limite.",
+ "voisines": [
+  [
+   "acide-sulfonique-de-perfluorooctane-pfos",
+   "PFOS"
+  ],
+  [
+   "acide-perfluoro-octanoique-pfoa",
+   "PFOA"
+  ],
+  [
+   "acide-perfluoropentanoique-pfpea",
+   "PFPeA"
+  ],
+  [
+   "acide-perfluorohexanoique-pfhxa",
+   "PFHxA"
+  ],
+  [
+   "somme-de-20-substances-perfluoroalkylees-pfas",
+   "Somme des 20 PFAS"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Le PFHxS est un PFAS, une famille de substances fluorées. Il n'existe pas à l'état naturel.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "they are not naturally occurring substances",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Il a servi dans les mousses anti-incendie, le traitement des métaux et des revêtements pour tapis, papiers et textiles.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "widely used in fire-fighting foams, as surfactants, in metal plating […] coatings for carpets, paper, leather and textiles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Interdit dans l'Union européenne",
+   "date": "2025-12-03",
+   "date_fin": "",
+   "texte": "Le PFHxS figure dans la liste européenne des polluants persistants interdits. Seules des traces sont tolérées, jusqu'à 0,025 mg/kg dans un produit.",
+   "source": "Règlement (UE) 2019/1021 (polluants organiques persistants), version consolidée au 3 décembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02019R1021-20251203",
+   "citation": "s’applique au PFHxS ou à ses sels en concentration inférieure ou égale à 0,025 mg/kg",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Compté dans une somme",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, le PFHxS fait partie des 20 PFAS dont la somme est limitée à 0,10 µg/L. Cette limite vaut pour les 20 ensemble, pas pour le PFHxS seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Somme des substances alkylées per et polyfluorées […] 0,10 […] Acide perfluorohexane sulfonique (PFHxS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mousses anti-incendie",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Les traces de PFHxS sont surtout nettes près des terrains d'entraînement à la lutte contre le feu.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "Contamination with PFHxS is especially apparent in the vicinity of fire-fighting training areas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Remplaçant du PFOS",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Il a souvent remplacé le PFOS dans des revêtements contre l'eau et les taches.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "water- and stain-protective coatings for carpets, paper, leather and textiles, in many cases as a replacement for PFOS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Produits d'entretien",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Il a aussi servi dans des produits de nettoyage, des cires et des produits à polir.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "as well as in cleaning, waxing, polish and other surface treatment products",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Production non voulue",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Il se forme aussi sans être recherché, lors de la fabrication d'autres PFAS.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "unintentionally produced during the electrochemical fluorination (ECF) processes of some other PFASs",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Emballages",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "On en a trouvé dans des matériaux d'emballage alimentaire.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "PFHxS has been detected in food packaging materials",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022-11-16",
+   "date_fin": "",
+   "texte": "En juin 2022, les pays de la Convention de Stockholm ont ajouté le PFHxS à la liste des polluants à éliminer. La décision a été notifiée le 16 novembre 2022, pour une entrée en vigueur un an après.",
+   "source": "Nations unies, notification dépositaire C.N.401.2022",
+   "url": "https://treaties.un.org/doc/Publication/CN/2022/CN.401.2022-Frn.pdf",
+   "citation": "tenue à Genève du 6 au 17 juin 2022 […] par sa décision SC-10/13 […] À l’expiration d’un an […] Le 16 novembre 2022",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022-06-17",
+   "date_fin": "",
+   "texte": "Le PFHxS est inscrit à l'annexe A de cette convention, sans aucune exception.",
+   "source": "Convention de Stockholm, The new POPs",
+   "url": "https://chm.pops.int/TheConvention/ThePOPs/TheNewPOPs",
+   "citation": "Perfluorohexane sulfonic acid (PFHxS), its salts and PFHxS-related compounds in Annex A without specific exemptions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-08-28",
+   "date_fin": "",
+   "texte": "L'Union européenne a ajouté le PFHxS à sa liste des polluants interdits par un règlement de 2023, sans dérogation spécifique.",
+   "source": "Règlement délégué (UE) 2023/1608 du 30 mai 2023",
+   "url": "https://publications.europa.eu/resource/celex/32023R1608",
+   "citation": "sans aucune dérogation spécifique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-08-28",
+   "date_fin": "",
+   "texte": "Les mousses anti-incendie concentrées ont une tolérance de 0,1 mg/kg. La Commission devait la réexaminer au plus tard le 28 août 2026.",
+   "source": "Règlement (UE) 2019/1021 (polluants organiques persistants), version consolidée au 3 décembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02019R1021-20251203",
+   "citation": "égales ou inférieures à 0,1 mg/kg […] Cette dérogation est réexaminée et évaluée par la Commission au plus tard le 28 août 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-07-07",
+   "date_fin": "",
+   "texte": "L'Union européenne l'avait déjà classé parmi les substances extrêmement préoccupantes, le 7 juillet 2017.",
+   "source": "Commission européenne, COM(2017) 753",
+   "url": "https://publications.europa.eu/resource/celex/52017PC0753",
+   "citation": "ont été ajoutés à la liste des substances candidates REACH extrêmement préoccupantes le 7 juillet 2017",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de la somme des 20 PFAS depuis le 1er janvier 2023. Le PFHxS figure dans la liste.",
+   "source": "Arrêté du 30 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Les dispositions du présent arrêté entrent en vigueur au 1er janvier 2023 […] Acide perfluorohexane sulfonique (PFHxS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2024-07-09",
+   "date_fin": "",
+   "texte": "Le Haut Conseil de la santé publique a recommandé un seuil provisoire de 20 ng/L pour la somme de quatre PFAS, dont le PFHxS. C'est une recommandation, pas une limite légale.",
+   "source": "Haut Conseil de la santé publique, avis du 9 juillet 2024",
+   "url": "https://www.hcsp.fr/Explore.cgi/Telecharger?NomFichier=hcsp20240709_gesdesrissanlislaprsdecompfadanle.pdf",
+   "citation": "de retenir en plus la valeur seuil provisoire de 20 ng/L pour la somme des concentrations des quatre PFAS (PFOA, PFOS, PFNA et PFHxS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-02-19",
+   "date_fin": "",
+   "texte": "Le ministère de la Santé invite les responsables de l'eau à viser les niveaux les plus bas possibles de PFAS, et cite le PFHxS.",
+   "source": "Instruction DGS/EA4/2025/22 du 19 février 2025",
+   "url": "https://aida.ineris.fr/node/43781",
+   "citation": "les niveaux en PFAS, et notamment PFOA, PFOS, PFHxS et PFNA, les plus bas possibles",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-10-31",
+   "date_fin": "",
+   "texte": "Le Danemark limite à 0,002 µg/L la somme de quatre PFAS, dont le PFHxS.",
+   "source": "Danemark, arrêté n° 1272 du 31 octobre 2025",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Sum af PFOA, PFOS, PFNA & µg/L 0,002 […] PFHxS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2028-01-12",
+   "date_fin": "",
+   "texte": "En Allemagne, une limite pour la somme de quatre PFAS, dont le PFHxS, s'appliquera à partir du 12 janvier 2028 : 0,000 020 mg/L, soit 0,02 µg/L.",
+   "source": "Allemagne, ordonnance sur l’eau potable de 2023, annexe 2",
+   "url": "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_2.html",
+   "citation": "Summe PFAS-4 0,000 020 […] Perfluorhexansulfonsäure (PFHxS) […] Der Grenzwert gilt ab dem 12. Januar 2028",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-12-21",
+   "date_fin": "",
+   "texte": "Les États-Unis ont une limite pour le PFHxS seul : 0,00001 mg/L, soit 10 ng/L. Elle doit s'appliquer le 26 avril 2029.",
+   "source": "Code of Federal Regulations, titre 40, § 141.60 et 141.61 (eCFR, version au 21 décembre 2026)",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-141/subpart-G",
+   "citation": "is April 26, 2029 […] 108427-53-8 PFHxS 0.00001 0.00001",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-05-20",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement a proposé en mai 2026 de supprimer cette limite.",
+   "source": "US EPA, Federal Register du 20 mai 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm",
+   "citation": "proposing to rescind its regulatory determinations […] perfluorohexane sulfonic acid (PFHxS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa formule est C6HF13O3S.",
+   "source": "PubChem, fiche CID 67734 (acide perfluorohexane sulfonique)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/355-46-4/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "C6HF13O3S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa masse molaire est de 400,12 g/mol.",
+   "source": "PubChem, fiche CID 67734 (acide perfluorohexane sulfonique)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/355-46-4/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "400.12",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéros",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son numéro CAS est 355-46-4. Il désigne seulement la forme linéaire de la molécule.",
+   "source": "Sandre, paramètre 6830",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6830.xml",
+   "citation": "355-46-4 […] fait uniquement référence à la forme linéaire",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Ce que le laboratoire mesure",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le résultat affiché réunit les formes droites et ramifiées de la molécule.",
+   "source": "Sandre, paramètre 6830",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6830.xml",
+   "citation": "Paramètre correspondant à l'ensemble des formes linéaires et ramifiées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Dans l'eau et le corps",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Il se dissout assez bien dans l'eau. Dans les organismes, il se fixe aux protéines.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "relatively water-soluble and it binds to proteins in target organisms",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Le comité de la Convention de Stockholm conclut que le PFHxS ne se dégrade pas dans les conditions naturelles.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "it can be concluded that PFHxS is not degradable under natural conditions and is very persistent in water, soil and sediment",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Loin des sources",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "On en trouve jusque dans l'Arctique, très loin des lieux où il est utilisé.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "It is also found in Arctic regions far away from any sources of release",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines en 2011",
+   "date": "2011-01-01",
+   "date_fin": "",
+   "texte": "Une campagne nationale de 2011 l'a mesuré dans 20,3 % de 954 analyses d'eaux souterraines.",
+   "source": "BRGM, campagne exceptionnelle 2011 sur les eaux souterraines",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "6830 355-46-4 954 20,3%",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau traitée en France",
+   "date": "2025-10-01",
+   "date_fin": "",
+   "texte": "Dans la campagne nationale de l'Anses, c'est le plus souvent mesuré des 20 PFAS dans l'eau traitée : 21,7 % des échantillons.",
+   "source": "Anses, campagne nationale 2024-2025 sur les PFAS dans l’eau, rapport d’octobre 2025",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/301746.pdf",
+   "citation": "ayant les plus fortes fréquences de quantification sont le PFHxS (21,7%)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Il reste longtemps dans le corps humain. Il faut en moyenne 8,5 ans pour que sa quantité baisse de moitié, avec un écart de 2,2 à 27 ans.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "with an average of 8.5 (range 2.2-27 years)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Une autre étude donne des durées plus courtes : 4,7 ans chez les femmes de 15 à 50 ans et 7,4 ans chez les hommes.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "with half-lives of 4.7 and 7.4 years, respectively",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-01-01",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement juge probables des effets sur la thyroïde et sur les défenses immunitaires pendant le développement, si l'exposition est suffisante.",
+   "source": "US EPA, programme IRIS, évaluation du PFHxS, janvier 2025",
+   "url": "https://iris.epa.gov/static/pdfs/0705tr.pdf",
+   "citation": "PFHxS exposure is likely to cause thyroid and developmental immune effects in humans, given sufficient exposure conditions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2020-09-17",
+   "date_fin": "",
+   "texte": "L'agence européenne EFSA a fixé une dose à ne pas dépasser de 4,4 ng par kilo de poids et par semaine. Elle vaut pour quatre PFAS ensemble, dont le PFHxS.",
+   "source": "EFSA, 17 septembre 2020",
+   "url": "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+   "citation": "of 4.4 nanograms per kilogram of body weight per week […] perfluorohexane sulfonic acid (PFHxS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-01-01",
+   "date_fin": "",
+   "texte": "L'Union européenne limite le PFHxS dans certains aliments. Pour la viande de bœuf, de porc et de volaille, la teneur maximale est de 0,20 µg/kg.",
+   "source": "Règlement (UE) 2023/915, version consolidée au 1er janvier 2025",
+   "url": "https://publications.europa.eu/resource/celex/02023R0915-20250101",
+   "citation": "Viandes de bovins, de porcins et de volailles 0,30 0,80 0,20 0,20 1,3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-11-01",
+   "date_fin": "",
+   "texte": "En 2024, le CIRC n'avait pas encore évalué le PFHxS. Ses experts en ont fait une priorité élevée.",
+   "source": "CIRC, groupe consultatif sur les priorités 2025-2029",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "Perfluorohexanesulfonic acid (PFHxS) has not previously been evaluated by the IARC Monographs […] High priority",
+   "fiabilite": "verifie"
+  }
+ ]
+}
