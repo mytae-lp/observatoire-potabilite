@@ -1,0 +1,435 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Nitrites (en NO2)"
+ ],
+ "nom": "Nitrites",
+ "autres_noms": [
+  "Ion nitrite",
+  "Azote nitreux",
+  "NO2"
+ ],
+ "le": "les nitrites",
+ "du": "des nitrites",
+ "question_droit": "Les nitrites sont-ils interdits ?",
+ "titre": "Nitrites dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Origine, charcuterie, limite",
+ "note_plus": "À la sortie des installations de traitement, la limite est plus basse : 0,10 mg/L. Les nitrites sont aussi jugés avec les nitrates, par une somme qui ne doit pas dépasser 1.",
+ "titre_molecule": "L'ion nitrite : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "voisines": [
+  [
+   "nitrates",
+   "Nitrates"
+  ],
+  [
+   "nitrates-50-nitrites-3",
+   "Nitrates et nitrites ensemble"
+  ],
+  [
+   "ammonium-en-nh4",
+   "Ammonium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrite est un ion fait d'azote et d'oxygène, de formule NO2-. C'est une forme de passage dans le cycle de l'azote, moins stable que le nitrate.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "is not usually present in significant concentrations except in a reducing environment, because nitrate is the more stable oxidation state",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des microbes le forment à partir du nitrate. Il peut aussi apparaître dans les tuyaux du réseau, quand de l'ammoniac en excès s'y transforme.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "formed by the microbial reduction of nitrate … An excess of free ammonia entering the distribution system can lead to nitrification and the potential increase of nitrate and nitrite",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2025-10-09",
+   "date_fin": "",
+   "texte": "Autorisés et encadrés. Les nitrites restent des additifs permis dans l'Union européenne, avec des quantités abaissées depuis le 9 octobre 2025 dans les produits de viande.",
+   "source": "Règlement (UE) 2023/2108 du 6 octobre 2023, JO L du 9.10.2023 (version espagnole, BOE)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81396",
+   "citation": "E 249-250 Nitritos 150 (7) Período de aplicación: hasta el 9 de octubre de 2025 E 249-250 Nitritos 80 (XC) (XD) Período de aplicación: a partir del 9 de octubre de 2025",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrite de potassium (E 249) et le nitrite de sodium (E 250) sont des conservateurs. Ils freinent les microbes, dont celui du botulisme, gardent la viande rouge et renforcent son goût.",
+   "source": "EFSA, communiqué du 15 juin 2017 sur les nitrites et nitrates ajoutés aux aliments",
+   "url": "https://www.efsa.europa.eu/en/press/news/170615",
+   "citation": "to hinder microbial growth, in particular to protect against botulism, as well as to keep meat red and enhance its flavour",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Colorants",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrite de sodium sert à fabriquer des colorants dits « azoïques », et à teindre des textiles.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "Sodium nitrite is a convenient source of nitrous acid in the nitrosation and diazotation of aromatic amines and the production of azo dyes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert aussi à fabriquer de la saccharine, de la caféine de synthèse, des médicaments et des pesticides.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "Other applications of sodium nitrite include the syntheses of saccharin, synthetic caffeine, fluoroaromatics and other pharmaceutical products, pesticides and organic substances",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Gaz et mousses",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie l'emploie pour retirer le sulfure d'hydrogène du gaz naturel, et pour produire des agents qui font gonfler les mousses.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "in the production of foam blowing agents; in the removal of hydrogen sulfide from natural gas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Cosmétiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrite de sodium est admis dans des cosmétiques contre la corrosion, à 0,2 % au plus. Il ne doit pas y être mêlé à des substances avec lesquelles il formerait des nitrosamines.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "Inhibiteur de corrosion 0,2 % Ne pas employer avec les amines secondaires et/ou tertiaires ou d'autres substances qui forment des nitrosamines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrite de sodium peut servir d'antidote à une intoxication au cyanure.",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "Sodium nitrite can be used as an antidote for cyanide poisoning and as a vasodilator",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe à 0,1 mg/L la valeur à ne pas dépasser dans l'eau destinée à la consommation. Il range les nitrites parmi les « substances indésirables ».",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Nitrites : 0,1 mg/l (NO2)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive de 1998 fixe 0,5 mg/L. Elle demande aussi 0,10 mg/L à la sortie de l'usine de traitement.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "the value of 0,10 mg/l for nitrites is complied with ex water treatment works",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Un nouveau décret fixe la limite à 0,50 mg/L. À la sortie des installations de traitement, elle est de 0,1 mg/L.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, article 4 et annexe I-1 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "Nitrites 0,50 0,1 mg/l mg/l En sortie des installations de traitement, la concentration en nitrites doit être inférieure ou égale à 0,1 mg/l.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "Les limites de ce décret s'appliquent à compter du 25 décembre 2003.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, article 4 et annexe I-1 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "sont applicables à compter du 25 décembre 2003",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive de 2020 garde 0,50 mg/L, et 0,10 mg/L en sortie de traitement. Nitrates et nitrites sont aussi jugés ensemble : les nitrates divisés par 50, plus les nitrites divisés par 3, ne doivent pas dépasser 1.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "la condition [nitrates]/50 + [nitrites]/3 ≤ 1 … la valeur paramétrique de 0,10 mg/l pour les nitrites soit respectée par les eaux en sortie de traitement. Nitrites 0,50 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "L'arrêté sur la qualité de l'eau est réécrit. Les nitrites gardent leur limite de 0,50 mg/L, et de 0,10 mg/L en sortie des installations de traitement.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "En sortie des installations de traitement, la limite de qualité en nitrites doit être inférieure ou égale à 0,10 mg/ L.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-04",
+   "date_fin": "",
+   "texte": "Un plan du ministère de l'agriculture prévoit de réduire les additifs nitrités en trois temps : tout de suite (effectif depuis avril 2023), sous 6 à 12 mois, puis sous 5 ans.",
+   "source": "Ministère de l'agriculture (DGAL), instruction technique 2025-836 du 19 décembre 2025",
+   "url": "https://info.agriculture.gouv.fr/boagri/instruction-2025-836/telechargement",
+   "citation": "baisse immédiate (effective depuis avril 2023), à court terme (dans les 6 à 12 mois) et à moyen/long terme (dans les 5 ans)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état d'une nappe, la valeur nationale est de 0,3 mg/L. Elle ne vaut que là où la géologie n'influence pas la teneur en nitrites. Elle ne sert pas à juger l'eau du robinet.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "14797-65-0 Nitrites 0.3 (1) mg/l … (1) Valeur seuil applicable uniquement aux aquifères non influencés pour ce paramètre par le contexte géologique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-10-09",
+   "date_fin": "",
+   "texte": "Dans les produits de viande, cuits ou non, l'ajout est limité à 80 mg/kg, comptés en ion nitrite. La limite était de 150 mg/kg, comptés en nitrite de sodium, soit environ 100 mg/kg en ion nitrite. Des produits stérilisés ou traditionnels ont d'autres valeurs.",
+   "source": "Règlement (UE) 2023/2108 du 6 octobre 2023, JO L du 9.10.2023 (version espagnole, BOE)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81396",
+   "citation": "E 249-250 Nitritos 150 (7) Período de aplicación: hasta el 9 de octubre de 2025 E 249-250 Nitritos 80 (XC) (XD)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-10-09",
+   "date_fin": "",
+   "texte": "Ce qui reste de nitrite dans ces produits, toutes origines comprises, ne doit pas dépasser 45 mg/kg pendant toute leur durée de vie.",
+   "source": "Règlement (UE) 2023/2108 du 6 octobre 2023, JO L du 9.10.2023 (version espagnole, BOE)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81396",
+   "citation": "durante toda la vida útil del producto no excederá de 45 mg/kg, expresada como ion nitrito",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 3 mg/L d'ion nitrite, pour protéger les nourrissons nourris au biberon. Son évaluation date de 2016.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "Nitrite: 3 mg/l as nitrite ion, to be protective against methaemoglobinaemia",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "NO₂⁻ (ion nitrite)",
+   "source": "Sandre, fiche du paramètre 1339, Nitrites",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1339.xml",
+   "citation": "Substance chimique de formule brute NO2-.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "46,006 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Nitrite, CID 946",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/946/JSON",
+   "citation": "\"String\": \"46.006\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "14797-65-0, pour l'ion nitrite. Le nitrite de sodium et le nitrite de potassium ont chacun leur propre numéro.",
+   "source": "Sandre, fiche du paramètre 1339, Nitrites",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1339.xml",
+   "citation": "14797-65-0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrite de sodium est très soluble : environ 85 g pour 100 g d'eau à 25 °C.",
+   "source": "PubChem (NIH), fiche Sodium nitrite, CID 23668193, citant le CRC Handbook",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/23668193/JSON",
+   "citation": "84.8 g/100 g of water at 25 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Deux façons de compter",
+   "date": "",
+   "date_fin": "",
+   "texte": "1 mg/L de nitrite correspond à 0,304 mg/L d'azote. Une valeur « en NO2 » et une valeur « en azote » ne se comparent donc pas directement.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "1 mg/l as nitrite = 0.304 mg/l as nitrite-nitrogen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Stabilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le nitrite est assez instable : il s'oxyde vite et devient du nitrate.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "Nitrite is relatively unstable and can be rapidly oxidized to nitrate.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Formation dans le réseau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des bactéries changent l'ammoniac en nitrites, puis d'autres changent les nitrites en nitrates. Cela peut se produire dans les canalisations.",
+   "source": "Santé Canada, document technique « L'ammoniac », 2013, page 5",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac/page-5-recommandations-pour-qualite-eau-potable-canada-document-technique-ammoniac.html",
+   "citation": "l'oxydation aérobie de l'ammoniac en nitrites par les bactéries oxydant l'ammoniac (BOA) et l'oxydation ultérieure des nitrites en nitrates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Tuyaux et désinfection",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il peut aussi se former quand une eau pauvre en oxygène et contenant du nitrate stagne dans des tuyaux en acier galvanisé, ou quand l'eau est désinfectée aux chloramines.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "during stagnation of nitrate-containing and oxygen-poor drinking-water in galvanized steel pipes, or if chloramination is used",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Quand l'oxygène manque, des microbes peuvent le transformer en azote gazeux.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "Under low oxygen conditions, the denitrification process further reduces nitrite to nitrogen gas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le corps ne le stocke pas : dans le sang, sa quantité diminue de moitié en 30 minutes environ.",
+   "source": "OMS, Nitrate and Nitrite in Drinking-water, document de base, 2016 (WHO/FWC/WSH/16.52)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-document.pdf",
+   "citation": "The average plasma half-life of nitrite is 30 minutes in humans … consequently, nitrite is not normally detected in body tissues and fluids",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le nitrite de sodium pur est classé toxique en cas d'ingestion (H301) et très toxique pour la vie aquatique (H400). Ce classement décrit le produit pur, pas l'eau du robinet.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "sodium nitrite 231-555-9 7632-00-0 Ox. Sol. 3 H272 GHS03 H272 (*) Acute Tox. 3 (*) H301 GHS06 H301 Aquatic Acute 1 H400",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Le nitrite se lie à l'hémoglobine du sang, qui ne libère plus l'oxygène : c'est la méthémoglobinémie. Selon l'OMS, les nourrissons au biberon y sont les plus sensibles.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "nitrite with haemoglobin in the red blood cells to form methaemoglobin, which binds oxygen tightly and does not release it",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2017-06-15",
+   "date_fin": "",
+   "texte": "L'EFSA fixe la dose journalière admissible, un repère de santé, à 0,07 mg d'ion nitrite par kilo de poids corporel et par jour.",
+   "source": "EFSA, réévaluation du nitrite de potassium (E 249) et du nitrite de sodium (E 250), EFSA Journal 2017;15(6):4786",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009987/",
+   "citation": "derived an ADI of 0.07 mg nitrite ion/kg bw per day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-07-12",
+   "date_fin": "",
+   "texte": "L'Anses confirme une association entre cancer colorectal et exposition aux nitrites et/ou aux nitrates, par la viande transformée ou par l'eau de boisson.",
+   "source": "Anses, « Réduire l'exposition aux nitrites et aux nitrates dans l'alimentation », 12 juillet 2022, texte repris par Santé.fr",
+   "url": "https://www.sante.fr/node/5739555",
+   "citation": "et l’exposition aux nitrites et/ou aux nitrates , qu’ils soient ingérés par la consommation de viande transformée, ou via la consommation d’eau de boisson",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "L'OMS, dans son évaluation de 2016, juge que l'ensemble des données ne soutient pas un lien entre le cancer et l'exposition aux nitrates ou aux nitrites en eux-mêmes.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Nitrate et nitrite (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf",
+   "citation": "weight of evidence does not support an association between cancer and exposure to nitrate or nitrite per se",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Le CIRC classe « probablement cancérogène » (groupe 2A) le nitrate ou le nitrite avalé dans des conditions où le corps forme des composés nitrosés. Pour le nitrite des aliments, il juge les preuves chez l'homme « limitées ».",
+   "source": "CIRC, monographie vol. 94, 2010 (copie déposée auprès de l'administration de l'eau de Californie)",
+   "url": "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/california_waterfix/exhibits/docs/COSJ%20et%20al/SJC_061.pdf",
+   "citation": "limited evidence in humans for the carcinogenicity of nitrite in food … Ingested nitrate or nitrite under conditions that result in endogenous nitrosation is probably carcinogenic to humans (Group 2A)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

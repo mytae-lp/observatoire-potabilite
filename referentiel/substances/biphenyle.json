@@ -1,0 +1,418 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Biphényle"
+ ],
+ "nom": "Biphényle",
+ "autres_noms": [
+  "Diphényle",
+  "1,1'-biphényle",
+  "Phénylbenzène",
+  "E 230"
+ ],
+ "le": "le biphényle",
+ "du": "du biphényle",
+ "question_droit": "Le biphényle est-il interdit en France ?",
+ "titre": "Biphényle dans l'eau du robinet : origine, statut",
+ "accroche": "Agrumes, industrie, ancien E 230",
+ "note_plus": "Aucun texte lu pour cette page ne fixe au biphényle une limite à son nom dans l'eau du robinet. Une minorité de bulletins de l'État affiche pour lui 0,1 µg/L, et l'Observatoire ne juge que ceux-là. Les autres n'indiquent aucune limite : la mesure y reste sans verdict.",
+ "limite_partielle": true,
+ "voisines": [
+  [
+   "anthraquinone",
+   "Anthraquinone"
+  ],
+  [
+   "naphtalene",
+   "Naphtalène"
+  ],
+  [
+   "anthracene",
+   "Anthracène"
+  ],
+  [
+   "fluoranthene",
+   "Fluoranthène"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le biphényle est un hydrocarbure aromatique, une molécule faite de carbone et d'hydrogène. C'est un solide blanc dont l'odeur rappelle le géranium.",
+   "source": "INERIS, données technico-économiques sur le biphényle, version de novembre 2017, publiée en 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20Biph%C3%A9nyle%20--%20FTE.pdf",
+   "citation": "solide cristallin blanc ou légèrement jaunâtre d’odeur caractéristique proche de celle du geranium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il existe à l'état naturel dans le goudron de houille, le pétrole brut et le gaz naturel. Il se forme aussi quand du pétrole ou du charbon brûle mal.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 6, Biphenyl, 1999",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad06.htm",
+   "citation": "existe à l'état naturel dans le goudron de houille, le pétrole brut et le gaz naturel […] Il se forme lors de la combustion incomplète des huiles minérales et de la houille",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il n'est pas autorisé comme pesticide en France : la base officielle le note « non inscrit », c'est-à-dire non approuvé.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Biphenyl;92-52-4;NON_INSCRITE;biphényle;",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon l'INERIS, l'industrie s'en sert surtout dans des fluides qui transportent la chaleur. Il n'est plus sur la liste européenne des additifs alimentaires.",
+   "source": "INERIS, données technico-économiques sur le biphényle, version de novembre 2017, publiée en 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20Biph%C3%A9nyle%20--%20FTE.pdf",
+   "citation": "principalement utilisé pour ses applications dans la fabrication de fluides caloporteurs […] ne figure plus dans la liste des additifs autorisés au sein de l’Union Européenne",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agrumes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il servait à protéger les agrumes des moisissures. L'emballage en était imprégné, et le produit s'évaporait autour du fruit.",
+   "source": "INERIS, données technico-économiques sur le biphényle, version de novembre 2017, publiée en 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20Biph%C3%A9nyle%20--%20FTE.pdf",
+   "citation": "L’emballage des fruits est dans ce cas imprégné de biphényle […] qui s’évapore dans l’espace fermé autour du fruit",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Transport de la chaleur",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est son premier usage dans le monde en 2015 (35 %). Mélangé à une autre substance, il chauffe ou refroidit des installations de l'industrie et des centrales électriques.",
+   "source": "INERIS, données technico-économiques sur le biphényle, version de novembre 2017, publiée en 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20Biph%C3%A9nyle%20--%20FTE.pdf",
+   "citation": "pour chauffer ou refroidir les mélanges de réaction […] dans la production d’électricité […] En 2015, la production de fluides caloporteurs représentait 35% des utilisations",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie et médicaments",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie chimique et pharmaceutique l'emploie comme ingrédient de départ ou comme solvant.",
+   "source": "INERIS, données technico-économiques sur le biphényle, version de novembre 2017, publiée en 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20Biph%C3%A9nyle%20--%20FTE.pdf",
+   "citation": "intermédiaire dans l’industrie chimique (20%) et comme solvant ou intermédiaire dans l’industrie pharmaceutique (5%)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Textile",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a aidé les colorants à pénétrer les fibres de polyester. Selon l'INERIS, cet emploi est devenu marginal.",
+   "source": "INERIS, données technico-économiques sur le biphényle, version de novembre 2017, publiée en 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20Biph%C3%A9nyle%20--%20FTE.pdf",
+   "citation": "véhiculeur dans les bains de teinture pour les fibres polyester […] les véhiculeurs de teinture sont aujourd’hui utilisés de façon marginale",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Fabrication des PCB",
+   "date": "",
+   "date_fin": "",
+   "texte": "Jusque dans les années 1970, il servait à fabriquer les PCB (polychlorobiphényles). Ce sont d'autres substances, avec leurs propres règles.",
+   "source": "INERIS, données technico-économiques sur le biphényle, version de novembre 2017, publiée en 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20Biph%C3%A9nyle%20--%20FTE.pdf",
+   "citation": "utilisé jusqu’en dans les années 70 comme intermédiaire pour la production des polychlorobiphényles (PCB)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Cuir",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est aussi employé dans l'industrie du cuir et de la maroquinerie, pour un second tannage.",
+   "source": "INERIS, données technico-économiques sur le biphényle, version de novembre 2017, publiée en 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20Biph%C3%A9nyle%20--%20FTE.pdf",
+   "citation": "agent de retannage dans l’industrie du cuir et de la maroquinerie",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-12-22",
+   "date_fin": "",
+   "texte": "L'Union européenne décide de le retirer des additifs alimentaires, où il portait le numéro E 230. Motif : son emploi sur les agrumes relève des règles sur les pesticides.",
+   "source": "Directive 2003/114/CE du 22 décembre 2003, considérant 11 et article 4",
+   "url": "https://publications.europa.eu/resource/celex/32003L0114",
+   "citation": "Le biphényle (E 230) […] sont repris comme agents conservateurs dans et sur les agrumes […] ils ne devraient plus relever du champ d'application de la directive 95/2/CE",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-01-27",
+   "date_fin": "",
+   "texte": "Les pays de l'Union devaient interdire au plus tard à cette date les produits non conformes aux nouvelles règles sur les additifs. Les stocks déjà en vente pouvaient être écoulés.",
+   "source": "Directive 2003/114/CE du 22 décembre 2003, considérant 11 et article 4",
+   "url": "https://publications.europa.eu/resource/celex/32003L0114",
+   "citation": "d'interdire le commerce et l'utilisation des produits non conformes à la présente directive au plus tard le 27 janvier 2006",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-01-30",
+   "date_fin": "2004-03-31",
+   "texte": "Il n'est pas retenu sur la liste des pesticides permis. Les autorisations devaient être retirées au plus tard le 31 mars 2004.",
+   "source": "Décision 2004/129/CE de la Commission du 30 janvier 2004, article 2 et annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32004D0129",
+   "citation": "soient retirées au plus tard le 31 mars 2004 […] Nitrate de baryum Biphényl Acide borique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-12-31",
+   "date_fin": "",
+   "texte": "Fin du délai que les États pouvaient accorder pour écouler les produits retirés.",
+   "source": "Décision 2004/129/CE de la Commission du 30 janvier 2004, article 2 et annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32004D0129",
+   "citation": "les autorisations doivent être retirées au plus tard le 31 mars 2004, le délai expire le 31 décembre 2004 au plus tard",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-05-29",
+   "date_fin": "",
+   "texte": "Des limites de résidus propres au biphényle sont créées pour les aliments, dont 0,01 mg/kg pour les agrumes. Elles ne valent pas pour l'eau du robinet.",
+   "source": "Règlement (UE) n° 524/2011 de la Commission du 26 mai 2011",
+   "url": "https://publications.europa.eu/resource/celex/32011R0524",
+   "citation": "relatives à l’isopyrazam et au biphényle, sont ajoutées […] Agrumes 0,01",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-05-26",
+   "date_fin": "",
+   "texte": "Ces limites sont fixées après un constat de l'Allemagne : le biphényle, issu de sources variées, est si répandu que des herbes et des infusions dépassaient la limite générale.",
+   "source": "Règlement (UE) n° 524/2011 de la Commission du 26 mai 2011",
+   "url": "https://publications.europa.eu/resource/celex/32011R0524",
+   "citation": "la présence ubiquitaire de cette substance issue de sources variées",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-08-07",
+   "date_fin": "",
+   "texte": "L'INERIS propose 0,9 µg/L en moyenne annuelle dans les eaux douces. C'est une valeur guide pour le milieu naturel, pas une limite pour l'eau du robinet.",
+   "source": "INERIS, valeur guide environnementale du biphényle, 7 août 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20biph%C3%A9nyle%20--%20NQE.pdf",
+   "citation": "Moyenne Annuelle dans l'eau : VGEEAU-DOUCE = 0.9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Dans l'arrêté modifié en octobre 2023, la norme pour juger l'état écologique des cours d'eau est de 3,3 µg/L en moyenne annuelle, dans certains bassins seulement. Elle ne concerne pas l'eau du robinet.",
+   "source": "Arrêté du 25 janvier 2010 modifié, état écologique des eaux de surface, tableau 48 (base Aida, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-250110-relatif-methodes-criteres-devaluation-letat-ecologique-letat-chimique",
+   "citation": "1584 Biphényle X X 3,3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2023-11",
+   "date_fin": "",
+   "texte": "L'État américain du Minnesota adopte des valeurs de santé pour l'eau : 10 µg/L pour le cancer, 100 µg/L pour les autres effets à long terme. Elles ne s'appliquent pas en France.",
+   "source": "Département de la santé du Minnesota (États-Unis), fiche Biphenyl, valeurs adoptées en novembre 2023",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/docs/guidance/gw/11biphenyl.pdf",
+   "citation": "Chronic Non-Cancer Health-Based Value (nHRLChronic) = nHRLShort-term = 100 µg/L […] Cancer Health-Based Value (cHRL) = 10 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₂H₁₀",
+   "source": "INERIS, valeur guide environnementale du biphényle, 7 août 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20biph%C3%A9nyle%20--%20NQE.pdf",
+   "citation": "hydrocarbure aromatique de formule brute C12H10",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "154,2 g/mol",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 6, Biphenyl, 1999",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad06.htm",
+   "citation": "Molecular mass: 154.2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "4,45 mg/L à 20 °C : il se dissout peu.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 6, Biphenyl, 1999",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad06.htm",
+   "citation": "low water solubility (4.45 mg/litre at 20°C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Entre 3,88 et 4,04. Ce nombre dit si une substance préfère les graisses à l'eau : ici, nettement les graisses.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 6, Biphenyl, 1999",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad06.htm",
+   "citation": "is between 3.88 and 4.04",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "92-52-4",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20250901",
+   "citation": "biphényle; diphényle 202-163-5 92-52-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des microbes le dégradent en présence d'oxygène. Dans un essai avec de l'eau de rivière, il avait entièrement disparu après 4 jours.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 6, Biphenyl, 1999",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad06.htm",
+   "citation": "100% degradation was observed after 4 days' incubation of biphenyl in river water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il serait presque immobile dans le sol. Son passage vers les eaux souterraines est jugé peu probable.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 6, Biphenyl, 1999",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad06.htm",
+   "citation": "il devrait être quasiment immobile dans le sol; sa probabilité d'infiltration dans les eaux souterraines est faible",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il peut s'accumuler dans les êtres vivants. Chez un poisson d'eau douce, sa concentration atteint environ 500 fois celle de l'eau.",
+   "source": "INERIS, valeur guide environnementale du biphényle, 7 août 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20biph%C3%A9nyle%20--%20NQE.pdf",
+   "citation": "d'environ 500 pour Salmo gairdneri",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines en France",
+   "date": "",
+   "date_fin": "",
+   "texte": "Entre 2014 et 2016, 0,5 % des 22 476 mesures faites dans les nappes ont trouvé du biphényle au-dessus de ce que le laboratoire sait chiffrer.",
+   "source": "INERIS, données technico-économiques sur le biphényle, version de novembre 2017, publiée en 2018",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/92-52-4%20--%20Biph%C3%A9nyle%20--%20FTE.pdf",
+   "citation": "22 476 mesures de biphényle dans les eaux souterraines en France, 0,5 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau du robinet, mesures anciennes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les années 1970, des mesures dans plusieurs pays (Finlande, Norvège, Suède, États-Unis, Canada) donnaient 0,1 à 5 nanogrammes par litre, soit 0,005 µg/L au plus.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 6, Biphenyl, 1999",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad06.htm",
+   "citation": "tap-water in various countries, such as Finland, Norway, Sweden, the USA, and Canada, were low (i.e. 0.1-5 ng/litre) in the 1970s",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Classé irritant pour la peau, les yeux et les voies respiratoires, et très toxique pour la vie aquatique. Ce classement décrit un danger du produit, pas l'effet d'une dose dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20250901",
+   "citation": "92-52-4 Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 Aquatic Acute 1 Aquatic Chronic 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "En mars 2024, le CIRC ne l'avait encore jamais évalué. Ses experts jugent une évaluation justifiée, en priorité moyenne.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "Biphenyl has not previously been evaluated by the IARC Monographs programme. […] considered an IARC Monographs evaluation of biphenyl to be warranted. Recommendation: Medium priority",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2013-08-27",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement parle d'« indices évocateurs d'un potentiel cancérogène » : tumeurs de la vessie chez le rat mâle, du foie chez la souris femelle. Aucune étude ne porte sur l'être humain.",
+   "source": "Agence américaine de l'environnement (EPA), base IRIS, fiche Biphenyl, 27 août 2013",
+   "url": "https://iris.epa.gov/static/pdfs/0013_summary.pdf",
+   "citation": "There are no epidemiological studies of biphenyl carcinogenicity in humans. […] biphenyl shows \"suggestive evidence of carcinogenic potential.\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2013-08-27",
+   "date_fin": "",
+   "texte": "La même agence fixe un repère de santé de 0,5 mg par kilo de poids corporel et par jour, d'après des effets sur le rein du rat.",
+   "source": "Agence américaine de l'environnement (EPA), base IRIS, fiche Biphenyl, 27 août 2013",
+   "url": "https://iris.epa.gov/static/pdfs/0013_summary.pdf",
+   "citation": "The RfD of 0.5 mg/kg-day replaces the previous RfD of 0.05 mg/kg-day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "Des experts réunis par l'OMS avaient retenu un repère provisoire plus bas : 38 microgrammes (0,038 mg) par kilo de poids corporel et par jour.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 6, Biphenyl, 1999",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad06.htm",
+   "citation": "= 38 µg/kg body weight per day",
+   "fiabilite": "verifie"
+  }
+ ]
+}

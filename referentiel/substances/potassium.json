@@ -1,0 +1,455 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Potassium"
+ ],
+ "nom": "Potassium",
+ "autres_noms": [
+  "Ion potassium",
+  "K⁺"
+ ],
+ "le": "le potassium",
+ "du": "du potassium",
+ "question_droit": "Y a-t-il une limite de potassium dans l'eau ?",
+ "titre": "Potassium dans l'eau du robinet : origine, règles et carte",
+ "accroche": "Minéral, engrais, nutrition",
+ "titre_molecule": "L'élément potassium : symbole, masse, solubilité",
+ "onglet_molecule": "L'élément",
+ "note_seuil": "La France a eu une limite de 12 mg/L, fixée par le décret du 3 janvier 1989. Ce décret est abrogé, et ses limites se sont appliquées jusqu'au 24 décembre 2003.",
+ "voisines": [
+  [
+   "sodium",
+   "Sodium"
+  ],
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "magnesium",
+   "Magnésium"
+  ],
+  [
+   "chlorures",
+   "Chlorures"
+  ],
+  [
+   "sulfates",
+   "Sulfates"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le potassium est un élément chimique qui forme environ 2,1 % de la croûte terrestre. Très réactif, il n'existe jamais à l'état pur dans la nature.",
+   "source": "PubChem (NIH), élément Potassium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/19/JSON",
+   "citation": "comprises about 2.1% of the earth's crust, it is a very reactive element and is never found free in nature",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le potassium est présent partout dans l'environnement, y compris dans toutes les eaux naturelles. Il peut aussi venir du permanganate de potassium, employé pour traiter l'eau.",
+   "source": "OMS, Potassium in drinking-water, document de base, 2009 (WHO/HSE/WSH/09.01/7)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/potassium-background.pdf",
+   "citation": "It occurs widely in the environment, including all natural waters. It can also occur in drinking-water as a consequence of the use of potassium permanganate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Encadré sans valeur à respecter : la directive européenne sur l'eau potable range le potassium parmi les minéraux à faire connaître au public, hors de sa liste de paramètres indicateurs.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe IV (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "parameters not listed in Part C of Annex I and associated values: (a) hardness; (b) minerals, anions/cations dissolved in water: calcium Ca, magnesium Mg, potassium K",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Les sels de potassium servent surtout d'engrais. L'USGS estime la consommation mondiale d'engrais potassiques à 41,6 millions de tonnes en 2025, comptées en oxyde de potassium.",
+   "source": "USGS, Mineral Commodity Summaries 2026, Potash",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+   "citation": "World consumption of potash in fertilizer was estimated to be 41.6 million tons of K2O",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mines d'Alsace",
+   "date": "2002-12-18",
+   "date_fin": "",
+   "texte": "Le gisement alsacien était la seule réserve de potasse connue en France. On en tirait du chlorure de potassium pour les engrais. Un texte parlementaire de décembre 2002 situe l'arrêt de l'extraction en septembre.",
+   "source": "Assemblée nationale, proposition de loi n° 489, enregistrée le 18 décembre 2002",
+   "url": "https://www.assemblee-nationale.fr/12/pdf/propositions/pion0489.pdf",
+   "citation": "seule réserve de potasse connue en France […] chlorure de potassium, servant à la fabrication des engrais […] cessation […] d'extraction de la potasse aux MDPA en septembre dernier",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mines d'Alsace",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Le ministère chargé de l'écologie donne une autre date : selon lui, l'exploitation a cessé en 2003.",
+   "source": "Ministère chargé de l'écologie, page La gestion de l'après-mine, consultée le 24 décembre 2026",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/gestion-lapres-mine",
+   "citation": "L'exploitation aux Potasses d'Alsace a cessé en 2003",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Aux États-Unis, les engrais absorbent environ 85 % des ventes de potasse. Le reste va à la chimie et à l'industrie.",
+   "source": "USGS, Mineral Commodity Summaries 2026, Potash",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+   "citation": "The fertilizer industry used about 85% of U.S. potash sales, and the remainder was used for chemical and industrial applications.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "2012-03-09",
+   "date_fin": "",
+   "texte": "Le chlorure de potassium est un additif alimentaire, sous le code E 508. L'Union européenne en fixe la pureté : au moins 99 %.",
+   "source": "Règlement (UE) n° 231/2012 du 9 mars 2012, spécifications des additifs alimentaires",
+   "url": "https://publications.europa.eu/resource/celex/32012R0231",
+   "citation": "E 508 CHLORURE DE POTASSIUM Synonymes Sylvine, sylvite […] Composition Pas moins de 99 % sur la base de la matière sèche",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlorure de potassium, dilué et perfusé, traite le manque de potassium dans le sang.",
+   "source": "Base de données publique des médicaments, chlorure de potassium 10 %, solution à diluer pour perfusion",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69218161/extrait",
+   "citation": "traitement des hypokaliémies (taux anormalement bas de potassium dans le sang)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Le permanganate de potassium, un autre composé, peut servir à traiter l'eau. Il peut y ajouter jusqu'à 10 mg/L de potassium, mais normalement moins.",
+   "source": "OMS, Potassium in drinking-water, document de base, 2009 (WHO/HSE/WSH/09.01/7)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/potassium-background.pdf",
+   "citation": "concentrations of added potassium can be up to a maximum of 10 mg/l, but normally concentrations would be less than this",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La directive de 1980 fixe pour le potassium un niveau guide de 10 mg/L et une concentration maximale admissible de 12 mg/L.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau B (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1980/778/pdfs/eudr_19800778_adopted_en.pdf",
+   "citation": "14 Potassium K mg/1 10 12",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret du 3 janvier 1989 fixe, dans sa version modifiée, une limite de qualité de 12 mg/L de potassium.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-1, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Potassium : 12 mg/l (K)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret du 20 décembre 2001 abroge celui de 1989, mais garde ses limites de qualité jusqu'au 24 décembre 2003. Celle du potassium en faisait partie.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, articles 50 et 54 (copie FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/fra35400.pdf",
+   "citation": "jusqu'au 24 décembre 2003, sont applicables les limites de qualité définies à l'annexe I-1 et les références de qualité fixées à l'annexe I-2 du décret du 3 janvier 1989",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive de 1998 ne compte pas le potassium 40, sa forme radioactive naturelle, dans la dose de radioactivité de l'eau.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie C (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Excluding tritium, potassium -40, radon and radon decay products",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-10-25",
+   "date_fin": "",
+   "texte": "Pour les étiquettes des aliments, l'apport de référence en potassium est de 2 000 mg par jour chez l'adulte. Cette valeur ne vise pas l'eau du robinet.",
+   "source": "Règlement (UE) n° 1169/2011 du 25 octobre 2011, annexe XIII",
+   "url": "https://publications.europa.eu/resource/celex/32011R1169",
+   "citation": "Potassium (mg) 2 000",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive de 2020 demande d'informer les habitants sur le potassium dissous dans leur eau, comme sur la dureté, le calcium et le magnésium.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe IV (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "information on the following parameters not listed in Part C of Annex I and associated values: (a) hardness; (b) minerals, anions/cations dissolved in water: calcium Ca, magnesium Mg, potassium K",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "Le laboratoire doit donner la teneur en potassium quand il calcule l'équilibre calcocarbonique, qui dit si l'eau attaque les tuyaux ou y dépose du calcaire.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses des eaux fournies par un réseau, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Les concentrations en calcium, magnésium et potassium doivent être exprimées par le laboratoire d'analyses concomitamment au calcul de l'équilibre calcocarbonique.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "Le potassium doit aussi être recherché en même temps que la radioactivité, pour calculer l'activité bêta globale résiduelle.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses des eaux fournies par un réseau, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Afin de déterminer l'activité bêta globale résiduelle, le potassium doit être recherché concomitamment à la mesure des paramètres radiologiques.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2015-12-09",
+   "date_fin": "",
+   "texte": "La dose de radioactivité de l'eau, appelée dose indicative, se calcule sans le potassium 40.",
+   "source": "Arrêté du 12 mai 2004 modifié, contrôle de la qualité radiologique des eaux (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-120504-fixant-modalites-controle-qualite-radiologique-eaux-destinees-a",
+   "citation": "à l'exclusion du tritium, du potassium-40, du radon et de ses descendants à vie courte",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "L'OMS ne juge pas nécessaire de fixer une valeur guide pour le potassium de l'eau de boisson.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Potassium (évaluation de 2009)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/potassium-fact-sheet-2022.pdf",
+   "citation": "It is not considered necessary to establish a health-based guideline value for potassium in drinking-water.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "K, du latin kalium.",
+   "source": "PubChem (NIH), élément Potassium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/19/JSON",
+   "citation": "The symbol K derives from the Latin kalium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "39,10 g/mol",
+   "source": "PubChem (NIH), élément Potassium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/19/JSON",
+   "citation": "39.0983",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-09-7, pour l'élément.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "potassium 231-119-8 7440-09-7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Réaction avec l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le métal pur réagit avec l'eau et dégage de l'hydrogène et de la chaleur.",
+   "source": "PubChem (NIH), élément Potassium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/19/JSON",
+   "citation": "with water to form potassium hydroxide (KOH), hydrogen gas and heat",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité du chlorure de potassium",
+   "date": "",
+   "date_fin": "",
+   "texte": "35,5 g se dissolvent dans 100 g d'eau à 25 °C.",
+   "source": "PubChem (NIH), chlorure de potassium, solubilité",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/4873/JSON?heading=Solubility",
+   "citation": "In water, 35.5 g/100 g water at 25 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Forme radioactive",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le potassium 40 perd la moitié de sa radioactivité en 1,248 milliard d'années. Cette durée s'appelle la période.",
+   "source": "PubChem (NIH), élément Potassium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/19/JSON",
+   "citation": "radioactive decay of 40K, having a half-life of 1.248×109 years",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine dans les roches",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le potassium vient surtout de minéraux des roches, les feldspaths et les micas. Les feldspaths potassiques résistent à l'attaque de l'eau.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Potassium",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "The potassium feldspars are resistant to attack by water.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le potassium quitte difficilement les roches et tend à se fixer de nouveau dans des argiles. Dans la plupart des eaux naturelles, il y en a bien moins que de sodium.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Potassium",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "tendency to be reincorporated into solid weathering products, especially certain clay minerals. In most natural water, the concentration of potassium is much lower than the concentration of sodium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les sols agricoles",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les plantes ont besoin de potassium. Les sols cultivés en perdent par les récoltes, mais aussi par l'eau qui s'infiltre ou ruisselle.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Potassium",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "is lost from agricultural soil by crop harvesting and removal as well as by leaching and runoff",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs dans les nappes",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "En Suisse, les teneurs en potassium des eaux souterraines sont inférieures à 10 mg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), Éléments majeurs dans les eaux souterraines",
+   "url": "https://www.bafu.admin.ch/fr/elements-majeurs-dans-les-eaux-souterraines",
+   "citation": "Les concentrations de potassium et de silicium sont quant à elles inférieures à 10 mg/l.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Radioactivité naturelle",
+   "date": "2011-02",
+   "date_fin": "",
+   "texte": "Une part du potassium est radioactive. En France, on retire donc de la radioactivité bêta mesurée 27,9 millièmes de becquerel par milligramme de potassium : le reste est l'activité bêta globale résiduelle.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique de l'eau du robinet en France 2008-2009, février 2011",
+   "url": "https://reseau-eau.educagri.fr/files/fichierRessource1_radioactivite_eau_0809_bilan.pdf",
+   "citation": "Activité bêta globale résiduelle = Activité bêta globale mesurée - 27,9•10-3 x [K]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le classement européen des dangers vise le potassium métallique, qui dégage au contact de l'eau des gaz inflammables. Cette entrée décrit le métal pur, pas les sels dissous dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "potassium 231-119-8 7440-09-7 Water-react. 1 H260",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Le potassium est indispensable au corps : avec le sodium, il maintient l'équilibre de l'eau dans les cellules. Il est rapidement éliminé quand les reins fonctionnent bien.",
+   "source": "OMS, Potassium in drinking-water, document de base, 2009 (WHO/HSE/WSH/09.01/7)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/potassium-background.pdf",
+   "citation": "Potassium and sodium maintain the normal osmotic pressure in cells. […] potassium is rapidly excreted in the absence of pre-existing kidney damage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Selon l'OMS, le potassium peut avoir des effets chez des personnes sensibles, mais l'eau de boisson en apporte bien moins que le niveau où ils peuvent survenir. Elle met à part l'eau adoucie au chlorure de potassium, en cas de maladie des reins par exemple.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Potassium (évaluation de 2009)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/potassium-fact-sheet-2022.pdf",
+   "citation": "potassium intake from drinking-water is well below the level at which adverse health effects may occur. […] affecting only individuals in high-risk groups (i.e. individuals with kidney dysfunction",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "L'EFSA juge suffisant un apport de 3 500 mg de potassium par jour à partir de 15 ans, toute l'alimentation comprise. C'est un repère de nutrition, pas une valeur pour l'eau.",
+   "source": "BfR (Allemagne), Proposed maximum levels for the addition of potassium to foods, qui rapporte les avis de l'EFSA de 2005 et 2016",
+   "url": "https://www.bfr.bund.de/cm/349/proposed-maximum-levels-for-the-addition-of-potassium-to-foods-including-food-supplements.pdf",
+   "citation": "EFSA has derived an Adequate Intake (AI) of 3,500 mg/day for individuals ≥ 15 years of age",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Faute de données suffisantes, l'EFSA n'a pas pu fixer d'apport maximal à ne pas dépasser pour le potassium.",
+   "source": "BfR (Allemagne), Proposed maximum levels for the addition of potassium to foods, qui rapporte les avis de l'EFSA de 2005 et 2016",
+   "url": "https://www.bfr.bund.de/cm/349/proposed-maximum-levels-for-the-addition-of-potassium-to-foods-including-food-supplements.pdf",
+   "citation": "could not derive a UL for potassium on the basis of the available data (EFSA, 2005)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "L'OMS estime que le potassium 40 n'a pas à être pris en compte pour évaluer les effets de la radioactivité de l'eau : le corps garde une quantité constante de potassium.",
+   "source": "OMS, Management of Radioactivity in Drinking-water, 2018",
+   "url": "https://www.pseau.org/outils/ouvrages/oms_management_of_radioactivity_in_drinking_water_2018.pdf",
+   "citation": "do not need to be considered in assessing health risks from radionuclides in drinking-water because potassium is a key element in regulating many body functions",
+   "fiabilite": "verifie"
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chloridazone"
+ ],
+ "nom": "Chloridazone",
+ "autres_noms": [
+  "Chloridazon",
+  "Pyrazone",
+  "Pyrazon"
+ ],
+ "le": "la chloridazone",
+ "du": "de la chloridazone",
+ "question_droit": "La chloridazone est-elle interdite en France ?",
+ "titre": "Chloridazone dans l'eau du robinet : limite, statut",
+ "accroche": "Herbicide, limite, métabolites",
+ "voisines": [
+  [
+   "chloridazone-desphenyl",
+   "Chloridazone desphényl"
+  ],
+  [
+   "chloridazone-methyl-desphenyl",
+   "Chloridazone méthyl desphényl"
+  ],
+  [
+   "quinmerac",
+   "Quinmérac"
+  ],
+  [
+   "chlortoluron",
+   "Chlortoluron"
+  ],
+  [
+   "metolachlore",
+   "Métolachlore"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "La chloridazone, aussi appelée pyrazone, est un désherbant. Elle bloque la photosynthèse, le mécanisme par lequel la plante se nourrit de lumière.",
+   "source": "EPA (États-Unis), fiche de réexamen du pyrazon, 6 octobre 2005",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/pyrazon_factsheet.pdf",
+   "citation": "works as an herbicide by blocking electron transport in photosystem II in green plants, thereby inhibiting photosynthesis",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle vient de l'agriculture : elle a servi surtout à désherber les betteraves, des années 1960 à décembre 2020.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "La chloridazone est un herbicide qui a été utilisé principalement dans la culture des betteraves, des années 1960 jusqu’en décembre 2020.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Aucun produit à base de chloridazone n'est autorisé en France. La base officielle des pesticides classe la substance comme « non inscrite ».",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Chloridazon;1698-60-8;NON_INSCRITE;chloridazone",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-03-30",
+   "date_fin": "",
+   "texte": "Dans l'Union européenne, son approbation a expiré et toutes les autorisations de produits ont été retirées.",
+   "source": "Règlement (UE) 2023/710 du 30 mars 2023",
+   "url": "https://publications.europa.eu/resource/celex/32023R0710",
+   "citation": "Toutes les autorisations existantes de produits phytopharmaceutiques contenant les substances actives chloridazon, fenpropimorphe, imazaquine et tralkoxydim ont été retirées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Betterave",
+   "date": "",
+   "date_fin": "",
+   "texte": "Désherbage de la betterave. En France, elle était très liée à cette culture.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "la chloridazone étant très spécifique à cette culture",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Fleurs et bulbes",
+   "date": "2019-12-31",
+   "date_fin": "",
+   "texte": "Désherbage de bulbes d'ornement, un usage retiré le 31 décembre 2019.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Bulbes ornementaux*Désherbage;31/12/2019;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Semences",
+   "date": "2019-12-31",
+   "date_fin": "",
+   "texte": "Désherbage de cultures destinées à produire des graines, dites « porte-graine », un usage retiré à la même date.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Porte graine*Désherbage;31/12/2019;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Légumes",
+   "date": "",
+   "date_fin": "",
+   "texte": "En Allemagne, elle a aussi désherbé la betterave rouge et la blette.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "aber auch beim Anbau von Gemüse (Rote Beete, Mangold) eingesetzt",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "États-Unis",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Aux États-Unis, en 2005, environ 10 % des betteraves sucrières et 50 % des betteraves rouges étaient traitées chaque année.",
+   "source": "EPA (États-Unis), fiche de réexamen du pyrazon, 6 octobre 2005",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/pyrazon_factsheet.pdf",
+   "citation": "Approximately 10% of the U.S. sugar beet crop and 50% of the U.S. table beet crop are treated with pyrazon annually.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1963-12-01",
+   "date_fin": "",
+   "texte": "Date de première autorisation la plus ancienne inscrite dans la base E-Phy pour un produit à la chloridazone : le 1er décembre 1963.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Poudre mouillable;RETIRE;28/06/2006;01/12/1963",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-01-01",
+   "date_fin": "2018-12-31",
+   "texte": "La chloridazone est approuvée jusqu'au 31 décembre 2018, et seulement comme désherbant : 2,6 kg par hectare au plus, une fois tous les trois ans.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 185 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "1 er janvier 2009 31 décembre 2018 PARTIE A Seules les utilisations en tant qu’herbicide, appliqué à raison de 2,6 kg/ha maximum tous les trois ans, peuvent être autorisées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-01-01",
+   "date_fin": "",
+   "texte": "L'approbation prévoit une surveillance dans les zones vulnérables, le cas échéant, pour détecter une contamination des nappes par ses deux métabolites, nommés B et B1.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 185 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "dans les zones vulnérables, le cas échéant, afin de détecter une éventuelle contamination des eaux souterraines par les métabolites B et B1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2012-07-26",
+   "date_fin": "",
+   "texte": "En vue d'un renouvellement, l'Allemagne est désignée pour réexaminer la chloridazone, avec la Pologne.",
+   "source": "Règlement d'exécution (UE) n° 686/2012 du 26 juillet 2012, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32012R0686",
+   "citation": "Chloridazon DE PL",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2017",
+   "date_fin": "",
+   "texte": "L'Anses fixe une valeur sanitaire maximale de 300 µg/L pour la chloridazone dans l'eau. C'est un repère de santé, à distinguer de la limite réglementaire, bien plus basse. Ses métabolites ont leurs propres valeurs.",
+   "source": "ARS Normandie, questions-réponses sur les métabolites de la chloridazone, novembre 2024",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2025-02/QR-m%C3%A9tabo-chloridazone-1124.pdf",
+   "citation": "établir une valeur sanitaire maximale (Vmax) dans l’eau. Cette valeur a été fixée à 300 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-07",
+   "date_fin": "",
+   "texte": "La Commission européenne annonce que la chloridazone fait partie des substances dont le renouvellement n'est plus soutenu. Son approbation doit donc prendre fin à l'échéance.",
+   "source": "Commission européenne, compte rendu du comité permanent phytopharmaceutique des 19 et 20 juillet 2018",
+   "url": "https://food.ec.europa.eu/document/download/2f5ec1e4-35e5-4291-bfdc-cf53ff11a892_en?filename=sc_phyto_20180719_ppl_sum.pdf",
+   "citation": "In the AIR III programme 19 active substances are no longer supported. […] for chloridazon, imazaquin, oxadiazon and quinoclamine approval expires by 31 December 2018",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-12-31",
+   "date_fin": "",
+   "texte": "L'approbation européenne expire.",
+   "source": "Règlement (UE) 2023/710 du 30 mars 2023",
+   "url": "https://publications.europa.eu/resource/celex/32023R0710",
+   "citation": "Les approbations des substances actives chloridazon et imazaquine ont expiré le 31 décembre 2018",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-10",
+   "date_fin": "",
+   "texte": "L'Anses retire les 6 autorisations de vente de produits à base de chloridazone, et 1 permis d'importation parallèle.",
+   "source": "Anses, avis 2022-SA-0162-a du 4 mai 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-a.pdf",
+   "citation": "En octobre 2019, l’Anses a procédé au retrait de 6 autorisations de mise sur le marché et 1 permis de commerce parallèle",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-06-30",
+   "date_fin": "",
+   "texte": "Fin de la vente et de la distribution des produits.",
+   "source": "Anses, avis 2022-SA-0162-a du 4 mai 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-a.pdf",
+   "citation": "La fin de vente et de distribution a été fixée au 30 juin 2020.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-12-31",
+   "date_fin": "",
+   "texte": "Dernier jour pour utiliser les stocks.",
+   "source": "Anses, avis 2022-SA-0162-a du 4 mai 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-a.pdf",
+   "citation": "La fin d’utilisation des stocks de produits a été fixée au 31 décembre 2020",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-10-21",
+   "date_fin": "",
+   "texte": "De nouvelles limites de résidus dans les aliments s'appliquent. Elles additionnent la chloridazone et son métabolite desphényl. Elles ne portent pas sur l'eau du robinet.",
+   "source": "Règlement (UE) 2023/710 du 30 mars 2023",
+   "url": "https://publications.europa.eu/resource/celex/32023R0710",
+   "citation": "Chloridazon (somme du chloridazon et du chloridazon-desphényl, exprimée en chloridazon) […] Il est applicable à partir du 21 octobre 2023.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₀H₈ClN₃O",
+   "source": "PubChem (Instituts américains de la santé), fiche 15546",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/15546",
+   "citation": "C10H8ClN3O",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "221,64 g/mol",
+   "source": "PubChem (Instituts américains de la santé), fiche 15546",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/15546",
+   "citation": "221.64",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "1698-60-8",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 185 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "Chloridazon N o CAS 1698-60-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Nom chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "5-amino-4-chloro-2-phénylpyridazine-3(2H)-one",
+   "source": "Règlement d'exécution (UE) n° 540/2011, annexe, ligne 185 (version d'origine)",
+   "url": "https://publications.europa.eu/resource/celex/32011R0540",
+   "citation": "5-amino-4-chloro-2-phénylpyridazine-3(2H)-one",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "422 mg/L à 20 °C, selon une base universitaire britannique qui reprend le dossier européen.",
+   "source": "Université du Hertfordshire, base PPDB, fiche mise à jour le 30 juin 2026",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/141.htm",
+   "citation": "Solubility - In water at 20 °C at pH 7 (mg l⁻¹) 422",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,19, selon la même base : la molécule a peu d'affinité pour les graisses.",
+   "source": "Université du Hertfordshire, base PPDB, fiche mise à jour le 30 juin 2026",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/141.htm",
+   "citation": "Log P 1.19",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "Selon un rapport allemand, elle se transforme assez vite dans le sol, en 6 à 18 semaines selon le terrain. Elle donne deux métabolites : la chloridazone desphényl et la chloridazone méthyl desphényl.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "je nach Bodenbedingungen zwischen 6 und 18 Wochen) zu den nicht relevanten Metaboliten Desphenylchloridazon und Methyldesphenylchloridazon abgebaut",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance, autre évaluation",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement la juge au contraire persistante. Dans un sol aéré, il faut 90 à 152 jours pour que la moitié disparaisse.",
+   "source": "EPA (États-Unis), fiche de réexamen du pyrazon, 6 octobre 2005",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/pyrazon_factsheet.pdf",
+   "citation": "is persistent in soil and in aquatic environments. […] with an aerobic soil metabolism half- life of 90-152 days",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Elle est mobile dans de nombreux sols et peut donc atteindre les rivières et les nappes.",
+   "source": "EPA (États-Unis), fiche de réexamen du pyrazon, 6 octobre 2005",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/pyrazon_factsheet.pdf",
+   "citation": "Pyrazon is persistent and mobile in many types of soil, and therefore, has the potential to enter surface and ground water.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes en Allemagne",
+   "date": "2013",
+   "date_fin": "2016",
+   "texte": "De 2013 à 2016, elle a été trouvée en dix points de mesure du suivi allemand, dont un seul au-dessus de la limite. Ses produits de dégradation sont nettement plus souvent trouvés.",
+   "source": "LAWA (Allemagne), rapport sur les pesticides dans les eaux souterraines 2013-2016, 2019",
+   "url": "https://www.lawa.de/documents/lawa-bericht-zur-gw-beschaffenheit--psm_2_1558355266.pdf",
+   "citation": "zehn Funde zu verzeichnen, wobei lediglich an einer Messstelle der Schwellenwert […] Im Gegensatz zum Wirkstoff selbst werden dessen Abbauprodukte deutlich häufiger im Grundwasser gefunden.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappes en Suisse",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "En 2025, elle a été mesurée dans 1 station sur 529 du réseau suisse de surveillance des eaux souterraines. Aucune ne dépassait 0,1 µg/L.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2025",
+   "url": "https://www.bafu.admin.ch/dam/fr/sd-web/a2v4oGhTCQCw/NAQUA_PSM_Grundwasser_2025.xlsx",
+   "citation": "NAQUA_PSM_fr : Chloridazone | 529 | 1 | 0 | 0 | 0 | 0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classée comme pouvant provoquer une allergie de la peau (H317) et très toxique pour les organismes aquatiques, avec des effets durables (H410). Ces mentions décrivent un danger de la substance, pas l'effet d'une dose donnée dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "chloridazon (ISO); 216-920-2 1698-60-8 Skin Sens. 1 H317 GHS07 H317 5-amino-4-chloro-2-phenylpyridazine-3- Aquatic Acute 1 H400 GHS09 H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-05-04",
+   "date_fin": "",
+   "texte": "Elle n'est pas classée cancérogène, mutagène ou toxique pour la reproduction dans le droit européen, rappelle l'Anses.",
+   "source": "Anses, avis 2022-SA-0162-a du 4 mai 2023",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2022SA0162-a.pdf",
+   "citation": "ne fait pas l’objet d’un classement pour une propriété cancérogène, mutagène ou reprotoxique (CMR)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Allergie de la peau : l'agence américaine de l'environnement conclut autrement que le droit européen. Pour elle, la chloridazone n'en provoque pas.",
+   "source": "EPA (États-Unis), fiche de réexamen du pyrazon, 6 octobre 2005",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/pyrazon_factsheet.pdf",
+   "citation": "It is not an eye or skin irritant (category IV) and does not cause dermal sensitization.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement la juge « probablement pas cancérogène » pour l'être humain : les études chez le rat et la souris n'ont pas montré d'effet de ce type.",
+   "source": "EPA (États-Unis), décision de réexamen du pyrazon, septembre 2005",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/pyrazon_red.pdf",
+   "citation": "based on the lack of evidence of carcinogenicity in the rat and mouse carcinogenicity studies",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Chez l'animal, l'effet principal des études longues est une baisse du poids, liée à une baisse de l'appétit.",
+   "source": "EPA (États-Unis), fiche de réexamen du pyrazon, 6 octobre 2005",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/pyrazon_factsheet.pdf",
+   "citation": "reduced body weight associated with reduced food consumption appears to be the most significant effect of pyrazon exposure in laboratory animals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Dose de référence américaine pour une exposition de longue durée : 0,18 mg par kilo de poids corporel et par jour. C'est un repère de santé.",
+   "source": "EPA (États-Unis), décision de réexamen du pyrazon, septembre 2005",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/pyrazon_red.pdf",
+   "citation": "A chronic reference dose (cRfD) of 0.18 mg/kg/day was established for pyrazon",
+   "fiabilite": "verifie"
+  }
+ ]
+}

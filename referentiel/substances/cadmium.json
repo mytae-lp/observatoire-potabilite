@@ -1,0 +1,448 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Cadmium"
+ ],
+ "nom": "Cadmium",
+ "autres_noms": [
+  "Cd"
+ ],
+ "le": "le cadmium",
+ "du": "du cadmium",
+ "question_droit": "Le cadmium est-il interdit dans les engrais ?",
+ "titre": "Cadmium dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Engrais, reins, limite",
+ "note_plus": "L'OMS retient une valeur guide plus basse : 3 µg/L.",
+ "voisines": [
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "nickel",
+   "Nickel"
+  ],
+  [
+   "arsenic",
+   "Arsenic"
+  ],
+  [
+   "cuivre",
+   "Cuivre"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le cadmium est un métal lourd, présent naturellement dans les roches et les sols. Il est toxique et s'accumule avec le temps.",
+   "source": "Service Public, « Cadmium dans les engrais : abaissement des seuils autorisés à partir de 2027 », 14 octobre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19091",
+   "citation": "Le cadmium est un métal lourd que l’on trouve dans certaines roches phosphatées […] Sa toxicité et sa capacité à s’accumuler durablement dans les sols en font un enjeu sanitaire important",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient des roches, puis des engrais et de l'industrie. Dans l'eau du robinet, il peut aussi venir d'impuretés dans le zinc des tuyaux galvanisés, de soudures et de certaines pièces métalliques.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Cadmium, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/cadmium-fact-sheet-2022.pdf",
+   "citation": "Contamination in drinking-water may also be caused by impurities in the zinc of galvanized pipes and solders and some metal fittings",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Encadré, et interdit pour plusieurs usages. Dans l'Union européenne, les bijoux ne peuvent pas contenir 0,01 % de cadmium ou plus dans leurs parties en métal. Des règles visent aussi des plastiques, des peintures et des soudures.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 23, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "Ne peuvent pas être utilisés ou mis sur le marché si la concentration est supérieure ou égale à 0,01 % en poids de métal dans: i) les perles en métal",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les engrais phosphatés, il est toléré jusqu'à un plafond. En France, le plafond national est encore de 90 mg par kilo de phosphate (P2O5) fin 2026, et passe à 60 mg au 1er janvier 2027.",
+   "source": "Service Public, « Cadmium dans les engrais : abaissement des seuils autorisés à partir de 2027 », 14 octobre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19091",
+   "citation": "soit 60 mg/kg d’anhydride phosphorique ou P205 ( contre 90 mg/kg aujourd’hui )",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les engrais phosphatés en contiennent, car ils sont fabriqués à partir de roche. Le cadmium ne peut pas en être entièrement retiré.",
+   "source": "Santé.fr (service public), « Qu'est-ce que le cadmium et quels sont les risques pour la santé ? », consulté le 24 décembre 2026",
+   "url": "https://www.sante.fr/node/19973609",
+   "citation": "Les engrais minéraux phosphatés sont fabriqués à partir du phosphate naturel de calcium extrait de la roche. Le cadmium ne peut pas être entièrement éliminé lors des procédés de fabrication",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Batteries",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il forme l'électrode négative des batteries rechargeables nickel-cadmium.",
+   "source": "INRS, fiche toxicologique n° 60, Cadmium et composés minéraux, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_60-1.pdf",
+   "citation": "Électrode négative dans les accumulateurs électriques rechargeables au nickel-cadmium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Protection des métaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une fine couche de cadmium protège l'acier, la fonte ou l'aluminium de la corrosion. Ce traitement s'appelle le cadmiage.",
+   "source": "INRS, fiche toxicologique n° 60, Cadmium et composés minéraux, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_60-1.pdf",
+   "citation": "Revêtement anticorrosion des métaux (acier, fonte, alliages de cuivre, aluminium...)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Couleurs",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des composés du cadmium colorent des peintures, des plastiques, des encres et des émaux. Ces usages sont en nette diminution.",
+   "source": "INRS, fiche toxicologique n° 60, Cadmium et composés minéraux, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_60-1.pdf",
+   "citation": "Pigments pour peintures, plastiques, encres, émaux (sulfure, sulfoséléniure), utilisations en nette diminution",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Usages techniques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il reste permis là où il est jugé techniquement indispensable, comme l'aéronautique, le nucléaire, la défense et les contacts électriques.",
+   "source": "INRS, fiche toxicologique n° 60, Cadmium et composés minéraux, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_60-1.pdf",
+   "citation": "cadmium et de ses composés reste possible dans les secteurs où leur emploi demeure techniquement indispensable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La première directive sur l'eau potable fixe une concentration maximale de 5 µg/L.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau D, JO L 229 du 30.8.1980 (version anglaise)",
+   "url": "https://publications.europa.eu/resource/celex/31980L0778",
+   "citation": "46 Cadmium Cd µg/1 5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe la même valeur pour l'eau destinée à la consommation humaine : 5 µg/L.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Cadmium : 5 µg/l (Cd)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1991-06-18",
+   "date_fin": "",
+   "texte": "Une directive restreint l'emploi du cadmium, notamment pour colorer des plastiques comme le PVC. Les États doivent l'appliquer au plus tard le 31 décembre 1992.",
+   "source": "Directive 91/338/CEE du 18 juin 1991, JO L 186 du 12.7.1991",
+   "url": "https://publications.europa.eu/resource/celex/31991L0338",
+   "citation": "Ne sont pas admis pour colorer les produits finis fabriqués au départ des substances et préparations suivantes: - chlorure de polyvinyle (PVC)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 3 µg/L dans l'eau de boisson. Elle ne laisse à l'eau que 10 % de la dose mensuelle tolérable, fixée à 25 µg par kilo de poids corporel, car l'alimentation en apporte beaucoup.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Cadmium, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/cadmium-fact-sheet-2022.pdf",
+   "citation": "0.003 mg/l (3 […] 10% of provisional tolerable monthly intake (PTMI) because of high intake […] and a PTMI of 25",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive en vigueur sur l'eau potable garde 5 µg/L.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Cadmium 5,0 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2022-07-16",
+   "date_fin": "",
+   "texte": "Les engrais phosphatés vendus comme « fertilisants UE » ne peuvent pas dépasser 60 mg de cadmium par kilo de phosphate (P2O5). Ces règles remplacent celles de 2003.",
+   "source": "Règlement (UE) 2019/1009 du 5 juin 2019, annexe I et article 51",
+   "url": "https://publications.europa.eu/resource/celex/32019R1009",
+   "citation": "(«engrais phosphaté»): 60 mg/kg d'anhydride phosphorique (P 2 O 5 ) […] Le règlement (CE) n o 2003/2003 est abrogé avec effet au 16 juillet 2022",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté qui refond les limites de l'eau potable garde 5 µg/L pour le cadmium.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Cadmium 5,0 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-05-25",
+   "date_fin": "",
+   "texte": "Un règlement regroupe les teneurs maximales dans les aliments. Par exemple : 0,18 mg par kilo pour le blé dur et 0,80 pour le chocolat à 50 % de cacao ou plus.",
+   "source": "Règlement (UE) 2023/915 du 25 avril 2023, annexe I, point 3.2, texte consolidé au 1er janvier 2025",
+   "url": "https://publications.europa.eu/resource/celex/02023R0915-20250101",
+   "citation": "Triticum durum ) 0,18 […] Chocolat avec ≥ 50 % de matière sèche totale de cacao 0,80",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2024-02-18",
+   "date_fin": "",
+   "texte": "Les batteries portables ne peuvent pas contenir plus de 0,002 % de cadmium.",
+   "source": "Règlement (UE) 2023/1542 du 12 juillet 2023, annexe I et article 96",
+   "url": "https://publications.europa.eu/resource/celex/32023R1542",
+   "citation": "Les batteries portables, incorporées ou non dans des appareils […] ne contiennent pas plus de 0,002 % de cadmium (exprimé en Cd métal) en poids",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-06-03",
+   "date_fin": "",
+   "texte": "L'Assemblée nationale adopte en première lecture une proposition de loi sur le cadmium dans l'alimentation. Au Sénat, le texte de la commission est déposé le 14 octobre 2026.",
+   "source": "Sénat, dossier législatif « Réduire les risques sanitaires liés aux contaminations au cadmium », consulté le 24 décembre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/ppl25-704.html",
+   "citation": "adopté par l'Assemblée nationale le 3 juin 2026 […] Texte de la commission n° 54 (2026-2027) déposé le 14 octobre 2026",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-10-02",
+   "date_fin": "",
+   "texte": "Le gouvernement annonce la suite : 40 mg par kilo de phosphate au 1er janvier 2028, puis 20 mg au 1er janvier 2030. Le calendrier pourra être adapté.",
+   "source": "Ministère chargé de l'environnement, communiqué du 2 octobre 2026",
+   "url": "https://www.ecologie.gouv.fr/presse/gouvernement-engage-trajectoire-reduction-teneurs-cadmium-matieres-fertilisantes-structure",
+   "citation": "une teneur maximale à 40 milligrammes […] une teneur maximale à 20 milligrammes […] le Gouvernement pourra adapter le calendrier de mise en œuvre le cas échéant",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2027-01-01",
+   "date_fin": "",
+   "texte": "Le plafond français des engrais phosphatés s'aligne sur la valeur européenne : 60 mg de cadmium par kilo de phosphate (P2O5).",
+   "source": "Arrêté du 18 septembre 2026 sur les critères d'innocuité des matières fertilisantes, JO du 2 octobre 2026 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/46565",
+   "citation": "Le présent arrêté entre en vigueur au 1er janvier 2027 […] Sinon 60 exprimé en mg/kg de P2O5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Cd",
+   "source": "PubChem (NIH), élément 48",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/48/JSON",
+   "citation": "\"Cd\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "48",
+   "source": "PubChem (NIH), élément 48",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/48/JSON",
+   "citation": "\"RecordNumber\": 48",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-43-9",
+   "source": "INRS, fiche toxicologique n° 60, Cadmium et composés minéraux, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_60-1.pdf",
+   "citation": "7440-43-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "112,41 g/mol",
+   "source": "INRS, fiche toxicologique n° 60, Cadmium et composés minéraux, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_60-1.pdf",
+   "citation": "112,41",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le métal ne se dissout pas dans l'eau. Ses sels s'y dissolvent plus ou moins, selon leur nature et l'acidité.",
+   "source": "INERIS, portail Substances chimiques, fiche Cadmium, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-43-9",
+   "citation": "Le cadmium à l’état métallique n’est pas soluble dans l’eau, ses sels le sont plus ou moins",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part humaine",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, les engrais et autres fertilisants représentent en moyenne plus de 80 % du cadmium apporté aux sols agricoles. Les engrais minéraux phosphatés en apportent 55 %.",
+   "source": "Santé.fr (service public), « Qu'est-ce que le cadmium et quels sont les risques pour la santé ? », consulté le 24 décembre 2026",
+   "url": "https://www.sante.fr/node/19973609",
+   "citation": "les matières fertilisantes représentent en moyenne plus de 80 % des apports en cadmium aux sols agricoles. Les engrais minéraux phosphatés sont la première source (55%)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les sols",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est assez mobile, mais s'accumule plutôt dans la couche de surface, riche en matière organique. Le sol le retient moins quand il est acide.",
+   "source": "INERIS, portail Substances chimiques, fiche Cadmium, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7440-43-9",
+   "citation": "assez mobile dans les sols […] il a tendance à s’accumuler dans les horizons supérieurs du sol, riches en matière organique. La mobilité du cadmium est essentiellement fonction du pH du sol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans le corps",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule surtout dans le foie et les reins. Il faut 10 à 20 ans pour que le corps en élimine la moitié.",
+   "source": "INRS, fiche toxicologique n° 60, Cadmium et composés minéraux, édition mars 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_60-1.pdf",
+   "citation": "La demi-vie biologique du produit dans l'organisme est très longue : 10 à 20 ans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les tuyaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une eau douce et acide attaque davantage les tuyauteries qui contiennent du cadmium. Les teneurs peuvent alors y être plus élevées.",
+   "source": "OMS, Cadmium in Drinking-water, document de base, 2011",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/cadmium.pdf",
+   "citation": "be higher in areas supplied with soft water of low pH, as this would tend to be more corrosive in plumbing systems containing cadmium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part de l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'eau n'est pas la voie principale : c'est l'alimentation. L'OMS estimait l'apport par l'eau de boisson à moins de 2 µg par jour en général, contre 10 à 35 µg par les aliments.",
+   "source": "OMS, Cadmium in Drinking-water, document de base, 2011",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/cadmium.pdf",
+   "citation": "Food is the main source of non-occupational exposure to cadmium, with dietary daily intakes, as stated above, in the range 10–35 µg. The intake from drinking-water is usually less than 2 µg/day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le cadmium est classé cancérogène présumé (catégorie 1B). Il est aussi suspecté d'abîmer les gènes et de nuire à la reproduction, et classé pour des effets graves sur les organes en cas d'exposition répétée.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, texte consolidé au 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "7440-43-9 [1] 1306-19-0 [2] Carc. 1B Muta. 2 Repr. 2 Acute Tox. 2 * STOT RE 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "Le cadmium et ses composés sont classés cancérogènes pour l'homme (groupe 1).",
+   "source": "CIRC, liste alphabétique des agents classés, 2 novembre 2018",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "007440-43-9 Cadmium and cadmium compounds 1 58, 100C 2012",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une exposition prolongée par la bouche, même à faible dose, peut abîmer les reins et fragiliser les os.",
+   "source": "Santé.fr (service public), « Qu'est-ce que le cadmium et quels sont les risques pour la santé ? », consulté le 24 décembre 2026",
+   "url": "https://www.sante.fr/node/19973609",
+   "citation": "En cas d’exposition prolongée, même à faible dose par voie orale, principalement par l’alimentation, le cadmium entraîne des atteintes rénales […] une fragilité osseuse",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009-01-30",
+   "date_fin": "",
+   "texte": "L'agence européenne EFSA fixe un repère de santé : 2,5 µg par kilo de poids corporel et par semaine. Elle l'a ensuite confirmé.",
+   "source": "Règlement (UE) n° 488/2014 du 12 mai 2014, considérant 2, qui cite l'avis de l'EFSA du 30 janvier 2009",
+   "url": "https://publications.europa.eu/resource/celex/32014R0488",
+   "citation": "l'EFSA a fixé une dose hebdomadaire tolérable (DHT) de 2,5 μg/kg de poids corporel pour le cadmium […] a confirmé la DHT de 2,5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "En France, le repère de l'Anses est de 0,35 µg par kilo de poids corporel et par jour. L'alimentation le fait dépasser chez 23 à 27 % des enfants et 1,4 à 1,7 % des adultes.",
+   "source": "Assemblée nationale, rapport n° 2839, 27 mai 2026, qui rapporte les résultats de l'Anses (étude EAT3, 2026)",
+   "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B2839.pdf",
+   "citation": "la dose journalière tolérable de cadmium (fixée à 0,35 µg/kg de poids corporel par jour) est dépassée chez 23 à 27 % des enfants et chez 1,4 à 1,7 % des adultes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Entre 2014 et 2016, 47,6 % des 18-60 ans dépassaient en France le seuil critique de cadmium dans les urines. Le tabac est une source supplémentaire chez les fumeurs.",
+   "source": "Santé.fr (service public), « Qu'est-ce que le cadmium et quels sont les risques pour la santé ? », consulté le 24 décembre 2026",
+   "url": "https://www.sante.fr/node/19973609",
+   "citation": "Chez les fumeurs, le tabac constitue une source supplémentaire […] 47,6% de la population de 18 à 60 ans dépassait le seuil de concentration critique de cadmium dans les urines",
+   "fiabilite": "verifie"
+  }
+ ]
+}

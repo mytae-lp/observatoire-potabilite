@@ -1,0 +1,433 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Calcium"
+ ],
+ "nom": "Calcium",
+ "autres_noms": [
+  "Ion calcium",
+  "Ca²⁺"
+ ],
+ "le": "le calcium",
+ "du": "du calcium",
+ "question_droit": "Y a-t-il une limite de calcium dans l'eau ?",
+ "titre": "Calcium dans l'eau du robinet : calcaire, dureté et carte",
+ "accroche": "Calcaire, dureté, équilibre",
+ "titre_molecule": "L'élément calcium : symbole, masse, solubilité",
+ "onglet_molecule": "L'élément",
+ "note_seuil": "Le droit français suit l'équilibre de l'eau, à l'équilibre calcocarbonique ou légèrement incrustante, et non une teneur en calcium.",
+ "voisines": [
+  [
+   "magnesium",
+   "Magnésium"
+  ],
+  [
+   "sulfates",
+   "Sulfates"
+  ],
+  [
+   "sodium",
+   "Sodium"
+  ],
+  [
+   "potassium",
+   "Potassium"
+  ],
+  [
+   "chlorures",
+   "Chlorures"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le calcium est un élément chimique très abondant dans la croûte terrestre. Dans la nature, il n'existe jamais à l'état pur : on le trouve surtout dans le calcaire et le gypse.",
+   "source": "PubChem (NIH), élément Calcium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/20/JSON",
+   "citation": "Never found in nature uncombined, calcium occurs abundantly as limestone (calcium carbonate), gypsum (calcium sulfate), and fluorite (calcium fluoride).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le calcium de l'eau vient surtout des roches et des sols que l'eau traverse. Les roches les plus courantes à en contenir sont le calcaire et la craie.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "Calcium and magnesium, the two principal ions, are present in many sedimentary rocks, the most common being limestone and chalk.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Aucune valeur propre au calcium dans la directive européenne sur l'eau potable : elle le cite, avec la dureté, parmi les paramètres hors de ses listes de valeurs, sur lesquels il faut informer le public.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "des informations sur les paramètres suivants, non énumérés à l'annexe I, partie C, et les valeurs correspondantes: a) dureté; b) minéraux, anions/cations dissous dans l'eau: — calcium Ca",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Construction",
+   "date": "2020",
+   "date_fin": "",
+   "texte": "Le gypse est du sulfate de calcium. En France, environ 80 % des tonnages consommés servent à faire du plâtre, et 15 % vont au ciment.",
+   "source": "BRGM, Mémento Gypse et anhydrite, rapport RP-69280-FR, 2020",
+   "url": "https://www.mineralinfo.fr/sites/default/files/documents/2021-10/BRGM-RP-69280-FR-M%C3%A9mento_Gypse_Anhydrite-FINAL.pdf",
+   "citation": "La fabrication de plâtre domine le marché français avec environ 80% des tonnages extraits consommés. L’utilisation dans l’industrie du ciment occupe 15% de la consommation totale.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "La chaux, tirée du calcaire, sert à fabriquer l'acier, des engrais, du verre, du papier et du sucre. Le classement donné ici est celui des États-Unis.",
+   "source": "USGS, Mineral Commodity Summaries 2026, Lime",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lime.pdf",
+   "citation": "steelmaking, chemical and industrial applications (such as the manufacture of fertilizer, glass, paper and pulp, and precipitated calcium carbonate, and in sugar refining)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "2019-06-05",
+   "date_fin": "",
+   "texte": "Des produits à base de calcium ou de magnésium corrigent l'acidité des sols. Le droit européen les nomme « amendements minéraux basiques ».",
+   "source": "Règlement (UE) 2019/1009 du 5 juin 2019 sur les fertilisants UE",
+   "url": "https://publications.europa.eu/resource/celex/32019R1009",
+   "citation": "Un amendement minéral basique contient des oxydes, des hydroxydes, des carbonates ou des silicates de calcium (Ca) ou de magnésium (Mg).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "2023-07",
+   "date_fin": "",
+   "texte": "Le carbonate de calcium est un additif alimentaire, le E 170. L'EFSA juge inutile de lui fixer une dose journalière chiffrée, mais demande de traiter la présence d'aluminium dans cet additif.",
+   "source": "EFSA, réévaluation du carbonate de calcium (E 170), EFSA Journal 2023;21(7):8106",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373136/",
+   "citation": "there is no need for a numerical acceptable daily intake (ADI) for calcium carbonate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "De la chaux est ajoutée aux eaux dessalées, très peu minéralisées, pour les stabiliser avant leur distribution.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "must be stabilized prior to distribution by addition of lime and alkalinity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un sel de calcium injectable, le gluconate, est un médicament d'urgence. Il sert quand le calcium du sang baisse fortement.",
+   "source": "Base de données publique des médicaments, gluconate de calcium 10 %, solution injectable",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66842675/extrait",
+   "citation": "en cas de diminution importante de la quantité de calcium dans le sang (hypocalcémie)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La directive de 1980 donne un niveau guide de 100 mg/L pour le calcium, sans concentration maximale.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1980/778/pdfs/eudr_19800778_adopted_en.pdf",
+   "citation": "11 Calcium Ca mg/1 100 12 Magnesium Mg mg/1 30 50",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "Pour une eau adoucie, la même directive exige un minimum de dureté : 60 mg/L, exprimés en calcium ou en éléments équivalents.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1980/778/pdfs/eudr_19800778_adopted_en.pdf",
+   "citation": "1 Total hardness mg/1 Ca 60 Calcium or equivalent cations",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret du 3 janvier 1989, dans sa version modifiée, fixe une dureté minimale de 15 degrés français pour les eaux adoucies. Il a été abrogé par le décret du 20 décembre 2001.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-1, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "La dureté totale ne doit pas être inférieure à 15 degrés français.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-03-14",
+   "date_fin": "",
+   "texte": "Pour une eau conditionnée (vendue emballée) présentée comme convenant aux nourrissons, le calcium est limité à 100 mg/L. Cette limite ne vise pas l'eau du robinet.",
+   "source": "Arrêté du 14 mars 2007 sur les eaux conditionnées, annexe IV, JO du 5 avril 2007 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/sites/default/files/gesdoc/96752/a20070314_annexe_IV.pdf",
+   "citation": "Calcium. 100 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-06-18",
+   "date_fin": "",
+   "texte": "Une eau minérale naturelle peut porter la mention « calcique » au-dessus de 150 mg/L de calcium.",
+   "source": "Directive 2009/54/CE du 18 juin 2009, annexe III (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2009/54/data.html",
+   "citation": "Contains calcium Calcium content greater than 150 mg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive de 2020 note que boire longtemps une eau déminéralisée, ou très pauvre en calcium et en magnésium, peut nuire à la santé.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "la consommation prolongée d'eaux déminéralisées ou d'eaux à très faible teneur en éléments essentiels tels que le calcium et le magnésium peut nuire à la santé humaine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Des teneurs minimales en calcium et en magnésium pourraient être établies pour les eaux adoucies ou déminéralisées. La directive ouvre cette possibilité sans donner de chiffre.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Des concentrations minimales en calcium et en magnésium ou en solides dissous totaux dans les eaux adoucies ou déminéralisées pourraient être établies",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "En France, la référence de qualité porte sur l'équilibre de l'eau, pas sur le calcium seul. L'eau doit être « à l'équilibre calcocarbonique ou légèrement incrustante » : elle ne dissout pas le calcaire, ou en dépose un peu.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Les eaux doivent être à l'équilibre calcocarbonique ou légèrement incrustantes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "Le laboratoire du contrôle sanitaire donne la teneur en calcium en même temps qu'il calcule l'équilibre calcocarbonique.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses des eaux fournies par un réseau, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Les concentrations en calcium, magnésium et potassium doivent être exprimées par le laboratoire d'analyses concomitamment au calcul de l'équilibre calcocarbonique.",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'OMS ne propose pas de valeur guide pour la dureté, due surtout au calcium et au magnésium. Elle juge les données insuffisantes pour suggérer un minimum ou un maximum.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition, fiche Dureté (évaluation de 1993, révisée en 2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/hardness-fact-sheet-2022.pdf",
+   "citation": "There are insufficient data to suggest either minimum or maximum concentrations of minerals at this time",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ca. Dans l'eau, le calcium est un ion chargé, Ca²⁺.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "la teneur de l’eau en calcium (Ca2+)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "40,08 g/mol",
+   "source": "PubChem (NIH), élément Calcium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/20/JSON",
+   "citation": "40.078",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Famille",
+   "date": "",
+   "date_fin": "",
+   "texte": "Métal alcalino-terreux, comme le magnésium. À l'état pur, c'est un métal argenté.",
+   "source": "PubChem (NIH), élément Calcium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/20/JSON",
+   "citation": "The metal is ductile and has a silvery color. Chemically, it is one of the alkaline earth elements",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7440-70-2, pour l'élément. Ses sels ont chacun leur propre numéro.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "calcium 231-179-5 7440-70-2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "2020",
+   "date_fin": "",
+   "texte": "Elle dépend du sel. Le gypse se dissout un peu dans l'eau froide, environ 2 g par litre, et il est 150 fois plus soluble que le calcaire.",
+   "source": "BRGM, Mémento Gypse et anhydrite, rapport RP-69280-FR, 2020",
+   "url": "https://www.mineralinfo.fr/sites/default/files/documents/2021-10/BRGM-RP-69280-FR-M%C3%A9mento_Gypse_Anhydrite-FINAL.pdf",
+   "citation": "Le gypse est relativement soluble dans l’eau froide (environ 0,2 g/100 g H2O)…La solubilité du gypse est en outre 150 fois plus importante que celle du calcaire",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dureté de l'eau",
+   "date": "2008",
+   "date_fin": "",
+   "texte": "Le calcium et le magnésium font la dureté de l'eau, mesurée en degrés français (°f). Un degré correspond à 4 mg/L de calcium, ou à 10 mg/L de calcaire.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "1 °f = 10 mg/l de carbonate de calcium (calcaire) ou 4 mg/l de calcium ou 2,4 mg/l de magnésium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau douce, eau dure",
+   "date": "2008",
+   "date_fin": "",
+   "texte": "En France, les eaux captées sont plutôt dures là où le sol ou le sous-sol est calcaire. En 2006, 21,9 % des eaux produites étaient classées très dures, soit 30 °f ou plus.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "9,8 % des eaux produites sont très douces, 16,7 % sont douces, 51,6 % sont moyennement dures et 21,9 % très dures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Une autre échelle",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'OMS cite une échelle différente : une eau y est très dure dès 180 mg/L de carbonate de calcium, soit 18 °f. Le mot « dure » n'a donc pas le même sens partout.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "120–180 mg/l, hard; and more than 180 mg/l, very hard",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dépôts de calcaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Quand on chauffe une eau dure, elle dépose du carbonate de calcium : c'est le tartre.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 3e additif, chapitre sur l'acceptabilité",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_acceptability-aspects.pdf",
+   "citation": "On heating, hard waters form deposits of calcium carbonate scale.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs dans les eaux",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Des teneurs de 100 mg/L de calcium et plus sont courantes dans les eaux naturelles, surtout souterraines.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "Calcium concentrations up to and exceeding 100 mg/l are common in natural sources of water, particularly groundwater.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le classement européen des dangers vise le calcium métallique, qui dégage un gaz inflammable au contact de l'eau. Cette entrée décrit le métal pur, pas le calcium dissous dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "calcium 231-179-5 7440-70-2 Water-react. 2 H261",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "Environ 99 % du calcium du corps se trouve dans les os et les dents. L'EFSA fixe un apport de référence de 950 mg par jour dès 25 ans, toute l'alimentation comprise : ce n'est pas une valeur pour l'eau.",
+   "source": "EFSA, Dietary Reference Values for nutrients, Summary report, 2017 (avis de 2015)",
+   "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+   "citation": "approximately 99% of total body calcium is found in bones and teeth…this gives a PRI of 950 mg/day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "L'EFSA fixe à 2 500 mg par jour l'apport maximal tolérable en calcium pour un adulte. Ce repère vise le total des apports.",
+   "source": "EFSA, tableau des apports maximaux tolérables (vitamines et minéraux)",
+   "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf",
+   "citation": "Calcium mg/d No adequate data to derive a UL 2500 2500 2500",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Maladies du cœur : l'OMS a retenu des études cas-témoins, qui comparent malades et non-malades. Aucune de celles qui portaient sur le calcium de l'eau n'a trouvé de lien, dans un sens ou dans l'autre.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "None found a positive or inverse correlation between calcium and either morbidity or mortality.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2017-02",
+   "date_fin": "",
+   "texte": "Une synthèse de sept études, en 2017, trouve au contraire moins de maladies du cœur avec les eaux les plus riches en calcium. Ses auteurs jugent ce résultat fragile : les études diffèrent beaucoup entre elles.",
+   "source": "Gianfredi et al., Journal of Water and Health, 2017 (résumé, Europe PMC)",
+   "url": "https://europepmc.org/article/MED/28151437",
+   "citation": "the existence of publication bias limits the robustness and generalizability of these findings",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Goût : on perçoit le calcium à partir de 100 à 300 mg/L, selon le sel dont il vient.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "The taste threshold for the calcium ion is in the range 100–300 mg/l, depending on the associated anion",
+   "fiabilite": "verifie"
+  }
+ ]
+}

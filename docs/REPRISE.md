@@ -4946,3 +4946,31 @@ Décisions à prendre par Yannick :
 - chlorate : limites de résidus à réexaminer avant le 08/06/2025, suite non trouvée ; règle
   américaine sur le tétrachloroéthylène en réexamen (fin 2026) ;
 - dates à revoir : nicosulfuron 31/03/2027, terbuthylazine 31/05/2027, dimétachlore 31/03/2029.
+
+### Lot 10 — 24 décembre 2026, EN BROUILLON, à relire par Yannick
+
+Dossier `2026-12-24-1` : biphényle, cadmium, calcium, chloridazone, diméthénamide ESA, hexazinone,
+hydroxyterbuthylazine, magnésium, nitrites, potassium. Rien de construit ni publié.
+Mesuré : 2 105 000 tokens d'agents, soit 210 000 par substance (relecture non comprise).
+Lot 11 (dossier `2026-12-24-2`) en recherche en parallèle, à sa demande : chlorodibromométhane,
+dichloromonobromométhane, bromoforme, acides dibromoacétique et dichloroacétique, PFPEA, PFHXS,
+hydrogénocarbonates, chrome total, orthophosphates.
+
+`sortie/fiche_substance.py` : champ `limite_partielle` (biphényle seul). Quand seule une partie des
+bulletins déclare une limite, l'encadré compte les mesures JUGÉES (4 543 sur 48 051).
+
+À reprendre :
+- cadmium : plafonds des engrais de 40 mg (2028) et 20 mg (2030) seulement annoncés le 02/10/2026,
+  arrêté non trouvé ; proposition de loi en cours au Sénat. À recontrôler avant publication ;
+- avis Anses à ouvrir à la main : 2016-SA-0280 (chloridazone, 300 µg/L lus chez l'ARS), 2021-SA-0020-a
+  (diméthénamide ESA, 88 µg/L lus dans le rapport IGAS), avis de 2019 et 2026 sur le cadmium,
+  avis de juillet 2022 sur les nitrites (lu chez Santé.fr) ;
+- hexazinone : valeur sanitaire de 99 µg/L (avis de 2007) ou absente (bilan 2013), les deux écrites ;
+- potassium : la ligne du référentiel dit « abrogé » sans dire que les 12 mg/L ont couru jusqu'au 24/12/2003 ;
+- `nitrates.json` : une citation de l'OMS porte un CAS erroné (14797-68-0), sans effet à l'écran.
+
+**Dossiers longs (4), proposition faite à Yannick le 24/12, pas de réponse encore** : refaire chlorothalonil
+R471811, ESA métolachlore, ESA métazachlore et CGA 369873 au format des autres pages, avec une partie
+« Ce qui a bougé » calculée par requête. Leur prose est figée sur l'ancien corpus (R471811 : 268 bascules
+dans le texte, 1 088 dans le tableau de la copie du 16 août). CGA 369873 : date du 15/03/2019 et avis
+2019-SA-0228 à relire, difficiles à concilier.

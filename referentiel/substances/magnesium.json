@@ -1,0 +1,399 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Magnésium"
+ ],
+ "nom": "Magnésium",
+ "autres_noms": [
+  "Ion magnésium",
+  "Mg²⁺"
+ ],
+ "le": "le magnésium",
+ "du": "du magnésium",
+ "question_droit": "Y a-t-il une limite de magnésium dans l'eau ?",
+ "titre": "Magnésium dans l'eau du robinet : origine, dureté et carte",
+ "accroche": "Roches, dureté, élément nutritif",
+ "titre_molecule": "L'élément magnésium : symbole, masse, famille",
+ "onglet_molecule": "L'élément",
+ "note_seuil": "La valeur de 50 mg/L vaut pour les eaux conditionnées (vendues emballées) présentées comme convenant aux nourrissons : ce n'est pas une limite pour l'eau du robinet.",
+ "voisines": [
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "sulfates",
+   "Sulfates"
+  ],
+  [
+   "sodium",
+   "Sodium"
+  ],
+  [
+   "potassium",
+   "Potassium"
+  ],
+  [
+   "chlorures",
+   "Chlorures"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le magnésium est un élément chimique abondant dans la croûte terrestre. Dans la nature, on le trouve dans des minéraux comme la magnésite et la dolomite.",
+   "source": "PubChem (NIH), élément Magnesium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/12/JSON",
+   "citation": "It is found in large deposits in the form of magnesite, dolomite, and other minerals.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le magnésium de l'eau vient surtout des roches et des sols que l'eau traverse. Les nappes des roches riches en carbonates en contiennent naturellement davantage.",
+   "source": "Office fédéral de l'environnement (Suisse), Éléments majeurs dans les eaux souterraines",
+   "url": "https://www.bafu.admin.ch/fr/elements-majeurs-dans-les-eaux-souterraines",
+   "citation": "Dans les aquifères riches en carbonates, les concentrations de calcium et de magnésium sont également naturellement élevées.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Aucune valeur propre au magnésium dans la directive européenne sur l'eau potable : elle le cite, avec la dureté, parmi les paramètres hors de ses listes de valeurs, sur lesquels il faut informer le public.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "des informations sur les paramètres suivants, non énumérés à l'annexe I, partie C…magnésium Mg",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie des métaux",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Le magnésium est un métal léger. Aux États-Unis, 69 % du magnésium primaire sert à couler des pièces, surtout pour l'automobile, et 15 % entre dans des alliages d'aluminium.",
+   "source": "USGS, Mineral Commodity Summaries 2026, Magnesium Metal",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-metal.pdf",
+   "citation": "an estimated 69% of primary magnesium consumption was used in castings, principally for the automotive industry",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie et routes",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Des composés du magnésium servent à protéger l'environnement, à déneiger et en chimie. D'autres font des matériaux qui résistent à la chaleur.",
+   "source": "USGS, Mineral Commodity Summaries 2026, Magnesium Compounds",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-compounds.pdf",
+   "citation": "in descending order of quantity, environmental, deicing, chemical, and agricultural",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "2019-06-05",
+   "date_fin": "",
+   "texte": "Le magnésium nourrit les plantes. Le droit européen des engrais le classe parmi les « macroéléments secondaires », avec le calcium, le sodium et le soufre.",
+   "source": "Règlement (UE) 2019/1009 du 5 juin 2019 sur les fertilisants UE",
+   "url": "https://publications.europa.eu/resource/celex/32019R1009",
+   "citation": "le calcium, le magnésium, le sodium et le soufre devraient être qualifiés de «macroéléments secondaires»",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Du carbonate de magnésium est ajouté au sel de table pour éviter qu'il s'agglomère.",
+   "source": "PubChem (NIH), élément Magnesium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/12/JSON",
+   "citation": "is added to table salt to prevent caking",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le sulfate de magnésium est un médicament injectable. Il sert contre certains troubles du rythme du cœur et pour apporter du magnésium.",
+   "source": "Base de données publique des médicaments, sulfate de magnésium 10 %, solution injectable",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65621001/extrait",
+   "citation": "Traitement curatif des torsades de pointes (troubles particuliers du rythme cardiaque)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La directive de 1980 donne un niveau guide de 30 mg/L et une concentration maximale de 50 mg/L.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1980/778/pdfs/eudr_19800778_adopted_en.pdf",
+   "citation": "12 Magnesium Mg mg/1 30 50",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret du 3 janvier 1989, dans sa version modifiée, impose au plus 50 mg/L de magnésium dans l'eau potable.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-1, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Magnésium : 50 mg/l (Mg)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret du 20 décembre 2001 abroge celui de 1989, qui portait la limite de 50 mg/L.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-1, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Texte abrogé par le Décret n° 2001-1220 du 20 décembre 2001",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-03-14",
+   "date_fin": "",
+   "texte": "Pour une eau conditionnée (vendue emballée) présentée comme convenant aux nourrissons, le magnésium est limité à 50 mg/L. Cette limite ne vise pas l'eau du robinet.",
+   "source": "Arrêté du 14 mars 2007 sur les eaux conditionnées, annexe IV, JO du 5 avril 2007 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/sites/default/files/gesdoc/96752/a20070314_annexe_IV.pdf",
+   "citation": "Magnésium. 50 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-06-18",
+   "date_fin": "",
+   "texte": "Une eau minérale naturelle peut porter la mention « magnésienne » au-dessus de 50 mg/L de magnésium.",
+   "source": "Directive 2009/54/CE du 18 juin 2009, annexe III (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2009/54/data.html",
+   "citation": "Contains magnesium Magnesium content greater than 50 mg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-10-25",
+   "date_fin": "",
+   "texte": "Sur les étiquettes des aliments, l'apport de référence en magnésium est de 375 mg par jour. Il vise toute l'alimentation.",
+   "source": "Règlement (UE) n° 1169/2011 du 25 octobre 2011, annexe XIII",
+   "url": "https://publications.europa.eu/resource/celex/32011R1169",
+   "citation": "Magnésium (mg) 375",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive de 2020 note que boire longtemps une eau déminéralisée, ou très pauvre en calcium et en magnésium, peut nuire à la santé.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "la consommation prolongée d'eaux déminéralisées ou d'eaux à très faible teneur en éléments essentiels tels que le calcium et le magnésium peut nuire à la santé humaine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Des teneurs minimales en calcium et en magnésium pourraient être établies pour les eaux adoucies ou déminéralisées. La directive ouvre cette possibilité sans donner de chiffre.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Des concentrations minimales en calcium et en magnésium ou en solides dissous totaux dans les eaux adoucies ou déminéralisées pourraient être établies",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "Le laboratoire du contrôle sanitaire donne la teneur en magnésium en même temps qu'il calcule l'équilibre calcocarbonique, qui dit si l'eau dissout ou dépose du calcaire.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses des eaux fournies par un réseau, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Les concentrations en calcium, magnésium et potassium doivent être exprimées par le laboratoire d'analyses concomitamment au calcul de l'équilibre calcocarbonique.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'OMS ne propose pas de valeur guide pour la dureté, due surtout au calcium et au magnésium. Elle juge les données insuffisantes pour suggérer un minimum ou un maximum.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition, fiche Dureté (évaluation de 1993, révisée en 2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/hardness-fact-sheet-2022.pdf",
+   "citation": "There are insufficient data to suggest either minimum or maximum concentrations of minerals at this time",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Mg. Dans l'eau, le magnésium est un ion chargé, Mg²⁺.",
+   "source": "EFSA, Dietary Reference Values for nutrients, Summary report, 2017 (avis de 2015)",
+   "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+   "citation": "It occurs as the free cation Mg2+ in aqueous solutions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "24,305 g/mol",
+   "source": "PubChem (NIH), élément Magnesium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/12/JSON",
+   "citation": "24.305",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Famille",
+   "date": "",
+   "date_fin": "",
+   "texte": "Métal alcalino-terreux, comme le calcium.",
+   "source": "EFSA, Dietary Reference Values for nutrients, Summary report, 2017 (avis de 2015)",
+   "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+   "citation": "Magnesium is an alkaline earth metal.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7439-95-4, pour l'élément. Ses sels ont chacun leur propre numéro.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "magnesium powder (pyrophoric) 231-104-6 7439-95-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dureté de l'eau",
+   "date": "2008",
+   "date_fin": "",
+   "texte": "Avec le calcium, le magnésium fait la dureté de l'eau, mesurée en degrés français (°f). Un degré correspond à 2,4 mg/L de magnésium.",
+   "source": "Ministère chargé de la santé, « L'eau potable en France 2005-2006 », 2008",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_qualite_2005-2006_200812.pdf",
+   "citation": "1 °f = 10 mg/l de carbonate de calcium (calcaire) ou 4 mg/l de calcium ou 2,4 mg/l de magnésium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs dans les nappes",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Les eaux souterraines contiennent en général moins de magnésium que de calcium : de presque rien à environ 50 mg/L, rarement plus de 100 mg/L.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "from negligible to about 50 mg/l and rarely above 100 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans la mer",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'eau de mer en contient beaucoup plus : environ 1 290 mg/L.",
+   "source": "PubChem (NIH), élément Magnesium",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/12/JSON",
+   "citation": "1.29×103 milligrams per liter",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part de l'eau dans les apports",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'alimentation fournit l'essentiel du magnésium. L'eau en apporte en général 5 à 20 %, selon l'OMS.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "For calcium and magnesium, the typical contribution from water is 5–20%",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le classement européen des dangers vise le magnésium en poudre ou en copeaux, qui dégage un gaz inflammable au contact de l'eau. Il décrit le métal pur, pas le magnésium dissous dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "magnesium, powder or turnings",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "Le magnésium aide plus de 300 réactions chimiques du corps. L'EFSA juge suffisant un apport de 350 mg par jour pour un homme et 300 mg pour une femme, toute l'alimentation comprise : ce n'est pas une valeur pour l'eau.",
+   "source": "EFSA, Dietary Reference Values for nutrients, Summary report, 2017 (avis de 2015)",
+   "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+   "citation": "for all adult men over 18 years of 350 mg/day (Table 5) and for all adult women an AI of 300 mg/day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2001",
+   "date_fin": "",
+   "texte": "L'apport maximal tolérable est de 250 mg par jour pour le magnésium ajouté aux compléments, à l'eau ou aux aliments. Il ne compte pas le magnésium naturellement présent.",
+   "source": "EFSA, tableau des apports maximaux tolérables (vitamines et minéraux)",
+   "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf",
+   "citation": "Readily dissociable Mg salts (e.g. chloride, sulphate, aspartate, lactate) and compounds like MgO in food supplements, water or added to foods",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Une eau très riche à la fois en magnésium et en sulfates, au-dessus d'environ 250 mg/L chacun, peut avoir un effet laxatif. L'OMS note que les consommateurs semblent s'y habituer.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "Drinking-water in which both magnesium and sulfate are present at high concentrations (above approximately 250 mg/l each) can have a laxative effect",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2008-12",
+   "date_fin": "",
+   "texte": "Une synthèse de 2008 observe moins de décès par maladie du cœur là où l'eau contient plus de magnésium. Elle constate une association statistique ; pour le calcium, elle juge les données peu claires.",
+   "source": "Catling et al., Journal of Water and Health, 2008 (résumé, Europe PMC)",
+   "url": "https://europepmc.org/article/MED/18401109",
+   "citation": "A pooled odds ratio showed a statistically significant inverse association between magnesium and cardiovascular mortality",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'OMS rappelle que cette association avec le magnésium ne prouve pas forcément une cause. Une grande étude néerlandaise de 2010 n'a pas trouvé de lien d'ensemble.",
+   "source": "OMS, Hardness in Drinking-water, document de base (2011)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "this association does not necessarily demonstrate causality…found no overall association between calcium, magnesium or total hardness",
+   "fiabilite": "verifie"
+  }
+ ]
+}

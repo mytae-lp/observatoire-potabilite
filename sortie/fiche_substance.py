@@ -132,6 +132,10 @@ def pages(con, version, rep, h, depts=None, slugs=(), fiches=None):
         elif m.get("note_plus"):
             part = par.get(m.get("libelle_a_part"))
             f["note_plus"] = m["note_plus"].replace("{n}", _n(part["mesures"])) if part else None
+        if m.get("limite_partielle"):
+            # Seule une partie des bulletins déclare une limite : le dénominateur des
+            # dépassements est ce qui a été JUGÉ, pas tout ce qui a été mesuré (§2.8).
+            f["jugees"] = q("SELECT COUNT(*) n DEPUIS AND v.seuil_applicable IS NOT NULL", lib)[0]["n"]
         d = q("SELECT a.dept, COUNT(DISTINCT code_insee) cherchee, COUNT(DISTINCT code_insee) "
               "FILTER (WHERE est_quantifie) trouvee, MEDIAN(lq) lq DEPUIS GROUP BY 1", lib)
         com = q("SELECT commune, code_insee, a.dept, date_prelevement, resultat_num, depasse_applicable DEPUIS "
@@ -251,10 +255,11 @@ def _seuils(f, h):
             b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_2016"])} {h(f["unite"])}</p><p>{h(avant)} <b>avant</b> le {BF._date_fr(f["date_applicabilite"])}.{extrapole}</p></div>')
         quand = f' depuis le {BF._date_fr(f["date_applicabilite"])}' if f["date_applicabilite"] else " aujourd'hui"
         orig = ("Valeur commune à tous les pesticides, pas propre à cette substance." if f["origine_seuil"] == "regle" else "")
-        b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_2026"])} {h(f["unite"])}</p><p>{h(n.capitalize())}{quand}. {orig}</p></div>')
+        quoi = "Limite affichée par une partie des bulletins seulement." if f.get("jugees") else f"{h(n.capitalize())}{quand}. {orig}"
+        b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_2026"])} {h(f["unite"])}</p><p>{quoi}</p></div>')
         if f.get("seuil_futur") is not None and f.get("date_futur"):
             b.append(f'<div class="bloc"><p class="grand">{BF._nb(f["seuil_futur"])} {h(f["unite"])}</p><p>À partir du {BF._date_fr(f["date_futur"])}. Déjà voté, <b>pas encore en vigueur</b>. {h(f.get("note_futur") or "")}</p></div>')
-        b.append(f'<div class="bloc"><p class="grand">{_n(f["depassements"])}</p><p>dépassement{"s" if f["depassements"] > 1 else ""} à la date du prélèvement, sur {_n(f["mesures"])} mesures.</p></div>')
+        b.append(f'<div class="bloc"><p class="grand">{_n(f["depassements"])}</p><p>dépassement{"s" if f["depassements"] > 1 else ""} à la date du prélèvement, sur {_n(f["jugees"]) + " mesures jugées, parmi " + _n(f["mesures"]) if f.get("jugees") else _n(f["mesures"]) + " mesures"}.</p></div>')
         if f["bascules"]:
             b.append(f'<div class="bloc"><p class="grand">{_n(f["bascules"])}</p><p>mesures au-dessus de l\'ancienne valeur et sous la nouvelle, dans {_n(f["communes_bascule"])} communes.</p></div>')
     return '<div class="grille">' + "".join(b) + "</div>" + (f'<p>{h(f["note_plus"])}</p>' if f.get("note_plus") else "")

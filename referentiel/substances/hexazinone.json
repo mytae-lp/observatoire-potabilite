@@ -1,0 +1,482 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Hexazinone"
+ ],
+ "nom": "Hexazinone",
+ "autres_noms": [
+  "3-cyclohexyl-6-diméthylamino-1-méthyl-1,3,5-triazine-2,4-dione"
+ ],
+ "le": "l'hexazinone",
+ "du": "de l'hexazinone",
+ "question_droit": "L'hexazinone est-elle interdite en France ?",
+ "titre": "Hexazinone dans l'eau du robinet : limite, statut, carte",
+ "accroche": "Usages, retrait, limite",
+ "note_plus": "La valeur sanitaire maximale de 99 µg/L est un repère de santé, distinct de la limite de qualité.",
+ "voisines": [
+  [
+   "simazine",
+   "Simazine"
+  ],
+  [
+   "atrazine",
+   "Atrazine"
+  ],
+  [
+   "terbuthylazin",
+   "Terbuthylazine"
+  ],
+  [
+   "diuron",
+   "Diuron"
+  ],
+  [
+   "ethidimuron",
+   "Éthidimuron"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'hexazinone est un désherbant de la famille des triazinones, des molécules proches des triazines comme l'atrazine.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Hexazinone »",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/hexazinone",
+   "citation": "belongs to the triazinone class of chemicals. […] This class of chemicals is structurally similar to the triazine class",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle vient du désherbage. Elle peut rejoindre l'eau par le ruissellement, par la dérive des gouttes au moment de l'épandage ou par infiltration vers les nappes.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Hexazinone »",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/hexazinone",
+   "citation": "Agricultural use of hexazinone may potentially lead to contamination of source waters through processes such as run-off, spray drift or entry into groundwater",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle n'est plus autorisée comme désherbant en France. Au 23 décembre 2026, la base officielle des pesticides la donne comme non inscrite, c'est-à-dire non approuvée comme substance active.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Hexazinone;51235-04-2;NON_INSCRITE;hexazinone;",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans cette base, tous les produits qui en contenaient sont notés « retirés ». Le dernier retrait date du 1er décembre 2007.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "hexazinone (Hexazinone) 90.0 %;Herbicide;Poudre mouillable;RETIRE;01/12/2007;01/12/1978",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Luzerne et autres fourrages",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, elle a désherbé les légumineuses fourragères, la famille de la luzerne. Cet usage n'est plus permis.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Légumineuses fourragères*Désherbage;;;;Retrait;1.0;kg/ha;;;;30/06/2007;31/12/2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Canne à sucre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle a aussi désherbé la canne à sucre. L'autorisation a été retirée en 2007.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Canne à sucre*Désherbage;19/06/2007;;;Retrait;1.0;kg/ha;;;;30/06/2007;31/12/2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Forêt",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle servait à désherber les parcelles forestières avant la plantation des arbres.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Forêt*Désherbage*Avt Plantation;19/06/2007;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Lavande et plantes à parfum",
+   "date": "",
+   "date_fin": "",
+   "texte": "Jusqu'en 2007, la France pouvait encore l'autoriser pour la lavande, le lavandin, la sauge sclarée et la réglisse.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002), art. 2 et annexe II",
+   "url": "https://www.legislation.gov.uk/eur/2002/2076/pdfs/eur_20022076_adopted_en.pdf",
+   "citation": "France Conifer, lavender, lavandin, clary sage, liquorice, lucerne, sugar cane […] until 30 June 2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Allées et voies",
+   "date": "",
+   "date_fin": "",
+   "texte": "Mélangée à d'autres désherbants, elle a servi à désherber les allées, les cimetières et les voies.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "JEVI*Désherbage*All. PJT, Cimet., Voies (1);06/02/2004;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Sapins de Noël",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le Morvan, elle a été employée dans les plantations de sapins de Noël, selon une étude française de 2004.",
+   "source": "Dousset et al., Chemosphere, 2004 (résumé PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15312724/",
+   "citation": "two herbicides, used in Christmas tree production in the Morvan",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Dans le monde",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, l'agence de l'environnement cite aussi les pâturages, l'ananas et la myrtille.",
+   "source": "EPA (États-Unis), R.E.D. Facts : Hexazinone, septembre 1994",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/0266fact.pdf",
+   "citation": "undesirable woody plants in alfalfa, rangeland and pasture, woodland, pineapples, sugarcane and blueberries",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-07-25",
+   "date_fin": "",
+   "texte": "Date limite pour retirer les autorisations nationales. Le règlement (CE) n° 2076/2002 n'inscrit pas l'hexazinone sur la liste européenne des substances autorisées. Il vise des substances pour lesquelles aucun engagement à fournir un dossier n'avait été notifié.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "aucun engagement à préparer le dossier nécessaire n'a été notifié […] Hexachlorophène Hexazinone Hydramethylnon […] soient retirées d'ici au 25 juillet 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-11-20",
+   "date_fin": "2007-06-30",
+   "texte": "Dérogation : la France peut garder l'hexazinone jusqu'au 30 juin 2007 pour les conifères, la lavande, le lavandin, la sauge sclarée, la réglisse, la luzerne et la canne à sucre. L'Autriche, l'Irlande et l'Espagne ont aussi une dérogation.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002), art. 2 et annexe II",
+   "url": "https://www.legislation.gov.uk/eur/2002/2076/pdfs/eur_20022076_adopted_en.pdf",
+   "citation": "Hexazinone Austria Conifer France Conifer, lavender, lavandin, clary sage, liquorice, lucerne, sugar cane […] listed in column C until 30 June 2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-02-06",
+   "date_fin": "",
+   "texte": "Retrait d'autorisations pour le désherbage des allées, des cimetières et des voies.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "JEVI*Désherbage*All. PJT, Cimet., Voies (1);06/02/2004;;;Retrait",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-12-31",
+   "date_fin": "",
+   "texte": "Fin d'utilisation des derniers stocks. La vente s'arrêtait le 30 juin 2007.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "Forêt*Désherbage*Avt Plantation;19/06/2007;;;Retrait;7.5;L/ha;;;;30/06/2007;31/12/2007",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-06-08",
+   "date_fin": "",
+   "texte": "L'agence sanitaire française retient une valeur sanitaire maximale de 99 µg/L, un repère de santé utilisé en cas de dépassement. Elle est calculée à partir d'une dose de référence américaine de 1990.",
+   "source": "Direction générale de la santé, tableau des valeurs de l'Anses au 22 avril 2013, joint au bilan 2011-2012 de l'ARS de Basse-Normandie",
+   "url": "https://www.normandie.ars.sante.fr/media/4416/download?inline",
+   "citation": "51235-04-2 0,033 EPA, 1990 10 99 [a] […] [a] Avis du 8 juin 2007 de l’Agence française de sécurité sanitaire des aliments",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Le bilan national de 2013 signale au contraire l'absence de valeur sanitaire maximale pour l'hexazinone. L'usage alimentaire de l'eau a été restreint pour ce motif dans un réseau de 5 habitants, dans la Nièvre.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2013 (septembre 2015)",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-06/eau_robinet_pesticides_2012-2013_201509.pdf",
+   "citation": "Ces situations sont dues à l’absence de Vmax […] pour l’hexazinone (1 UDI de 5 habitants",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2012-07-04",
+   "date_fin": "",
+   "texte": "Le règlement (UE) n° 649/2012 la place parmi les produits chimiques dont l'exportation hors de l'Union doit être notifiée.",
+   "source": "Règlement (UE) n° 649/2012, annexe I, partie 1 (JO L 201, 27.7.2012)",
+   "url": "https://www.legislation.gov.uk/eur/2012/649/pdfs/eur_20120649_adopted_en.pdf",
+   "citation": "List of chemicals subject to export notification procedure […] Hexazinone 51235-04-2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1994-09",
+   "date_fin": "",
+   "texte": "Aux États-Unis, l'agence de l'environnement demande un avertissement sur les eaux souterraines sur toutes les étiquettes. Elle abaisse aussi la dose maximale d'emploi.",
+   "source": "EPA (États-Unis), R.E.D. Facts : Hexazinone, septembre 1994",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/0266fact.pdf",
+   "citation": "All hexazinone product labels must carry a ground water advisory […] maximum application rate must be reduced",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "Aux États-Unis, le repère de santé pour une vie entière est de 400 µg/L dans l'eau de boisson. Il n'a pas force de loi.",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'hexazinone dans les eaux souterraines, 20 février 2024",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/hexazinone_hhrl_2024.pdf",
+   "citation": "non-legally enforceable Health Advisories (HAs […] lifetime HA (NCHA) exposure level of 400 ppb (US EPA, 2018a)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2024-02-20",
+   "date_fin": "",
+   "texte": "La Californie, où l'hexazinone reste homologuée, retient un repère de 500 µg/L dans les eaux souterraines. Il porte sur la somme de l'hexazinone et de huit produits de dégradation.",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'hexazinone dans les eaux souterraines, 20 février 2024",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/hexazinone_hhrl_2024.pdf",
+   "citation": "The DPR HHRL for hexazinone is 500 parts-per-billion (ppb). […] there are nine active registrations […] all eight degradates should be summed",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'Australie retient une valeur guide de 0,4 mg/L, soit 400 µg/L, dans l'eau de boisson.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Hexazinone »",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/hexazinone",
+   "citation": "hexazinone in drinking water should not exceed 0.4 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-10-31",
+   "date_fin": "",
+   "texte": "Le Danemark l'inscrit parmi les pesticides à rechercher obligatoirement dans l'eau potable.",
+   "source": "Danemark, arrêté BEK n° 1272 du 31 octobre 2025 sur la qualité de l'eau, annexe 1 (texte danois)",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "Obligatoriske pesticider og nedbrydningsprodukter […] Hexazinon 51235-04-2 680",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₂H₂₀N₄O₂",
+   "source": "Sandre, référentiel des paramètres, paramètre 1673",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1673.xml",
+   "citation": "formule brute C12H20N4O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Famille chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le Sandre, le référentiel français des données sur l'eau, la range dans les triazines.",
+   "source": "Sandre, référentiel des paramètres, paramètre 1673",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1673.xml",
+   "citation": "C12H20N4O2 de la famille des triazines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "252,31 g/mol",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'hexazinone dans les eaux souterraines, 20 février 2024",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/hexazinone_hhrl_2024.pdf",
+   "citation": "Molecular Weight: 252.31 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "33 000 mg/L : elle se dissout très bien dans l'eau.",
+   "source": "Gouvernement du Québec, Hexazinone dans des prises d'eau potable près de bleuetières, septembre 2010",
+   "url": "https://www.environnement.gouv.qc.ca/EAU/flrivlac/bleuetiere/hexazinone2010.pdf",
+   "citation": "L’hexazinone est très soluble dans l’eau (solubilité : 33 000 mg/l)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,17. Ce nombre dit si une substance préfère les graisses à l'eau.",
+   "source": "Université du Hertfordshire, base PPDB",
+   "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/384.htm",
+   "citation": "Log P 1.17",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "51235-04-2",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'hexazinone dans les eaux souterraines, 20 février 2024",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/hexazinone_hhrl_2024.pdf",
+   "citation": "Chemical Abstracts Service Registry Number (CAS #): 51235-04-2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans un essai d'un an en laboratoire, sur un sol vivant, il fallait 216 jours pour en perdre la moitié.",
+   "source": "EPA (États-Unis), Reregistration Eligibility Decision : Hexazinone, septembre 1994",
+   "url": "https://www3.epa.gov/pesticides/chem_search/reg_actions/reregistration/red_PC-107201_1-Sep-94.pdf",
+   "citation": "half-lives of 216 days and 1440 days when applied",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un rapport du Québec donne une fourchette large : la moitié disparaît du sol en 1 à 12 mois, et en 3 mois en moyenne.",
+   "source": "Gouvernement du Québec, Hexazinone dans des prises d'eau potable près de bleuetières, septembre 2010",
+   "url": "https://www.environnement.gouv.qc.ca/EAU/flrivlac/bleuetiere/hexazinone2010.pdf",
+   "citation": "sa demi-vie est de 1 à 12 mois, avec une valeur moyenne de 3 mois",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement la juge persistante et mobile, dans le sol comme dans l'eau. Elle pense la même chose de ses produits de dégradation.",
+   "source": "EPA (États-Unis), R.E.D. Facts : Hexazinone, septembre 1994",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/0266fact.pdf",
+   "citation": "hexazinone appears to be persistent and mobile in soil and aquatic environments. The degradates of hexazinone also are believed to be persistent and mobile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2015",
+   "date_fin": "2024",
+   "texte": "Au Danemark, entre 2015 et 2024, elle a été trouvée dans 18 des 1 110 points de surveillance des eaux souterraines. Deux dépassaient 0,1 µg/L.",
+   "source": "GEUS (Danemark), surveillance des eaux souterraines 1989-2024, annexe 6.2, 2025",
+   "url": "https://data.geus.dk/pure-pdf/Bilag%20GRUMO%201989-2024_web.pdf",
+   "citation": "Hexazinon 8025 1110 18 2 1,6 0,2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "En 2023, elle a fait classer un réseau français de 961 habitants en situation de non-conformité.",
+   "source": "Ministère de la santé, bilan de la qualité de l'eau du robinet vis-à-vis des pesticides, données 2023",
+   "url": "https://sante.gouv.fr/sites/sante-gouv/files/files-spip/pdf/bilan_qualite_pesticides_2023_v2.pdf",
+   "citation": "Hexazinone 1 0,0 % 961 0,0 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Classement européen harmonisé : nocive en cas d'ingestion (H302), sévèrement irritante pour les yeux (H319), très toxique pour les organismes aquatiques avec des effets durables (H410). Il décrit un danger, pas un risque à la dose présente dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, entrée 613-132-00-4, version d'origine (JO L 353, 31.12.2008, version espagnole)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "hexazinone (ISO); 257-074-4 51235-04-2 Acute Tox. 4 (*) H302 GHS07 H302 H319 GHS09 H319 […] H410",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2002-11-20",
+   "date_fin": "",
+   "texte": "Perturbation endocrinienne : aucun statut réglementaire européen trouvé pour l'hexazinone. Le texte qui l'écarte vise des substances sans dossier déposé.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002 (JO L 319, 23.11.2002)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "aucun engagement à préparer le dossier nécessaire n'a été notifié […] Hexazinone",
+   "fiabilite": "non établi"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1994-07-27",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement la juge « inclassable » pour le cancer chez l'être humain. Les données chez l'animal ne permettent de conclure ni dans un sens ni dans l'autre.",
+   "source": "EPA (États-Unis), R.E.D. Facts : Hexazinone, septembre 1994",
+   "url": "https://archive.epa.gov/pesticides/reregistration/web/pdf/0266fact.pdf",
+   "citation": "not classifiable as to human carcinogenicity. Animal data presented to EPA is equivocal",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "Chez le chien, une étude d'un an montre une perte de poids et une atteinte du foie. L'agence américaine en tire une dose de référence de 0,05 mg par kilo et par jour.",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'hexazinone dans les eaux souterraines, 20 février 2024",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/hexazinone_hhrl_2024.pdf",
+   "citation": "NOAEL of 5 mg/kg/day based on decreased body weights and hepatotoxicity […] RfD (cRfD) of 0.05 mg/kg/day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'Australie retient une dose journalière admissible deux fois plus haute, 0,1 mg par kilo, d'après une étude de deux ans chez le rat. Elle ne voit pas d'indice de cancer dans les études animales.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Hexazinone »",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/hexazinone",
+   "citation": "(ADI) for hexazinone is 0.1 mg per kg of bodyweight […] there is no evidence of carcinogenicity for hexazinone",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-02-20",
+   "date_fin": "",
+   "texte": "Chez l'animal, des effets sur les petits ont été vus, mais seulement à des doses toxiques aussi pour la mère.",
+   "source": "Agence des pesticides de Californie (DPR), note sur l'hexazinone dans les eaux souterraines, 20 février 2024",
+   "url": "https://cdpr.ca.gov/wp-content/uploads/2024/10/hexazinone_hhrl_2024.pdf",
+   "citation": "treatment related effects on fetuses or pups only occurred at doses of hexazinone that were also toxic to the mothers",
+   "fiabilite": "verifie"
+  }
+ ]
+}
