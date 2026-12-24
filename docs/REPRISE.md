@@ -38,21 +38,21 @@
 > - Outil : `build_site.py --fiches-depuis AAAA-MM-JJ --fils 4` et
 >   `~/construire_apres_rafraichissement.sh AAAA-MM-JJ`, qui ne publie pas.
 
-> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL (mis à jour dans la soirée, lot 9 validé).** 68 substances
+> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL (mis à jour le 24/12, lot 10 validé).** 78 substances
 > validées par Yannick sur 118, aucun brouillon en attente. Le lot 6 (10 substances),
 > validé à 14 h 25, est poussé, **ni construit ni publié** : voir « Lot 6 » en fin de fichier.
 > - **[EN LIGNE depuis le 23/12 au soir, voir ci-dessus]** 13 substances (pilotes, lots 1 et 2) : construites et
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
-> - **Publication suivante, 55 substances** (lots 3 à 9) : validées et poussées,
+> - **Publication suivante, 65 substances** (lots 3 à 10) : validées et poussées,
 >   **ni construites ni publiées**. À faire après la première, avec l'accord de
 >   Yannick : `git pull` puis `build_site.py --sans-fiches` sur le VPS (52 min mesurées).
 > - **File d'attente** : (1) FAIT le 24/12 : vérifier en ligne les 14 pages, `sitemap.xml` et
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
->   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 55
->   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 45 à faire et 1 à trancher (chlore),
+>   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 65
+>   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 35 à faire, dont 10 en cours (lot 11), et 1 à trancher (chlore),
 >   4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
 >   grouper car elles forcent un refigeage ; PDF Anses 2021-SA-0020-a (terbuméton
@@ -4947,7 +4947,7 @@ Décisions à prendre par Yannick :
   américaine sur le tétrachloroéthylène en réexamen (fin 2026) ;
 - dates à revoir : nicosulfuron 31/03/2027, terbuthylazine 31/05/2027, dimétachlore 31/03/2029.
 
-### Lot 10 — 24 décembre 2026, EN BROUILLON, à relire par Yannick
+### Lot 10 — 24 décembre 2026, VALIDÉ par Yannick le jour même, ni construit ni publié
 
 Dossier `2026-12-24-1` : biphényle, cadmium, calcium, chloridazone, diméthénamide ESA, hexazinone,
 hydroxyterbuthylazine, magnésium, nitrites, potassium. Rien de construit ni publié.
@@ -4969,7 +4969,7 @@ bulletins déclare une limite, l'encadré compte les mesures JUGÉES (4 543 sur 
 - potassium : la ligne du référentiel dit « abrogé » sans dire que les 12 mg/L ont couru jusqu'au 24/12/2003 ;
 - `nitrates.json` : une citation de l'OMS porte un CAS erroné (14797-68-0), sans effet à l'écran.
 
-**Dossiers longs (4), proposition faite à Yannick le 24/12, pas de réponse encore** : refaire chlorothalonil
+**Dossiers longs (4), accord de Yannick le 24/12, en cours, R471811 d'abord comme modèle** : refaire chlorothalonil
 R471811, ESA métolachlore, ESA métazachlore et CGA 369873 au format des autres pages, avec une partie
 « Ce qui a bougé » calculée par requête. Leur prose est figée sur l'ancien corpus (R471811 : 268 bascules
 dans le texte, 1 088 dans le tableau de la copie du 16 août). CGA 369873 : date du 15/03/2019 et avis
