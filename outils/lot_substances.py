@@ -130,7 +130,7 @@ def preparer(n, noms):
             sys.exit(f"hors de la liste : {', '.join(inconnus)}")
         choix = [par[x.lower()] for x in noms]
         for r in choix:
-            if r["etat"] in ("faite", "dossier long", "en cours"):
+            if r["etat"] in ("faite", "en cours"):   # un « dossier long » se refait si on le nomme
                 sys.exit(f'{r["substance"]} : {r["etat"]}')
     else:
         # Au plus deux métabolites par lot : le grand public cherche d'abord les autres.

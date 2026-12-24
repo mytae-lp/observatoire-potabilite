@@ -3228,7 +3228,7 @@ def page_substances(con, version, repertoire, dossiers):
   <div class="repertoire">{''.join(blocs)}</div>"""
 
 
-def page_reclassements(con, version, substances):
+def page_reclassements(con, version, substances, enrichies=()):
     """
     L'index des dossiers de substance — les valeurs qui ont bougé.
 
@@ -3273,7 +3273,7 @@ def page_reclassements(con, version, substances):
         date = h(BF._date_fr(s[4])) if s and s[4] else "sans date au référentiel"
         naturelles.add(c["nature"])
         nature = h(DP.NATURE_EN_CLAIR.get(c["nature"], "—"))
-        marque = ('<span class="pill">à relire</span>' if origine == "propose" else "")
+        marque = ('<span class="pill">à relire</span>' if origine == "propose" and slug not in enrichies else "")
         drapeau = ('<span class="pill">à vérifier</span>'
                    if s and (s[7] or "") != "verifie" else "")
         lignes.append(
@@ -4195,7 +4195,7 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
         enrichies = FS.pages(con, version, rep, h, DEPTS_PUBLIES, slugs_substances)
         print(f"  {len(enrichies)} page(s) de substance enrichie(s)")
         for f in rep:
-            if f["slug"] in dossiers:
+            if f["slug"] in dossiers and f["slug"] not in enrichies:
                 continue                     # le dossier long l'emporte
             if f["slug"] in enrichies:
                 ecrire(os.path.join(public, "substance", f'{f["slug"]}.html'),
@@ -4259,7 +4259,7 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
 
         ecrire(os.path.join(public, "reclassements.html"), page(
             "Les valeurs qui ont bougé",
-            page_reclassements(con, version, substances), "reclassements.html",
+            page_reclassements(con, version, substances, enrichies), "reclassements.html",
             "Ce que chaque substance démontre du déplacement des seuils : une "
             "page par molécule, avec sa date de reclassement.",
             version, calcule_le,

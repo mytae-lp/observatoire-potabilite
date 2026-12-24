@@ -4974,3 +4974,14 @@ R471811, ESA métolachlore, ESA métazachlore et CGA 369873 au format des autres
 « Ce qui a bougé » calculée par requête. Leur prose est figée sur l'ancien corpus (R471811 : 268 bascules
 dans le texte, 1 088 dans le tableau de la copie du 16 août). CGA 369873 : date du 15/03/2019 et avis
 2019-SA-0228 à relire, difficiles à concilier.
+
+### Dossiers longs refaits — 24 décembre 2026, modèle R471811 EN BROUILLON
+
+`referentiel/substances/chlorothalonil-r471811.json` (dossier `2026-12-24-3`), à relire par Yannick avant les trois autres.
+- Champ `"bouge": true` : `fiche_substance._bouge` calcule la partie « Ce qui a bougé » à chaque construction ;
+  `note_bouge` ajoute une phrase. Une fiche sans ce champ n'est pas touchée.
+- Dès que la fiche n'est plus en brouillon, elle remplace l'ancien dossier long (`build_site.py`). D'ici là, l'ancienne page reste.
+- Total des pesticides : compte minimal, les analyses où la substance dépasse à elle seule le total déclaré.
+- Ouvert : l'avis de l'Anses est daté du 29/04/2024 mais publié le 22/05/2024 (ARS BFC), et le référentiel retient la première date ;
+  avis 2021-SA-0020-a non lu.
+- Lot 11 : retiré des hydrogénocarbonates, un fait sur les eaux conditionnées qui « facilitent la digestion » (§2.2).

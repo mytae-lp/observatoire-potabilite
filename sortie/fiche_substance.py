@@ -58,6 +58,7 @@ CSS = """<style>
 .fs .auj{background:var(--eau-bg);border-radius:var(--r-md);padding:var(--e-4) var(--e-5)} .fs .auj b{display:block}
 .fs .somm{display:flex;flex-wrap:wrap;gap:var(--e-2);max-width:none;margin:0} .fs .somm a{border:1px solid var(--line);background:var(--card);border-radius:var(--r-pastille);padding:var(--e-2) var(--e-4);font-size:var(--t-sm);text-decoration:none}
 .fs section{scroll-margin-top:90px}
+.fs #bouge h3{margin:var(--e-5) 0 var(--e-2)}
 .fs td.n,.fs th.n{text-align:right;font-variant-numeric:tabular-nums}
 .fs ol.src{padding-left:var(--e-5);font-size:var(--t-sm)} .fs ol.src li{margin-bottom:var(--e-3);overflow-wrap:anywhere}
 .fs blockquote{margin:var(--e-1) 0 0;color:var(--ink-soft);font-style:italic}
@@ -141,6 +142,8 @@ def pages(con, version, rep, h, depts=None, slugs=(), fiches=None):
         com = q("SELECT commune, code_insee, a.dept, date_prelevement, resultat_num, depasse_applicable DEPUIS "
                 "AND est_quantifie QUALIFY ROW_NUMBER() OVER (PARTITION BY code_insee ORDER BY date_prelevement DESC, "
                 "code_prelevement) = 1 ORDER BY date_prelevement DESC, code_insee LIMIT 15", lib)
+        if m.get("bouge") and f["date_applicabilite"] and f["seuil_2016"] is not None:
+            f["bouge"] = _bouge(q, f, lib)
         chemin = f'substance/{f["slug"]}.html'
         titre, desc, chapo = textes(f, m)
         fil = [("Accueil", "index.html"), ("Substances", "substances.html"), (m["nom"], None)]
@@ -239,6 +242,84 @@ def _quand(d):
     return f"{BF.MOIS[int(m) - 1]} {a}" if len(m) == 2 else BF._date_fr(d)
 
 
+def _bouge(q, f, lib):
+    """Les chiffres du déplacement d'un seuil, refaits à chaque construction :
+    une prose qui les porterait serait périmée au premier rafraîchissement."""
+    avant = f"a.date_prelevement < DATE '{str(f['date_applicabilite'])[:10]}'"
+    entre = f"v.est_quantifie AND v.resultat_num > {f['seuil_2016']} AND v.resultat_num <= {f['seuil_2026']}"
+    b = q(f"SELECT COUNT(*) FILTER (WHERE {avant}) mesures_avant, COUNT(*) FILTER (WHERE {entre}) n, "
+          f"COUNT(DISTINCT code_insee) FILTER (WHERE {entre}) communes, COUNT(*) FILTER (WHERE {entre} AND {avant}) n_avant, "
+          f"COUNT(*) FILTER (WHERE {entre} AND NOT {avant}) n_apres, "
+          f"COUNT(*) FILTER (WHERE v.est_quantifie AND v.resultat_num > {f['seuil_2026']}) au_dessus, "
+          # Le total déclaré est plus petit que cette seule substance : il ne la compte donc
+          # pas, c'est de l'arithmétique et non une supposition. Compte minimal, dit comme tel.
+          f"COUNT(*) FILTER (WHERE hors1) n_hors, COUNT(*) FILTER (WHERE hors1 AND a.somme_pesticides_declaree <= {TOTAL_PESTICIDES} "
+          f"AND a.somme_pesticides_declaree + v.resultat_num > {TOTAL_PESTICIDES}) n_total DEPUIS"
+          .replace("hors1", f"{_HORS} AND NOT {avant}"), lib)[0]
+    b["cas"] = [c for cote, sens in ((avant, "DESC"), (f"NOT {avant}", "ASC")) for c in
+                q("SELECT commune, code_insee, date_prelevement, resultat_num, seuil_applicable, depasse_applicable DEPUIS "
+                  f"AND v.est_quantifie AND v.resultat_num > {f['seuil_2016']} AND {cote} "
+                  f"ORDER BY date_prelevement {sens}, code_prelevement LIMIT 4", lib)]
+    b["cas"].sort(key=lambda c: c["date_prelevement"])
+    # La même installation, presque la même mesure, de part et d'autre de la date.
+    jour = str(f["date_applicabilite"])[:10]
+    b["paire"] = q("WITH t AS (SELECT code_installation_amont ins, nom_installation_amont nom, commune, code_insee, "
+                   f"date_prelevement j, resultat_num x DEPUIS AND {entre} AND code_installation_amont IS NOT NULL) "
+                   "SELECT a.nom, a.commune, a.code_insee, a.j ja, a.x xa, b.j jb, b.x xb FROM t a JOIN t b "
+                   f"ON a.ins = b.ins AND a.code_insee = b.code_insee AND a.j < DATE '{jour}' AND b.j >= DATE '{jour}' "
+                   "AND abs(a.x - b.x) <= 0.05 * a.x ORDER BY b.j - a.j, abs(a.x - b.x), a.ins, a.j LIMIT 1", lib)
+    return b
+
+
+# Limite de qualité du « total pesticides », µg/L (arrêté du 11 janvier 2007, annexe I).
+TOTAL_PESTICIDES = 0.5
+_HORS = "v.est_quantifie AND a.somme_pesticides_declaree IS NOT NULL AND v.resultat_num > a.somme_pesticides_declaree + 0.006"
+
+
+def _section_bouge(f, m, h, lien):
+    b, u, jour = f["bouge"], h(f["unite"]), BF._date_fr(f["date_applicabilite"])
+    v0, v1 = BF._nb(f["seuil_2016"]), BF._nb(f["seuil_2026"])
+    s = lambda n: "s" if n > 1 else ""
+    o = [f'<section id="bouge"><h2>Ce qui a bougé le {jour}</h2>'
+         f'<p><b>Ce n\'est pas l\'eau qui a changé ce jour-là, c\'est la valeur à laquelle on la compare.</b> '
+         f'Elle est passée de {v0} à {v1} {u}. Une même mesure peut donc recevoir deux jugements, selon le jour du prélèvement.</p>'
+         + (f'<p>{h(m["note_bouge"])}</p>' if m.get("note_bouge") else '') +
+         f'<div class="grille"><div class="bloc"><p class="grand">{_n(b["n"])} mesures</p><p>entre {v0} et {v1} {u}, dans '
+         f'{_n(b["communes"])} communes : au-dessus de l\'ancienne valeur, pas de la nouvelle.</p></div>']
+    if b["mesures_avant"]:
+        o.append(f'<div class="bloc"><p class="grand">{_n(b["n_avant"])} avant</p><p>prélevée{s(b["n_avant"])} avant cette date, '
+                 f'donc en dépassement ce jour-là.</p></div>'
+                 f'<div class="bloc"><p class="grand">{_n(b["n_apres"])} après</p><p>prélevée{s(b["n_apres"])} depuis, '
+                 'donc sans dépassement. Avec l\'ancienne valeur, il y en aurait eu un.</p></div>')
+    o.append(f'<div class="bloc"><p class="grand">{_n(b["au_dessus"])} mesure{s(b["au_dessus"])}</p><p>au-dessus de la nouvelle valeur aussi, '
+             'avant comme après cette date.</p></div></div>')
+    if not b["mesures_avant"]:
+        o.append(f'<p>Aucune de nos mesures n\'est antérieure au {jour} : la comparaison avec l\'ancienne valeur est '
+                 'un calcul, aucune commune n\'a vu son résultat changer de jugement.</p>')
+    if b["paire"]:
+        c = b["paire"][0]
+        o.append(f'<h3>Même installation, deux jugements</h3><p>À {lien("commune/" + c["code_insee"] + ".html", c["commune"].title())}, '
+                 f'l\'eau de l\'installation « {h(c["nom"] or "sans nom")} » contenait {BF._nb(c["xa"])} {u} le {BF._date_fr(c["ja"])} : dépassement. '
+                 f'Le {BF._date_fr(c["jb"])}, elle en contenait {BF._nb(c["xb"])} : pas de dépassement.</p>')
+    if b["cas"] and b["mesures_avant"]:
+        o.append('<h3>Autour de la date</h3><p>Les mesures au-dessus de l\'ancienne valeur les plus proches du changement, '
+                 'des deux côtés.</p><div class="tableau"><div class="tableau-defile"><table><thead><tr><th>Commune</th><th>Prélèvement</th>'
+                 f'<th class="n">Mesure <span class="u">({u})</span></th><th class="n">Valeur ce jour-là</th><th>Jugement</th></tr></thead><tbody>')
+        for c in b["cas"]:
+            j = '<span class="etat etat--depassement">dépassement</span>' if c["depasse_applicable"] else "pas de dépassement"
+            o.append(f'<tr><td>{lien("commune/" + c["code_insee"] + ".html", c["commune"].title())}</td><td>{BF._date_fr(c["date_prelevement"])}</td>'
+                     f'<td class="n">{BF._nb(c["resultat_num"])}</td><td class="n">{BF._nb(c["seuil_applicable"])}</td><td>{j}</td></tr>')
+        o.append('</tbody></table></div></div>')
+    if f["nature"] == "vigilance":
+        o.append(f'<h3>Le total des pesticides aussi</h3><p>Un métabolite classé « non pertinent » sort aussi du total des pesticides, '
+                 f'qui garde une vraie limite : {BF._nb(TOTAL_PESTICIDES)} µg/L.'
+                 + (f' Depuis le {jour}, dans {_n(b["n_hors"])} analyse{s(b["n_hors"])}, {h(m["le"])} dépasse à {"elle" if m["le"].startswith("la ") else "lui"} seul le total '
+                    f'déclaré : ce total ne le compte donc pas. Pour {_n(b["n_total"])} d\'entre elles, le total respecte la limite, '
+                    'et la dépasserait en le comptant. Ce sont des nombres minimaux : dans les autres analyses, le total ne permet pas de trancher.'
+                    if b["n_hors"] and b["n_total"] else "") + '</p>')
+    return "".join(o) + '</section>'
+
+
 def _seuils(f, h):
     b = []
     n = DP.NATURE_EN_CLAIR.get(f["nature"], "")
@@ -295,7 +376,7 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
     lien = lambda u, t: f'<a href="{(prefixe if existe(u) else vitrine) + u}">{h(t)}</a>'
 
     mot = {"reference": "référence", "vigilance": "valeur"}.get(f["nature"], "limite")
-    somm = [("bref", "En bref"), ("usages", "Usages"), ("droit", "Statut légal"), ("molecule", m.get("onglet_molecule") or ("Molécule" if f["famille"] != "metal" else "Élément")),
+    somm = [("bref", "En bref"), *([("bouge", "Ce qui a bougé")] if f.get("bouge") else []), ("usages", "Usages"), ("droit", "Statut légal"), ("molecule", m.get("onglet_molecule") or ("Molécule" if f["famille"] != "metal" else "Élément")),
             ("nature", "Dans la nature"), ("sante", "Santé"), ("limite", mot.capitalize()), ("carte", "Carte"),
             ("communes", "Communes"), ("sources", "Sources")]
     vides = {"usages": "usage", "droit": "statut", "nature": "nature", "sante": "sante"}
@@ -309,6 +390,8 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
       f'<div class="bloc"><p class="grand">{_n(f["communes_quantifiee"])} communes</p><p>où la mesure en a trouvé au moins une fois, sur {_n(f["communes"])} où on en a cherché.</p></div>'
       f'<div class="bloc"><p class="grand">{_pct(f["quantifiees"], f["mesures"])} des mesures</p><p>en ont trouvé : {_n(f["quantifiees"])} sur {_n(f["mesures"])}, de {str(f["premiere"])[:4]} à {str(f["derniere"])[:4]}.</p></div>')
     a('</div></section>')
+    if f.get("bouge"):
+        a(_section_bouge(f, m, h, lien))
 
     def cartes(rub, ancre, titre, intro=""):
         if not R.get(rub):
