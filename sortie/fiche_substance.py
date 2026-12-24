@@ -14,6 +14,7 @@ communes sont données par date de prélèvement, jamais par valeur.
 import json
 import math
 import os
+import re
 import sys
 import tempfile
 
@@ -57,7 +58,8 @@ CSS = """<style>
 .fs .suite{margin-top:var(--e-5)} .fs .suite .frise{margin-top:var(--e-4)}
 .fs .auj{background:var(--eau-bg);border-radius:var(--r-md);padding:var(--e-4) var(--e-5)} .fs .auj b{display:block}
 .fs .somm{display:flex;flex-wrap:wrap;gap:var(--e-2);max-width:none;margin:0} .fs .somm a{border:1px solid var(--line);background:var(--card);border-radius:var(--r-pastille);padding:var(--e-2) var(--e-4);font-size:var(--t-sm);text-decoration:none}
-h1,.fs h2,.fs h3{overflow-wrap:anywhere}
+h1,.fs h2,.fs h3{hyphens:none}
+@media(max-width:600px){.accroche h1{max-width:100%} h1,.fs h2,.fs h3{hyphens:manual;overflow-wrap:break-word}}
 .fs section{scroll-margin-top:90px}
 .fs #bouge h3{margin:var(--e-5) 0 var(--e-2)}
 .fs td.n,.fs th.n{text-align:right;font-variant-numeric:tabular-nums}
@@ -158,6 +160,8 @@ def pages(con, version, rep, h, depts=None, slugs=(), fiches=None):
                   voisines=[(s, n) for s, n in m.get("voisines", []) if s in slugs]),
             "substances.html", desc, version, m["mis_a_jour"], prefixe="../", formule=False,
             cle_bandeau="", sous_titre=h(chapo), fil=fil, seo=seo)
+        # Un mot de plus de 20 lettres se coupe au bon endroit, sur téléphone seulement (cf. CSS).
+        html = re.sub(r"(?<=<h[12]>)[^<]+", lambda t: re.sub(r"\w{21,}", lambda w: re.sub(r"(?<=\w)(?=m[ée]thane)", "&shy;", w[0]), t[0]), html)
         for defaut in RF.controler(html, chemin):
             print(f"  RÉFÉRENCEMENT {chemin} : {defaut}")
         for l in m["libelles"]:
@@ -169,6 +173,12 @@ def pages(con, version, rep, h, depts=None, slugs=(), fiches=None):
 
 def _n(x):
     return f"{x:,}".replace(",", "\u202f")
+
+
+def _periode(f, de, a):
+    """« entre 2016 et 2026 », ou « en 2026 » quand tout tient dans une année."""
+    x, y = str(f["premiere"])[:4], str(f["derniere"])[:4]
+    return f"en {x}" if x == y else f"{de} {x} {a} {y}"
 
 
 def _pct(a, b):
@@ -356,9 +366,9 @@ def textes(f, m):
     q, n = _n(f["communes_quantifiee"]), _n(f["communes"])
     titre = m.get("titre") or f'{m["nom"]} dans l\'eau du robinet : limite, carte, communes'
     desc = (f'{m.get("accroche") or "Usages, statut légal, limite"} : l\'essentiel sur {m["le"]}. '
-            f'On en trouve dans {q} communes sur {n} contrôlées ({ans}). Carte.')
+            f'On en trouve dans {q} communes sur {n} contrôlées ({ans if ans[:4] != ans[5:] else ans[:4]}). Carte.')
     chapo = (f'On a trouvé {m["du"]} dans l\'eau du robinet de {q} communes, sur {n} où la recherche '
-             f'a été faite entre {ans[:4]} et {ans[5:]}.')
+             f'a été faite {_periode(f, "entre", "et")}.')
     return titre, desc, chapo
 
 
@@ -389,7 +399,7 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
         a('<p class="auj"><b>Aujourd\'hui</b> ' + "<br>".join(_fait(x, src, h) for x in R["aujourdhui"]) + '</p>')
     a('<div class="grille">'
       f'<div class="bloc"><p class="grand">{_n(f["communes_quantifiee"])} communes</p><p>où la mesure en a trouvé au moins une fois, sur {_n(f["communes"])} où on en a cherché.</p></div>'
-      f'<div class="bloc"><p class="grand">{_pct(f["quantifiees"], f["mesures"])} des mesures</p><p>en ont trouvé : {_n(f["quantifiees"])} sur {_n(f["mesures"])}, de {str(f["premiere"])[:4]} à {str(f["derniere"])[:4]}.</p></div>')
+      f'<div class="bloc"><p class="grand">{_pct(f["quantifiees"], f["mesures"])} des mesures</p><p>en ont trouvé : {_n(f["quantifiees"])} sur {_n(f["mesures"])}, {_periode(f, "de", "à")}.</p></div>')
     a('</div></section>')
     if f.get("bouge"):
         a(_section_bouge(f, m, h, lien))
