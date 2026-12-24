@@ -52,6 +52,7 @@
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
+> - **LOT 12 EN BROUILLON (24/12 au soir)** : dix pages à lire par Yannick, détail en fin de fichier. Rien de construit ni publié.
 > - **FAIT le 24/12 : les 92 substances validées sont en ligne** (lots 1 à 11 et quatre pages longues).
 >   Règles recontrôlées le 24/12 par recherche web, rien ne contredit les pages : cadmium (60 mg au 01/01/2027, 40 et 20
 >   seulement annoncés), PFHxS aux États-Unis (toujours une proposition), chrome VI et PFAS (avis final du 19/11/2026,
@@ -60,7 +61,7 @@
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
 >   `yannick-mytae.fr`, rubrique Sitemaps ; (3) FAIT le 24/12 : publier les 79
->   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 25 à faire et 1 à trancher (chlore),
+>   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : après le lot 12, 15 à faire et 1 à trancher (chlore),
 >   4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
 >   grouper car elles forcent un refigeage ; PDF Anses 2021-SA-0020-a (terbuméton
@@ -5013,3 +5014,24 @@ sont VALIDÉES. Avec elles, la publication fait 79 pages.
 - un avis de l'Anses du 30/01/2026 porterait sur le diméthachlore et son OXA : non lu, à voir pour ces deux pages ;
 - CGA 354742 (page validée) : le fait danois disait seulement que la substance figure dans la liste de contrôle ;
   corrigé le 24/12, la liste la range parmi les « pertinents ».
+
+### Lot 12 — 24 décembre 2026, EN BROUILLON, à lire par Yannick
+
+Dossier `2026-12-24-5` : PFBA, PFHxA, PFBS, PFHpA, acides trichloroacétique et bromoacétique, cyanures totaux,
+mercure, fluoranthène, naphtalène. Relu fait par fait. Mesuré : 1 854 000 tokens d'agents (relecture non comprise).
+
+Référentiel, lignes à corriger avec la prochaine modification des seuils (un refigeage complet, décision de Yannick),
+aucun verdict n'en dépend :
+- 1546 acide trichloroacétique : `cancerogenicite_circ` dit « groupe 3 », le CIRC l'a classé 2B (vol. 106, 2014) ;
+- 5427 acide bromoacétique : case CIRC vide, « non évalué » (Santé Canada, janvier 2026) ;
+- 1191 fluoranthène : « hors des sommes réglementaires » est vrai au robinet, faux en eau brute, où il compte dans
+  la somme de six HAP à 1 µg/L (arrêté du 11/01/2007, annexe II).
+
+À reprendre :
+- PFBS : date d'inscription sur la liste candidate (16/01/2020) lue chez TÜV Rheinland, seul fait `a_verifier` du lot ;
+- PFAS : le projet d'interdiction européen est désormais sourcé par l'UBA (page du 14/12/2026). La page PFPeA,
+  déjà publiée, cite encore le cabinet d'avocats : à aligner ;
+- PFHxA : classement européen au stade de l'avis du comité en mars 2026, à recontrôler ;
+- PFBS aux États-Unis : retrait de l'indice proposé le 20/05/2026, pas de règle finale trouvée ;
+- non lus (anti-robot ou introuvables) : avis Anses de 2017 sur les PFAS, du 22/11/2023 sur les acides haloacétiques,
+  avis Afssa de 2005 sur les HAP.

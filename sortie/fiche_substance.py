@@ -431,7 +431,7 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
         a(frise([x for x in R["statut"] if not x.get("secondaire")]))
         reste = [x for x in R["statut"] if x.get("secondaire")]
         if reste:
-            a(f'<details class="suite"><summary>L\'historique détaillé ({len(reste)} autres dates)</summary>{frise(reste)}</details>')
+            a(f'<details class="suite"><summary>L\'historique détaillé ({len(reste)} autre{"s" if len(reste) > 1 else ""} date{"s" if len(reste) > 1 else ""})</summary>{frise(reste)}</details>')
         a('</section>')
 
     a(f'<section id="molecule"><h2>{h(m["titre_molecule"]) if m.get("titre_molecule") else "La molécule : formule, masse, solubilité" if f["famille"] != "metal" else "L’élément chimique"}</h2><dl class="mol">')
