@@ -1,49 +1,57 @@
 # Reprise — état au 8 août 2026
 
-> **23 décembre 2026, 13 h — PUBLICATION D'ENSEMBLE, ÉTAT ACTUEL (à lire en premier).**
-> Accord de Yannick donné pour une seule publication : rafraîchissement des 96
-> départements, dossier 04, cartes 04/07, 13 substances enrichies, redirection
-> du fil d'Ariane.
-> - **Construit et contrôlé** sur le VPS (`site/public`, 12 h 34) : 108 528 fiches
->   refaites le 22/12, 200 675 en place, 0 commune documentée sans page ;
->   372 807 liens vérifiés sur 960 pages, morts seulement ceux du fil d'Ariane
->   des anciens bulletins, que `.htaccess` redirige (032b7f0). 94 exports : la
->   Corse n'en a pas, aucune commune documentée.
-> - **Le serveur enchaîne seul** : `~/enchainer_publication.sh` attend
->   `tests/test_sorties.py` et la simulation (`~/ctrl_tests.log`,
->   `~/ctrl_simu.log`), publie si les deux rendent 0, **sinon s'arrête sans rien
->   envoyer**. Journaux : `data/journal/enchainement-publication-2026-12-23.log`
->   puis `data/journal/publication-site-*.log`.
-> - **Si « ARRÊT »** : lire l'échec. Le contrôle n° 6 (prescription) est connu
->   défaillant depuis le 18 août (il signale des textes cités) ; si c'est le seul,
->   le dire à Yannick puis lancer `~/publier_avec_reprise.sh site`.
-> - **Si « PUBLICATION code=0 »** : vérifier en ligne `dossier-liste-change.html`,
->   `dossiers.html`, les 14 pages de substance, `sitemap.xml`, `robots.txt`, et que
->   `/26362.html` renvoie vers `/commune/26362.html` ; l'annoncer à Yannick (il
->   attend le sitemap pour la Search Console) ; supprimer sur le VPS `~/banc04`,
->   `~/ctrl04.py`, `~/ctrl_*.log`, `~/enchainer_publication.sh`.
-> - **Ne pas faire de `git pull` ni de construction sur le VPS avant la fin de
->   l'envoi** : la branche contient les 15 substances de la publication suivante.
-> - **Outil neuf** : `build_site.py --fiches-depuis AAAA-MM-JJ --fils 4`
->   (108 528 fiches en 2 h 15 au lieu de 9 h et plus), script
+> **24 décembre 2026, 10 h — PUBLICATION D'ENSEMBLE TERMINÉE, ÉTAT ACTUEL (à lire en premier).**
+> Tout est en ligne : rafraîchissement des 96 départements, dossier 04, cartes
+> 04/07, 13 substances enrichies, sitemap, robots, redirection du fil d'Ariane.
+> - **Envoi** : le 23/12 de 17 h 23 à 22 h, 110 271 fichiers, 278 min dont ~35 de
+>   calcul d'empreintes (36,6 Go), première tentative.
+> - **Vérifié en ligne le 24/12** : 1 846 pages comparées octet par octet au
+>   construit (racine, 96 départements, les 1 532 substances, 200 fiches tirées
+>   au sort), toutes en 200 et identiques, sauf `contact.php`, qui s'exécute.
+>   Les 100 exports ont la taille du construit (lu par FTP). Sitemap : 35 128 adresses, toutes présentes au construit. `/26362.html` → 301.
+>   L'hébergeur répond **429** au-delà d'un certain débit web : contrôler lentement.
+> - **Contrôles corrigés le 24/12** (`tests/test_sorties.py`, la publication du 23
+>   était passée par un contrôle découpé à la main). Fiches lues une seule fois,
+>   en parallèle (`--fils`, 4 au plus par défaut) : en série il dépassait 5 h.
+>   N° 5 : ne compte plus que ce qui CHARGE (ni lien cliquable ni canonique), mais
+>   regarde aussi `srcset`, formulaires et CSS. N° 6 : reconnaît la conclusion
+>   ARS coupée par « … », les noms de la base **à la casse près**, et la phrase
+>   relue sur les repères « nourrissons », recopiée mot pour mot — si elle change
+>   dans `build_fiche.py`, elle est de nouveau signalée. `tests/test_controles.py`
+>   prouve que chaque cas voisin reste bloqué. Passage complet sur le VPS le 24/12
+>   (46 min, 200 675 fiches) : 0 prescription, 0 comparaison anonyme, et **un vrai
+>   défaut**, ci-dessous.
+> - **GoatCounter non déclaré** : sur toutes les pages depuis le 21/09 (32b0cc6),
+>   alors que les mentions légales disaient « aucun service tiers ». L'ancien n° 5
+>   ne le voyait pas (adresse en `//`). Décision de Yannick le 24/12 : **garder et
+>   déclarer**. Textes corrigés (mentions légales, carte, contact) ; le n° 5 n'admet
+>   que cette balise exacte, et seulement si la mention est là. **PAS ENCORE EN
+>   LIGNE** : relecture de Yannick, puis `build_site.py --sans-fiches` et publication,
+>   avec les 55 substances. À revoir par lui : base légale et représentant art. 27.
+> - **DISQUE DU VPS** : plein le 24/12 au matin, 134 Go libres à 9 h 48. Le projet
+>   n'en occupe que ~65 : **regarder `df -h /` avant toute construction ou ingestion.**
+> - **Ensuite** : 55 substances des lots 3 à 9 (accord
+>   de Yannick à demander, puis `git pull` et `build_site.py --sans-fiches`) ;
+>   article de blog du 04 (notes privées, `data/etudes/dossier_04/`) ; rédaction
+>   des nouveaux points complets (essai de 3) ; dossiers 08, 02, 05, 07 (à
+>   recadrer), 03, 06.
+> - Outil : `build_site.py --fiches-depuis AAAA-MM-JJ --fils 4` et
 >   `~/construire_apres_rafraichissement.sh AAAA-MM-JJ`, qui ne publie pas.
-> - **Ensuite** : article de blog du 04 (notes privées, `data/etudes/dossier_04/`),
->   puis dossiers 08, 02, 05, 07 (à recadrer), 03, 06.
 
 > **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL (mis à jour dans la soirée, lot 9 validé).** 68 substances
 > validées par Yannick sur 118, aucun brouillon en attente. Le lot 6 (10 substances),
 > validé à 14 h 25, est poussé, **ni construit ni publié** : voir « Lot 6 » en fin de fichier.
-> - **Publication en cours, 13 substances** (pilotes, lots 1 et 2) : construites et
+> - **[EN LIGNE depuis le 23/12 au soir, voir ci-dessus]** 13 substances (pilotes, lots 1 et 2) : construites et
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
 > - **Publication suivante, 55 substances** (lots 3 à 9) : validées et poussées,
 >   **ni construites ni publiées**. À faire après la première, avec l'accord de
 >   Yannick : `git pull` puis `build_site.py --sans-fiches` sur le VPS (52 min mesurées).
-> - **File d'attente** : (1) vérifier en ligne les 14 pages, `sitemap.xml` et
+> - **File d'attente** : (1) FAIT le 24/12 : vérifier en ligne les 14 pages, `sitemap.xml` et
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
->   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 15
+>   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 55
 >   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 45 à faire et 1 à trancher (chlore),
 >   4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à

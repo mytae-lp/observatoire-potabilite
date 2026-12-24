@@ -276,6 +276,10 @@ THEME_AVANT_RENDU = (
 # (site distinct dans le même compte, jamais le même code : mélanger les deux
 # mélangerait les statistiques de deux sites différents). `async`, en fin de
 # page : la seule contrainte de blocage du rendu est THEME_AVANT_RENDU.
+#
+# C'EST UN SERVICE TIERS, donc il se DÉCLARE : `mentions-legales-corps.html` dit
+# ce qu'il reçoit. `tests/test_sorties.py` (n° 5) n'admet que cette balise-ci,
+# mot pour mot, et seulement si la mention est là. Changer l'un oblige à l'autre.
 GOATCOUNTER = (
     '<script data-goatcounter="https://mytae-eau.goatcounter.com/count" '
     'async src="//gc.zgo.at/count.js"></script>')
@@ -990,9 +994,9 @@ def carte_svg(lignes, largeur=920, depts=None, lien_dept=None, prefixe="",
               focus=None, relier=None, rayon=5.5):
     """Fond départemental + un point par commune, en SVG produit ici même.
 
-    Aucun serveur de tuiles n'est appelé : le visiteur ne laisse donc aucune
-    trace chez un tiers en consultant la carte, et il n'y a pas de bannière de
-    consentement à lui imposer.
+    Aucun serveur de tuiles n'est appelé : la carte elle-même ne laisse donc
+    aucune trace chez un tiers. (La mesure d'audience, elle, est sur toutes les
+    pages : voir GOATCOUNTER.)
 
     `depts` restreint le fond ET le cadrage à ces départements — c'est le zoom.
     Il n'y a pas d'autre zoom : le cadrage se calcule sur ce qu'on dessine, donc
@@ -2464,8 +2468,9 @@ def page_carte(lignes, version, calcule_le, comptes):
       départements par nombre d'analyses se lirait comme un palmarès, alors qu'il ne
       décrit que l'ordre dans lequel la collecte a eu lieu.</div>
     <div class="rappel">Le fond de carte est produit à la construction du site et
-      incorporé à la page : aucune requête n'est adressée à un serveur de tuiles, donc
-      aucune adresse IP de visiteur n'est transmise à un tiers. Les départements et
+      incorporé à la page : aucune requête n'est adressée à un serveur de tuiles, et
+      afficher la carte ne transmet rien à un tiers. La mesure d'audience du site est
+      décrite dans <a href="mentions-legales.html">les mentions légales</a>. Les départements et
       collectivités d'outre-mer ne figurent pas encore sur ce fond.</div>
     <div class="rappel"><b>L'outre-mer est le prochain chantier, et il est annoncé
       comme un chantier, pas comme une file d'attente.</b> Deux choses lui manquent, et
@@ -3962,8 +3967,8 @@ def construire(destination=None, db=DB_PATH, depts=None, communes=None,
             lire("contact-corps.html"),
             "contact.html",
             "Signaler une erreur, verser une source primaire, demander la "
-            "collecte d'un département. Formulaire sans captcha, sans service "
-            "tiers et sans cookie.", version, calcule_le,
+            "collecte d'un département. Formulaire sans captcha externe et "
+            "sans cookie.", version, calcule_le,
             formule=False, cle_bandeau="communes.html",
             og_titre="Écrire à l'Observatoire",
             sous_titre="Une erreur repérée, une source à verser, un département "

@@ -2,7 +2,12 @@
 """
 Contrôle des SORTIES publiées, sans réseau.
 
-    python3 tests/test_sorties.py
+    python3 tests/test_sorties.py [--fils N]
+
+Les fiches sont lues UNE fois, par plusieurs processus (contrôles 5, 6 et 8).
+En série, le contrôle a dépassé cinq heures le 23 décembre 2026 sur 200 675
+fiches ; il n'a jamais été question d'en lire moins. Ses propres règles sont
+vérifiées par `tests/test_controles.py`.
 
 Les deux autres suites vérifient le moteur ; celle-ci vérifie ce qui sort. Un
 verdict juste en base et faux à l'écran reste un verdict faux, et c'est ce
@@ -14,7 +19,8 @@ Ce qu'elle contrôle
   2. chaque compteur de bulletin est d'accord avec son propre détail ;
   3. toute commune couverte a sa page, et tout bulletin figé une commune ;
   4. aucun marqueur de gabarit n'est resté en place ;
-  5. la vitrine n'appelle aucune ressource distante ;
+  5. la vitrine ne CHARGE aucune ressource distante — un lien cliquable ou une
+     adresse canonique ne chargent rien ;
   6. **aucune prose générée ne prescrit quoi que ce soit** (CLAUDE.md §2.2) ;
   7. un indéterminé n'est jamais aussi un dépassement, et un paramètre déclaré
      hors de portée du laboratoire l'est réellement (chantier C4) ;
@@ -40,8 +46,10 @@ pas un garde-fou, ce serait une panne.
 
 Suppose que `site/public/` et la fiche autonome ont été construits.
 """
+import argparse
+import concurrent.futures
 import html
-import json
+import multiprocessing
 import os
 import re
 import sys
@@ -116,6 +124,26 @@ FAUX_NOMS_PROPRES = {
     "Moins", "Autant", "Depuis", "Après", "Avant", "Pendant", "Puis", "Ainsi",
 }
 
+# Phrases du projet relues à la main, qui emploient un terme interdit sans rien
+# prescrire. Celle-ci dit ce qu'un repère N'EST PAS. Elle est recopiée ici mot
+# pour mot, et c'est voulu : si `build_fiche.py` la modifie, elle n'est plus
+# reconnue, le contrôle la signale de nouveau et elle se relit. L'importer
+# reviendrait à dispenser d'examen tout ce qu'on y écrirait un jour.
+PHRASES_RELUES = [
+    "ce sont les repères que doit respecter une eau embouteillée pour porter "
+    "la mention",
+]
+
+# Le seul chargement distant admis, à la lettre près : la mesure d'audience. Elle
+# a tourné trois mois sur un site qui disait n'utiliser aucun service tiers,
+# parce que son adresse commence par `//` et que le contrôle cherchait `https`.
+# D'où la contrepartie, dans `main()` : les mentions légales doivent la nommer.
+AUDIENCE = ('<script data-goatcounter="https://mytae-eau.goatcounter.com/count" '
+            'async src="//gc.zgo.at/count.js">')
+
+# Un nom plus court que ceci pourrait se confondre avec un mot de la prose.
+LONGUEUR_NOM = 12
+
 ECHECS, ALERTES = [], []
 
 
@@ -130,6 +158,8 @@ def prescrit(texte):
     t = texte.lower()
     trouves = []
     for mot in PRESCRIPTIONS:
+        if mot not in t:        # le même résultat, sans la recherche
+            continue
         for m in re.finditer(r"(?<!\w)" + re.escape(mot), t):
             contexte = t[max(0, m.start() - 120):m.end() + 60]
             if not any(n in contexte for n in NEGATIONS):
@@ -184,6 +214,10 @@ def _textes_cites(bloc):
         concl = (d.get("official") or {}).get("concl")
         if concl and concl.strip() not in ("", "—"):
             cites.append(_aplati(concl))
+            # La fiche la montre aussi COUPÉE, en titre de la double lecture.
+            # La coupe est refaite par la fonction qui l'a produite : neuf
+            # fiches bloquées à tort le 23 décembre 2026.
+            cites.append(_aplati(BF._extrait(concl)))
     return cites
 
 
@@ -266,9 +300,14 @@ def _nomme_une_zone(phrase):
 def comparaison_anonyme(texte):
     """Renvoie les comparaisons de territoire qui ne nomment aucune zone."""
     trouves = []
+    tout = _sans_balises(texte).lower()
+    if not any(mot in tout for mot in COMPARAISONS_VAGUES):
+        return trouves
     for phrase in _phrases(texte):
         bas = phrase.lower()
         for mot in COMPARAISONS_VAGUES:
+            if mot not in bas:
+                continue
             for m in re.finditer(r"(?<!\w)" + re.escape(mot), bas):
                 fenetre = bas[max(0, m.start() - 12):m.end() + 12]
                 if any(i in fenetre for i in IDIOMES):
@@ -279,8 +318,92 @@ def comparaison_anonyme(texte):
     return trouves
 
 
-def prose_des_pages():
-    """(commune, champ, origine, texte) pour toute la prose des pages.
+def noms_de_la_source(con):
+    """
+    Les noms propres de la base qui contiennent un terme interdit.
+
+    « FILTRATION+CHARBON+ CHLORATION TAUTAVEL » est une installation. La
+    réglette d'identité est déjà écartée par `_valeurs_de_champ`, mais une
+    fiche nomme aussi les AUTRES points d'eau de la commune, que sa charge
+    utile ne porte pas.
+    """
+    noms = set()
+    for col in ("nom_installation_amont", "noms_reseaux",
+                "nom_distributeur", "nom_uge"):
+        for (v,) in con.execute(
+                f"SELECT DISTINCT CAST({col} AS VARCHAR) FROM prelevements "
+                f"WHERE {col} IS NOT NULL").fetchall():
+            n = re.sub(r"\s+", " ", v).strip()
+            if len(n) >= LONGUEUR_NOM and any(m in n.lower()
+                                              for m in PRESCRIPTIONS):
+                noms.add(n)
+    return sorted(noms, key=len, reverse=True)
+
+
+def _sans_noms(visible, noms):
+    """
+    Le texte sans les noms de la source, **à la casse près**.
+
+    La casse est la sûreté : la source écrit « STATION DE FILTRATION », notre
+    prose écrirait « station de filtration ». Comparer sans la casse
+    dispenserait d'examen une phrase de nous qui emploie les mêmes mots.
+    """
+    t = re.sub(r"\s+", " ", html.unescape(visible))
+    for n in noms:
+        t = t.replace(n, " ")
+    return t
+
+
+def chargements_distants(contenu):
+    """
+    Les balises qui font CHARGER quelque chose depuis un autre hôte.
+
+    `<a href>` attend un clic et `rel="canonical"` n'est lu que par les moteurs
+    de recherche : ni l'un ni l'autre n'émet de requête quand la page s'ouvre.
+    Les compter faisait échouer le contrôle sur nos propres sources (1 834
+    adresses le 23 décembre 2026) — et un contrôle toujours rouge ne se lit
+    plus. En contrepartie il regarde plus large : `srcset`, `poster`, l'envoi
+    d'un formulaire, les adresses sans protocole, et les feuilles de style.
+    """
+    trouves = []
+    vues = set()
+    # L'attribut d'abord, sa balise ensuite : chercher la balise entière fait
+    # relire chaque page plusieurs fois, et il y en a 200 000.
+    for m in _ATTRIBUT_DISTANT.finditer(contenu):
+        debut = contenu.rfind("<", 0, m.start())
+        balise = _BALISE.match(contenu, debut) if debut >= 0 else None
+        if not balise or balise.end() <= m.start() or debut in vues:
+            continue
+        vues.add(debut)
+        nom = balise.group(1).lower()
+        if nom == "a" or (nom == "link" and _CANONIQUE.search(balise.group(0))):
+            continue
+        if balise.group(0) == AUDIENCE:
+            continue
+        trouves.append(balise.group(0)[:160])
+    trouves += [m.group(0)[:160] for m in _STYLE_DISTANT.finditer(contenu)]
+    return trouves
+
+
+_BALISE = re.compile(r"<([a-zA-Z][\w-]*)\b[^>]*>")
+_ATTRIBUT_DISTANT = re.compile(
+    r"""(?<=[\s:"'])(?:src|href|srcset|poster|action|data)"""
+    r"""\s*=\s*["']?\s*(?:https?:)?//""", re.I)
+_CANONIQUE = re.compile(r"""\brel\s*=\s*["']?canonical\b""", re.I)
+_STYLE_DISTANT = re.compile(
+    r"""(?:url\(|@import)\s*["']?\s*(?:https?:)?//[^"')\s;]+""", re.I)
+
+
+def audience_declaree(page, mentions):
+    """Pas de mesure d'audience sans la mention qui la nomme."""
+    texte = _sans_balises(re.sub(r"<!--.*?-->|<script.*?</script>", "", mentions,
+                                 flags=re.S))
+    return AUDIENCE not in page or ("GoatCounter" in texte
+                                    and "aucun service tiers" not in texte)
+
+
+def prose_d_une_page(nom, contenu, noms=()):
+    """([(commune, champ, origine, texte)…], la page est-elle relisible ?)
 
     La lecture du bloc est déléguée à `build_fiche.lire_commune_dans_page` :
     ce module connaît le format parce qu'il l'écrit. Un motif recopié ici
@@ -288,65 +411,114 @@ def prose_des_pages():
     passerait au vert sur zéro texte — c'est arrivé le 13 août 2026, pendant
     une journée, sur les contrôles n° 7 et n° 8.
 
-    D'où aussi le compteur `prose_des_pages.pages_illisibles`, que `main()`
-    contrôle : une page qu'on ne sait pas relire est un échec, jamais un saut
-    silencieux.
+    D'où aussi le second membre, que `main()` contrôle : une page qu'on ne sait
+    pas relire est un échec, jamais un saut silencieux.
     """
-    prose_des_pages.pages_lues = 0
-    prose_des_pages.pages_illisibles = 0
-    dossier = os.path.join(PUBLIC, "commune")
-    if not os.path.isdir(dossier):
-        return
-    for f in sorted(os.listdir(dossier)):
-        contenu = open(os.path.join(dossier, f), encoding="utf-8").read()
+    prose = []
 
-        # CE QUE LE LECTEUR LIT, et pas seulement ce que la charge utile
-        # transporte. Ajouté le 16 août 2026, avec le portage de la fiche.
-        #
-        # Ces contrôles ne lisaient que le bloc JSON, parce que la fiche était
-        # entièrement fabriquée par `fiche.js` à partir de lui : la page, elle,
-        # était vide. Depuis que l'en-tête, la thèse, la double lecture, les
-        # indicateurs et les registres sont écrits en Python DANS la page, ce
-        # texte-là n'est plus dans la charge utile — et il sortait donc du
-        # champ des §2.2 et §2.11 au moment même où il devenait lisible.
-        #
-        # Les `<script>` sont retirés d'abord : le bloc JSON y figure et serait
-        # compté deux fois, avec ses échappements en prime.
-        visible = _sans_balises(re.sub(r"<script.*?</script>", "", contenu,
-                                       flags=re.S))
+    # CE QUE LE LECTEUR LIT, et pas seulement ce que la charge utile
+    # transporte. Ajouté le 16 août 2026, avec le portage de la fiche.
+    #
+    # Ces contrôles ne lisaient que le bloc JSON, parce que la fiche était
+    # entièrement fabriquée par `fiche.js` à partir de lui : la page, elle,
+    # était vide. Depuis que l'en-tête, la thèse, la double lecture, les
+    # indicateurs et les registres sont écrits en Python DANS la page, ce
+    # texte-là n'est plus dans la charge utile — et il sortait donc du
+    # champ des §2.2 et §2.11 au moment même où il devenait lisible.
+    #
+    # Les `<script>` sont retirés d'abord : le bloc JSON y figure et serait
+    # compté deux fois, avec ses échappements en prime.
+    visible = _sans_balises(re.sub(r"<script.*?</script>", "", contenu,
+                                   flags=re.S))
 
-        # La charge utile est lue AVANT le texte visible, et l'ordre compte :
-        # c'est elle qui dit ce que la page cite (cf. `_textes_cites`).
-        bloc = BF.lire_commune_dans_page(contenu)
+    # La charge utile est lue AVANT le texte visible, et l'ordre compte :
+    # c'est elle qui dit ce que la page cite (cf. `_textes_cites`).
+    bloc = BF.lire_commune_dans_page(contenu)
 
-        # LA CONCLUSION DE L'ARS N'EST PAS NOTRE PROSE. Elle est affichée entre
-        # guillemets, elle prescrit à un exploitant, et c'est le fait qu'elle
-        # rapporte. Une page qu'on ne sait pas relire garde en revanche son
-        # texte entier à l'examen : ne pas savoir lire ne vaut pas dispense.
-        examinable = _hors_matiere_citee(visible, _textes_cites(bloc),
-                                         _valeurs_de_champ(bloc))
-        if examinable.strip():
-            yield f, "page", "derive", examinable
+    # LA CONCLUSION DE L'ARS N'EST PAS NOTRE PROSE. Elle est affichée entre
+    # guillemets, elle prescrit à un exploitant, et c'est le fait qu'elle
+    # rapporte. Une page qu'on ne sait pas relire garde en revanche son
+    # texte entier à l'examen : ne pas savoir lire ne vaut pas dispense.
+    examinable = _hors_matiere_citee(
+        _sans_noms(visible, noms),
+        _textes_cites(bloc) + PHRASES_RELUES, _valeurs_de_champ(bloc))
+    if examinable.strip():
+        prose.append((nom, "page", "derive", examinable))
 
-        if bloc is None:
-            prose_des_pages.pages_illisibles += 1
-            continue
-        prose_des_pages.pages_lues += 1
-        for cle, d in bloc.items():
-            org = d.get("origines", {})
-            for champ in ("sous_titre", "delta", "verdict"):
-                v = d.get(champ)
-                v = v.get("t") if isinstance(v, dict) else v
-                if v:
-                    yield d["name"], champ, org.get(champ, "?"), v
-            for bloc in ("admin", "cit"):
-                if d.get(bloc, {}).get("d"):
-                    yield d["name"], bloc, d[bloc].get("o", "?"), d[bloc]["d"]
-            for s in d.get("analyse", []):
-                yield d["name"], s.get("t", "analyse"), s.get("o", "?"), s.get("x", "")
+    if bloc is None:
+        return prose, False
+    for d in bloc.values():
+        org = d.get("origines", {})
+        for champ in ("sous_titre", "delta", "verdict"):
+            v = d.get(champ)
+            v = v.get("t") if isinstance(v, dict) else v
+            if v:
+                prose.append((d["name"], champ, org.get(champ, "?"), v))
+        for cle in ("admin", "cit"):
+            if d.get(cle, {}).get("d"):
+                prose.append((d["name"], cle, d[cle].get("o", "?"), d[cle]["d"]))
+        for a in d.get("analyse", []):
+            prose.append((d["name"], a.get("t", "analyse"), a.get("o", "?"),
+                          a.get("x", "")))
+    return prose, True
+
+
+def examiner_fiches(dossier, fichiers, noms):
+    """Contrôles 5, 6 et 8 sur un lot de fiches, chacune lue une seule fois."""
+    bilan = {"lues": 0, "illisibles": 0, "prose": 0,
+             "distants": [], "prescrits": [], "anonymes": []}
+    for f in fichiers:
+        with open(os.path.join(dossier, f), encoding="utf-8") as flux:
+            contenu = flux.read()
+        bilan["distants"] += [(f, u) for u in chargements_distants(contenu)]
+        prose, lisible = prose_d_une_page(f, contenu, noms)
+        bilan["lues" if lisible else "illisibles"] += 1
+        bilan["prose"] += len(prose)
+        for commune, champ, origine, texte in prose:
+            bilan["prescrits"] += [(commune, champ, origine, mot, extrait)
+                                   for mot, extrait in prescrit(texte)]
+            bilan["anonymes"] += [(commune, champ, origine, mot, phrase)
+                                  for mot, phrase in comparaison_anonyme(texte)]
+    return bilan
+
+
+def examiner_toutes(dossier, noms, fils):
+    """Le même examen sur tout le dossier, par lots, sur `fils` processus."""
+    fichiers = sorted(f for f in os.listdir(dossier) if f.endswith(".html")) \
+        if os.path.isdir(dossier) else []
+    total = {"lues": 0, "illisibles": 0, "prose": 0,
+             "distants": [], "prescrits": [], "anonymes": []}
+    lots = [fichiers[i:i + 200] for i in range(0, len(fichiers), 200)]
+    # `spawn` et non `fork` : le parent tient une connexion DuckDB ouverte, et
+    # un processus dupliqué en hériterait.
+    with concurrent.futures.ProcessPoolExecutor(
+            fils, mp_context=multiprocessing.get_context("spawn")) as groupe:
+        for n, bilan in enumerate(groupe.map(
+                examiner_fiches, [dossier] * len(lots), lots,
+                [noms] * len(lots)), 1):
+            for cle, v in bilan.items():
+                total[cle] += v
+            if n % 50 == 0:
+                print(f"       … {n * 200} fiches lues sur {len(fichiers)}",
+                      flush=True)
+    return total, len(fichiers)
+
+
+def lister(cas, forme, limite=40):
+    """Les premiers cas, et le compte du reste : 181 716 lignes ne se lisent pas."""
+    for c in cas[:limite]:
+        print("        " + forme(c))
+    if len(cas) > limite:
+        print(f"        … et {len(cas) - limite} autre(s)")
 
 
 def main():
+    p = argparse.ArgumentParser(description="Contrôle des sorties publiées.")
+    p.add_argument("--fils", type=int,
+                   default=max(1, min(4, (os.cpu_count() or 2) - 2)),
+                   help="processus qui lisent les fiches (défaut : 4 au plus, "
+                        "et deux cœurs laissés libres)")
+    args = p.parse_args()
     if not os.path.exists(os.path.join(PUBLIC, "index.html")):
         print("vitrine absente — lance d'abord : python3 site/build_site.py")
         sys.exit(1)
@@ -421,34 +593,42 @@ def main():
                                   "/*__KPI_LABELS__*/", "/*__PARAMS__*/")
                       if m in fiche]
             ok(not restes, f"aucun marqueur résiduel dans la fiche ({restes})")
+        else:
+            print("  --   non vérifié : la fiche autonome n'est pas construite ici")
 
-        print("\n5. aucune ressource distante")
+        print("\n5. aucune ressource distante chargée", flush=True)
+        dossier = os.path.join(PUBLIC, "commune")
+        fiches, n_fiches = examiner_toutes(dossier, noms_de_la_source(con),
+                                           args.fils)
         pages = [os.path.join(r, f) for r, _, fs in os.walk(PUBLIC)
-                 for f in fs if f.endswith(".html")]
-        distants = [(os.path.basename(p), u) for p in pages
-                    for u in re.findall(r'(?:src|href)="(https?://[^"]+)"',
-                                        open(p, encoding="utf-8").read())]
+                 if os.path.abspath(r) != os.path.abspath(dossier)
+                 for f in fs if f.endswith((".html", ".css"))]
+        distants = list(fiches["distants"])
+        for chemin in pages:
+            with open(chemin, encoding="utf-8") as flux:
+                distants += [(os.path.basename(chemin), u)
+                             for u in chargements_distants(flux.read())]
         ok(not distants,
-           f"{len(pages)} page(s), {len(distants)} ressource(s) distante(s) {distants[:3]}")
+           f"{len(pages) + n_fiches} page(s) et feuille(s), "
+           f"{len(distants)} chargement(s) distant(s)")
+        lister(distants, lambda c: f"{c[0]} · {c[1]}")
+        accueil, mentions = (
+            open(os.path.join(PUBLIC, f), encoding="utf-8").read()
+            if os.path.exists(os.path.join(PUBLIC, f)) else ""
+            for f in ("index.html", "mentions-legales.html"))
+        ok(audience_declaree(accueil, mentions),
+           "la mesure d'audience, si elle est là, est déclarée aux mentions légales")
 
         print("\n6. §2.2 — aucune prescription")
-        machine, auteur = [], []
-        n_prose = 0
-        for commune, champ, origine, texte in prose_des_pages():
-            n_prose += 1
-            for mot, extrait in prescrit(texte):
-                (auteur if origine == "auteur" else machine).append(
-                    (commune, champ, origine, mot, extrait))
+        machine = [c for c in fiches["prescrits"] if c[2] != "auteur"]
+        auteur = [c for c in fiches["prescrits"] if c[2] == "auteur"]
+        n_prose = fiches["prose"]
 
         # AVANT de conclure quoi que ce soit sur la prose : s'est-on donné les
         # moyens de la lire ? Un contrôle qui inspecte zéro texte passe au vert
         # et ne prouve rien — c'est le mode de panne le plus coûteux du dépôt,
         # parce qu'il est silencieux. (13 août 2026, une journée durant.)
-        n_fiches = len([f for f in os.listdir(os.path.join(PUBLIC, "commune"))
-                        if f.endswith(".html")]) \
-            if os.path.isdir(os.path.join(PUBLIC, "commune")) else 0
-        illisibles = getattr(prose_des_pages, "pages_illisibles", 0)
-        lues = getattr(prose_des_pages, "pages_lues", 0)
+        illisibles, lues = fiches["illisibles"], fiches["lues"]
         ok(n_fiches == 0 or lues > 0,
            f"les fiches sont relisibles : {lues} lue(s) sur {n_fiches}, "
            f"{illisibles} illisible(s)")
@@ -458,13 +638,11 @@ def main():
            f"le contrôle porte sur du texte réel ({n_prose} élément(s) de prose)")
         ok(not machine,
            f"la prose générée ne prescrit rien ({len(machine)} cas)")
-        for c, champ, o, mot, extrait in machine:
-            print(f"        {c} · {champ} [{o}] : « …{extrait}… »")
+        lister(machine, lambda c: f"{c[0]} · {c[1]} [{c[2]}] : « …{c[4]}… »")
         ok(not auteur,
            f"la prose d'auteur ne prescrit rien ({len(auteur)} cas) — "
            "signalement, la décision revient à l'auteur", bloquant=False)
-        for c, champ, o, mot, extrait in auteur:
-            print(f"        {c} · {champ} : « …{extrait}… »")
+        lister(auteur, lambda c: f"{c[0]} · {c[1]} : « …{c[4]}… »")
 
         print("\n7. un indéterminé n'est jamais un dépassement")
         faux = con.execute("""
@@ -497,20 +675,15 @@ def main():
            "aucune LQ ne passe sous zéro")
 
         print("\n8. §2.11 — aucune comparaison de territoire anonyme")
-        machine, auteur = [], []
-        for commune, champ, origine, texte in prose_des_pages():
-            for mot, phrase in comparaison_anonyme(texte):
-                (auteur if origine == "auteur" else machine).append(
-                    (commune, champ, origine, mot, phrase))
+        machine = [c for c in fiches["anonymes"] if c[2] != "auteur"]
+        auteur = [c for c in fiches["anonymes"] if c[2] == "auteur"]
         ok(not machine,
            f"la prose générée ne compare qu'à des zones nommées ({len(machine)} cas)")
-        for c, champ, o, mot, phrase in machine:
-            print(f"        {c} · {champ} [{o}] : « {phrase} »")
+        lister(machine, lambda c: f"{c[0]} · {c[1]} [{c[2]}] : « {c[4]} »")
         ok(not auteur,
            f"la prose d'auteur ne compare qu'à des zones nommées ({len(auteur)} cas) — "
            "signalement, la décision revient à l'auteur", bloquant=False)
-        for c, champ, o, mot, phrase in auteur:
-            print(f"        {c} · {champ} : « {phrase} »")
+        lister(auteur, lambda c: f"{c[0]} · {c[1]} : « {c[4]} »")
     finally:
         con.close()
 

@@ -16,14 +16,21 @@
        · absence de téléphone de l'hébergeur : vérifiée le 17 août 2026 sur sa
          page de contact — assistance par messagerie et discussion en ligne,
          aucun numéro publié. On l'écrit plutôt que d'en inventer un ;
-       · absence de traceur : lue dans le code du site, pas supposée ;
+       · absence de cookie : lue dans le code du site, pas supposée ;
+       · mesure d'audience : GoatCounter, sur toutes les pages depuis le
+         21 septembre 2026. Ce qui en est dit est lu le 24 décembre 2026 dans
+         sa politique de confidentialité (goatcounter.com/help/privacy, version
+         du 8 juin 2025) et dans son script (gc.zgo.at/count.js). Du 21 septembre
+         à cette date, la page disait à tort n'utiliser aucun service tiers.
+         `tests/test_sorties.py` refuse désormais le script sans sa mention ;
        · licences : reprises du pied de page, source unique.
 
      RESTE OUVERT, ET CE N'EST PAS UNE MENTION À PORTER ICI
      L'éditeur est établi hors de l'Union européenne et le site s'adresse au
      public français : la question d'un représentant au sens de l'article 27
      du RGPD se pose. Une exception existe pour les traitements occasionnels
-     et sans risque élevé — ce qui décrit un formulaire de contact. Tant
+     et sans risque élevé — ce qui décrit un formulaire de contact, moins
+     évidemment une mesure d'audience permanente : à revoir avec elle. Tant
      qu'aucun représentant n'est désigné, la page n'en nomme aucun : elle ne
      peut pas combler par une phrase ce qui se règle par une désignation.
 
@@ -81,11 +88,36 @@
       caution.</p>
 
     <h2 class="sec">Données personnelles</h2>
-    <p><b>Le site ne dépose aucun cookie et n'utilise aucun service tiers</b> — ni mesure
-      d'audience, ni régie publicitaire, ni police de caractères distante, ni captcha externe. La
-      recherche de commune s'exécute entièrement dans votre navigateur&nbsp;: <b>aucune requête
-      n'est émise quand vous tapez.</b></p>
-    <p>La seule donnée personnelle que le site reçoit est celle que vous écrivez vous-même dans
+    <p><b>Le site ne dépose aucun cookie et fait appel à un seul service tiers</b>, GoatCounter,
+      qui compte les visites. Il n'y a ni régie publicitaire, ni police de caractères distante, ni
+      captcha externe. La recherche de commune s'exécute entièrement dans votre
+      navigateur&nbsp;: <b>aucune requête n'est émise quand vous tapez.</b></p>
+
+    <h3>La mesure d'audience</h3>
+    <p>À l'ouverture d'une page, votre navigateur charge un script de
+      <a href="https://www.goatcounter.com/help/privacy" rel="noopener">GoatCounter</a> et lui
+      adresse une requête.</p>
+    <ul class="refus-simple">
+      <li><b>Finalité&nbsp;:</b> savoir combien de personnes consultent le site, et quelles
+        pages.</li>
+      <li><b>Ce qui est transmis&nbsp;:</b> l'adresse et le titre de la page ouverte — donc la
+        commune, si c'est une fiche —, la page d'où vous venez, la largeur de votre écran, et ce
+        que tout navigateur envoie&nbsp;: adresse IP, navigateur, système, langue.</li>
+      <li><b>Ce que GoatCounter en garde, selon sa documentation&nbsp;:</b> le navigateur, le
+        système, la langue et un lieu déduit de l'adresse IP. L'adresse IP elle-même n'est pas
+        enregistrée&nbsp;: elle reste en mémoire huit heures au plus, pour ne pas compter deux fois
+        la même visite.</li>
+      <li><b>Qui l'exploite&nbsp;:</b> Martin Tournoij, établi en Irlande. Les données sont
+        conservées en Finlande et en Allemagne, et ne sont pas partagées avec d'autres.</li>
+      <li><b>Base légale&nbsp;:</b> l'intérêt légitime de l'éditeur à connaître la fréquentation
+        du site.</li>
+      <li><b>Refuser&nbsp;:</b> <a href="index.html#toggle-goatcounter">ouvrir ce lien</a> arrête la
+        mesure dans ce navigateur, et un message en anglais le confirme. Le même lien la rétablit.
+        Un bloqueur de contenu a le même effet, et le site fonctionne sans elle.</li>
+    </ul>
+
+    <h3>Le formulaire de contact</h3>
+    <p>La seule donnée personnelle que vous confiez vous-même au site est celle que vous écrivez dans
       <a href="contact.html">le formulaire de contact</a>&nbsp;: votre message, et l'adresse
       électronique que vous donnez pour qu'on puisse vous répondre.</p>
     <ul class="refus-simple">

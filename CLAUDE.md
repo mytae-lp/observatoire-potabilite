@@ -592,6 +592,7 @@ Tests de non-régression, sans réseau, **à lancer après toute modification de
 ```
 python3 tests/test_verdict.py
 python3 tests/test_figer.py
+python3 tests/test_controles.py    # si l'on touche à test_sorties.py
 ```
 
 Ils fabriquent un bulletin complet fictif et vérifient que les règles §2.3 à
