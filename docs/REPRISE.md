@@ -48,6 +48,12 @@
 > - **Publication suivante, 79 substances** (lots 3 à 11 et quatre pages longues) : validées et poussées,
 >   **ni construites ni publiées**. À faire après la première, avec l'accord de
 >   Yannick : `git pull` puis `build_site.py --sans-fiches` sur le VPS (52 min mesurées).
+> - **24/12, 14 h 22 — une publication est en cours sur le VPS**, lancée par une autre session (`construire_controler_publier.sh`,
+>   commit 880d3bd) : elle porte 68 pages validées, lots 1 à 9. Si elle aboutit, il ne reste pas 79 pages mais **24** à
+>   publier : lots 10 et 11 et les quatre pages longues. Lire la fin de son journal avant tout nouveau lancement.
+>   Règles recontrôlées le 24/12 par recherche web, rien ne contredit les pages : cadmium (60 mg au 01/01/2027, 40 et 20
+>   seulement annoncés), PFHxS aux États-Unis (toujours une proposition), chrome VI et PFAS (avis final du 19/11/2026,
+>   pas de texte de la Commission trouvé).
 > - **File d'attente** : (1) FAIT le 24/12 : vérifier en ligne les 14 pages, `sitemap.xml` et
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
