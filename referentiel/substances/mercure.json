@@ -1,0 +1,469 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Mercure"
+ ],
+ "nom": "Mercure",
+ "autres_noms": [
+  "Hg"
+ ],
+ "le": "le mercure",
+ "du": "du mercure",
+ "question_droit": "Le mercure est-il interdit ?",
+ "titre": "Mercure dans l'eau du robinet : limite, origine et carte",
+ "accroche": "Métal liquide, limite, trois formes",
+ "note_plus": "L'OMS retient 6 µg/L, mais pour le seul mercure inorganique. La limite française vise le « mercure », sans distinguer les formes.",
+ "voisines": [
+  [
+   "cadmium",
+   "Cadmium"
+  ],
+  [
+   "plomb",
+   "Plomb"
+  ],
+  [
+   "arsenic",
+   "Arsenic"
+  ],
+  [
+   "nickel",
+   "Nickel"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le mercure est un métal naturellement présent dans l'air, l'eau et les sols. Il existe sous trois formes, qui n'ont pas les mêmes effets : le métal, les sels inorganiques et les composés organiques comme le méthylmercure.",
+   "source": "OMS, aide-mémoire « Mercure », 24 octobre 2024",
+   "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mercury-and-health",
+   "citation": "élément naturellement présent dans l’air, l’eau et les sols […] élémentaire (ou métallique), inorganique […] et organique […] qui ont toutes des effets toxiques différents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les volcans et l'érosion des roches en libèrent. Les activités humaines aussi, comme l'industrie et la combustion de déchets, de charbon ou de pétrole.",
+   "source": "Ministère de la Transition écologique (SDES), « Arsenic et mercure dans les sols : les zones exposées en France », décembre 2021",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/media/4965/download?inline",
+   "citation": "émis naturellement dans l'environnement par les volcans et l'érosion des sols et des roches […] lors de combustions (déchets contaminés, combustibles fossiles)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Interdit dans de nombreux produits. L'Union européenne ne permet plus de fabriquer, d'importer ni d'exporter les produits au mercure d'une liste : des piles, des lampes, des thermomètres et des baromètres, avec quelques exceptions.",
+   "source": "Règlement (UE) 2017/852 du 17 mai 2017 relatif au mercure, article 5 et annexe II, texte consolidé au 20 mars 2026",
+   "url": "https://publications.europa.eu/resource/celex/02017R0852-20260320",
+   "citation": "l'exportation, l'importation et la fabrication dans l'Union de produits contenant du mercure ajouté figurant à l'annexe II sont interdites à partir des dates qui y sont indiquées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les soins dentaires, l'amalgame au mercure n'est plus utilisé dans l'Union, sauf si le dentiste le juge strictement nécessaire pour un patient.",
+   "source": "Règlement (UE) 2017/852 du 17 mai 2017 relatif au mercure, article 10, texte consolidé au 20 mars 2026",
+   "url": "https://publications.europa.eu/resource/celex/02017R0852-20260320",
+   "citation": "les amalgames dentaires ne sont plus utilisés pour les traitements dentaires dans l’Union, à moins que le praticien de l’art dentaire ne le juge strictement nécessaire",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mesure",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi dans les thermomètres, les baromètres et les manomètres. Cet usage est désormais interdit.",
+   "source": "INRS, fiche toxicologique n° 55, Mercure et composés minéraux, édition août 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_55-1.pdf",
+   "citation": "utilisés dans les applications suivantes qui sont désomais interdites […] Fabrication d'instruments de mesure non électroniques (thermomètres, baromètres, manomètres...)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie du chlore",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des usines l'utilisaient pour fabriquer du chlore. En 2002, 51 % de la production française de chlore passait par ce procédé.",
+   "source": "INERIS, portail Substances chimiques, fiche Mercure, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7439-97-6",
+   "citation": "l'électrolyse dans des cellules à cathode de mercure (figure 2.2) pour 51% de la production Française en 2002",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Piles et lampes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il entrait dans des piles, des accumulateurs, des lampes fluocompactes et des tubes fluorescents.",
+   "source": "INRS, fiche toxicologique n° 55, Mercure et composés minéraux, édition août 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_55-1.pdf",
+   "citation": "Constituant de piles et accumulateurs, de lampes fluorescentes compactes, de tubes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Dentisterie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il entre dans l'amalgame dentaire, ou « plombage ». L'OMS indique que ce matériau sert depuis plus de 175 ans.",
+   "source": "OMS, aide-mémoire « Mercure », 24 octobre 2024",
+   "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mercury-and-health",
+   "citation": "L’amalgame dentaire, un matériau d’obturation courant pour traiter les caries dentaires, est utilisé depuis plus de 175 ans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Extraction de l'or",
+   "date": "",
+   "date_fin": "",
+   "texte": "En Guyane, des orpailleurs l'ont utilisé pour amalgamer l'or. Avec l'érosion des sols, cela a dispersé du mercure dans l'eau, les sédiments et les êtres vivants.",
+   "source": "Ministère de la Transition écologique (SDES), « Arsenic et mercure dans les sols : les zones exposées en France », décembre 2021",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/media/4965/download?inline",
+   "citation": "l’usage du mercure pour amalgamer l’or jusqu’en 2006) et l’érosion des sols accélérée par la déforestation sont par ailleurs à l’origine d’une dispersion du mercure dans l’environnement",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Peaux et feutre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un sel de mercure servait à préparer les peaux et les poils destinés au feutre. Ce travail figure dans le tableau français des maladies professionnelles dues au mercure.",
+   "source": "INRS, tableau n° 2 des maladies professionnelles du régime général, consulté le 24 décembre 2026",
+   "url": "https://www.inrs.fr/publications/bdd/mp/tableau.html?refINRS=RG%202",
+   "citation": "Sécrétage des peaux par le nitrate acide de mercure, feutrage des poils sécrétés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La première directive sur l'eau potable fixe une concentration maximale de 1 µg/L.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau D, JO L 229 du 30.8.1980 (version anglaise)",
+   "url": "https://publications.europa.eu/resource/celex/31980L0778",
+   "citation": "49 Mercury Hg µg/1 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe la même valeur pour l'eau destinée à la consommation humaine : 1 µg/L.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Mercure : 1 µg/l (Hg)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1998",
+   "date_fin": "",
+   "texte": "La vente des thermomètres à mercure est interdite.",
+   "source": "INERIS, portail Substances chimiques, fiche Mercure, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7439-97-6",
+   "citation": "en 1998, la vente de thermomètres à mercure a été interdite",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "L'OMS évalue le mercure et retient une valeur guide de 6 µg/L. Elle vise le seul mercure inorganique, la forme trouvée dans l'eau de boisson. La valeur précédente portait sur le mercure total.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Mercury, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/mercury-fact-sheet-2022.pdf",
+   "citation": "0.006 mg/l (6 […] applies to inorganic mercury, which is the form found in drinking-water, whereas the previous guideline value applied to total (inorganic and organic) mercury",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2006-01-01",
+   "date_fin": "",
+   "texte": "En Guyane, un arrêté du préfet interdit le mercure pour extraire l'or, dans tout le département.",
+   "source": "Assemblée nationale, réponse du ministère de l'outre-mer à la question écrite n° 85576, 12e législature",
+   "url": "https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE85576.pdf",
+   "citation": "l'utilisation du mercure pour l'exploitation aurifère est interdite dans l'ensemble du département de la Guyane depuis le 1er janvier 2006",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2017-08-16",
+   "date_fin": "",
+   "texte": "La convention de Minamata sur le mercure entre en vigueur. Elle avait été adoptée le 10 octobre 2013, et la France l'a ratifiée le 15 juin 2017.",
+   "source": "Citepa, rapport Secten 2026, juin 2026, section sur la convention de Minamata",
+   "url": "https://www.citepa.org/wp-content/uploads/2026/06/Citepa_Secten-2026.pdf",
+   "citation": "formellement adoptée le 10 octobre 2013 […] entrée en vigueur le 16 août 2017 […] (dont la France le 15 juin 2017)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-12-11",
+   "date_fin": "",
+   "texte": "La production de chlore et de soude avec des électrodes au mercure est interdite.",
+   "source": "Règlement (UE) 2017/852 du 17 mai 2017 relatif au mercure, annexe III, texte consolidé au 20 mars 2026",
+   "url": "https://publications.europa.eu/resource/celex/02017R0852-20260320",
+   "citation": "à partir du 11 décembre 2017: la production de chlore et de soude dans laquelle le mercure est utilisé comme électrode",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive en vigueur sur l'eau potable garde 1 µg/L.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Mercure 1,0 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté qui refond les limites de l'eau potable garde 1 µg/L pour le mercure. Il écrit « mercure », sans distinguer les formes.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Mercure 1,0 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-05-25",
+   "date_fin": "",
+   "texte": "Un règlement regroupe les teneurs maximales dans les aliments. Pour le poisson, elles vont de 0,30 à 1,0 mg de mercure par kilo selon l'espèce, par exemple 1,0 pour le thon et l'espadon.",
+   "source": "Règlement (UE) 2023/915 du 25 avril 2023, annexe I, point 3.3, texte consolidé au 1er janvier 2025",
+   "url": "https://publications.europa.eu/resource/celex/02023R0915-20250101",
+   "citation": "requin (toutes espèces) espadon ( Xiphias gladius ) 1,0 […] merlan ( Merlangius merlangus ) 0,30",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-01-01",
+   "date_fin": "",
+   "texte": "L'amalgame dentaire au mercure n'est plus utilisé, sauf besoin médical particulier. Des États pouvaient obtenir un délai jusqu'au 30 juin 2026. Sa fabrication et son importation sont interdites depuis le 1er juillet 2026, avec la même exception.",
+   "source": "Règlement (UE) 2024/1849 du 13 juin 2024, article 1er, JO du 10 juillet 2024",
+   "url": "https://publications.europa.eu/resource/celex/32024R1849",
+   "citation": "peuvent être utilisés pour des traitements dentaires jusqu’au 30 juin 2026 […] À partir du 1 er juillet 2026, l’importation et la fabrication d’amalgames dentaires sont interdites",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-11-07",
+   "date_fin": "",
+   "texte": "Réunis à Genève, les pays de la convention de Minamata décident la fin mondiale de l'amalgame dentaire d'ici à 2034.",
+   "source": "Programme des Nations unies pour l'environnement, communiqué sur la COP-6, 7 novembre 2025",
+   "url": "https://www.unep.org/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034",
+   "citation": "COP-6 adopted new amendments to Annex A, establishing a global phase-out of dental amalgam by 2034",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Hg",
+   "source": "PubChem (NIH), élément 80",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/80/JSON",
+   "citation": "\"String\": \"Hg\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "80",
+   "source": "PubChem (NIH), élément 80",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/element/80/JSON",
+   "citation": "\"RecordNumber\": 80",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7439-97-6 (mercure métallique)",
+   "source": "INRS, fiche toxicologique n° 55, Mercure et composés minéraux, édition août 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_55-1.pdf",
+   "citation": "7439-97-6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "État",
+   "date": "",
+   "date_fin": "",
+   "texte": "Liquide à température ordinaire, et le seul métal dans ce cas selon l'INRS.",
+   "source": "INRS, fiche toxicologique n° 55, Mercure et composés minéraux, édition août 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_55-1.pdf",
+   "citation": "Le mercure est le seul métal liquide à température",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "200,59 g/mol",
+   "source": "INRS, fiche toxicologique n° 55, Mercure et composés minéraux, édition août 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_55-1.pdf",
+   "citation": "200,59 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le métal se dissout très peu dans l'eau. Les sels varient beaucoup : le chlorure mercurique est soluble, le sulfure mercurique ne l'est pas.",
+   "source": "INERIS, portail Substances chimiques, fiche Mercure, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7439-97-6",
+   "citation": "Le mercure élémentaire est très faiblement soluble dans l’eau. La solubilité des composés du mercure inorganique est très variable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les eaux souterraines, la teneur ne dépasse généralement pas 1 µg/L et se situe le plus souvent autour de 0,1 µg/L, selon un ouvrage de 2006 édité par le BRGM.",
+   "source": "INERIS, portail Substances chimiques, fiche Mercure, qui cite un ouvrage du BRGM de 2006, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/7439-97-6",
+   "citation": "la concentration en mercure dans les eaux souterraines ne dépasse généralement pas 1 µg.L -1 . Les valeurs se situent le plus souvent autour de 0,1 µg.L -1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Gisements naturels",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon l'OMS, les eaux de surface et souterraines en contiennent en général moins de 0,5 µg/L. Des gisements locaux de minerai peuvent donner des teneurs plus élevées dans les eaux souterraines.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Mercury, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/mercury-fact-sheet-2022.pdf",
+   "citation": "usually below 0.5 μg/l, although local mineral deposits may produce higher levels in groundwater",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les sols",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se fixe vite sur la matière organique et reste plutôt en surface. Moins de 13 % du territoire métropolitain dépasse 0,1 mg par kilo de terre, au-dessus des valeurs courantes des sols ruraux.",
+   "source": "Ministère de la Transition écologique (SDES), « Arsenic et mercure dans les sols : les zones exposées en France », décembre 2021",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/media/4965/download?inline",
+   "citation": "Moins de 13 % du territoire métropolitain […] soit plus de 0,1 mg de mercure par kg […] tendance à demeurer dans la partie superficielle des sols",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'air",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France hexagonale, les émissions de mercure dans l'air ont baissé de 93 % entre 1990 et 2024, en grande partie grâce aux progrès de l'incinération des déchets.",
+   "source": "Citepa, rapport Secten 2026, juin 2026, chapitre Mercure",
+   "url": "https://www.citepa.org/wp-content/uploads/2026/06/Citepa_Secten-2026.pdf",
+   "citation": "en baisse de 93 %. Cette baisse s’explique, en grande partie, par l’amélioration des performances de l’incinération des déchets",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Transformation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'environnement, des bactéries peuvent le changer en méthylmercure. Cette forme s'accumule dans les poissons, surtout les grands prédateurs.",
+   "source": "OMS, aide-mémoire « Mercure », 24 octobre 2024",
+   "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mercury-and-health",
+   "citation": "le mercure peut être transformé par des bactéries en méthylmercure. Celui-ci va ensuite s’accumuler biologiquement dans les poissons et les crustacés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le mercure métallique est classé mortel par inhalation. Il est aussi classé pour ses effets sur l'enfant à naître et pour des effets graves sur les organes en cas d'exposition répétée.",
+   "source": "INRS, fiche toxicologique n° 55, Mercure et composés minéraux, édition août 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_55-1.pdf",
+   "citation": "H330 - Mortel par inhalation H360D - Peut nuire au fœtus H372 - Risque avéré d'effets graves pour les organes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "Le mercure métallique et les composés inorganiques sont inclassables pour le cancer (groupe 3). Le méthylmercure est classé à part : cancérogène possible (groupe 2B).",
+   "source": "CIRC, monographie volume 58, 1993, résumé et évaluation (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol58/mono58-3.html",
+   "citation": "Methylmercury compounds are possibly carcinogenic to humans (Group 2B) . Metallic mercury and inorganic mercury compounds are not classifiable as to their carcinogenicity to humans (Group 3)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans une eau de boisson non contaminée, l'OMS estime que presque tout le mercure est sous forme inorganique. Elle juge donc improbable un risque direct dû au mercure organique, dont le méthylmercure, en buvant cette eau.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Mercury, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/mercury-fact-sheet-2022.pdf",
+   "citation": "almost all mercury in uncontaminated drinking-water is thought to be in the form of Hg2+. Thus, it is unlikely that there is any direct risk of the intake of organic mercury compounds",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les composés inorganiques du mercure touchent surtout les reins, chez l'humain comme chez l'animal de laboratoire.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Mercury, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/mercury-fact-sheet-2022.pdf",
+   "citation": "The toxic effects of inorganic mercury compounds are seen mainly in the kidney in both humans and laboratory animals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le méthylmercure, apporté surtout par le poisson et les crustacés, présente un danger pour l'enfant avant la naissance. Ce constat porte sur l'alimentation, pas sur l'eau du robinet.",
+   "source": "OMS, aide-mémoire « Mercure », 24 octobre 2024",
+   "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mercury-and-health",
+   "citation": "exposés au méthylmercure, un composé organique, lorsqu’ils consomment du poisson ou des crustacés […] L’exposition du fœtus au méthylmercure présente un danger pour l’enfant à naître",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2012-11-22",
+   "date_fin": "",
+   "texte": "L'agence européenne EFSA fixe deux repères de santé par semaine et par kilo de poids corporel : 4 µg pour le mercure inorganique et 1,3 µg pour le méthylmercure.",
+   "source": "Règlement (UE) 2022/617 du 12 avril 2022, considérant 2, qui cite l'avis de l'EFSA du 22 novembre 2012",
+   "url": "https://publications.europa.eu/resource/celex/32022R0617",
+   "citation": "une dose hebdomadaire tolérable (DHT) de 4 μg/kg de poids corporel pour le mercure inorganique et de 1,3 μg/kg de poids corporel pour le méthylmercure",
+   "fiabilite": "verifie"
+  }
+ ]
+}

@@ -1,0 +1,440 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Naphtalène"
+ ],
+ "nom": "Naphtalène",
+ "autres_noms": [
+  "Naphtaline",
+  "Camphre de goudron"
+ ],
+ "le": "le naphtalène",
+ "du": "du naphtalène",
+ "question_droit": "La naphtaline est-elle interdite ?",
+ "titre": "Naphtalène dans l'eau du robinet : origine, statut",
+ "accroche": "Antimites, goudron, plastiques",
+ "note_seuil": "Aucune limite ne vise le naphtalène dans l'eau du robinet. La limite de 0,10 µg/L des HAP porte sur la somme de quatre autres molécules.",
+ "voisines": [
+  [
+   "fluoranthene",
+   "Fluoranthène"
+  ],
+  [
+   "anthracene",
+   "Anthracène"
+  ],
+  [
+   "biphenyle",
+   "Biphényle"
+  ],
+  [
+   "anthraquinone",
+   "Anthraquinone"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le naphtalène est un hydrocarbure aromatique polycyclique, ou HAP, fait de deux cycles de carbone soudés. C'est un solide blanc à l'odeur de goudron.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Le naphtalène est un hydrocarbure aromatique polycyclique (HAP) à deux cycles benzéniques.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie le tire surtout du goudron de houille, et aussi du pétrole. Il se forme également quand du bois ou des carburants brûlent.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "produit à partir de goudron de houille ou de pétrole, le goudron de houille étant la source la plus courante (plus de 90% de la production mondiale de naphtalène)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Interdit contre les mites",
+   "date": "2025-10-01",
+   "date_fin": "",
+   "texte": "Les boules de naphtaline ne sont plus permises : l'INRS date l'interdiction de cet usage de 2008.",
+   "source": "INRS, fiche toxicologique n° 204, Naphtalène, octobre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_204-1.pdf",
+   "citation": "utilisé comme répulsif pour les mites (boules antimites de naphtaline) mais cet usage est interdit depuis 2008",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Toujours employé par l'industrie",
+   "date": "2025-10-01",
+   "date_fin": "",
+   "texte": "Il reste une matière première de la chimie. Il sert surtout à fabriquer d'autres molécules, comme l'anhydride phtalique et des colorants.",
+   "source": "INRS, fiche toxicologique n° 204, Naphtalène, octobre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_204-1.pdf",
+   "citation": "Le naphtalène est principalement utilisé comme intermédiaire de synthèse dans la fabrication de nombreux composés organiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maison : boules antimites",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a longtemps servi à éloigner les mites des vêtements, sous forme de boules de naphtaline.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Il fut autrefois utilisé comme répulsif pour les mites pour la protection des textiles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Plastiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à fabriquer l'anhydride phtalique, d'où l'on tire des assouplissants du plastique, en particulier des phtalates, et des résines.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "L'anhydride phtalique est un intermédiaire de chimie organique destiné à la production de plastifiants (plus particulièrement des phtalates)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Colorants",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il entre dans la fabrication de colorants pour les textiles, les peintures, les encres et le cuir.",
+   "source": "INRS, fiche toxicologique n° 204, Naphtalène, octobre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_204-1.pdf",
+   "citation": "des colorants azoïques pour textiles, peintures, encres, cuir... et des colorants capillaires",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Béton",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ses dérivés donnent des superplastifiants, des additifs qui rendent le béton plus fluide.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Les superplastifiants sont des additifs développés pour conférer aux matériaux cimentaires une plus grande fluidité.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bois, routes et carburants",
+   "date": "",
+   "date_fin": "",
+   "texte": "Mélangé à d'autres HAP, il est présent dans les goudrons, les bitumes, le gazole et la créosote, un produit de protection du bois.",
+   "source": "INRS, fiche toxicologique n° 204, Naphtalène, octobre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_204-1.pdf",
+   "citation": "il entre dans la composition de produits tels que : goudrons, bitumes, carburants diesel, créosote, huiles minérales",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Meules abrasives",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert aussi à la fabrication de meules abrasives et à la pyrotechnie, pour produire de la fumée.",
+   "source": "INRS, fiche toxicologique n° 204, Naphtalène, octobre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_204-1.pdf",
+   "citation": "Il intervient également dans la fabrication de meules abrasives, en pyrotechnie (simulation d'explosions et génération de fumées)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2004-03-31",
+   "date_fin": "",
+   "texte": "Les États devaient retirer, au plus tard à cette date, les autorisations des produits de traitement des plantes contenant du naphtalène.",
+   "source": "Décision 2004/129/CE du 30 janvier 2004, article 2 et annexe I, JO L 37 du 10.2.2004",
+   "url": "https://publications.europa.eu/resource/celex/32004D0129",
+   "citation": "contenant les substances actives mentionnées à l'annexe I de la présente décision soient retirées au plus tard le 31 mars 2004 […] Naphtalène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-07-28",
+   "date_fin": "",
+   "texte": "Une décision refuse d'inscrire le naphtalène parmi les substances permises dans les produits biocides de type 19, celui des répulsifs et attractifs.",
+   "source": "Décision 2008/681/CE du 28 juillet 2008, article premier et annexe, JO L 222 du 20.8.2008",
+   "url": "https://publications.europa.eu/resource/celex/32008D0681",
+   "citation": "ne doivent pas être inscrits à l'annexe I, I A ou I B de la directive 98/8/CE […] Naphtalène 202-049-5 91-20-3 19",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-08-20",
+   "date_fin": "",
+   "texte": "La règle générale laissait douze mois après la publication d'un tel refus, ici le 20 août 2008. Ensuite, les produits concernés ne sont plus mis sur le marché.",
+   "source": "Règlement (CE) n° 1451/2007 du 4 décembre 2007, article 4, paragraphe 2",
+   "url": "https://publications.europa.eu/resource/celex/32007R1451",
+   "citation": "ne sont plus mis sur le marché pour les types de produits concernés au-delà de douze mois après la date de publication de cette décision",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Il figure parmi les substances interdites dans les produits cosmétiques.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe II, entrée 1167, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "1167 Naphthalène 91-20-3 202-049-5",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "Le Haut Conseil de la santé publique recommande une valeur repère de 10 µg/m³ dans l'air intérieur. Elle ne concerne pas l'eau.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Valeur repère de 10 µg.m -3 de qualité d'air intérieur, immédiatement applicable et visant à protéger des effets à long terme de l'exposition au naphtalène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-08-12",
+   "date_fin": "",
+   "texte": "Il est une substance prioritaire de la politique de l'eau. Dans les rivières et les lacs, la moyenne annuelle à respecter est de 2 µg/L et le maximum de 130 µg/L. Ces normes ne sont pas des limites de l'eau du robinet.",
+   "source": "Directive 2013/39/UE du 12 août 2013, annexes I et II",
+   "url": "https://publications.europa.eu/resource/celex/32013L0039",
+   "citation": "(22) Naphtalène 91-20-3 2 2 130 130",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes, un arrêté fixe un seuil de 1 µg/L à une somme de six HAP où figure le naphtalène. Ce seuil ne vaut ni pour lui seul ni pour l'eau du robinet.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, annexe II, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "Somme HAP 6 (benzo(a)anthracène, benzo(a)pyrène, benzo(k)fluoranthène, naphtalène, fluoranthène, indéno(1,2,3-cd)pyrène 1 µg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-04-20",
+   "date_fin": "",
+   "texte": "La directive qui révise les normes des eaux de surface garde les mêmes valeurs pour le naphtalène : 2 µg/L en moyenne annuelle et 130 µg/L au maximum.",
+   "source": "Directive (UE) 2026/805, annexe, normes de qualité des eaux de surface, JO L du 20 avril 2026",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj",
+   "citation": "Naphtalène Substances industrielles 91-20-3 202-049-5 2 2 130 130",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-04-22",
+   "date_fin": "",
+   "texte": "Les cibles d'argile du tir au ball-trap ne peuvent plus être vendues ni utilisées si elles contiennent plus de 50 mg/kg d'une somme de HAP, dont le naphtalène.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 50 bis, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "p) Naphtalène, n o CAS 91-20-3 […] dans les cibles en argile pour ball-trap à partir du 22 avril 2026 s’ils contiennent plus de 50 mg/kg",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Au robinet, la limite de 0,10 µg/L des HAP vise la somme de quatre autres molécules. Le naphtalène n'en fait pas partie.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Hydrocarbures aromatiques polycycliques 0,10 μg/l Somme des concentrations […] benzo(b)fluoranthène, benzo(k)fluoranthène, benzo(ghi)pérylène, et indéno(1,2,3-cd)pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-05-19",
+   "date_fin": "",
+   "texte": "Selon l'INERIS, ni l'arrêté français sur l'eau potable ni la directive européenne ne fixent de limite pour le naphtalène.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "ne fixe pas de teneur maximale (annexe I), de valeur limite de qualité (annexe II) […] pour le naphtalène. Le naphtalène ne figure pas dans la directive européenne sur l'eau potable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₀H₈",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Formule chimique brute \\(\\ce{ C10H8 }\\)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "128,17 g/mol",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Poids moléculaire 128.17 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Faible, environ 30 mg/L.",
+   "source": "INRS, fiche toxicologique n° 204, Naphtalène, octobre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_204-1.pdf",
+   "citation": "Très faiblement soluble dans l’eau (environ 30 mg/L)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Odeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sent le goudron, et le nez le détecte dans l'air dès environ 0,1 partie par million.",
+   "source": "INRS, fiche toxicologique n° 204, Naphtalène, octobre 2025",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_204-1.pdf",
+   "citation": "d’odeur caractéristique de goudron, détectable à de très faibles concentrations (de l’ordre de 0,1 ppm)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "91-20-3",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Numero CAS 91-20-3 Nom scientifique (FR) Naphtalène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Il s'évapore",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il passe facilement dans l'air, depuis le sol comme depuis l'eau.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Le naphtalène est volatil. Son évaporation depuis la surface du sol est importante, de même à partir de l’eau.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les essais divergent. Un essai normalisé n'a mesuré que 2 % de dégradation en 28 jours, mais de nombreux autres suggèrent une dégradation rapide quand il y a de l'oxygène.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "faiblement biodégradable (2 % de dégradation après 28 j […] de nombreux essais non normalisés suggèrent que la substance est rapidement dégradée dans des conditions aérobies",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Durée dans les rivières et les lacs",
+   "date": "",
+   "date_fin": "",
+   "texte": "La Commission européenne proposait en 1996 une demi-vie de 150 jours dans l'eau de surface. C'est le temps nécessaire pour que la moitié disparaisse.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Dans l’eau de surface une demi-vie de 150 jours est proposée par la Commission Européenne (CE, 1996).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Une estimation plus courte",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un autre document de l'INERIS situe sa demi-vie dans l'eau autour d'un mois.",
+   "source": "INERIS, données technico-économiques sur le fluoranthène, mise à jour du 19 mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/206-44-0%20--%20FLUORANTHENE%20--%20FTE.pdf",
+   "citation": "le naphtalène a une demi-vie dans l’eau de l’ordre du mois",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Rivières françaises",
+   "date": "",
+   "date_fin": "",
+   "texte": "Entre 2018 et 2020, 11 % des 40 065 analyses d'eaux de surface l'ont mesuré au-dessus de la limite de quantification, le plus petit niveau que le laboratoire sait chiffrer.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "entre 2018 et 2020, 40 065 analyses de naphtalène dans des eaux. Parmi ces mesures, 4273 (soit 11%) présentent des concentrations de naphtalène supérieures à la limite de quantification",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2002",
+   "date_fin": "",
+   "texte": "Le CIRC le classe dans le groupe 2B, peut-être cancérogène pour l'homme : preuves suffisantes chez l'animal, insuffisantes chez l'homme.",
+   "source": "CIRC, monographie volume 82, résumé et évaluation, 2002 (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol82/82-06.html",
+   "citation": "Naphthalene is possibly carcinogenic to humans (Group 2B)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Union le classe « susceptible de provoquer le cancer » et « nocif en cas d'ingestion ».",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "H302 Mention du danger - Texte Nocif en cas d'ingestion […] H351 Mention du danger - Texte Susceptible de provoquer le cancer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Avalé par accident, il peut provoquer une anémie hémolytique : les globules rouges sont détruits. Des cas ont été décrits chez des enfants et des nourrissons.",
+   "source": "CIRC, monographie volume 82, résumé et évaluation, 2002 (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol82/82-06.html",
+   "citation": "Humans accidentally exposed to naphthalene by ingestion develop haemolytic anaemia",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les personnes à qui manque une enzyme des globules rouges, la G6PD, y sont plus sensibles, surtout les jeunes enfants.",
+   "source": "INERIS, portail Substances chimiques, fiche Naphtalène, données technico-économiques vérifiées le 19 mai 2026",
+   "url": "https://substances.ineris.fr/substance/91-20-3",
+   "citation": "Les populations déficientes en G6PD sont particulièrement concernées, notamment les jeunes enfants.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez des rats qui en respiraient, des tumeurs rares du nez sont apparues. Ces essais portent sur l'air respiré, pas sur l'eau bue.",
+   "source": "CIRC, monographie volume 82, résumé et évaluation, 2002 (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol82/82-06.html",
+   "citation": "Exposure of rats by inhalation was associated with induction of neuroblastomas of the olfactory epithelium and adenomas of the nasal respiratory epithelium",
+   "fiabilite": "verifie"
+  }
+ ]
+}

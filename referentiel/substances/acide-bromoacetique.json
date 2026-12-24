@@ -1,0 +1,419 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide bromoacétique"
+ ],
+ "nom": "Acide bromoacétique",
+ "autres_noms": [
+  "Acide monobromoacétique",
+  "AMBA",
+  "MBAA"
+ ],
+ "le": "l'acide bromoacétique",
+ "du": "de l'acide bromoacétique",
+ "question_droit": "L'acide bromoacétique est-il réglementé dans l'eau ?",
+ "titre": "Acide bromoacétique dans l'eau potable : origine, norme",
+ "accroche": "Bromures, désinfection, somme de cinq",
+ "note_seuil": "L'acide bromoacétique n'a pas de limite à lui seul : les 60 µg/L du texte portent sur la somme de cinq acides haloacétiques.",
+ "voisines": [
+  [
+   "acide-dibromoacetique",
+   "Acide dibromoacétique"
+  ],
+  [
+   "acide-dichloroacetique",
+   "Acide dichloroacétique"
+  ],
+  [
+   "acide-trichloroacetique",
+   "Acide trichloroacétique"
+  ],
+  [
+   "bromoforme",
+   "Bromoforme"
+  ],
+  [
+   "bromates",
+   "Bromates"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'acide bromoacétique est un acide qui contient un atome de brome. Pur, il forme des cristaux incolores qui attirent l'humidité.",
+   "source": "PubChem (NIH), fiche Bromoacetic Acid, CID 6227, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6227",
+   "citation": "PubChem CID 6227 Bromoacetic Acid … Colorless, deliquescent crystals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "De la désinfection de l'eau. Les acides acétiques bromés se forment quand l'eau traitée contient à la fois de la matière organique et des bromures, des sels de brome présents dans la nature.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Acides acétiques bromés, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/brominated-acetic-acid-fact-sheet-2022.pdf",
+   "citation": "Brominated acetic acids are formed during disinfection of water that contains bromide ions and organic matter",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il est encadré avec quatre acides voisins : la limite de 60 µg/L porte sur leur somme. Il n'a pas de limite à lui seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, partie II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "somme des 5 paramètres suivants : acides chloroacétique, dichloroacétique, trichloroacétique, bromoacétique et dibromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert de produit de départ ou d'étape pour fabriquer d'autres molécules.",
+   "source": "PubChem (NIH), fiche Bromoacetic Acid, CID 6227, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6227",
+   "citation": "Used in many chemical processes as starting materials or as reaction intermediates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Imprimerie, électronique, hôpitaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a aussi servi dans l'imprimerie, l'industrie électronique et les hôpitaux.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "used in organic synthesis, commercial printing, in the electronic industry, and in hospitals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Récolte des agrumes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il peut faire tomber plus facilement les agrumes au moment de la récolte. Aux États-Unis, il n'est pas enregistré comme pesticide.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "MBA can be used as an abscission agent (decreasing the force needed for picking) in citrus fruits, although it is not currently registered for use as a pesticide in the US",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Boissons",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi de conservateur dans des boissons, parce qu'il freine les moisissures, les levures et les bactéries.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "to inhibit alcoholic fermentation or other metabolic processes of molds, yeasts, and bacteria and as a preservative for beverages",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-02-01",
+   "date_fin": "",
+   "texte": "La Commission européenne propose d'abord 80 µg/L pour la somme de neuf acides haloacétiques, dont celui-ci.",
+   "source": "Commission européenne, proposition de directive COM(2017) 753 final du 1er février 2018, annexe I",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52017PC0753",
+   "citation": "Somme des neuf substances représentatives suivantes: l’acide chloroacétique, dichloroacétique et trichloroacétique, l’acide bromoacétique et dibromoacétique",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 fixe 60 µg/L pour la somme de cinq acides haloacétiques. Cette valeur n'est pas celle de l'acide bromoacétique pris seul. La somme se mesure là où la désinfection peut en former.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Il est constitué de la somme des cinq substances représentatives suivantes: acide chloroacétique, dichloroacétique et trichloroacétique, et acide bromoacétique et dibromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de 60 µg/L à la somme des cinq acides, à partir du 1er janvier 2023. Elle ne porte pas sur chaque acide pris seul.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Acides haloacétiques 60 µg/L On entend la somme des 5 paramètres suivants : acides chloroacétique, dichloroacétique, trichloroacétique, bromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-01-12",
+   "date_fin": "",
+   "texte": "Date limite laissée aux États membres pour que l'eau du robinet respecte la valeur européenne des acides haloacétiques, celle de la somme.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, article 25",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Au plus tard le 12 janvier 2026, les États membres prennent les mesures nécessaires … les acides haloacétiques, la microcystine-LR",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le programme de contrôle demande de mesurer les cinq acides un par un, dans le cas où un traitement susceptible de les former est utilisé.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Acides haloacétiques (par substance individuelle) … Ce paramètre n'est mesuré que dans le cas où une technique de traitement susceptible de le générer est utilisée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS ne fixe pas de valeur guide pour cet acide : dans une évaluation de 2003, elle juge les données insuffisantes pour en calculer une. Cela ne dit pas qu'il est sans effet.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Acides acétiques bromés, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/brominated-acetic-acid-fact-sheet-2022.pdf",
+   "citation": "Data are also limited on the oral toxicity of monobromoacetic acid … The available data are considered inadequate to establish guideline values for these chemicals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2002-01-01",
+   "date_fin": "",
+   "texte": "États-Unis : la limite est de 60 µg/L pour la somme des cinq acides. Elle s'applique depuis 2002 aux grands réseaux alimentés par des eaux de surface, et depuis 2004 aux autres.",
+   "source": "Code of Federal Regulations, titre 40, § 141.64 (eCFR, version au 1er décembre 2026)",
+   "url": "https://www.ecfr.gov/current/title-40/section-141.64",
+   "citation": "must comply with this paragraph (b)(1) beginning January 1, 2002 … Haloacetic acids (five) (HAA5) 0.060",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : l'agence fédérale le réglemente avec le groupe, mais ne lui a pas fixé d'objectif de santé individuel.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Bromoacetic acid and dibromoacetic acid are regulated with this group but have no MCLGs",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022-12",
+   "date_fin": "",
+   "texte": "Californie : l'objectif de santé est de 25 µg/L pour cet acide seul, d'après une étude ancienne chez le porc. Ce n'est pas une limite à respecter.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "The PHG of 25 ppb for MBA is based on a NOAEL of 5 mg/kg-day in pigs … PHGs are not regulatory requirements",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : l'agence du médicament et de l'alimentation n'admet plus son emploi comme additif dans les aliments. Elle y voyait un danger possible, ou des données trop faibles.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "MCA and MBA, have been previously used as cleansing or preserving agents in the beverage industry … food additive uses were disallowed by the US Food and Drug Administration",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-01",
+   "date_fin": "",
+   "texte": "Canada : un projet mis en consultation propose 80 µg/L pour la somme de six acides haloacétiques, dont celui-ci. Il ne calcule pas de valeur pour cet acide seul, faute de données.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "CMA de 0,08 mg/L (80 μg/L) pour les AHA totaux (mesurés sous forme de AHA6 … AMBA LBD LBD LBD LBD … LBD – lacunes dans la base de données",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₂H₃BrO₂",
+   "source": "Sandre (OFB), paramètre 5427, Acide monobromoacétique",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5427.xml",
+   "citation": "Substance chimique de formule brute C2H3BrO2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "138,95 g/mol",
+   "source": "PubChem (NIH), fiche Bromoacetic Acid, CID 6227",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6227",
+   "citation": "Molecular Weight] (PubChem) 138.95",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "79-08-3",
+   "source": "Sandre (OFB), paramètre 5427, Acide monobromoacétique",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5427.xml",
+   "citation": "79-08-3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Se mélange à l'eau",
+   "source": "PubChem (NIH), fiche Bromoacetic Acid, CID 6227, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6227",
+   "citation": "Miscible with water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Point de fusion",
+   "date": "",
+   "date_fin": "",
+   "texte": "50 °C",
+   "source": "PubChem (NIH), fiche Bromoacetic Acid, CID 6227, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6227",
+   "citation": "Melting Point] (Hazardous Substances Data Bank (HSDB)) 50 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Rôle des bromures",
+   "date": "",
+   "date_fin": "",
+   "texte": "Plus l'eau contient de brome, plus la part des acides bromés augmente dans le mélange formé par la désinfection.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "higher bromine content increases the DBA and MBA fractions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Présence",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il apparaît à des niveaux plus bas que d'autres acides de la même famille, selon l'agence californienne.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "MCA and MBA occur at lower levels compared to other HAAs",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, il réagit lentement : selon un calcul cité par Santé Canada, il faudrait 2 ans à 15 °C pour que la moitié disparaisse par cette seule réaction.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "Les AHA comme l’AMBA, l’ADBA, l’AMCA et l’ADCA se dégradent par hydrolyse et ont des demi-vies respectives de 2, 12, 15 et 68 ans à 15 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans un sol, il devrait se déplacer très facilement avec l'eau. C'est une estimation.",
+   "source": "PubChem (NIH), fiche Bromoacetic Acid, CID 6227, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6227",
+   "citation": "bromoacetic acid is expected to have very high mobility",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumulerait peu dans les organismes aquatiques, d'après un calcul.",
+   "source": "PubChem (NIH), fiche Bromoacetic Acid, CID 6227, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6227",
+   "citation": "An estimated BCF of 3 was calculated for bromoacetic acid … this BCF suggests the potential for bioconcentration in aquatic organisms is low",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Union européenne classe le produit pur comme toxique si on l'avale, le respire ou le touche, et comme provoquant de graves brûlures. Ce classement ne vise pas l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, classement repris par PubChem (NIH), CID 6227",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6227",
+   "citation": "H301: Toxic if swallowed [Danger Acute toxicity, oral] H311: Toxic in contact with skin [Danger Acute toxicity, dermal] H314: Causes severe skin burns and eye damage",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1994",
+   "date_fin": "",
+   "texte": "Chez des rats mâles, une dose unique d'environ 177 mg par kilo de poids, donnée directement dans l'estomac, tue la moitié des animaux. C'est un essai à forte dose, pas l'eau du robinet.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "Linder et al. (1994a) estimated the oral gavage LD50 for neutralized MBA in adult male Sprague-Dawley rats to be about 177 mg/kg",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1991",
+   "date_fin": "",
+   "texte": "Chez des rates gestantes, 100 mg par kilo et par jour ont réduit la taille des petits et causé des malformations. Les mères étaient elles-mêmes malades à cette dose. L'étude n'est connue que par un résumé.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "en présence d’une toxicité maternelle (100 mg/kg p.c. par jour) chez des rates Long Evans gravides … (Randall et coll., 1991b; résumé seulement)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026-01",
+   "date_fin": "",
+   "texte": "Sur des cellules au laboratoire, il pourrait abîmer l'ADN. Deux essais sur des animaux vivants, des larves de triton et des vers, n'ont rien montré : Santé Canada invite à la prudence.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "l’AMBA pourrait être génotoxique … sur des larves de triton et des nématodes ont donné des résultats négatifs pour la génotoxicité",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2026-01",
+   "date_fin": "",
+   "texte": "Le CIRC ne l'a pas évalué, et Santé Canada n'a trouvé aucune étude sur son lien avec le cancer. L'absence de classement ne dit pas qu'il est sans danger.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "Santé Canada n’a trouvé aucune étude sur la cancérogénicité du AMBA … Ni le CIRC ni la U.S. EPA n’ont évalué la cancérogénicité du AMBA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "Un groupe consultatif du CIRC recommande, en priorité haute, d'évaluer les sous-produits de désinfection de l'eau, acides haloacétiques compris. Ce n'est pas un classement.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "evaluation of disinfection by-products in water, including haloacetic acids, to be warranted. Recommendation: High priority",
+   "fiabilite": "verifie"
+  }
+ ]
+}

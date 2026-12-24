@@ -1,0 +1,426 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide perfluorobutanoïque (PFBA)"
+ ],
+ "nom": "PFBA",
+ "autres_noms": [
+  "Acide perfluorobutanoïque",
+  "Acide perfluorobutyrique",
+  "Acide heptafluorobutyrique"
+ ],
+ "le": "le PFBA",
+ "du": "du PFBA",
+ "question_droit": "Y a-t-il une limite pour le PFBA ?",
+ "titre": "PFBA dans l'eau du robinet : origine, règles et carte",
+ "accroche": "PFAS, chaîne courte, dégradation",
+ "note_seuil": "Le PFBA compte dans la somme des 20 PFAS, qui a sa propre limite.",
+ "voisines": [
+  [
+   "acide-perfluoropentanoique-pfpea",
+   "PFPeA"
+  ],
+  [
+   "acide-perfluorohexanoique-pfhxa",
+   "PFHxA"
+  ],
+  [
+   "acide-perfluoro-octanoique-pfoa",
+   "PFOA"
+  ],
+  [
+   "somme-de-20-substances-perfluoroalkylees-pfas",
+   "Somme des 20 PFAS"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFBA est un PFAS. L'Anses le range parmi les acides à chaîne courte, avec trois atomes de carbone fluorés.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "PFCA à chaîne courte […] PFPrA PFBA PFPeA PFHxA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se forme quand d'autres PFAS se dégradent, comme ceux de tissus antitaches, d'emballages en papier et de tapis. Il a aussi servi à fabriquer des films photo.",
+   "source": "US EPA, programme IRIS, évaluation du PFBA, décembre 2022",
+   "url": "https://iris.epa.gov/static/pdfs/0701tr.pdf",
+   "citation": "PFBA is a breakdown product of other PFAS that are used in stain-resistant fabrics, paper food packaging, and carpets; it was also used for manufacturing photographic film",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Compté dans une somme",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Le PFBA fait partie des 20 PFAS dont la somme a une limite dans l'eau du robinet : 0,10 µg/L. Cette limite vaut pour les 20 ensemble, pas pour le PFBA seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Somme des substances alkylées per et polyfluorées […] 0,10 […] Acide perfluorobutanoïque (PFBA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Remplaçant",
+   "date": "2022-12-22",
+   "date_fin": "",
+   "texte": "Selon l'agence américaine de l'environnement, il sert à remplacer des PFAS à chaîne plus longue dans des produits de consommation.",
+   "source": "US EPA, programme IRIS, évaluation du PFBA, décembre 2022",
+   "url": "https://iris.epa.gov/static/pdfs/0701tr.pdf",
+   "citation": "it is used as a substitute for longer chain perfluoroalkyl carboxylic acids (PFCAs) in consumer products",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Objets du quotidien",
+   "date": "2022-12-22",
+   "date_fin": "",
+   "texte": "Une étude l'a détecté dans des sprays imperméabilisants, des textiles d'extérieur, des tapis, des gants, du cuir, des farts de ski et des papiers alimentaires.",
+   "source": "US EPA, programme IRIS, évaluation du PFBA, décembre 2022",
+   "url": "https://iris.epa.gov/static/pdfs/0701tr.pdf",
+   "citation": "PFBA was detected in nano- and impregnation-sprays, outdoor textiles, carpets, gloves, paper-based food contact materials, ski wax, and leather",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Produit de dégradation",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Il peut venir de la transformation d'un autre PFAS, le 4:2 FTOH.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "4:2 FTOH can be metabolized to PFBA and PFPeA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mousses anti-incendie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un PFAS de mousses anti-incendie, le 6:2 FTAB, peut se dégrader dans le sol. Dans un essai, le PFBA était le principal produit final, avec 30,5 % des molécules formées.",
+   "source": "Étude sur le 6:2 FTAB dans un sol, PMC12115925",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12115925/",
+   "citation": "30.5 mol%, 25.0 mol%, 24.8 mol% and 19.7 mol%, respectively, with PFBA being the predominant terminal degradation product",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pas enregistré en Europe",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Selon l'Anses, le PFBA et ses sels n'ont pas de dossier d'enregistrement dans le règlement européen REACH.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Le PFBA et ses sels ne font pas l’objet d’un dossier d’enregistrement selon le règlement (CE) n°1907/2006 (REACh)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable cite le PFBA parmi les PFAS à additionner. La somme ne doit pas dépasser 0,10 µg/L.",
+   "source": "Directive (UE) 2020/2184",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Somme PFAS 0,10 μg/l […] Acide perfluorobutanoïque (PFBA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de la somme des 20 PFAS depuis le 1er janvier 2023. Le PFBA figure dans la liste.",
+   "source": "Arrêté du 30 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Les dispositions du présent arrêté entrent en vigueur au 1er janvier 2023 […] Acide perfluorobutanoïque (PFBA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La recherche des 20 PFAS est obligatoire dans le contrôle sanitaire de l'eau à partir de janvier 2026.",
+   "source": "Ministère chargé de la santé, Les PFAS et l’eau destinée à la consommation humaine",
+   "url": "https://sante.gouv.fr/les-pfas-et-leau-destinee-la-consommation-humaine",
+   "citation": "la recherche de 20 composés perfluorés (PFAS) est rendue obligatoire, pour la 1ère fois, à partir de janvier 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La loi du 27 février 2025 interdit des produits contenant des PFAS, comme des cosmétiques et des farts, depuis le 1er janvier 2026. Elle vise la famille, avec des exceptions.",
+   "source": "Loi n° 2025-188 du 27 février 2025",
+   "url": "https://aida.ineris.fr/reglementation/loi-ndeg-2025-188-270225-visant-a-proteger-population-risques-lies-substances",
+   "citation": "Sont interdites, à compter du 1er janvier 2026 […] Tout produit cosmétique contenant des substances perfluoroalkylées […] Tout produit de fart",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-12-22",
+   "date_fin": "",
+   "texte": "Pour les rivières et les lacs, une directive de 2026 compte le PFBA dans une autre somme, avec un poids de 0,05 par rapport au PFOA. Elle s'applique à compter du 22 décembre 2027.",
+   "source": "Directive (UE) 2026/805",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj/fra",
+   "citation": "acide perfluorobutanoïque (PFBA) (CAS 375-22-4, UE 206-786-3) (RPF 0,05 […] avec effet à compter du 22 décembre 2027",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-14",
+   "date_fin": "",
+   "texte": "Un projet de restriction de toute la famille des PFAS est en cours. Les deux comités de l'agence européenne ont rendu leur avis, et la Commission doit maintenant proposer un texte.",
+   "source": "Allemagne, Umweltbundesamt, page mise à jour le 14 décembre 2026",
+   "url": "https://www.umweltbundesamt.de/pfas-beschraenkung-finale-racseac-stellungnahme",
+   "citation": "hat nun auch der Ausschuss für sozioökonomische Analyse (SEAC) seine Stellungnahme verabschiedet […] Diese wird im nächsten Schritt einen Vorschlag zur Umsetzung der Beschränkung vorlegen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025-09-08",
+   "date_fin": "",
+   "texte": "Un décret prévoit de réduire de 70 % les rejets de PFAS dans l'eau des industriels d'ici le 27 février 2028. Il vise toute la famille.",
+   "source": "Décret n° 2025-958 du 8 septembre 2025",
+   "url": "https://aida.ineris.fr/node/44653",
+   "citation": "une diminution de 70 % d'ici le 27 février 2028",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2030-10-23",
+   "date_fin": "",
+   "texte": "À partir du 23 octobre 2030, les mousses anti-incendie ne pourront plus contenir 1 mg/L ou plus de PFAS au total, sauf exceptions.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, version consolidée au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "à partir du 23 octobre 2030 dans les mousses anti-incendie à une concentration égale ou supérieure à 1 mg/L pour la somme de toutes les PFAS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-10-30",
+   "date_fin": "",
+   "texte": "La Californie prévoit d'inscrire le PFBA et ses sels sur sa liste des substances toxiques pour la reproduction. C'est un projet, publié le 30 octobre 2026.",
+   "source": "Agence californienne OEHHA, avis d’intention du 30 octobre 2026 sur le PFBA",
+   "url": "https://oehha.ca.gov/sites/default/files/media/2026-10/PFBANOIL103026.pdf",
+   "citation": "intends to list perfluorobutanoic acid (PFBA) and related salts as known to the state to cause reproductive toxicity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-10-31",
+   "date_fin": "",
+   "texte": "Au Danemark, le PFBA compte dans une somme de 22 PFAS, limitée à 0,10 µg/L.",
+   "source": "Danemark, arrêté n° 1272 du 31 octobre 2025",
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "citation": "for følgende 22 PFAS-stoffer: PFBA (perfluorbutansyre)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-01-12",
+   "date_fin": "",
+   "texte": "En Allemagne, le PFBA compte dans une somme de 20 PFAS, limitée à 0,000 10 mg/L, soit 0,10 µg/L, depuis le 12 janvier 2026.",
+   "source": "Allemagne, ordonnance sur l’eau potable de 2023, annexe 2",
+   "url": "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_2.html",
+   "citation": "Summe PFAS-20 0,000 10 […] Perfluorbutansäure (PFBA) […] Der Grenzwert gilt ab dem 12. Januar 2026",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa formule est C4HF7O2.",
+   "source": "Sandre, paramètre 5980",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5980.xml",
+   "citation": "Substance chimique de formule brute C4HF7O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa masse molaire est de 214,04 g/mol.",
+   "source": "PubChem, fiche CID 9777 (acide perfluorobutanoïque)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/375-22-4/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularWeight\": \"214.04\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéros",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son numéro CAS est 375-22-4.",
+   "source": "Sandre, paramètre 5980",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5980.xml",
+   "citation": "375-22-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "État physique",
+   "date": "2022-12-22",
+   "date_fin": "",
+   "texte": "Pur, c'est un liquide à température ambiante : il fond à -17,5 °C et bout à 121 °C.",
+   "source": "US EPA, programme IRIS, évaluation du PFBA, décembre 2022",
+   "url": "https://iris.epa.gov/static/pdfs/0701tr.pdf",
+   "citation": "Melting point (°C) […] −17.5 […] Boiling point (°C) […] 121",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Forme dans l'eau",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Les acides de cette famille sont des acides forts. Dans l'environnement, ils sont surtout sous forme d'ions.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "PFCAs and PFSAs are strong acids […] they will be present in the ionic form under normal environmental conditions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Les acides de cette famille ne se dégradent pas par les microbes dans l'eau ou le sol. C'est établi pour des chaînes plus longues, et attendu aussi pour le PFBA.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "They are neither biodegradable under aerobic or anaerobic […] but are also expected to be valid for short-chain PFCAs such as PFBA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité : un avis",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "Les acides de quatre à six carbones, dont fait partie le PFBA, sont jugés très mobiles dans l'eau par l'agence australienne des produits chimiques.",
+   "source": "HSE (Royaume-Uni), document sur les PFAS dans les mousses anti-incendie, juillet 2026",
+   "url": "https://consultations.hse.gov.uk/crd-reach/uk-reach-restriction-on-pfas-in-firefighting-foam/supporting_documents/pfas-in-fff-background-documentpdf-1",
+   "citation": "NICNAS considered C4 to C6 PFCAs to be highly mobile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité : l'avis contraire",
+   "date": "2022-12-22",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement estime au contraire que le PFBA ne devrait pas être mobile dans le sol. Elle se fonde sur une valeur calculée.",
+   "source": "US EPA, programme IRIS, évaluation du PFBA, décembre 2022",
+   "url": "https://iris.epa.gov/static/pdfs/0701tr.pdf",
+   "citation": "PFBA would not be expected to be mobile in soil based on its soil adsorption coefficient […] bPredicted",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Plantes",
+   "date": "2022-12-22",
+   "date_fin": "",
+   "texte": "Il peut s'accumuler dans les cultures agricoles, selon l'agence américaine de l'environnement.",
+   "source": "US EPA, programme IRIS, évaluation du PFBA, décembre 2022",
+   "url": "https://iris.epa.gov/static/pdfs/0701tr.pdf",
+   "citation": "PFBA has been found to accumulate in agricultural crops",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau traitée en France",
+   "date": "2025-10-01",
+   "date_fin": "",
+   "texte": "La campagne nationale de l'Anses a mesuré du PFBA dans 30 échantillons d'eau traitée sur 627, soit 4,8 %. Dans l'un d'eux, il atteignait à lui seul 110 ng/L.",
+   "source": "Anses, campagne nationale 2024-2025 sur les PFAS dans l’eau, rapport d’octobre 2025",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/301746.pdf",
+   "citation": "PFBA 627 30 0 597 4,8 […] PFBA = 110 ng/L 110 ng/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Selon l'Anses, le PFBA n'a pas de classement européen officiel de danger. Il n'est pas non plus dans les ED lists, qui suivent les perturbateurs endocriniens en Europe.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "le PFBA et ses sels ne disposent pas d’une classification harmonisée […] Le PFBA et ses sels ne sont pas présents dans les ED lists",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Le CIRC n'a pas évalué le PFBA, selon l'Anses.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "le PFBA et ses sels n’ont pas été évalués par le CIRC",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "L'Anses propose un repère de santé de 0,02 mg par kilo de poids et par jour, tiré d'une étude sur des souris. Elle lui donne une confiance moyenne à faible.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Une VTR long terme de 0,02 mg.kg pc−1.j−1 est proposée […] soit un niveau de confiance moyen-faible",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-12-22",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement retient un repère plus bas : 0,001 mg par kilo de poids et par jour, fondé sur des effets sur le foie et la thyroïde.",
+   "source": "US EPA, programme IRIS, évaluation du PFBA, décembre 2022",
+   "url": "https://iris.epa.gov/static/pdfs/0701tr.pdf",
+   "citation": "The selected overall RfD for PFBA derived based on liver and thyroid effects is 1 × 10−3 mg/kg-day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-06-14",
+   "date_fin": "",
+   "texte": "L'agence allemande de l'environnement garde une valeur de 10 000 ng/L pour le PFBA dans l'eau, soit 10 µg/L. C'est un repère de santé, différent de la limite de la somme.",
+   "source": "Agence allemande de l’environnement (UBA), évaluation des 20 PFAS, 14 juin 2024",
+   "url": "https://www.umweltbundesamt.de/system/files/medien/13195/dokumente/empfehlung_des_umweltbundesamtes_-_bewertung_der_pfas-20_aus_der_trinkwasserverordnung.pdf",
+   "citation": "bisherigen Leitwertes von 10.000 ng/l […] dieser Wert für PFBA übernommen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Le corps l'élimine assez vite. Chez des travailleurs exposés, la moitié avait quitté le sang en 28,6 à 152 heures, soit un à six jours environ.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "plasmatiques estimées dans cette étude étaient comprises entre 28,6 h et 152 h",
+   "fiabilite": "verifie"
+  }
+ ]
+}

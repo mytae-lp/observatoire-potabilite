@@ -1,0 +1,429 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide perfluoroheptanoïque (PFHPA)"
+ ],
+ "nom": "PFHpA",
+ "autres_noms": [
+  "Acide perfluoroheptanoïque",
+  "Acide tridécafluoroheptanoïque"
+ ],
+ "le": "le PFHpA",
+ "du": "du PFHpA",
+ "question_droit": "Y a-t-il une limite pour le PFHpA ?",
+ "titre": "PFHpA dans l'eau du robinet : origine, règles et carte",
+ "accroche": "PFAS, foie, reproduction",
+ "note_seuil": "Le PFHpA compte dans la somme des 20 PFAS, qui a sa propre limite.",
+ "voisines": [
+  [
+   "acide-perfluoro-octanoique-pfoa",
+   "PFOA"
+  ],
+  [
+   "acide-perfluorohexanoique-pfhxa",
+   "PFHxA"
+  ],
+  [
+   "acide-perfluoropentanoique-pfpea",
+   "PFPeA"
+  ],
+  [
+   "acide-sulfonique-de-perfluorobutane-pfbs",
+   "PFBS"
+  ],
+  [
+   "somme-de-20-substances-perfluoroalkylees-pfas",
+   "Somme des 20 PFAS"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Le PFHpA est un PFAS, une famille de substances fluorées. Sa molécule compte sept atomes de carbone.",
+   "source": "Weatherly et al., 2023, PMC9989852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9989852/",
+   "citation": "PFHpA is an alternative PFAS containing 7 carbons",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "Il peut se former quand d'autres PFAS se transforment. Il n'est pas enregistré comme produit chimique en Europe.",
+   "source": "Royaume-Uni, Health and Safety Executive, dossier sur le PFHpA et ses sels, juillet 2026",
+   "url": "https://consultations.hse.gov.uk/crd-reach/svhc-023/supporting_documents/annex-15-perfluoroheptanoic-acid-and-its-saltspdf-1",
+   "citation": "Whilst PFHpA is not registered under UK or EU REACH, it is a potential transformation product of substances that contain a perfluorinated linear chain",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Compté dans une somme",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Le PFHpA fait partie des 20 PFAS dont la somme a une limite dans l'eau du robinet : 0,10 µg/L. Cette limite vaut pour les 20 ensemble, pas pour le PFHpA seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Somme des substances alkylées per et polyfluorées […] 0,10 […] Acide perfluoroheptanoïque (PFHpA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Sur une liste européenne",
+   "date": "2026-07-14",
+   "date_fin": "",
+   "texte": "Le PFHpA est inscrit sur la liste européenne des substances extrêmement préoccupantes, candidates à une autorisation.",
+   "source": "Parlement européen, service de recherche, note du 14 juillet 2026",
+   "url": "https://eprs.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)791444.html",
+   "citation": "Some PFAS are on the candidate list of substances of very high concern […] PFBS (a replacement of PFOS) and PFHpA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Usages mal connus",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "Le dossier de l'agence européenne ne donnait aucune information sur les usages connus du PFHpA et de ses sels.",
+   "source": "Royaume-Uni, Health and Safety Executive, dossier sur le PFHpA et ses sels, juillet 2026",
+   "url": "https://consultations.hse.gov.uk/crd-reach/svhc-023/supporting_documents/annex-15-perfluoroheptanoic-acid-and-its-saltspdf-1",
+   "citation": "did not provide any information on the known uses of the substances",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Objets du quotidien",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Des études en ont trouvé dans des tapis, des gants, des cuirs, des farts de ski et des textiles d'extérieur, avec deux PFAS voisins.",
+   "source": "Weatherly et al., 2023, PMC9989852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9989852/",
+   "citation": "PFHpA, PFHxA, and PFPeA have been detected in several consumer products […] carpets, gloves, nanosprays, leather, ski wax, and outdoor textiles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Cosmétiques et vêtements",
+   "date": "2023-03-01",
+   "date_fin": "",
+   "texte": "On l'a trouvé dans des cosmétiques et dans des vêtements de sport et d'extérieur pour enfants.",
+   "source": "État du Vermont, fiche sur le PFHpA, mars 2023",
+   "url": "https://www.healthvermont.gov/sites/default/files/document/env-cdp-375-85-9-pfhpa.pdf",
+   "citation": "PFHpA was found in consumer products […] including cosmetics and children’s sportswear and",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Produit de transformation",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Le 6:2 FTOH, un autre PFAS, peut se transformer en PFHpA.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "6:2 FTOH to PFHxA and PFHpA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Un ingrédient de mousse",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans des plantes, le 6:2 FTAB peut donner plusieurs acides, dont le PFHpA.",
+   "source": "Étude sur le 6:2 FTAB dans un sol, PMC12115925",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12115925/",
+   "citation": "to form six terminal PFCAs (PFHpA, PFHxA, PFPeA, PFBA, PFPrA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable cite le PFHpA parmi les PFAS à additionner. La somme ne doit pas dépasser 0,10 µg/L.",
+   "source": "Directive (UE) 2020/2184",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Somme PFAS 0,10 μg/l […] Acide perfluoroheptanoïque (PFHpA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de la somme des 20 PFAS depuis le 1er janvier 2023. Le PFHpA figure dans la liste.",
+   "source": "Arrêté du 30 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Les dispositions du présent arrêté entrent en vigueur au 1er janvier 2023 […] Acide perfluoroheptanoïque (PFHpA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La recherche des 20 PFAS est obligatoire dans le contrôle sanitaire de l'eau à partir de janvier 2026.",
+   "source": "Ministère chargé de la santé, Les PFAS et l’eau destinée à la consommation humaine",
+   "url": "https://sante.gouv.fr/les-pfas-et-leau-destinee-la-consommation-humaine",
+   "citation": "la recherche de 20 composés perfluorés (PFAS) est rendue obligatoire, pour la 1ère fois, à partir de janvier 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La loi du 27 février 2025 interdit des produits contenant des PFAS, comme des cosmétiques et des farts, depuis le 1er janvier 2026. Elle vise toute la famille, avec des exceptions.",
+   "source": "Loi n° 2025-188 du 27 février 2025",
+   "url": "https://aida.ineris.fr/reglementation/loi-ndeg-2025-188-270225-visant-a-proteger-population-risques-lies-substances",
+   "citation": "Sont interdites, à compter du 1er janvier 2026 […] Tout produit cosmétique contenant des substances perfluoroalkylées […] Tout produit de fart",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-14",
+   "date_fin": "",
+   "texte": "Un projet de restriction de toute la famille des PFAS est en cours. Les deux comités de l'agence européenne ont rendu leur avis, et la Commission doit maintenant proposer un texte.",
+   "source": "Allemagne, Umweltbundesamt, page mise à jour le 14 décembre 2026",
+   "url": "https://www.umweltbundesamt.de/pfas-beschraenkung-finale-racseac-stellungnahme",
+   "citation": "hat nun auch der Ausschuss für sozioökonomische Analyse (SEAC) seine Stellungnahme verabschiedet […] Diese wird im nächsten Schritt einen Vorschlag zur Umsetzung der Beschränkung vorlegen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-01-17",
+   "date_fin": "",
+   "texte": "Le PFHpA et ses sels sont sur la liste des substances extrêmement préoccupantes depuis le 17 janvier 2023.",
+   "source": "Ineris, liste des substances extrêmement préoccupantes, note de 2023",
+   "url": "https://substitution-bp.ineris.fr/en/node/1508",
+   "citation": "includes since 17 January 2023 nine additional substances […] perfluoroheptanoic acid and its salts",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les motifs : le PFHpA est toxique pour la reproduction, très persistant et s'accumule fortement dans les organismes.",
+   "source": "Allemagne, Umweltbundesamt, page sur la réglementation des PFAS",
+   "url": "https://www.umweltbundesamt.de/en/regulierung-unter-reach-clp-vo-stockholmer",
+   "citation": "PFHpA and its salts possess reproductive toxicity as well as PBT and vPvB properties",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-09-01",
+   "date_fin": "",
+   "texte": "Le PFHpA figure dans la liste des substances interdites dans les cosmétiques.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe II, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "LISTE DES SUBSTANCES INTERDITES DANS LES PRODUITS COSMÉTIQUES […] acide tridécafluoroheptanoïque 375-85-9 206-798-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-12-22",
+   "date_fin": "",
+   "texte": "Pour les rivières et les lacs, une directive de 2026 compte le PFHpA dans une autre somme, avec un poids de 0,505 par rapport au PFOA. Elle s'applique à compter du 22 décembre 2027.",
+   "source": "Directive (UE) 2026/805",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj/fra",
+   "citation": "acide perfluoroheptanoïque (PFHpA) (CAS 375-85-9, UE 206-798-9) (RPF 0,505 […] avec effet à compter du 22 décembre 2027",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-06-20",
+   "date_fin": "",
+   "texte": "Un arrêté sur l'analyse des PFAS dans les eaux rejetées par des sites industriels cite le PFHpA dans sa liste.",
+   "source": "Arrêté du 20 juin 2023 relatif à l’analyse des PFAS dans les rejets aqueux",
+   "url": "https://aida.ineris.fr/reglementation/arrete-200623-relatif-a-lanalyse-substances-per-polyfluoroalkylees-rejets-aqueux",
+   "citation": "Acide perfluoroheptanoïque PFHpA 375-85-9 5977",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-14",
+   "date_fin": "",
+   "texte": "La Commission a transmis au Conseil, le 14 décembre 2026, un règlement sur la déclaration des rejets industriels. Son annexe cite le PFHpA.",
+   "source": "Commission européenne, annexe du règlement délégué C(2026) 9064, transmise au Conseil le 14 décembre 2026",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17243-2026-ADD-1/fr/pdf",
+   "citation": "concernant la notification des données environnementales des installations industrielles […] Acide perfluoroheptanoïque (PFHpA)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa formule est C7HF13O2.",
+   "source": "Sandre, paramètre 5977",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5977.xml",
+   "citation": "Substance chimique de formule brute C7HF13O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa masse molaire est de 364,06 g/mol.",
+   "source": "PubChem, fiche CID 67818",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/375-85-9/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularWeight\": \"364.06\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son numéro CAS est 375-85-9.",
+   "source": "Sandre, paramètre 5977",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5977.xml",
+   "citation": "375-85-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Forme dans l'eau",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "Dans l'eau, il est presque entièrement sous forme d'ion, c'est-à-dire chargé électriquement.",
+   "source": "Royaume-Uni, Health and Safety Executive, dossier sur le PFHpA et ses sels, juillet 2026",
+   "url": "https://consultations.hse.gov.uk/crd-reach/svhc-023/supporting_documents/annex-15-perfluoroheptanoic-acid-and-its-saltspdf-1",
+   "citation": "PFHpA will be present in the aquatic environment in almost entirely ionic form",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "L'agence britannique conclut qu'il se dégrade très lentement. Faute d'essai sur le PFHpA lui-même, elle s'appuie sur des PFAS très proches.",
+   "source": "Royaume-Uni, Health and Safety Executive, dossier sur le PFHpA et ses sels, juillet 2026",
+   "url": "https://consultations.hse.gov.uk/crd-reach/svhc-023/supporting_documents/annex-15-perfluoroheptanoic-acid-and-its-saltspdf-1",
+   "citation": "There are no studies available for PFHpA so a read-across approach […] The Agency concludes that PFHpA and its salts will undergo very slow degradation in the environment",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "Il s'accroche peu à la matière du sol et peut y circuler assez facilement.",
+   "source": "Royaume-Uni, Health and Safety Executive, dossier sur le PFHpA et ses sels, juillet 2026",
+   "url": "https://consultations.hse.gov.uk/crd-reach/svhc-023/supporting_documents/annex-15-perfluoroheptanoic-acid-and-its-saltspdf-1",
+   "citation": "it can therefore move relatively easily through soils",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Loin des sources",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "On le trouve à de faibles teneurs dans des régions isolées.",
+   "source": "Royaume-Uni, Health and Safety Executive, dossier sur le PFHpA et ses sels, juillet 2026",
+   "url": "https://consultations.hse.gov.uk/crd-reach/svhc-023/supporting_documents/annex-15-perfluoroheptanoic-acid-and-its-saltspdf-1",
+   "citation": "PFHpA is widely detected at low concentrations in remote areas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines en 2011",
+   "date": "2011-01-01",
+   "date_fin": "",
+   "texte": "Une campagne nationale de 2011 l'a mesuré dans 4,6 % de 954 analyses d'eaux souterraines.",
+   "source": "BRGM, campagne exceptionnelle 2011 sur les eaux souterraines",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "5977 375-85-9 954 4,6%",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau traitée en France",
+   "date": "2025-10-01",
+   "date_fin": "",
+   "texte": "La campagne nationale de l'Anses l'a mesuré dans 47 échantillons d'eau traitée sur 627, soit 7,5 %. Avant traitement, c'était 10 % de 647 échantillons.",
+   "source": "Anses, campagne nationale 2024-2025 sur les PFAS dans l’eau, rapport d’octobre 2025",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/301746.pdf",
+   "citation": "PFHpA 647 65 0 582 10 […] PFHpA 627 47 0 580 7,5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2023-11-23",
+   "date_fin": "",
+   "texte": "L'Union européenne le classe toxique pour la reproduction, car il peut nuire au fœtus, et toxique pour le foie en cas d'exposition répétée. Ce classement s'applique depuis le 23 novembre 2023.",
+   "source": "Règlement délégué (UE) 2022/692",
+   "url": "https://publications.europa.eu/resource/celex/32022R0692",
+   "citation": "206-798-9 375-85-9 Repr. 1B STOT RE 1 H360D H372 (foie) […] Il est applicable à partir du 23 novembre 2023",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-06-14",
+   "date_fin": "",
+   "texte": "L'agence allemande de l'environnement a calculé une valeur de santé propre au PFHpA pour l'eau potable : 280 ng/L, soit 0,28 µg/L. Elle repose sur des atteintes du foie chez la souris. Ce n'est pas une limite légale.",
+   "source": "Allemagne, Umweltbundesamt, recommandation sur les 20 PFAS de l’eau potable, 14 juin 2024",
+   "url": "https://www.umweltbundesamt.de/system/files/medien/13195/dokumente/empfehlung_des_umweltbundesamtes_-_bewertung_der_pfas-20_aus_der_trinkwasserverordnung.pdf",
+   "citation": "Als empfindlichster Endpunkt wurden dabei in einer Studie Leberschädigungen in erwachsenen Mäusen beobachtet […] 0,000 28 mg/l = 280 ng/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "En 2023, le Texas n'avait pas identifié de niveau de danger pour le PFHpA. Il lui a attribué la valeur d'un PFAS à chaîne aussi longue ou plus longue.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Pour le PFPeA, le PFHpA, le FPDS, le PFUnDA, le PFTrDA et le PFTeDA, le TCEQ n’a pas identifié de niveau de danger […] longueur de chaîne carbonée identique ou supérieure a été attribuée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "En 2025, l'Anses n'a pas proposé de valeur de référence pour le PFHpA : cela n'a pas été possible dans le temps prévu pour son expertise.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "proposer de VTR dans le temps imparti, c’est-à-dire le PFHpA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020-07-10",
+   "date_fin": "",
+   "texte": "Après la fin d'une exposition par l'eau, sa quantité dans le sang baissait de moitié en 62 jours en moyenne. L'étude a suivi 17 employés d'un aéroport suédois.",
+   "source": "Xu et al., 2020, Environmental Health Perspectives, résumé (PMID 32648786)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32648786/",
+   "citation": "Seventeen of them were then followed up monthly for 5 months […] followed by PFHpA [62 d",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-07-09",
+   "date_fin": "",
+   "texte": "En France, l'eau apporterait environ 23 % de l'exposition par l'alimentation chez les adultes et 17 % chez les enfants, pour trois PFAS dont le PFHpA. L'estimation date de 2015.",
+   "source": "Haut Conseil de la santé publique, avis du 9 juillet 2024",
+   "url": "https://www.hcsp.fr/Explore.cgi/Telecharger?NomFichier=hcsp20240709_gesdesrissanlislaprsdecompfadanle.pdf",
+   "citation": "de l’ordre de 23 % chez les adultes et 17 % chez les enfants pour trois PFAS (PFOA, PFHpA, PFHpS) […] (Anses, 2015)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

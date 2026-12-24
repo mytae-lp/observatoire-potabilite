@@ -1,0 +1,417 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Fluoranthène *"
+ ],
+ "nom": "Fluoranthène",
+ "autres_noms": [
+  "Benzo(jk)fluorène",
+  "1,2-benzacénaphtène",
+  "Idryl"
+ ],
+ "le": "le fluoranthène",
+ "du": "du fluoranthène",
+ "question_droit": "Y a-t-il une limite pour le fluoranthène dans l'eau du robinet ?",
+ "titre": "Fluoranthène dans l'eau du robinet : origine, statut",
+ "accroche": "Fumées, goudron, vieilles conduites",
+ "note_seuil": "Aucune limite ne vise le fluoranthène seul dans l'eau du robinet. La limite de 0,10 µg/L des HAP porte sur la somme de quatre autres molécules, dont deux ont un nom voisin : le benzo(b)fluoranthène et le benzo(k)fluoranthène.",
+ "voisines": [
+  [
+   "naphtalene",
+   "Naphtalène"
+  ],
+  [
+   "anthracene",
+   "Anthracène"
+  ],
+  [
+   "anthraquinone",
+   "Anthraquinone"
+  ],
+  [
+   "biphenyle",
+   "Biphényle"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fluoranthène est un hydrocarbure aromatique polycyclique, ou HAP : une molécule de carbone et d'hydrogène faite de plusieurs cycles soudés.",
+   "source": "INERIS, données technico-économiques sur le fluoranthène, mise à jour du 19 mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/206-44-0%20--%20FLUORANTHENE%20--%20FTE.pdf",
+   "citation": "Le fluoranthène est un membre de la famille des hydrocarbures aromatiques polycycliques (HAP). Ces substances résultent de la fusion de cycles benzéniques.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient surtout de combustions : appareils de chauffage domestiques, secteur tertiaire et transport routier. Il part d'abord dans l'air.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "rejets atmosphériques (le fluoranthène est d'ailleurs largement le HAP le plus émis dans l'atmosphère en France) à travers des combustions dans les appareils domestiques, le secteur tertiaire",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Pas de limite à son nom au robinet",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La limite européenne de 0,10 µg/L vise la somme de quatre autres HAP. Le fluoranthène n'en fait pas partie, malgré deux noms très proches dans la liste : cette limite n'est donc pas la sienne.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Hydrocarbures aromatiques polycycliques 0,10 μg/l Somme des concentrations […] benzo(b)fluoranthène, benzo(k)fluoranthène, benzo(ghi)pérylène, et indéno(1,2,3-cd)pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Ni fabriqué ni utilisé pour lui-même",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon l'INERIS, il ne semble plus être produit par l'industrie, et il n'est pas utilisé comme tel. Il reste présent dans des mélanges, comme les goudrons, et dans les fumées.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "en tant que tel, ne semble plus être produit industriellement, en France et même à travers le monde. Il n'est pas non plus utilisé",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Eau potable : anciennes conduites",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des revêtements au goudron de houille protégeaient de la rouille des conduites en fonte. L'OMS y relie surtout la présence de fluoranthène dans l'eau de boisson.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche sur les HAP (évaluation de 1998)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/polynuclear-aromatic-hydrocarbons-chemical-fact-sheet.pdf",
+   "citation": "is associated primarily with coal tar linings of cast iron or ductile iron distribution pipes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Réservoirs et tuyaux en acier",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'INERIS, d'après l'agence sanitaire américaine ATSDR, indique qu'il a pu servir par le passé à protéger l'intérieur de cuves et de tuyaux d'eau potable en acier.",
+   "source": "INERIS, données technico-économiques sur le fluoranthène, mise à jour du 19 mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/206-44-0%20--%20FLUORANTHENE%20--%20FTE.pdf",
+   "citation": "par le passé en revêtement de protection pour l'intérieur des cuves et des tuyaux en acier servant au stockage et à la distribution d'eau potable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Teintures",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi à fabriquer des teintures, notamment fluorescentes. L'INERIS n'a pas d'information indiquant que cet usage existe toujours.",
+   "source": "INERIS, données technico-économiques sur le fluoranthène, mise à jour du 19 mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/206-44-0%20--%20FLUORANTHENE%20--%20FTE.pdf",
+   "citation": "comme intermédiaire dans la fabrication de teintures, notamment de teintures fluorescentes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Huiles isolantes et colles",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est aussi entré dans la fabrication d'huiles diélectriques, c'est-à-dire isolantes pour l'électricité, et a stabilisé des colles époxy.",
+   "source": "INERIS, données technico-économiques sur le fluoranthène, mise à jour du 19 mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/206-44-0%20--%20FLUORANTHENE%20--%20FTE.pdf",
+   "citation": "dans la fabrication des huiles diélectriques et comme stabilisant pour les colles époxy",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Une production déjà faible en 1993",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon l'OMS, l'un des plus gros producteurs mondiaux en fabriquait moins de 50 tonnes en 1993.",
+   "source": "OMS, Polynuclear aromatic hydrocarbons in drinking-water, document de fond, 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/polyaromahydrocarbons.pdf",
+   "citation": "In 1993, one of the greatest producers worldwide manufactured <50 t of FA",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Goudrons et asphaltes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est un composant des goudrons de houille et des asphaltes tirés du pétrole. On le trouve aussi dans les fumées des fours à coke.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029, réunion de mars 2024",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "also a component of coal tars and petroleum-based asphalts and is present in coke-oven emissions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret de 1989 fixait pour l'eau de consommation 0,2 µg/L au total pour six HAP, et le fluoranthène en faisait partie.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Pour le total des six substances suivantes : 0,2 µg/l. Fluoranthène, Benzo (3,4) fluoranthène, Benzo (11,12) fluoranthène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret de 2001 fixe la limite de l'eau de consommation à 0,1 µg/L pour une somme de quatre HAP. Le fluoranthène ne figure pas dans cette liste.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, annexe I-1 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "Hydrocarbures aromatiques polycycliques 0,1 µg/l Pour la somme des composés suivants : benzo[ b] fluoranthène, benzo[ k] fluoranthène, benzo[ ghi] pérylène, indéno[ 1,2,3-cd] pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-01-11",
+   "date_fin": "",
+   "texte": "Pour l'eau brute, prélevée avant de devenir potable, l'arrêté de 2007 fixe 1 µg/L pour la somme de six HAP. Le fluoranthène en fait partie. Cette limite ne vaut ni pour lui seul ni pour l'eau du robinet.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Somme des composés suivants : fluoranthène, benzo [b] fluoranthène, benzo [k] fluoranthène, benzo [a] pyrène, benzo [g, h, i] pérylène et indéno [1,2,3-cd] pyrène. 1 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-08-12",
+   "date_fin": "",
+   "texte": "Il est une substance prioritaire de la politique de l'eau. Dans les rivières et les lacs, la moyenne annuelle à respecter est de 0,0063 µg/L et le maximum de 0,12 µg/L. Ces normes ne sont pas des limites de l'eau du robinet.",
+   "source": "Directive 2013/39/UE du 12 août 2013, annexes I et II",
+   "url": "https://publications.europa.eu/resource/celex/32013L0039",
+   "citation": "(15) Fluoranthène 206-44-0 0,0063 0,0063 0,12 0,12 30",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-01-15",
+   "date_fin": "",
+   "texte": "Il entre dans la liste des substances extrêmement préoccupantes du règlement REACH, parce qu'il est persistant, s'accumule dans le vivant et est toxique.",
+   "source": "INERIS, service national d'assistance REACH-CLP, lettre d'information n° 166, 2019",
+   "url": "https://helpdesk-reach-clp.ineris.fr/sites/snar-portail/files/Lettre_information_helpdesk_166_V2.pdf",
+   "citation": "substances ajoutées le 15 janvier 2019 à la liste des substances candidates à l’autorisation […] Fluoranthène (N° CE : 205-912-4) - [PBT, vPvB]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes, un arrêté fixe un seuil de 1 µg/L à une somme de six HAP où figure le fluoranthène. La liste n'est pas celle des eaux brutes : elle comprend aussi le naphtalène.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, annexe II, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "Somme HAP 6 (benzo(a)anthracène, benzo(a)pyrène, benzo(k)fluoranthène, naphtalène, fluoranthène, indéno(1,2,3-cd)pyrène 1 µg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-04-20",
+   "date_fin": "",
+   "texte": "Une directive abaisse la moyenne annuelle à respecter dans les eaux de surface à 7,62 × 10⁻⁴ µg/L, soit environ huit fois moins que la norme de 2013.",
+   "source": "Directive (UE) 2026/805, annexe, normes de qualité des eaux de surface, JO L du 20 avril 2026",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj",
+   "citation": "Fluoranthène Substances industrielles 206-44-0 205-912-4 7,62 × 10 -4 7,62 × 10 -4 0,12 0,012 6,1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-04-22",
+   "date_fin": "",
+   "texte": "Les cibles d'argile du tir au ball-trap ne peuvent plus être vendues ni utilisées si elles contiennent plus de 50 mg/kg d'une somme de HAP, dont le fluoranthène.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 50 bis, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "m) Fluoranthène, n o CAS 206-44-0 […] dans les cibles en argile pour ball-trap à partir du 22 avril 2026 s’ils contiennent plus de 50 mg/kg",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-12-22",
+   "date_fin": "",
+   "texte": "La norme abaissée des eaux de surface prend effet à cette date. Le bon état chimique des rivières et des lacs est visé pour le 22 décembre 2033 au plus tard.",
+   "source": "Directive (UE) 2026/805, annexe, normes de qualité des eaux de surface, JO L du 20 avril 2026",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj",
+   "citation": "les substances numérotées 5, 9, 13, 15, […] pour lesquelles des NQE révisées sont fixées, avec effet à compter du 22 décembre 2027",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₆H₁₀",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "Formule chimique brute \\(\\ce{ C16H10 }\\)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "202,26 g/mol",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "Poids moléculaire 202.26 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très faible : entre 0,22 et 0,265 mg/L à 25 °C.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "entre 0,22 et 0,265 mg/L à 25°C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "206-44-0",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "Numero CAS 206-44-0 Nom scientifique (FR) Fluoranthène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "À ne pas confondre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le benzo(b), le benzo(j) et le benzo(k)fluoranthène sont trois autres molécules, malgré leur nom. Le CIRC les classe dans le groupe 2B, peut-être cancérogènes, et non dans le groupe 3 comme le fluoranthène.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Benzo[b]fluoranthene 2B 92 2010 […] Benzo[j]fluoranthene 2B 92 2010 […] Benzo[k]fluoranthene 2B 92 2010 […] Fluoranthene 3 Sup 7, 92 2010",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se dégrade lentement : des demi-vies de 560 à 1 760 jours ont été estimées dans l'eau. La demi-vie est le temps nécessaire pour que la moitié disparaisse.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "le fluoranthène est peu biodégradable : des demi-vies de 560 à 1 760 jours en milieu aqueux sur des souches non adaptées ont été estimées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Une autre estimation de sa durée",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une source plus récente, reprise par l'INERIS, situe sa demi-vie dans l'eau autour d'un an.",
+   "source": "INERIS, données technico-économiques sur le fluoranthène, mise à jour du 19 mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/206-44-0%20--%20FLUORANTHENE%20--%20FTE.pdf",
+   "citation": "D’après Seine-Normandie (2008), la demi-vie du fluoranthène dans l’eau est de l’ordre de l’année",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Où il se retrouve",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se retrouve surtout dans les sols, pour 97 %. Dans les eaux, l'INERIS donne des concentrations de l'ordre du nanogramme par litre.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "La majeure partie du fluoranthène se retrouve dans les sols (97 %), où les concentrations sont de l'ordre du mg/kg.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule dans les organismes aquatiques. L'INERIS retient un facteur de concentration de 5 920, mesuré chez la moule.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "un facteur de bioconcentration de 5 920 semble correspondre à une valeur conservatrice pour le fluoranthène lorsqu'il est présent dans le milieu aquatique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Le CIRC le place dans le groupe 3 : inclassable quant à sa cancérogénicité pour l'homme. L'évaluation date de 2005 et a été publiée en 2010.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029, réunion de mars 2024",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "not classifiable as to its carcinogenicity to humans (Group 3) in Volume 92 in 2005 (IARC, 2010b)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "Un groupe d'experts réuni par le CIRC a demandé de réévaluer le fluoranthène en priorité. Quatre études chez des souris nouveau-nées montrent une activité cancérogène ; aucune étude de cancer chez l'homme n'a été trouvée.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029, réunion de mars 2024",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "Fluoranthene was shown in four studies on newborn mice of both sexes to possess carcinogenic activity […] Recommendation: High priority (and ready for evaluation within 5 years)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1998",
+   "date_fin": "",
+   "texte": "L'OMS calcule une valeur sanitaire de 4 µg/L pour le fluoranthène dans l'eau de boisson. Elle n'en fait pas une valeur guide, car les concentrations habituelles sont bien plus basses.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche sur les HAP (évaluation de 1998)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/polynuclear-aromatic-hydrocarbons-chemical-fact-sheet.pdf",
+   "citation": "A health-based value of 4 µg/l can be calculated for fluoranthene",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez la souris, étalé seul sur la peau, il n'a pas provoqué de cancer. Mais il renforce l'effet cancérogène d'un autre HAP, le benzo(a)pyrène.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "l’absence d’effet cancérogène ou d’effet de promoteur tumoral du fluoranthène seul. En revanche, c’est un co-cancérogène en présence de benzo(a)pyrène.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "À fortes doses avalées, il abîme les reins et modifie le foie chez l'animal. L'INERIS n'a trouvé aucune étude des effets propres au fluoranthène chez l'homme.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluoranthène, vérifiée le 21 décembre 2021",
+   "url": "https://substances.ineris.fr/substance/206-44-0",
+   "citation": "l’exposition par voie orale au fluoranthène induit une hypersalivation, des effets rénaux (néphropathie) et hépatiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2015",
+   "date_fin": "",
+   "texte": "En 2015, l'INERIS notait qu'il n'avait pas de classement de danger commun à toute l'Union dans le règlement sur l'étiquetage des produits chimiques.",
+   "source": "INERIS, données technico-économiques sur le fluoranthène, mise à jour du 19 mai 2015",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/206-44-0%20--%20FLUORANTHENE%20--%20FTE.pdf",
+   "citation": "Le fluoranthène n’est pas cité dans le règlement 2008/1272, dit CLP.",
+   "fiabilite": "verifie"
+  }
+ ]
+}

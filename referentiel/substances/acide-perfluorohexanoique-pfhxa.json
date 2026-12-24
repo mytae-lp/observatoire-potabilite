@@ -1,0 +1,461 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide perfluorohexanoïque (PFHXA)"
+ ],
+ "nom": "PFHxA",
+ "autres_noms": [
+  "Acide perfluorohexanoïque",
+  "Acide undécafluorohexanoïque"
+ ],
+ "le": "le PFHxA",
+ "du": "du PFHxA",
+ "question_droit": "Le PFHxA est-il interdit ?",
+ "titre": "PFHxA dans l'eau du robinet : origine, règles et carte",
+ "accroche": "PFAS, chaîne courte, textiles",
+ "note_seuil": "Le PFHxA compte dans la somme des 20 PFAS, qui a sa propre limite.",
+ "voisines": [
+  [
+   "acide-perfluoropentanoique-pfpea",
+   "PFPeA"
+  ],
+  [
+   "acide-perfluorobutanoique-pfba",
+   "PFBA"
+  ],
+  [
+   "acide-perfluoroheptanoique-pfhpa",
+   "PFHpA"
+  ],
+  [
+   "acide-perfluoro-octanoique-pfoa",
+   "PFOA"
+  ],
+  [
+   "somme-de-20-substances-perfluoroalkylees-pfas",
+   "Somme des 20 PFAS"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le PFHxA est un PFAS. L'Anses le range parmi les acides à chaîne courte, avec cinq atomes de carbone fluorés.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "PFCA à chaîne courte […] PFPrA PFBA PFPeA PFHxA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "2026-10-30",
+   "date_fin": "",
+   "texte": "Il se forme quand d'autres PFAS se dégradent, surtout ceux de la famille des fluorotélomères, comme le 6:2 FTOH.",
+   "source": "Agence californienne OEHHA, avis d’intention du 30 octobre 2026 sur le PFHxA",
+   "url": "https://oehha.ca.gov/sites/default/files/media/2026-10/PFHxANOIL103026.pdf",
+   "citation": "PFHxA is a metabolite and degradation product of fluorotelomer-based chemicals, including 6:2 fluorotelomer alcohol (FTOH)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Restreint en Europe",
+   "date": "2026-10-10",
+   "date_fin": "",
+   "texte": "Depuis le 10 octobre 2026, l'Europe interdit le PFHxA au-delà d'une très faible teneur dans des vêtements, des chaussures, des papiers alimentaires et des cosmétiques. Les stocks déjà en vente ne sont pas visés.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, version consolidée au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "Ne doivent pas, à partir du 10 octobre 2026 […] ne s’applique pas aux articles et mélanges qui ont été mis sur le marché avant le 10 octobre 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Compté dans une somme",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Le PFHxA fait partie des 20 PFAS dont la somme a une limite dans l'eau du robinet : 0,10 µg/L. Cette limite vaut pour les 20 ensemble, pas pour le PFHxA seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Somme des substances alkylées per et polyfluorées […] 0,10 […] Acide perfluorohexanoïque (PFHxA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Textiles, tapis et papiers",
+   "date": "2023-04-01",
+   "date_fin": "",
+   "texte": "Il a été trouvé comme produit de dégradation des PFAS qui protègent les tapis, les papiers et les textiles contre l'eau et les taches.",
+   "source": "US EPA, programme IRIS, évaluation du PFHxA, 2023",
+   "url": "https://iris.epa.gov/static/pdfs/0704tr.pdf",
+   "citation": "PFHxA has been detected as a breakdown product of PFAS used in water- and stain- protective coatings for carpets, paper, and textiles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mousses anti-incendie",
+   "date": "2023-04-01",
+   "date_fin": "",
+   "texte": "Des analyses en ont trouvé de 0,1 à 0,3 g/L dans des mousses anti-incendie.",
+   "source": "US EPA, programme IRIS, évaluation du PFHxA, 2023",
+   "url": "https://iris.epa.gov/static/pdfs/0704tr.pdf",
+   "citation": "In AFFF, PFHxA has been detected at concentrations ranging from 0.1 to 0.3 g/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Emballages alimentaires",
+   "date": "2023-04-01",
+   "date_fin": "",
+   "texte": "Une étude l'a détecté dans des sachets de popcorn pour micro-ondes, mais pas dans le popcorn lui-même.",
+   "source": "US EPA, programme IRIS, évaluation du PFHxA, 2023",
+   "url": "https://iris.epa.gov/static/pdfs/0704tr.pdf",
+   "citation": "PFHxA was detected in microwave popcorn packaging materials at a range of 3.4 to 497 ng/g but was not detected in the corn or popcorn",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Fabrication de plastiques fluorés",
+   "date": "2024-01-01",
+   "date_fin": "",
+   "texte": "Un rapport parlementaire le cite parmi les produits qui aident à fabriquer des plastiques fluorés.",
+   "source": "Rapport parlementaire de Cyrille Isaac-Sibille sur les PFAS, 2024",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/294497_0.pdf",
+   "citation": "Des exemples d'auxiliaires de polymérisation PFAS sont des PFAS non polymères tels que le PFOA, PFNA, PFHxA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Un sel enregistré en Europe",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "L'acide n'est pas enregistré dans le règlement européen REACH. Son sel d'ammonium l'est, pour 1 à 10 tonnes par an.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "ne font pas l’objet d’un dossier d’enregistrement selon le règlement REACh, tandis que son sel d’ammonium est enregistré (≥1 à <10 tonnes par an)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-04-10",
+   "date_fin": "",
+   "texte": "L'Europe limite le PFHxA à moins de 25 ppb dans les mousses anti-incendie d'entraînement et d'essai, et dans celles des pompiers publics, depuis le 10 avril 2026. Il y a des exceptions.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, version consolidée au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "Ne doivent pas, à partir du 10 avril 2026 […] supérieure à 25 ppb […] mousse anti-incendie destinés à l’entraînement et aux essais […] services publics d’incendie, sauf",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-10-10",
+   "date_fin": "",
+   "texte": "La même limite, 25 ppb pour le PFHxA et ses sels, vaut depuis le 10 octobre 2026 pour les vêtements, les chaussures, les papiers alimentaires et les cosmétiques.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, version consolidée au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "à partir du 10 octobre 2026 […] 25 ppb pour la somme du PFHxA et de ses sels […] b) les chaussures destinées au grand public […] e) les produits cosmétiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-10-10",
+   "date_fin": "",
+   "texte": "Elle s'étendra le 10 octobre 2027 aux autres textiles, cuirs et fourrures destinés au grand public.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, version consolidée au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "à partir du 10 octobre 2027 […] dans les textiles, les cuirs, les fourrures et peaux, autres que dans les vêtements et accessoires connexes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2029-10-10",
+   "date_fin": "",
+   "texte": "Le 10 octobre 2029, elle s'appliquera aux mousses anti-incendie de l'aviation civile.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, version consolidée au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "à partir du 10 octobre 2029, être mis sur le marché, ou utilisés, dans les mousses et concentrés de mousse anti-incendie pour l’aviation civile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable cite le PFHxA parmi les PFAS à additionner. La somme ne doit pas dépasser 0,10 µg/L.",
+   "source": "Directive (UE) 2020/2184",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Somme PFAS 0,10 μg/l […] Acide perfluorohexanoïque (PFHxA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de la somme des 20 PFAS depuis le 1er janvier 2023. Le PFHxA figure dans la liste.",
+   "source": "Arrêté du 30 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Les dispositions du présent arrêté entrent en vigueur au 1er janvier 2023 […] Acide perfluorohexanoïque (PFHxA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La recherche des 20 PFAS est obligatoire dans le contrôle sanitaire de l'eau à partir de janvier 2026.",
+   "source": "Ministère chargé de la santé, Les PFAS et l’eau destinée à la consommation humaine",
+   "url": "https://sante.gouv.fr/les-pfas-et-leau-destinee-la-consommation-humaine",
+   "citation": "la recherche de 20 composés perfluorés (PFAS) est rendue obligatoire, pour la 1ère fois, à partir de janvier 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La loi du 27 février 2025 interdit des produits contenant des PFAS, comme des cosmétiques et des farts, depuis le 1er janvier 2026. Elle vise la famille, avec des exceptions.",
+   "source": "Loi n° 2025-188 du 27 février 2025",
+   "url": "https://aida.ineris.fr/reglementation/loi-ndeg-2025-188-270225-visant-a-proteger-population-risques-lies-substances",
+   "citation": "Sont interdites, à compter du 1er janvier 2026 […] Tout produit cosmétique contenant des substances perfluoroalkylées […] Tout produit de fart",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-12-22",
+   "date_fin": "",
+   "texte": "Pour les rivières et les lacs, une directive de 2026 compte le PFHxA dans une autre somme, avec un poids de 0,01 par rapport au PFOA. Elle s'applique à compter du 22 décembre 2027.",
+   "source": "Directive (UE) 2026/805",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj/fra",
+   "citation": "acide perfluorohexanoïque (PFHxA) (CAS 307-24-4, UE 206-196-6) (RPF 0,01 […] avec effet à compter du 22 décembre 2027",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-14",
+   "date_fin": "",
+   "texte": "Un projet de restriction de toute la famille des PFAS est en cours. Les deux comités de l'agence européenne ont rendu leur avis, et la Commission doit maintenant proposer un texte.",
+   "source": "Allemagne, Umweltbundesamt, page mise à jour le 14 décembre 2026",
+   "url": "https://www.umweltbundesamt.de/pfas-beschraenkung-finale-racseac-stellungnahme",
+   "citation": "hat nun auch der Ausschuss für sozioökonomische Analyse (SEAC) seine Stellungnahme verabschiedet […] Diese wird im nächsten Schritt einen Vorschlag zur Umsetzung der Beschränkung vorlegen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-12-08",
+   "date_fin": "",
+   "texte": "La Grande-Bretagne classe officiellement le PFHxA et ses sels comme pouvant nuire à l'enfant à naître (code H360D). Ce classement a pris effet le 8 décembre 2026, avec une mise en conformité au 8 juin 2028.",
+   "source": "HSE (Royaume-Uni), liste des classements obligatoires (GB MCL)",
+   "url": "https://www.hse.gov.uk/chemical-classification/classification/mcl-list.htm",
+   "citation": "undecafluorohexanoic acid; (PFHxA) […] Repr. 1B […] H360D […] 2026-12-08 […] 2028-06-08",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-10-30",
+   "date_fin": "",
+   "texte": "La Californie prévoit d'inscrire le PFHxA et ses sels sur sa liste des substances toxiques pour la reproduction. C'est un projet, publié le 30 octobre 2026.",
+   "source": "Agence californienne OEHHA, avis d’intention du 30 octobre 2026 sur le PFHxA",
+   "url": "https://oehha.ca.gov/sites/default/files/media/2026-10/PFHxANOIL103026.pdf",
+   "citation": "intends to list perfluorohexanoic acid (PFHxA) and related salts as known to the state to cause reproductive toxicity",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa formule est C6HF11O2.",
+   "source": "Sandre, paramètre 5978",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5978.xml",
+   "citation": "Substance chimique du formule brute C6HF11O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa masse molaire est de 314,05 g/mol.",
+   "source": "PubChem, fiche CID 67542 (acide perfluorohexanoïque)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/307-24-4/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularWeight\": \"314.05\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéros",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son numéro CAS est 307-24-4.",
+   "source": "Sandre, paramètre 5978",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/5978.xml",
+   "citation": "307-24-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité : un chiffre",
+   "date": "2023-04-01",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement retient une solubilité dans l'eau de 15,7 g/L.",
+   "source": "US EPA, programme IRIS, évaluation du PFHxA, 2023",
+   "url": "https://iris.epa.gov/static/pdfs/0704tr.pdf",
+   "citation": "PFHxA has an aqueous solubility of 15.7 g/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité : un autre avis",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Le tableau de l'Anses, lui, note le PFHxA « insoluble » dans l'eau, d'après des fiches de fabricants.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Solubilité dans l’eau […] Insoluble […] TCI America MSDS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Forme dans le corps",
+   "date": "2023-04-01",
+   "date_fin": "",
+   "texte": "C'est un acide très fort. Dans le corps, il se trouve sans doute uniquement sous forme d'ion.",
+   "source": "US EPA, programme IRIS, évaluation du PFHxA, 2023",
+   "url": "https://iris.epa.gov/static/pdfs/0704tr.pdf",
+   "citation": "PFHxA and its salts have a pKa ≤ 0 […] so it likely exists exclusively in anionic form at physiological pH",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Dans des études sur des sols et des sédiments, il ne s'est presque pas dégradé en six mois.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "Transformation products such as e.g. PFHxA did, however, not degrade appreciably within half a year",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "L'agence européenne des produits chimiques l'a jugé « très mobile » : il se déplace facilement avec l'eau.",
+   "source": "HSE (Royaume-Uni), document sur les PFAS dans les mousses anti-incendie, juillet 2026",
+   "url": "https://consultations.hse.gov.uk/crd-reach/uk-reach-restriction-on-pfas-in-firefighting-foam/supporting_documents/pfas-in-fff-background-documentpdf-1",
+   "citation": "ECHA concluded that both PFHxA and PFHpA are vM",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Plantes",
+   "date": "2023-04-01",
+   "date_fin": "",
+   "texte": "Il s'accumule dans des aliments cultivés sur des sols qui contiennent des PFAS. Des essais l'ont mesuré dans la laitue et la tomate.",
+   "source": "US EPA, programme IRIS, évaluation du PFHxA, 2023",
+   "url": "https://iris.epa.gov/static/pdfs/0704tr.pdf",
+   "citation": "PFHxA bioaccumulates in foods grown on PFAS-containing soils […] PFHxA bioaccumulation factors of 9.9–11.7 for lettuce and 2.9–6.8 for tomatoes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau traitée en France",
+   "date": "2025-10-01",
+   "date_fin": "",
+   "texte": "La campagne nationale de l'Anses a mesuré du PFHxA dans 101 échantillons d'eau traitée sur 627, soit 16,1 %. C'est l'un des trois PFAS de la liste des 20 les plus souvent trouvés.",
+   "source": "Anses, campagne nationale 2024-2025 sur les PFAS dans l’eau, rapport d’octobre 2025",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/301746.pdf",
+   "citation": "les trois PFAS de la Directive européenne ayant les plus fortes fréquences de quantification sont […] et le PFHxA (16,1%) […] PFHxA 627 101 0 526 16,1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Durée dans le corps",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Chez des techniciens qui fartaient des skis, la moitié du PFHxA avait quitté le sang en 32 jours en moyenne, avec un écart de 14 à 49 jours.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "demi-vie moyenne géométrique estimée du PFHxA était de 32 jours avec une plage de 14 à 49 jours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Selon l'Anses en 2025, le PFHxA n'avait pas de classement européen officiel de danger. Il n'était pas non plus dans les ED lists, qui suivent les perturbateurs endocriniens en Europe.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "A et ses sels ne font pas l’objet d’une classification harmonisée (ECHA, 2024) […] Le PFHxA et ses sels ne sont pas présents dans les ED lists",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-03-01",
+   "date_fin": "",
+   "texte": "Le comité d'experts européen a conclu qu'il peut nuire à l'enfant à naître (catégorie 1B, code H360D). En mars 2026, ce classement était au stade de l'avis du comité.",
+   "source": "OCDE, fiche Union européenne sur les PFAS, informations de mars 2026",
+   "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/risk-management-risk-reduction-and-sustainable-chemistry2/pfas-country-information/European%20Union.pdf",
+   "citation": "RAC concluded […] Repr 1B; H360D […] C6-PFCA (PFHxA and its sodium, ammonium […] the information was provided in March 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2025-04-01",
+   "date_fin": "",
+   "texte": "Le CIRC n'a pas évalué le PFHxA, selon l'Anses.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "le PFHxA et ses sels n’ont pas été évalués par le CIRC",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-05-23",
+   "date_fin": "",
+   "texte": "L'Anses propose un repère de santé de 20 µg par kilo de poids et par jour, tiré d'une étude sur des rats. Elle lui donne une confiance moyenne à faible.",
+   "source": "Anses, avis et rapport 2022-SA-0198 sur les valeurs toxicologiques de PFAS, 2025",
+   "url": "https://www.actu-environnement.com/media/pdf/news-46499-valeurs-toxicologiques-reference-long-terme-anses-pfas-PFBA-PFHxA-6-2-FTSA-voies-orale-respiratoire.pdf",
+   "citation": "Une VTR long terme de 20 µg.kg pc−1.j−1 a été calculée […] soit un niveau de confiance moyen-faible",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-04-01",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement retient un repère plus bas : 0,0005 mg par kilo de poids et par jour, soit 0,5 µg. Il vient d'un poids plus faible chez des rats nouveau-nés.",
+   "source": "US EPA, programme IRIS, évaluation du PFHxA, 2023",
+   "url": "https://iris.epa.gov/static/pdfs/0704tr.pdf",
+   "citation": "decreased offspring body weight in neonatal rats (Loveless et al., 2009) was selected as the basis for the RfD of 5 × 10⁻4 mg/kg-day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-06-14",
+   "date_fin": "",
+   "texte": "L'agence allemande de l'environnement garde une valeur de 6 000 ng/L pour le PFHxA dans l'eau, soit 6 µg/L. C'est un repère de santé, différent de la limite de la somme.",
+   "source": "Agence allemande de l’environnement (UBA), évaluation des 20 PFAS, 14 juin 2024",
+   "url": "https://www.umweltbundesamt.de/system/files/medien/13195/dokumente/empfehlung_des_umweltbundesamtes_-_bewertung_der_pfas-20_aus_der_trinkwasserverordnung.pdf",
+   "citation": "bisherigen Leitwertes von 6.000 ng/l […] dieser Wert für PFHxA übernommen",
+   "fiabilite": "verifie"
+  }
+ ]
+}

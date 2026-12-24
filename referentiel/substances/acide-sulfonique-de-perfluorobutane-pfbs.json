@@ -1,0 +1,428 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide sulfonique de perfluorobutane (PFBS)"
+ ],
+ "nom": "PFBS",
+ "autres_noms": [
+  "Acide perfluorobutane sulfonique",
+  "Perfluorobutane sulfonate"
+ ],
+ "le": "le PFBS",
+ "du": "du PFBS",
+ "question_droit": "Y a-t-il une limite pour le PFBS ?",
+ "titre": "PFBS dans l'eau du robinet : origine, règles et carte",
+ "accroche": "PFAS, chaîne courte, remplaçant du PFOS",
+ "note_seuil": "Le PFBS compte dans la somme des 20 PFAS, qui a sa propre limite.",
+ "voisines": [
+  [
+   "acide-sulfonique-de-perfluorooctane-pfos",
+   "PFOS"
+  ],
+  [
+   "perfluorohexane-sulfonate-pfhxs",
+   "PFHxS"
+  ],
+  [
+   "acide-perfluorobutanoique-pfba",
+   "PFBA"
+  ],
+  [
+   "acide-perfluoroheptanoique-pfhpa",
+   "PFHpA"
+  ],
+  [
+   "somme-de-20-substances-perfluoroalkylees-pfas",
+   "Somme des 20 PFAS"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "2017-05-15",
+   "date_fin": "",
+   "texte": "Le PFBS est un PFAS, une famille de substances fluorées. Sa chaîne est courte : quatre atomes de carbone.",
+   "source": "Agence norvégienne de l’environnement, rapport M-759 sur les sources de PFBS, 2017",
+   "url": "https://www.miljodirektoratet.no/globalassets/publikasjoner/M759/M759.pdf",
+   "citation": "PFBS is a short-chain (C4) perfluoroalkanesulfonate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "2017-05-15",
+   "date_fin": "",
+   "texte": "Un fabricant l'a lancé en 2000 pour remplacer le PFOS, un PFAS à chaîne longue interdit ensuite.",
+   "source": "Agence norvégienne de l’environnement, rapport M-759 sur les sources de PFBS, 2017",
+   "url": "https://www.miljodirektoratet.no/globalassets/publikasjoner/M759/M759.pdf",
+   "citation": "in 2000 as a substitute for the later banned long-chain (C8)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Compté dans une somme",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Le PFBS fait partie des 20 PFAS dont la somme a une limite dans l'eau du robinet : 0,10 µg/L. Cette limite vaut pour les 20 ensemble, pas pour le PFBS seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Somme des substances alkylées per et polyfluorées […] 0,10 […] Acide perfluorobutanesulfonique (PFBS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Sur une liste européenne",
+   "date": "2026-07-14",
+   "date_fin": "",
+   "texte": "Le PFBS est inscrit sur la liste européenne des substances extrêmement préoccupantes, candidates à une autorisation.",
+   "source": "Parlement européen, service de recherche, note du 14 juillet 2026",
+   "url": "https://eprs.europarl.europa.eu/contents/publications/EPRS/2026/07/EPRS_BRI(2026)791444.html",
+   "citation": "Some PFAS are on the candidate list of substances of very high concern […] PFBS (a replacement of PFOS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Plastiques",
+   "date": "2017-05-15",
+   "date_fin": "",
+   "texte": "Son sel de potassium sert de retardateur de flamme dans le polycarbonate, un plastique des appareils électriques et électroniques.",
+   "source": "Agence norvégienne de l’environnement, rapport M-759 sur les sources de PFBS, 2017",
+   "url": "https://www.miljodirektoratet.no/globalassets/publikasjoner/M759/M759.pdf",
+   "citation": "is used in flame retardants for polycarbonate, used mainly in electrical and electronic equipment",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Textiles, cuir et tapis",
+   "date": "2017-05-15",
+   "date_fin": "",
+   "texte": "En Europe, la principale application des substances liées au PFBS est la protection contre l'eau et les taches du cuir, des textiles et des tapis.",
+   "source": "Agence norvégienne de l’environnement, rapport M-759 sur les sources de PFBS, 2017",
+   "url": "https://www.miljodirektoratet.no/globalassets/publikasjoner/M759/M759.pdf",
+   "citation": "The main application area identified is water and stain repellent protection for leather, textiles and carpets",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Peintures et nettoyage",
+   "date": "2024-12-01",
+   "date_fin": "",
+   "texte": "Il entre dans la fabrication de peintures, de produits de nettoyage et de revêtements contre l'eau et les taches.",
+   "source": "US EPA, projet de critères de santé pour le PFBS, décembre 2024",
+   "url": "https://www.epa.gov/system/files/documents/2024-12/pfbs-hhc-draft.pdf",
+   "citation": "PFBS is used in the manufacture of paints, cleaning agents, and water- and stain-repellent products and coatings",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie",
+   "date": "2020-03-03",
+   "date_fin": "",
+   "texte": "Le PFBS et ses sels servent de catalyseur, pour accélérer des réactions dans la fabrication de polymères et la synthèse chimique.",
+   "source": "Land de Bade-Wurtemberg, fiche sur le PFBS et ses sels, mars 2020",
+   "url": "https://www.reach.baden-wuerttemberg.de/documents/11233/367355/PFBS.pdf/7a7c17c3-b5f9-4fe2-abce-25828524d6e2",
+   "citation": "werden als Katalysator in der Polymerherstellung und in der chemischen Synthese",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chromage et mousses",
+   "date": "2024-12-01",
+   "date_fin": "",
+   "texte": "Il a servi à limiter les brouillards dans le chromage des métaux. On l'a aussi trouvé en lien avec l'usage de mousses anti-incendie.",
+   "source": "US EPA, projet de critères de santé pour le PFBS, décembre 2024",
+   "url": "https://www.epa.gov/system/files/documents/2024-12/pfbs-hhc-draft.pdf",
+   "citation": "mist suppressant for chrome electroplating and has been found associated with the use of aqueous film-forming foam (AFFF)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Maison",
+   "date": "2024-12-01",
+   "date_fin": "",
+   "texte": "On en a détecté dans la poussière, les tapis, des cires pour sols et des emballages alimentaires.",
+   "source": "US EPA, projet de critères de santé pour le PFBS, décembre 2024",
+   "url": "https://www.epa.gov/system/files/documents/2024-12/pfbs-hhc-draft.pdf",
+   "citation": "PFBS has been detected in dust, carpeting and carpet cleaners, floor wax, and food packaging",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable cite le PFBS parmi les PFAS à additionner. La somme ne doit pas dépasser 0,10 µg/L.",
+   "source": "Directive (UE) 2020/2184",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Somme PFAS 0,10 μg/l […] Acide perfluorobutanesulfonique (PFBS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de la somme des 20 PFAS depuis le 1er janvier 2023. Le PFBS figure dans la liste.",
+   "source": "Arrêté du 30 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Les dispositions du présent arrêté entrent en vigueur au 1er janvier 2023 […] Acide perfluorobutanesulfonique (PFBS)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La recherche des 20 PFAS est obligatoire dans le contrôle sanitaire de l'eau à partir de janvier 2026.",
+   "source": "Ministère chargé de la santé, Les PFAS et l’eau destinée à la consommation humaine",
+   "url": "https://sante.gouv.fr/les-pfas-et-leau-destinee-la-consommation-humaine",
+   "citation": "la recherche de 20 composés perfluorés (PFAS) est rendue obligatoire, pour la 1ère fois, à partir de janvier 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La loi du 27 février 2025 interdit des produits contenant des PFAS, comme des cosmétiques et des farts, depuis le 1er janvier 2026. Elle vise toute la famille, avec des exceptions.",
+   "source": "Loi n° 2025-188 du 27 février 2025",
+   "url": "https://aida.ineris.fr/reglementation/loi-ndeg-2025-188-270225-visant-a-proteger-population-risques-lies-substances",
+   "citation": "Sont interdites, à compter du 1er janvier 2026 […] Tout produit cosmétique contenant des substances perfluoroalkylées […] Tout produit de fart",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-14",
+   "date_fin": "",
+   "texte": "Un projet de restriction de toute la famille des PFAS est en cours. Les deux comités de l'agence européenne ont rendu leur avis, et la Commission doit maintenant proposer un texte.",
+   "source": "Allemagne, Umweltbundesamt, page mise à jour le 14 décembre 2026",
+   "url": "https://www.umweltbundesamt.de/pfas-beschraenkung-finale-racseac-stellungnahme",
+   "citation": "hat nun auch der Ausschuss für sozioökonomische Analyse (SEAC) seine Stellungnahme verabschiedet […] Diese wird im nächsten Schritt einen Vorschlag zur Umsetzung der Beschränkung vorlegen",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-01-16",
+   "date_fin": "",
+   "texte": "Le PFBS et ses sels sont entrés sur la liste des substances extrêmement préoccupantes le 16 janvier 2020.",
+   "source": "TÜV Rheinland, note sur la liste candidate, janvier 2020",
+   "url": "https://www.tuv.com/regulations-and-standards/en/eu-four-new-substances-added-to-candidate-list.html",
+   "citation": "The decision to include perfluorobutane sulfonic acid (PFBS) and its salts […] included in the Candidate List for authorization on January 16, 2020",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "",
+   "date_fin": "",
+   "texte": "Cette inscription tient à des effets graves probables sur la santé et l'environnement. Parmi les motifs : une très forte persistance et une grande mobilité dans l'eau et le sol.",
+   "source": "Allemagne, Umweltbundesamt, page sur la réglementation des PFAS",
+   "url": "https://www.umweltbundesamt.de/en/regulierung-unter-reach-clp-vo-stockholmer",
+   "citation": "due to their likely serious effects on human health and the environment. Reasons for concern include, for example: very high persistence, high mobility in water and soil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2027-12-22",
+   "date_fin": "",
+   "texte": "Pour les rivières et les lacs, une directive de 2026 compte le PFBS dans une autre somme, avec un poids de 0,001 par rapport au PFOA. Elle s'applique à compter du 22 décembre 2027.",
+   "source": "Directive (UE) 2026/805",
+   "url": "https://eur-lex.europa.eu/eli/dir/2026/805/oj/fra",
+   "citation": "acide perfluorobutane sulfonique (PFBS) (CAS 375-73-5, UE 206-793-1) (RPF 0,001 […] avec effet à compter du 22 décembre 2027",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-12-21",
+   "date_fin": "",
+   "texte": "Aux États-Unis, le PFBS n'a pas de limite à lui seul. Il compte dans un indice qui réunit quatre PFAS, avec un repère de santé de 0,002 mg/L, soit 2 µg/L.",
+   "source": "Code of Federal Regulations, titre 40, § 141.60 et 141.61 (eCFR, version au 21 décembre 2026)",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-141/subpart-G",
+   "citation": "Hazard Index PFAS (HFPO-DA, PFBS, PFHxS, and PFNA) […] PFBS No individual MCL 0.002",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-05-20",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement a proposé en mai 2026 de supprimer cet indice.",
+   "source": "US EPA, Federal Register du 20 mai 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm",
+   "citation": "The EPA is proposing to rescind its determinations […] any mixture containing two or more of PFHxS, PFNA, HFPO-DA, and PFBS through a hazard index",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-12-14",
+   "date_fin": "",
+   "texte": "La Commission a transmis au Conseil, le 14 décembre 2026, un règlement sur la déclaration des rejets industriels. Son annexe cite le PFBS.",
+   "source": "Commission européenne, annexe du règlement délégué C(2026) 9064, transmise au Conseil le 14 décembre 2026",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17243-2026-ADD-1/fr/pdf",
+   "citation": "concernant la notification des données environnementales des installations industrielles […] Acide perfluorobutane sulfonique (PFBS)",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa formule est C4HF9O3S.",
+   "source": "Sandre, paramètre 6025",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6025.xml",
+   "citation": "Substance chimique de formule brute C4HF9O3S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa masse molaire est de 300,10 g/mol.",
+   "source": "PubChem, fiche CID 67815",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/375-73-5/property/MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularWeight\": \"300.10\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son numéro CAS est 375-73-5.",
+   "source": "Sandre, paramètre 6025",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6025.xml",
+   "citation": "375-73-5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "2024-12-01",
+   "date_fin": "",
+   "texte": "Son sel de potassium se dissout très bien dans l'eau : 52,6 grammes par litre entre 22,5 et 24 °C.",
+   "source": "US EPA, projet de critères de santé pour le PFBS, décembre 2024",
+   "url": "https://www.epa.gov/system/files/documents/2024-12/pfbs-hhc-draft.pdf",
+   "citation": "PFBS has a high solubility in water (52.6 grams per liter [g/L] at 22.5–24 degrees Celsius (°C) for the potassium salt)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2018-10-09",
+   "date_fin": "",
+   "texte": "Une étude de 2010 a montré que le PFBS n'est pas dégradé par les microbes. Des PFAS plus complexes finissent par se transformer en PFBS.",
+   "source": "Convention de Stockholm, comité d’étude des POP, descriptif des risques du PFHxS, 2018",
+   "url": "https://www.env.go.jp/content/000305018.pdf",
+   "citation": "demonstrated that PFBS is not biodegradable and expected to be a highly stable transformation product which several precursors ultimately degrade into",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Loin des sources",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Des mesures en mer du Groenland l'ont placé parmi les cinq PFAS les plus souvent détectés.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "five most frequently detected compounds were PFOA, PFHxS, PFHxA, PFOS, and PFBS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau traitée en France",
+   "date": "2025-10-01",
+   "date_fin": "",
+   "texte": "La campagne nationale de l'Anses l'a mesuré dans 73 échantillons d'eau traitée sur 627, soit 11,6 %.",
+   "source": "Anses, campagne nationale 2024-2025 sur les PFAS dans l’eau, rapport d’octobre 2025",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/301746.pdf",
+   "citation": "PFBS 627 73 0 554 11,6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau brute en France",
+   "date": "2025-10-01",
+   "date_fin": "",
+   "texte": "Avant traitement, la même campagne l'a mesuré dans 95 échantillons sur 647, soit 14,7 %.",
+   "source": "Anses, campagne nationale 2024-2025 sur les PFAS dans l’eau, rapport d’octobre 2025",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/301746.pdf",
+   "citation": "PFBS 647 95 0 552 14,7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2020-07-10",
+   "date_fin": "",
+   "texte": "Après la fin d'une exposition par l'eau, sa quantité dans le sang baissait de moitié en 44 jours en moyenne. L'étude a suivi 17 employés d'un aéroport suédois.",
+   "source": "Xu et al., 2020, Environmental Health Perspectives, résumé (PMID 32648786)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32648786/",
+   "citation": "Seventeen of them were then followed up monthly for 5 months […] PFBS showed the shortest half-life {average 44 d",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2015-05-01",
+   "date_fin": "",
+   "texte": "Une étude plus ancienne, chez des ouvriers exposés, donnait une durée plus courte : 25,8 jours.",
+   "source": "Agence danoise de protection de l’environnement, Short-chain PFAS, 2015",
+   "url": "https://www2.mst.dk/Udgiv/publications/2015/05/978-87-93352-15-5.pdf",
+   "citation": "mean serum elimination half-life of PFBS was determined to be 25.8 days in humans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2021-04-08",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement a fixé en 2021 un repère de santé propre au PFBS : 0,0003 mg par kilo de poids et par jour. Il repose sur la baisse d'une hormone de la thyroïde chez des souris nouveau-nées.",
+   "source": "US EPA, projet de critères de santé pour le PFBS, décembre 2024",
+   "url": "https://www.epa.gov/system/files/documents/2024-12/pfbs-hhc-draft.pdf",
+   "citation": "decreased serum total thyroxine, in newborn mice […] RfD 0.0003 mg/kg-d",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-06-14",
+   "date_fin": "",
+   "texte": "L'agence allemande de l'environnement retient pour l'eau potable une valeur de santé propre au PFBS : 6 000 ng/L, soit 6 µg/L. Ce n'est pas une limite légale.",
+   "source": "Allemagne, Umweltbundesamt, recommandation sur les 20 PFAS de l’eau potable, 14 juin 2024",
+   "url": "https://www.umweltbundesamt.de/system/files/medien/13195/dokumente/empfehlung_des_umweltbundesamtes_-_bewertung_der_pfas-20_aus_der_trinkwasserverordnung.pdf",
+   "citation": "Absenkung des bisherigen Leitwertes von 6.000 ng/l erforderlich machen würden […] Somit wird dieser Wert als neue toxikologisch begründete Konzentration für PFBS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2024-12-01",
+   "date_fin": "",
+   "texte": "Sur le cancer, l'agence américaine juge les données insuffisantes pour conclure.",
+   "source": "US EPA, projet de critères de santé pour le PFBS, décembre 2024",
+   "url": "https://www.epa.gov/system/files/documents/2024-12/pfbs-hhc-draft.pdf",
+   "citation": "there is Inadequate Information to Assess Carcinogenic Potential for PFBS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-04-01",
+   "date_fin": "",
+   "texte": "Un classement européen de danger a été proposé en 2026. Le PFBS figure sur une liste de substances étudiées pour un effet possible sur les hormones. Rien n'est tranché.",
+   "source": "edlists.org, liste II, substances en cours d'évaluation, version d'avril 2026",
+   "url": "https://edlists.org/the-ed-lists/list-ii-substances-under-eu-investigation-endocrine-disruption",
+   "citation": "1,1,2,2,3,3,4,4,4-nonafluorobutane-1-sulphonic acid 375-73-5 206-793-1 Yes Classification proposed 2026 CLH",
+   "fiabilite": "verifie"
+  }
+ ]
+}

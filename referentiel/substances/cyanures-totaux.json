@@ -1,0 +1,477 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Cyanures totaux"
+ ],
+ "nom": "Cyanures totaux",
+ "autres_noms": [
+  "Cyanure",
+  "Cyanures",
+  "CN",
+  "Indice cyanures totaux"
+ ],
+ "le": "les cyanures",
+ "du": "des cyanures",
+ "question_droit": "Le cyanure est-il interdit en France ?",
+ "titre": "Cyanures dans l'eau du robinet : limite, origine, carte",
+ "accroche": "Cyanure, or, manioc",
+ "note_plus": "Cette limite porte sur le total : les cyanures simples et une grande partie de ceux qui sont liés à des métaux. Elle ne dit pas la part de chaque forme.",
+ "voisines": [
+  [
+   "chrome-total",
+   "Chrome total"
+  ],
+  [
+   "nickel",
+   "Nickel"
+  ],
+  [
+   "cadmium",
+   "Cadmium"
+  ],
+  [
+   "arsenic",
+   "Arsenic"
+  ],
+  [
+   "antimoine",
+   "Antimoine"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "La mesure « cyanures totaux » compte ensemble les cyanures simples et une grande partie de ceux qui sont liés à des métaux. Les thiocyanates, des composés voisins, n'y entrent pas.",
+   "source": "Sandre (dictionnaire français des données sur l'eau), paramètre 1390, Cyanures totaux, consulté le 24 décembre 2026",
+   "url": "https://id.eaufrance.fr/par/1390",
+   "citation": "l’ensemble des cyanures alcalins de l’échantillon […] une fraction importante de la plupart des complexes métalliques des cyanures […] thiocyanates ne sont pas pris en compte",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon l'OMS, les faibles teneurs habituelles de l'eau potable viennent surtout du chlorure de cyanogène, qui se forme lors de la désinfection au chlore. De fortes teneurs peuvent suivre un déversement industriel.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Cyanure, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/cyanide-fact-sheet-2022.pdf",
+   "citation": "large spills of cyanide, associated with industry […] by-product of disinfection with chlorine […] mostly a consequence of the presence of cyanogen chloride",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-11-19",
+   "date_fin": "",
+   "texte": "Encadré, mais pas totalement interdit. Dans l'Union européenne, le cyanure d'hydrogène reste approuvé pour certains produits biocides. La Commission a repoussé la fin de cette approbation au 30 septembre 2029.",
+   "source": "Décision d'exécution (UE) 2026/2564 de la Commission du 19 novembre 2026, JO du 20 novembre 2026",
+   "url": "https://publications.europa.eu/resource/celex/32026D2564",
+   "citation": "le cyanure d’hydrogène reste approuvé en vue de son utilisation dans les produits biocides […] est reportée au 30 septembre 2029",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les cosmétiques, l'acide cyanhydrique et ses sels figurent sur la liste européenne des substances interdites.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe II, entrée 111, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "LISTE DES SUBSTANCES INTERDITES DANS LES PRODUITS COSMÉTIQUES […] 111 Cyanhydrique (acide) et ses sels",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Extraction de l'or",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le cyanure de sodium sert à extraire l'or de son minerai. Dans le monde, environ 70 % de ce produit allait à cet usage, d'après un document européen de 2007.",
+   "source": "INERIS, données technico-économiques, Cyanures, juin 2012",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/143-33-9%20--%20Cyanure%20de%20sodium%20--%20FTE.pdf",
+   "citation": "pour extraire l’or de ses minerais (environ 70 % de la totalité du cyanure de sodium produit sont utilisés à ces fins)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de surface",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des bains contenant des cyanures servent à déposer une couche de métal sur un objet : zinc, cuivre, argent ou or.",
+   "source": "INERIS, données technico-économiques, Cyanures, juin 2012",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/143-33-9%20--%20Cyanure%20de%20sodium%20--%20FTE.pdf",
+   "citation": "les cyanures sont largement utilisés dans de nombreux traitements électrolytiques tels que le zingage, le cuivrage, le cadmiage, l’argenture et dorure",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Durcissement de l'acier",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les cyanures de sodium et de potassium servent aussi à traiter les métaux à chaud, par exemple pour durcir la surface de l'acier (cémentation).",
+   "source": "INRS, fiche toxicologique n° 111, Cyanure de sodium et cyanure de potassium, septembre 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_111-1.pdf",
+   "citation": "Traitements thermiques des métaux (cémentation de l'acier)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie et plastiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le cyanure d'hydrogène est une matière première de la chimie. Il entre dans la fabrication du nylon et de matières plastiques acryliques.",
+   "source": "INERIS, données technico-économiques, Cyanures, juin 2012",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/143-33-9%20--%20Cyanure%20de%20sodium%20--%20FTE.pdf",
+   "citation": "production de l’adiponitrile (pour la fabrication du nylon […] production du méthacrylate de méthyle (principale utilisation : matière plastique acrylique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bois et nuisibles",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "Le cyanure d'hydrogène a été évalué par l'Union européenne pour protéger le bois et pour lutter contre les rongeurs et les insectes.",
+   "source": "Directive 2012/42/UE de la Commission inscrivant le cyanure d'hydrogène parmi les substances actives biocides",
+   "url": "https://publications.europa.eu/resource/celex/32012L0042",
+   "citation": "types de produits 8 (produits de protection du bois), 14 (rodenticides) et 18 (insecticides, acaricides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un médicament contre l'hypertension, le nitroprussiate de sodium, libère du cyanure d'hydrogène dans le corps.",
+   "source": "OMS (IPCS), CICAD n° 61, Hydrogen cyanide and cyanides, 2004",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad61.htm",
+   "citation": "sodium nitroprusside, which is used as an antihypertensive […] also liberate hydrogen cyanide in the body",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Certains aliments d'origine végétale peuvent libérer de l'acide cyanhydrique. L'Union européenne fixe donc des teneurs maximales : par exemple 20 mg/kg pour les amandes d'abricot et 10 mg/kg pour la farine de manioc.",
+   "source": "Règlement (UE) 2023/915, annexe I, point 2.3, version consolidée du 8 octobre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02023R0915-20251008",
+   "citation": "Acide cyanhydrique, y compris l’acide cyanhydrique lié dans les glycosides cyanogènes […] Amandes d’abricot non transformées […] 20,0 […] Farine de manioc et farine de tapioca 10,0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1980-07-15",
+   "date_fin": "",
+   "texte": "La première directive sur l'eau potable fixe une concentration maximale de 50 µg/L de cyanures.",
+   "source": "Directive 80/778/CEE du 15 juillet 1980, annexe I, tableau D, JO L 229 du 30.8.1980 (version anglaise)",
+   "url": "https://publications.europa.eu/resource/celex/31980L0778",
+   "citation": "47 Cyanides CN µg/1 50",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Un décret fixe la teneur maximale de l'eau destinée à la consommation humaine à 50 µg/L de cyanures.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Cyanures : 50 µg/l (CN).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 70 µg/L, jugée protectrice à court et à long terme. Ses textes précédents donnaient 50 µg/L en 1971, puis 100 µg/L en 1984.",
+   "source": "OMS, historique de la valeur guide du cyanure (4e édition des Directives)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/cyanide-history-rev.pdf?sfvrsn=9e9c097d_4",
+   "citation": "lowered to 0.05 mg/l in the 1971 […] published in 1984 […] guideline value of 0.1 mg/l […] value of 0.07 mg/l […] protective for both acute and long-term exposure, was derived in the 1993",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-05-16",
+   "date_fin": "",
+   "texte": "Les eaux minérales naturelles ont leur propre plafond : 70 µg/L de cyanures.",
+   "source": "Directive 2003/40/CE du 16 mai 2003, annexe I, JO L 126 du 22.5.2003 (legislation.gov.uk)",
+   "url": "https://legislation.gov.uk/eudr/2003/40/pdfs/eudr_20030040_adopted_en.pdf",
+   "citation": "Cyanide 0,070",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2006-03-15",
+   "date_fin": "",
+   "texte": "Une directive limite le cyanure facilement libérable dans les bassins de déchets miniers. Pour les sites déjà ouverts, le plafond est passé de 50 ppm en 2008 à 10 ppm depuis le 1er mai 2018.",
+   "source": "Directive 2006/21/CE du 15 mars 2006 sur les déchets de l'industrie extractive, article 13",
+   "url": "https://publications.europa.eu/resource/celex/32006L0021",
+   "citation": "50 ppm à partir du 1 er mai 2008, 25 ppm à partir du 1 er mai 2013, 10 ppm à partir du 1 er mai 2018",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-03-14",
+   "date_fin": "",
+   "texte": "Une eau conditionnée ne peut porter la mention « Convient pour la préparation des aliments des nourrissons » que si elle respecte, entre autres, 10 µg/L de cyanures totaux.",
+   "source": "Arrêté du 14 mars 2007 sur les eaux conditionnées, annexe IV, JO du 5 avril 2007 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/sites/default/files/gesdoc/96752/a20070314_annexe_IV.pdf",
+   "citation": "« Convient pour la préparation des aliments des nourrissons » […] Cyanures totaux. 10",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'OMS ne donne plus de valeur guide. Elle estime que le cyanure a peu de chances d'atteindre, dans l'eau potable, des teneurs préoccupantes.",
+   "source": "OMS, historique de la valeur guide du cyanure (4e édition des Directives)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/cyanide-history-rev.pdf?sfvrsn=9e9c097d_4",
+   "citation": "published in 2011, concluded that it was unnecessary to derive a formal guideline value […] unlikely to occur in drinking-water at concentrations of toxicological concern",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2017-08-24",
+   "date_fin": "",
+   "texte": "Pour les usines soumises à autorisation, la règle générale limite les rejets dans l'eau à 0,1 mg/L de cyanures totaux, au-delà d'un rejet de 1 gramme par jour.",
+   "source": "Arrêté du 24 août 2017 modifiant l'arrêté du 2 février 1998, annexe I, JO du 6 octobre 2017 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-240817-modifiant-serie-darretes-ministeriels-dispositions-relatives-rejets",
+   "citation": "« Indice cyanures totaux » 57-12-5 « 1390 » 0,1 mg/l si le rejet dépasse 1 g/j",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive en vigueur sur l'eau potable garde 50 µg/L. Elle précise que la mesure porte sur le cyanure total, sous toutes ses formes.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexes I et III (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/2020/2184/data.html",
+   "citation": "Cyanide 50 μg/l […] The method determines total cyanide in all forms.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté en vigueur fixe la limite de qualité de l'eau du robinet à 50 µg/L de cyanures totaux.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Cyanures totaux 50 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour les nappes d'eau souterraine, la valeur seuil nationale est de 50 µg/L, pour les cyanures totaux comme pour les cyanures libres.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "Cyanures libres 50 µg/l 1390 […] Cyanures totaux 50 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, la limite de l'eau potable est de 200 µg/L. Elle ne porte que sur le cyanure libre, et non sur le total comme en France.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis), page consultée le 24 décembre 2026",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Cyanide (as free cyanide) 0.2 0.2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "CN (l'ion cyanure s'écrit CN⁻)",
+   "source": "INERIS, portail Substances chimiques, fiche Cyanure libre, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/57-12-5",
+   "citation": "Formule chimique brute […] CN",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "57-12-5 pour le cyanure libre. La mesure « cyanures totaux » n'en a pas : elle réunit plusieurs composés.",
+   "source": "INERIS, portail Substances chimiques, fiche Cyanure libre, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/57-12-5",
+   "citation": "Cyanure, libre (57-12-5)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "26,00 g/mol (ion cyanure)",
+   "source": "INERIS, portail Substances chimiques, fiche Cyanure libre, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/57-12-5",
+   "citation": "Poids moléculaire 26.00 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Elle dépend du composé. Le cyanure de sodium est très soluble : environ 480 à 520 g par litre d'eau à 20 °C.",
+   "source": "INRS, fiche toxicologique n° 111, Cyanure de sodium et cyanure de potassium, septembre 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_111-1.pdf",
+   "citation": "NaCN 143-33-9 Solide 480 - 520 g/L d'eau à 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Forme dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les eaux naturelles, plus de 90 % du cyanure se trouve sous forme de cyanure d'hydrogène (HCN).",
+   "source": "INERIS, données technico-économiques, Cyanures, juin 2012",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/143-33-9%20--%20Cyanure%20de%20sodium%20--%20FTE.pdf",
+   "citation": "Dans les conditions caractéristiques des eaux naturelles (pH 6 à 8,5 et température de 4 à 10 °C), plus de 90 % du cyanure se présente sous la forme de HCN",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Origine naturelle",
+   "date": "",
+   "date_fin": "",
+   "texte": "De nombreuses plantes produisent du cyanure, tout comme des champignons, des bactéries et des mille-pattes.",
+   "source": "ATSDR (agence de santé publique des États-Unis), ToxFAQs, Cyanide, page revue le 5 novembre 2024",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=71&toxid=19",
+   "citation": "Cyanide is produced naturally in many plants, fungi, bacteria, and millipedes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Évaporation et accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les rivières et à la surface des sols, la plus grande part du cyanure s'évapore vite dans l'air. Ses formes courantes ne devraient pas s'accumuler au fil du temps dans les plantes et les animaux.",
+   "source": "ATSDR (agence de santé publique des États-Unis), ToxFAQs, Cyanide, page revue le 5 novembre 2024",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=71&toxid=19",
+   "citation": "Most cyanide in surface water or soil will quickly evaporate into the air […] levels for the most common forms of cyanide are not expected to build up over time",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les nappes, le cyanure s'évapore peu et pourrait donc persister. On l'y retrouve pourtant peu en général, sans doute parce que des microbes le dégradent.",
+   "source": "INERIS, portail Substances chimiques, fiche Cyanure libre, consultée le 24 décembre 2026",
+   "url": "https://substances.ineris.fr/substance/57-12-5",
+   "citation": "ils seraient susceptibles de persister dans ce milieu […] généralement que peu retrouvés dans les eaux souterraines, probablement du fait d'une dégradation de ces composés par les microorganismes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Anciennes usines à gaz",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les sols de ces sites, le cyanure est surtout lié au fer, et peu sous forme libre. Ces composés sont très stables : on les retrouve plusieurs dizaines d'années après l'arrêt de l'activité.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales, Cyanures et dérivés, septembre 2011",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/143-33-9%20--%20Cyanure%20de%20sodium%20--%20FDTE.pdf",
+   "citation": "Peu de cyanures, dans de tels sols, seraient présents sous la forme libre […] retrouvés plusieurs dizaines d’années après la cessation de l’activité",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Sites pollués en France",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Une base publique recensait 221 sites pollués, ou peut-être pollués, par des cyanures. Pour 125 d'entre eux, les eaux souterraines montraient des teneurs anormales.",
+   "source": "INERIS, données technico-économiques, Cyanures, juin 2012",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/143-33-9%20--%20Cyanure%20de%20sodium%20--%20FTE.pdf",
+   "citation": "221 localisations en France […] 125 ont abouti à un impact dans les eaux souterraines (teneurs anormales)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les sels simples, comme le cyanure de sodium, sont classés mortels en cas d'ingestion. Ce classement ne vise pas les cyanures complexes, comme les ferrocyanures, où le cyanure est lié au fer : le danger dépend de la forme.",
+   "source": "INRS, fiche toxicologique n° 111, Cyanure de sodium et cyanure de potassium, septembre 2022 (classement du règlement CLP)",
+   "url": "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_111",
+   "citation": "à l'exception des cyanures complexes tels que ferrocyanures […] H300 - Mortel en cas d'ingestion",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "À forte dose, l'ion cyanure empêche les cellules d'utiliser l'oxygène : il bloque leur respiration. Le cerveau et le cœur sont touchés les premiers.",
+   "source": "INRS, fiche toxicologique n° 111, Cyanure de sodium et cyanure de potassium, septembre 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_111-1.pdf",
+   "citation": "bloquant ainsi la respiration cellulaire. Les tissus les plus riches en cytochrome-oxydase (système nerveux central, cœur) sont les plus sensibles et les plus rapidement touchés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "Manger longtemps du manioc riche en composés qui libèrent du cyanure est associé à des maladies des nerfs et, là où l'iode manque, à des troubles de la thyroïde. Ces données portent sur l'alimentation, et la malnutrition brouille le lien avec la dose.",
+   "source": "OMS (IPCS), CICAD n° 61, Hydrogen cyanide and cyanides, 2004",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad61.htm",
+   "citation": "Long-term consumption of cassava […] tropical ataxic neuropathy […] in areas with low iodine intake, development of hypothyroidism […] confounders such as malnutrition",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "Pour une pollution accidentelle de l'eau, l'OMS calcule un repère de santé de 500 µg/L de cyanure total au robinet, valable cinq jours au plus.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Cyanure, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/cyanide-fact-sheet-2022.pdf",
+   "citation": "a health-based value of 0.5 mg/l (rounded value) for short-term exposure […] limited period of up to 5 days […] relates to total cyanide concentration at the tap",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019",
+   "date_fin": "",
+   "texte": "Pour les aliments, l'agence européenne EFSA retient un repère de santé de 20 µg de cyanure par kilo de poids corporel. En dessous, elle n'attend pas d'effet immédiat.",
+   "source": "Règlement (UE) 2022/1364 du 4 août 2022, considérant 3, qui rapporte l'avis de l'EFSA de 2019",
+   "url": "https://publications.europa.eu/resource/celex/32022R1364",
+   "citation": "dose aiguë de référence (DARf) de 20 μg cyanure/kg de masse corporelle (mc) ne devrait pas produire d’effets indésirables aigus",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Pour les aliments où des composés végétaux libèrent du cyanure, le comité d'experts FAO/OMS a retenu un autre repère de courte durée : 90 µg de cyanure par kilo de poids corporel.",
+   "source": "FAO/OMS (JECFA), 74e réunion, Safety evaluation of certain food additives and contaminants, série 65, publié en 2012",
+   "url": "https://inchem.org/documents/jecfa/jecmono/v65je01.pdf",
+   "citation": "cyanide-equivalent dose of 0.09 mg/kg bw. This cyanide-equivalent ARfD applies only to foods containing cyanogenic glycosides as the main source of cyanide",
+   "fiabilite": "verifie"
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide trichloroacétique"
+ ],
+ "nom": "Acide trichloroacétique",
+ "autres_noms": [
+  "TCA",
+  "ATCA",
+  "Acide trichloracétique"
+ ],
+ "le": "l'acide trichloroacétique",
+ "du": "de l'acide trichloroacétique",
+ "question_droit": "L'acide trichloroacétique est-il réglementé dans l'eau ?",
+ "titre": "Acide trichloroacétique dans l'eau potable : origine, norme",
+ "accroche": "Chloration, ancien désherbant, norme",
+ "note_seuil": "L'acide trichloroacétique n'a pas de limite à lui seul : les 60 µg/L du texte portent sur la somme de cinq acides haloacétiques.",
+ "voisines": [
+  [
+   "acide-dichloroacetique",
+   "Acide dichloroacétique"
+  ],
+  [
+   "acide-bromoacetique",
+   "Acide bromoacétique"
+  ],
+  [
+   "acide-dibromoacetique",
+   "Acide dibromoacétique"
+  ],
+  [
+   "chloroforme",
+   "Chloroforme"
+  ],
+  [
+   "tetrachloroethylene-1-1-2-2",
+   "Tétrachloroéthylène"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'acide trichloroacétique est un acide qui contient du chlore. Pur, il forme des cristaux qui attirent fortement l'humidité, à l'odeur légère.",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "Trichloroacetic acid … Description: Very deliquescent crystals; slight, characteristic odour",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Surtout de la chloration de l'eau. Le chlore qui la désinfecte réagit avec les matières organiques naturelles qu'elle contient.",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "Trichloroacetic acid is produced as a by-product during the chlorination of water containing humic substances",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il est encadré avec quatre acides voisins : la limite de 60 µg/L porte sur leur somme. Il n'a pas de limite à lui seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, partie II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "somme des 5 paramètres suivants : acides chloroacétique, dichloroacétique, trichloroacétique, bromoacétique et dibromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "Comme désherbant, il n'est plus autorisé en France : la base officielle le classe « non inscrit » au niveau européen, et les produits qui en contenaient y sont marqués « retirés ».",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "TCA;;NON_INSCRITE;TCA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son principal emploi a été le désherbage, le plus souvent sous forme de sel de sodium. Il détruisait des graminées, par exemple dans la betterave, la canne à sucre et le colza.",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "The main application of trichloroacetic acid, usually as its sodium salt, has been as a selective herbicide … sugar beet, sugar cane and canola",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Désherbants mélangés",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, il entrait aussi dans des mélanges. Un produit autorisé en 1977 l'associait au 2,4-D, à l'amitrole et au MCPA.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "2,4-D sel de sodium (2,4-D) 9.0 g/L | amitrole (Amitrole) 105.0 g/L | MCPA sels de sodium et de potassium (MCPA) 12.0 g/L | Acide trichloracetique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à décaper les métaux, à fabriquer des plastiques et à finir les textiles.",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "etching or pickling agent in the surface treatment of metals, as a swelling agent and solvent in the plastics industry, as an auxiliary in textile finishing",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Dermatologie",
+   "date": "",
+   "date_fin": "",
+   "texte": "En médecine, il brûle de petites lésions de la peau ou des muqueuses, comme les verrues génitales. Il sert aussi au peeling.",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "caustic agent on the skin or mucous membranes to treat local lesions … removing tattoos, treating genital warts and in dermal peeling",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Laboratoire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au laboratoire, il sépare les protéines du reste d'un échantillon, dans l'analyse des liquides du corps.",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "precipitant of protein in the chemical analysis of body fluids and tissue extracts",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Suivi des travailleurs",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le corps en fabrique à partir de deux solvants, le trichloroéthylène et le tétrachloroéthylène. Le mesurer dans l'urine renseigne donc sur l'exposition à ces solvants.",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "major end metabolite of several chlorinated organic solvents, in particular, trichloroethylene and tetrachloroethylene, and trichloroacetic acid in urine has therefore been widely used",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-07-25",
+   "date_fin": "",
+   "texte": "Date limite pour retirer les autorisations des pesticides qui en contiennent. Le règlement (CE) n° 2076/2002 ne l'inscrit pas parmi les substances autorisées, avec de nombreuses autres.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission du 20 novembre 2002, art. 2 et 3, annexe I (JO L 319, 23.11.2002)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R2076",
+   "citation": "soient retirées d'ici au 25 juillet 2003 … Acides de goudron TCA TCMTB",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2011-10-01",
+   "date_fin": "",
+   "texte": "Dernière date de retrait inscrite dans la base officielle pour un produit au TCA. Elle est plus tardive que l'échéance européenne de 2003, sans que la base dise pourquoi.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "TCA (TCA) 95.0 %;;Granulé;RETIRE;01/10/2011;01/12/1980",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il figure sur la liste des substances interdites dans les produits cosmétiques.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe II, entrée 10, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "LISTE DES SUBSTANCES INTERDITES DANS LES PRODUITS COSMÉTIQUES … Acide trichloracétique 76-03-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 fixe 60 µg/L pour la somme de cinq acides haloacétiques. Cette valeur n'est pas celle de l'acide trichloroacétique pris seul. La somme se mesure là où la désinfection peut en former.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Il est constitué de la somme des cinq substances représentatives suivantes: acide chloroacétique, dichloroacétique et trichloroacétique, et acide bromoacétique et dibromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de 60 µg/L à la somme des cinq acides, à partir du 1er janvier 2023. Elle ne porte pas sur chaque acide pris seul.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Acides haloacétiques 60 µg/L On entend la somme des 5 paramètres suivants : acides chloroacétique, dichloroacétique, trichloroacétique, bromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le programme de contrôle demande de mesurer les cinq acides un par un, dans le cas où un traitement susceptible de les former est utilisé.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Acides haloacétiques (par substance individuelle) … Ce paramètre n'est mesuré que dans le cas où une technique de traitement susceptible de le générer est utilisée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 200 µg/L pour cet acide seul. Elle se fonde sur une étude de deux ans chez le rat.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Acide trichloroacétique (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/trichloroacetic-acid-chemical-fact-sheet.pdf",
+   "citation": "Guideline value 0.2 mg/l (200 … decreased body weight, increased liver serum enzyme activity and liver histopathology were seen in rats",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2002-01-01",
+   "date_fin": "",
+   "texte": "États-Unis : la limite est de 60 µg/L pour la somme des cinq acides. Elle s'applique depuis 2002 aux grands réseaux alimentés par des eaux de surface, et depuis 2004 aux autres.",
+   "source": "Code of Federal Regulations, titre 40, § 141.64 (eCFR, version au 1er décembre 2026)",
+   "url": "https://www.ecfr.gov/current/title-40/section-141.64",
+   "citation": "must comply with this paragraph (b)(1) beginning January 1, 2002 … Haloacetic acids (five) (HAA5) 0.060",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : pour cet acide seul, l'agence fédérale fixe un objectif de santé de 20 µg/L. C'est un but, pas une limite à respecter.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Haloacetic acids: dichloroacetic acid (zero); trichloroacetic acid (0.02 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022-12",
+   "date_fin": "",
+   "texte": "Californie : l'objectif de santé est de 0,1 µg/L pour cet acide seul, d'après des tumeurs du foie chez la souris. Ce n'est pas une limite à respecter.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "hepatocellular adenoma or carcinoma in male mice … resulting in a PHG of 0.1 ppb … PHGs are not regulatory requirements",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1996",
+   "date_fin": "",
+   "texte": "Australie : la valeur guide est de 100 µg/L pour l'acide trichloroacétique seul.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche Chloroacetic acids",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/chloroacetic-acids--chloroacetic-acid--dichloroacetic-acid-dca--trichloroacetic-acid-tca",
+   "citation": "(endorsed 1996) … trichloroacetic acid 0.1 mg/L",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-01",
+   "date_fin": "",
+   "texte": "Canada : un projet mis en consultation propose 80 µg/L pour la somme de six acides haloacétiques. Pour l'acide trichloroacétique seul, il calcule une valeur fondée sur la santé de 110 µg/L.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "CMA de 0,08 mg/L (80 μg/L) pour les AHA totaux (mesurés sous forme de AHA6 … 0,11 = (0,0028 × 74 × 0,8)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₂HCl₃O₂",
+   "source": "Sandre (OFB), paramètre 1546, Acide trichloroacétique",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1546.xml",
+   "citation": "Substance chimique de formule brute C2HCl3O2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "163,39 g/mol",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "C2HCl3O2 Relative molecular mass: 163.39",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "76-03-9",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "Chem. Abstr. Serv. Reg. No.: 76-03-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très soluble dans l'eau",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "Solubility: Very soluble in water, ethanol, ethyl ether",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Point de fusion",
+   "date": "",
+   "date_fin": "",
+   "texte": "57 à 58 °C",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "Melting-point: 57-58",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle",
+   "date": "2014",
+   "date_fin": "",
+   "texte": "Le CIRC ne lui connaît pas d'origine naturelle.",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "Trichloroacetic acid is not known to occur as a natural product",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Part naturelle, autre avis",
+   "date": "2022-12",
+   "date_fin": "",
+   "texte": "L'agence californienne écrit au contraire qu'il peut se former naturellement, en plus des sources humaines.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "TCA can be formed both naturally and anthropogenically",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, il se défait très lentement : selon un calcul cité par Santé Canada, il faudrait 46 ans à 15 °C pour que la moitié disparaisse par simple réaction chimique.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "comme l’ATBA et l’ATCA, se dégradent par décarboxylation et ont des demi-vies respectives de 103 jours et 46 ans à 15 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans un sol, il devrait se déplacer facilement avec l'eau. C'est une estimation.",
+   "source": "PubChem (NIH), fiche Trichloroacetic Acid, CID 6421, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6421",
+   "citation": "trichloroacetic acid is expected to have high mobility",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule peu dans les poissons, d'après des mesures sur des carpes exposées pendant six semaines.",
+   "source": "PubChem (NIH), fiche Trichloroacetic Acid, CID 6421, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6421",
+   "citation": "carp (Cyrpinus carpio) which were exposed over an 6-week period … suggest the potential for bioconcentration in aquatic organisms is low",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Union européenne classe le produit pur comme provoquant de graves brûlures de la peau et des lésions des yeux, et comme très toxique pour la vie aquatique. Ce classement ne vise pas l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, classement repris par PubChem (NIH), CID 6421",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6421",
+   "citation": "H314: Causes severe skin burns and eye damage [Danger Skin corrosion/irritation] H400: Very toxic to aquatic life",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011-09-30",
+   "date_fin": "",
+   "texte": "Ajouté à l'eau de boisson, à 0,5 g par litre, il a augmenté les tumeurs du foie chez des souris mâles. Chez des rats mâles suivis toute leur vie, il n'en a provoqué aucune.",
+   "source": "EPA (États-Unis), IRIS, Trichloroacetic acid (TCA), évaluation du 30 septembre 2011",
+   "url": "https://iris.epa.gov/static/pdfs/0655_summary.pdf",
+   "citation": "TCA did not induce tumors at any site in male rats … in mice TCA induced a statistically significant increase in hepatocellular adenomas and carcinomas at the high dose (0.5 g/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2011-09-30",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement associe 5 µg/L, bus toute la vie, à un cancer de plus pour 100 000 personnes au plus. Elle parle d'indices, pas de preuves.",
+   "source": "EPA (États-Unis), IRIS, Trichloroacetic acid (TCA), évaluation du 30 septembre 2011",
+   "url": "https://iris.epa.gov/static/pdfs/0655_summary.pdf",
+   "citation": "there is suggestive evidence of carcinogenic potential for TCA … Drinking water concentrations at specified risk levels … 5 µg/L … E-5 (1 in … 100,000)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "Le programme national de toxicologie des États-Unis ne l'a pas inscrit sur sa liste des cancérogènes : il juge les preuves chez l'animal insuffisantes pour ses critères.",
+   "source": "National Toxicology Program (États-Unis), 2018, cité par OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "evidence of carcinogenicity from studies in experimental animals is not sufficient to meet the RoC criteria for listing...trichloroacetic acid (TCA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1995",
+   "date_fin": "",
+   "texte": "Première évaluation : le CIRC le place dans le groupe 3, « inclassable », avec des preuves limitées chez l'animal. Ce classement a changé depuis.",
+   "source": "CIRC, monographie vol. 63, Trichloroacetic acid, résumé, 1995 (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol63/trichloroacetic-acid.html",
+   "citation": "TRICHLOROACETIC ACID (Group 3) … There is limited evidence in experimental animals",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2014",
+   "date_fin": "",
+   "texte": "Le CIRC le classe « peut-être cancérogène pour l'homme » (groupe 2B) : preuves suffisantes chez l'animal, insuffisantes chez l'homme.",
+   "source": "CIRC, monographie vol. 106, Trichloroacetic acid, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-004_new.pdf",
+   "citation": "Trichloroacetic acid is possibly carcinogenic to humans (Group 2B)",
+   "fiabilite": "verifie"
+  }
+ ]
+}
