@@ -455,7 +455,7 @@ def corps(f, faits, depts, communes, h, m, prefixe="../", existe=lambda u: True,
     def ligne(d):
         return (f'<tr><td>{lien("departement/" + d["dept"] + ".html", B._nom_dept(d["dept"]))}</td><td class="n">{_pct(d["trouvee"], d["cherchee"])}</td>'
                 f'<td class="n">{_n(d["trouvee"])} / {_n(d["cherchee"])}</td><td class="n">{BF._nb(round(d["lq"], 4)) if d["lq"] is not None else "—"}</td></tr>')
-    tete = f'<thead><tr><th>Département</th><th class="n">Part</th><th class="n">Communes</th><th class="n">Détectable dès <span class="u">({h(f["unite"])})</span></th></tr></thead>'
+    tete = f'<thead><tr><th>Département</th><th class="n">Part</th><th class="n">Communes</th><th class="n">Détectable dès <span class="u">({h(re.sub(r"[(].*?[)]", "", f["unite"]))})</span></th></tr></thead>'
     a(f'<div><div class="tableau"><div class="tableau-defile"><table>{tete}<tbody>{"".join(map(ligne, cl[:10]))}</tbody></table></div></div>')
     if len(cl) > 10:
         a(f'<details><summary>Les {len(cl) - 10} autres départements</summary><div class="tableau"><div class="tableau-defile"><table>{tete}<tbody>{"".join(map(ligne, cl[10:]))}</tbody></table></div></div></details>')
