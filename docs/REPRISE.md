@@ -38,20 +38,20 @@
 > - Outil : `build_site.py --fiches-depuis AAAA-MM-JJ --fils 4` et
 >   `~/construire_apres_rafraichissement.sh AAAA-MM-JJ`, qui ne publie pas.
 
-> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL (mis à jour le 24/12, lot 11 validé).** 88 substances
+> **23 décembre 2026, 12 h 50 — PAGES DE SUBSTANCE, ÉTAT ACTUEL (mis à jour le 24/12, lot 11 et pages longues validés).** 92 substances
 > validées par Yannick sur 118, aucun brouillon en attente. Le lot 6 (10 substances),
 > validé à 14 h 25, est poussé, **ni construit ni publié** : voir « Lot 6 » en fin de fichier.
 > - **[EN LIGNE depuis le 23/12 au soir, voir ci-dessus]** 13 substances (pilotes, lots 1 et 2) : construites et
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
-> - **Publication suivante, 75 substances** (lots 3 à 11) : validées et poussées,
+> - **Publication suivante, 79 substances** (lots 3 à 11 et quatre pages longues) : validées et poussées,
 >   **ni construites ni publiées**. À faire après la première, avec l'accord de
 >   Yannick : `git pull` puis `build_site.py --sans-fiches` sur le VPS (52 min mesurées).
 > - **File d'attente** : (1) FAIT le 24/12 : vérifier en ligne les 14 pages, `sitemap.xml` et
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
->   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 75
+>   `yannick-mytae.fr`, rubrique Sitemaps ; (3) lui demander son accord pour les 79
 >   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : 25 à faire et 1 à trancher (chlore),
 >   4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
@@ -4975,7 +4975,7 @@ R471811, ESA métolachlore, ESA métazachlore et CGA 369873 au format des autres
 dans le texte, 1 088 dans le tableau de la copie du 16 août). CGA 369873 : date du 15/03/2019 et avis
 2019-SA-0228 à relire, difficiles à concilier.
 
-### Dossiers longs refaits — 24 décembre 2026, modèle R471811 EN BROUILLON
+### Dossiers longs refaits — 24 décembre 2026, VALIDÉS par Yannick le jour même
 
 `referentiel/substances/chlorothalonil-r471811.json` (dossier `2026-12-24-3`), à relire par Yannick avant les trois autres.
 - Champ `"bouge": true` : `fiche_substance._bouge` calcule la partie « Ce qui a bougé » à chaque construction ;
@@ -4991,7 +4991,7 @@ dans le texte, 1 088 dans le tableau de la copie du 16 août). CGA 369873 : date
 Dossier `2026-12-24-2`, dix pages relues fait par fait. Rien de construit ni publié. Yannick veut publier
 d'un coup les 65 pages déjà validées et ce lot, soit 75 (lui redemander juste avant).
 Les quatre pages longues (R471811, ESA métolachlore, ESA métazachlore, CGA 369873 ; dossiers `2026-12-24-3` et `-4`)
-sont relues et EN BROUILLON, à lire par Yannick. Avec elles, la publication ferait 79 pages.
+sont VALIDÉES. Avec elles, la publication fait 79 pages.
 `--valider` valide TOUS les brouillons à la fois.
 - CGA 369873 : la date du 15/03/2019 est bonne, le numéro d'avis du référentiel est faux : 2018-SA-0228 et non
   2019-SA-0228. À corriger avec la prochaine modification des seuils (un refigeage complet) ;
