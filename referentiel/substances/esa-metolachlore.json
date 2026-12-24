@@ -1,0 +1,440 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "ESA metolachlore"
+ ],
+ "nom": "ESA métolachlore",
+ "autres_noms": [
+  "Métolachlore ESA",
+  "CGA 354743"
+ ],
+ "le": "l'ESA métolachlore",
+ "du": "de l'ESA métolachlore",
+ "question_droit": "Le métolachlore est-il interdit ?",
+ "titre": "ESA métolachlore dans l'eau du robinet : seuil, carte",
+ "accroche": "Origine, seuil, ce qui a bougé",
+ "bouge": true,
+ "note_plus": "C'est une valeur indicative, pas une limite de qualité : l'Anses classe l'ESA métolachlore « non pertinent » depuis le 30 septembre 2022.",
+ "note_bouge": "Nous retenons la date de l'avis de l'Anses, le 30 septembre 2022, publié le même jour. Il remplace une première version signée le 27 juillet 2022, dont il ne corrige que des références.",
+ "voisines": [
+  [
+   "metolachlore",
+   "Métolachlore"
+  ],
+  [
+   "oxa-metolachlore",
+   "Métolachlore OXA"
+  ],
+  [
+   "metolachlor-noa-413173",
+   "Métolachlore NOA 413173"
+  ],
+  [
+   "chlorothalonil-r471811",
+   "Chlorothalonil R471811"
+  ],
+  [
+   "dimethenamide-esa",
+   "Diméthénamide ESA"
+  ]
+ ],
+ "mis_a_jour": "2026-12-24",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un métabolite, c'est-à-dire un produit de dégradation, du S-métolachlore, un désherbant. À ne pas confondre avec l'OXA et le NOA 413173, deux autres métabolites évalués séparément.",
+   "source": "Anses, avis 2019-SA-0129 du 14 janvier 2021",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2019SA0129.pdf",
+   "citation": "trois métabolites du métolachlore, substance active phytopharmaceutique. Il s’agit du métolachlore OXA (CGA 51202), du métolachlore ESA (CGA 354743) et du métolachlore NOA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le désherbant est épandu sur le sol au début du printemps. Il s'y dégrade en ESA, que l'eau emporte facilement vers les nappes.",
+   "source": "Ministère de la Transition écologique (SDES), La pollution chimique des cours d'eau et des plans d'eau en France de 2000 à 2020, juin 2023",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2023-06/datalab_115_pollution_chimique_eau_juin2023.pdf",
+   "citation": "Essentiellement épandu au sol au début du printemps […] il se dégrade en métolachlore-ESA, une substance très mobile dans le sol. Cette dernière se retrouve facilement dans les eaux souterraines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-05",
+   "date_fin": "",
+   "texte": "L'ESA est classé « non pertinent » en France. Il n'est donc pas jugé comme un pesticide dans l'eau du robinet : la limite de qualité des pesticides ne s'applique pas à lui.",
+   "source": "ARS Normandie, liste des pesticides et métabolites recherchés, mai 2026",
+   "url": "https://www.normandie.ars.sante.fr/system/files/2026-06/Liste%20pesticides%20et%20m%C3%A9tabolites%20CS%20EAU_V2.pdf",
+   "citation": "ESA metolachlore […] MÉTABOLITES NON PERTINENTS",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "La molécule mère est interdite. Au 23 décembre 2026, le S-métolachlore n'est pas inscrit parmi les substances autorisées en Europe. L'interdiction porte sur le désherbant, pas sur l'ESA, qui se forme quand le désherbant se dégrade.",
+   "source": "Anses, base E-Phy, données ouvertes au 23 décembre 2026",
+   "url": "https://www.data.gouv.fr/datasets/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/",
+   "citation": "S-Metolachlor;87392-12-9 (S-isomer) 178961-20-1 (R-isomer);NON_INSCRITE;S-métolachlore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Grandes cultures",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ESA n'a pas d'usage propre. La molécule mère, le S-métolachlore, désherbait en France le maïs, le tournesol, le colza, le soja, la betterave et la canne à sucre.",
+   "source": "Ministère de la Transition écologique (SDES), La pollution chimique des cours d'eau et des plans d'eau en France de 2000 à 2020, juin 2023",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2023-06/datalab_115_pollution_chimique_eau_juin2023.pdf",
+   "citation": "Cet herbicide est utilisé sur les grandes cultures (maïs, tournesol, colza, soja, betterave, canne à sucre)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Ventes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Environ 1 900 tonnes de S-métolachlore étaient vendues chaque année en France depuis 2014, selon un bilan de 2023. Il figurait parmi les dix pesticides les plus vendus.",
+   "source": "Ministère de la Transition écologique (SDES), La pollution chimique des cours d'eau et des plans d'eau en France de 2000 à 2020, juin 2023",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2023-06/datalab_115_pollution_chimique_eau_juin2023.pdf",
+   "citation": "Environ 1 900 tonnes de S-métolachlore sont vendues chaque année en France depuis 2014, plaçant la substance dans les 10 premières ventes de pesticides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Retrait en France",
+   "date": "2023-03-28",
+   "date_fin": "",
+   "texte": "Le ministère de la Santé indique que l'Anses a engagé le retrait des principaux usages du S-métolachlore. Le but annoncé est de préserver la qualité des ressources en eau.",
+   "source": "Assemblée nationale, question écrite n° 2237, réponse du ministère publiée le 28 mars 2023",
+   "url": "https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE2237.pdf",
+   "citation": "Afin de préserver la qualité des ressources en eau, l'ANSES a engagé une procédure de retrait des principaux usages",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Fin de l'usage",
+   "date": "2024-04-23",
+   "date_fin": "",
+   "texte": "L'Union européenne ne renouvelle pas l'approbation du S-métolachlore. Les États doivent retirer les produits au plus tard le 23 avril 2024, et les stocks doivent être écoulés le 23 juillet 2024 au plus tard.",
+   "source": "Règlement d'exécution (UE) 2024/20 de la Commission, 12 décembre 2023 (JO L, 3.1.2024)",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/20/oj/fra",
+   "citation": "L’approbation de la substance active «s-métolachlore» n’est pas renouvelée […] au plus tard le 23 avril 2024 […] expire au plus tard le 23 juillet 2024",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2014-01-02",
+   "date_fin": "",
+   "texte": "L'Anses fixe une valeur sanitaire maximale de 510 µg/L pour l'ESA. C'est un repère de santé pour gérer un dépassement pendant un temps limité, pas une limite légale.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Métolachlore ESA 171118-09-5 […] DSENO = 500 3000 510 […] Vmax ont donc vocation à n’être utilisées que pendant un temps limité […] Avis du 2 janvier 2014",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "L'Anses classe l'ESA « pertinent », donc jugé comme un pesticide. Les données ne suffisaient ni sur son effet désherbant, ni pour écarter un effet sur les gènes.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "l’insuffisance de données relatives à l’activité « pesticide » et renforcé par l’incertitude sur l’absence d’effets génotoxiques in vivo du métolachlore ESA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-12-18",
+   "date_fin": "",
+   "texte": "Une instruction du ministère de la Santé précise que les deux limites de qualité, celle de chaque molécule et celle de la somme, ne s'appliquent pas aux métabolites non pertinents.",
+   "source": "Instruction n° DGS/EA4/2020/177 du 18 décembre 2020 (copie diffusée par l'ARS Centre-Val de Loire)",
+   "url": "https://www.centre-val-de-loire.ars.sante.fr/media/72332/download",
+   "citation": "les limites de qualité dans les EDCH (par molécule individuelle et pour la somme) ne s’appliquent pas aux métabolites de pesticides dits non pertinents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2021-01-14",
+   "date_fin": "",
+   "texte": "L'Anses confirme le classement « pertinent ». De nouvelles études écartent l'effet désherbant, mais pas un effet sur les gènes. La limite de 0,1 µg/L doit donc s'appliquer.",
+   "source": "Anses, avis 2019-SA-0129 du 14 janvier 2021",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2019SA0129.pdf",
+   "citation": "d’activité « pesticide » du métolachlore ESA […] le doute relatif à leur potentiel mutagène et/ou génotoxique ne pouvant être levé […] limite de qualité réglementaire de 0,1 µg/L doit être appliquée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-09-30",
+   "date_fin": "",
+   "texte": "L'Anses reclasse l'ESA « non pertinent ». Deux nouvelles études, transmises fin 2021 par le fabricant du S-métolachlore, sont négatives : elle conclut que l'ESA n'abîme pas les gènes.",
+   "source": "Anses, avis 2021-SA-0205 du 30 septembre 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0205.pdf",
+   "citation": "deux nouvelles études de génotoxicité ont été transmises par le notifiant […] conclut à une absence d’effet génotoxique […] considéré comme un métabolite « non pertinent pour les EDCH »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-12-30",
+   "date_fin": "",
+   "texte": "Un arrêté inscrit 0,9 µg/L comme « valeur indicative » pour chaque métabolite non pertinent. Ce n'est pas une limite de qualité.",
+   "source": "Arrêté du 11 janvier 2007 modifié par l'arrêté du 30 décembre 2022, annexe I, partie III (texte consolidé, AIDA-Ineris)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Métabolites de pesticides non pertinents (1) , par substance individuelle 0,9 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2023-01-27",
+   "date_fin": "",
+   "texte": "L'agence européenne EFSA conclut autrement que l'Anses : pour les eaux souterraines, elle juge l'ESA « pertinent ». Elle ne peut pas exclure qu'il partage le danger de cancer suspecté pour la molécule mère.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "groundwater relevant metabolites SYN547977, ESA (CGA354743) […] did not allow to exclude the same toxicological properties as the parent […] all groundwater metabolites are considered relevant",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2023-08-01",
+   "date_fin": "",
+   "texte": "Le Luxembourg classe aussi l'ESA « non pertinent », avec des valeurs différentes : 0,1 µg/L comme valeur indicative et 3 µg/L comme seuil maximal. Liste en vigueur au 1er août 2023.",
+   "source": "Administration de la gestion de l'eau (Luxembourg), liste des métabolites non pertinents, 20 juillet 2023",
+   "url": "https://maint.gouvernement.lu/dam-assets/circulaires/2023/2023-093-annexe.pdf",
+   "citation": "en vigueur au 1er août 2023 […] Valeur indicative* Valeur seuil maximale […] Métolachlore-ESA 0,1 µg/l 3,0 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-01-17",
+   "date_fin": "",
+   "texte": "En Belgique, la Wallonie range l'ESA parmi les métabolites non pertinents. Elle lui fixe un seuil de 1 µg/L dans les eaux souterraines. Au robinet, la valeur est de 4,5 µg/L pour chaque métabolite non pertinent.",
+   "source": "Société publique de gestion de l'eau (Wallonie), Ressources en eau et pesticides, réglementations et solutions, 17 janvier 2025",
+   "url": "https://www.natpro.be/wp-content/uploads/2025/01/7.-SPGE_Reglementation_protection_EAU_Wallonie.pdf",
+   "citation": "certains métabolites non pertinents […] 1,0 µg/l pour le métolachlore ESA […] 4,5 µg/l par métabolite non pertinent",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-10-06",
+   "date_fin": "",
+   "texte": "La République tchèque abaisse sa valeur recommandée pour l'ESA de 6 à 2 µg/L, en raison de nouvelles connaissances toxicologiques. Elle le classe « non pertinent », mais s'attend à un réexamen de ce classement.",
+   "source": "Ministère de la Santé (République tchèque), liste des métabolites non pertinents et valeurs recommandées, 6 octobre 2025",
+   "url": "https://mzd.gov.cz/wp-content/uploads/2023/04/Pesticidy-nerelevantni-metabolity-6.10.2025.pdf",
+   "citation": "ke snížení doporučené limitní hodnoty z hodnoty 6 µg/l na aktuální hodnotu 2 µg/l. U těchto látek se dále očekává přehodnocení jejich relevantnosti",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-03-13",
+   "date_fin": "",
+   "texte": "L'Allemagne classe l'ESA « non pertinent ». Elle lui applique une valeur d'orientation de 3 µg/L, qui n'est pas une limite légale.",
+   "source": "Umweltbundesamt (Allemagne), valeurs d'orientation pour les métabolites non pertinents, 13 mars 2026",
+   "url": "https://www.umweltbundesamt.de/system/files/document/GOW-Liste_Pestizid_nrM-20260313.pdf",
+   "citation": "CGA 380168 / CGA 354743; CAS-Nr.: 171118-09-5 […] 3,0 […] gibt es keinen gesetzlichen Grenzwert",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-08-01",
+   "date_fin": "",
+   "texte": "La Suisse le classe à l'inverse « pertinent » pour l'eau potable, dans la liste en vigueur au 1er août 2026.",
+   "source": "Office fédéral de l'environnement (Suisse), observation des eaux souterraines NAQUA, 2025",
+   "url": "https://www.bafu.admin.ch/dam/fr/sd-web/a2v4oGhTCQCw/NAQUA_PSM_Grundwasser_2025.xlsx",
+   "citation": "Métolachlore ESA (CGA 354743) | Métolachlore | oui […] OPBD, annexe 2, chiffre 2; version du 1er août 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₅H₂₃NO₅S",
+   "source": "Sandre, fiche du paramètre 6854 « Metolachlor ESA »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/6854.xml",
+   "citation": "Substance chimique de formule brute C15H23NO5S",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "329,4 g/mol",
+   "source": "PubChem (NIH, États-Unis), composé 6426849",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6426849",
+   "citation": "\"MolecularWeight\": \"329.4\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "171118-09-5",
+   "source": "Anses, avis 2021-SA-0205 du 30 septembre 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0205.pdf",
+   "citation": "portant le numéro CAS 171118-09-5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Famille chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un acide sulfonique, d'où son nom : ESA vient de l'anglais « Ethane Sulfonic Acid ».",
+   "source": "Anses, avis 2021-SA-0205 du 30 septembre 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0205.pdf",
+   "citation": "métolachlore ESA (pour « Ethane Sulfonic Acid », appelé CGA 354743",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Noms de code",
+   "date": "",
+   "date_fin": "",
+   "texte": "CGA 354743 dans les dossiers européens, et CGA 380168 pour un sel de sodium.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "ESA (CGA354743, CGA376944 for S‐enantiomer, CGA380168 (S‐enantiomer Sodium Salt)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Formation",
+   "date": "2023-01-27",
+   "date_fin": "",
+   "texte": "En laboratoire, l'ESA a représenté jusqu'à 21,3 % du S-métolachlore apporté au sol.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "CGA380168 (S‐enantiomer Sodium Salt), max. 21.3%)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2023-01-27",
+   "date_fin": "",
+   "texte": "Modérée à très élevée dans le sol, au laboratoire, selon l'EFSA.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "moderate to very high persistence (ESA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2023-01-27",
+   "date_fin": "",
+   "texte": "Très élevée : le sol le retient très peu, et l'eau de pluie peut l'entraîner vers les nappes.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "The exhibited mobility of the metabolites was: very high for ESA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2013",
+   "date_fin": "2018",
+   "texte": "En Europe, entre 2013 et 2018, 113 puits suivis sur 119 ont atteint ou dépassé 0,1 µg/L d'ESA, et 25 ont atteint 10 µg/L. Ces sites avaient été choisis parce qu'ils étaient vulnérables : ils ne représentent pas toutes les nappes.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "sites specifically selected to represent vulnerable situations […] 121 monitoring sites (2013–2018) […] 119 121 119 117 […] 113 (95.0%) 97 (82.9%) […] 25 (21.8%)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Au robinet, avant et après",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "En 2022, l'ESA a placé plus de 816 réseaux d'eau en dépassement de la limite pendant plus de 30 jours. Le reclassement de septembre 2022 fait sortir ces cas du bilan de 2023 : c'est la règle qui a changé.",
+   "source": "IGAS, IGEDD et CGAAER, rapport sur les pesticides et leurs métabolites dans l'eau potable, juin 2024",
+   "url": "https://agriculture.gouv.fr/telecharger/145932",
+   "citation": "sur une période de plus de 30 jours […] plus de 816 unités de distribution […] le statut de ce métabolite a changé […] ces non-conformités n’apparaîtront plus dans le bilan 2023",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-05-01",
+   "date_fin": "",
+   "texte": "La molécule mère, le S-métolachlore, est classée « susceptible de provoquer le cancer » (catégorie 2). Ce classement porte sur le désherbant, pas sur l'ESA.",
+   "source": "Règlement délégué (UE) 2024/2564 de la Commission, 19 juin 2024 (JO L, 30.9.2024), entrée 607-432-00-4",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2024/2564/oj/fra",
+   "citation": "87392-12-9 Carc. 2 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2019-01-30",
+   "date_fin": "",
+   "texte": "Une étude chez la rate gestante n'a montré aucun effet de l'ESA sur la mère ni sur le développement des petits. L'Anses note que c'est la seule disponible, chez une seule espèce.",
+   "source": "Anses, avis 2015-SA-0252 du 30 janvier 2019",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2015SA0252.pdf",
+   "citation": "Une seule étude de toxicité pour la reproduction réalisée chez une seule espèce (rat) est disponible […] n’a montré aucune toxicité maternelle ni de toxicité pour le développement",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-09-30",
+   "date_fin": "",
+   "texte": "L'avis de 2022 dit n'avoir trouvé aucune donnée propre à l'ESA sur le cancer, ni sur la reproduction. Il ne mentionne pas l'étude chez le rat décrite dans l'avis de 2019.",
+   "source": "Anses, avis 2021-SA-0205 du 30 septembre 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0205.pdf",
+   "citation": "Aucune donnée de toxicité pour la reproduction spécifique au métolachlore ESA […] Aucune donnée de cancérogénicité spécifique du métolachlore ESA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-09-30",
+   "date_fin": "",
+   "texte": "L'Anses n'a trouvé aucune étude consacrée à un effet de l'ESA sur les hormones. Son avis de 2022 pose une réserve : si le S-métolachlore était un jour classé perturbateur endocrinien, il faudrait réexaminer le classement de l'ESA.",
+   "source": "Anses, avis 2021-SA-0205 du 30 septembre 2022",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2021SA0205.pdf",
+   "citation": "Aucune étude dédiée à la recherche d’un potentiel de perturbation endocrinienne […] était classée comme perturbateur endocrinien […] il serait nécessaire de réévaluer le classement",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-01-27",
+   "date_fin": "",
+   "texte": "Sur les gènes, l'EFSA juge incertains les résultats de son dossier. Elle signale que de nouvelles études, évaluées en France, ont conduit à y juger cet effet peu probable.",
+   "source": "EFSA, conclusion sur le S-métolachlore, EFSA Journal 2023;21(2):7852",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972551",
+   "citation": "Equivocal results for mutagenicity and clastogenicity (data gap) […] new genotoxicity studies are available and have been submitted for national assessment in France […] unlikely to be genotoxic",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-11",
+   "date_fin": "",
+   "texte": "Chez le chien, l'ESA à forte dose augmente le poids du foie. Le Minnesota, aux États-Unis, part de cette étude pour fixer une valeur sanitaire de 1 000 µg/L, pour une exposition de longue durée.",
+   "source": "Département de la santé du Minnesota (États-Unis), résumé toxicologique « Metolachlor ESA », novembre 2023",
+   "url": "https://www.health.mn.gov/communities/environment/risk/docs/guidance/gw/metolachloresasumm.pdf",
+   "citation": "Chronic Non-Cancer Health Risk Limit (nHRLChronic) = 1,000 […] beagle […] Increased liver weight",
+   "fiabilite": "verifie"
+  }
+ ]
+}

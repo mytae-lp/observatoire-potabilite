@@ -60,6 +60,7 @@ CSS = """<style>
 .fs .somm{display:flex;flex-wrap:wrap;gap:var(--e-2);max-width:none;margin:0} .fs .somm a{border:1px solid var(--line);background:var(--card);border-radius:var(--r-pastille);padding:var(--e-2) var(--e-4);font-size:var(--t-sm);text-decoration:none}
 h1,.fs h2,.fs h3{hyphens:none}
 @media(max-width:600px){.accroche h1{max-width:100%} h1,.fs h2,.fs h3{hyphens:manual;overflow-wrap:break-word}}
+.fs dl{min-width:0} .fs dd{min-width:0;overflow-wrap:anywhere}
 .fs section{scroll-margin-top:90px}
 .fs #bouge h3{margin:var(--e-5) 0 var(--e-2)}
 .fs td.n,.fs th.n{text-align:right;font-variant-numeric:tabular-nums}

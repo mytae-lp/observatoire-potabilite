@@ -4990,11 +4990,18 @@ dans le texte, 1 088 dans le tableau de la copie du 16 août). CGA 369873 : date
 
 Dossier `2026-12-24-2`, dix pages relues fait par fait. Rien de construit ni publié. Yannick veut publier
 d'un coup les 65 pages déjà validées et ce lot, soit 75 (lui redemander juste avant).
-En recherche : ESA métolachlore, ESA métazachlore, CGA 369873 (dossier `2026-12-24-4`), à relire puis intégrer.
-R471811 : modèle approuvé, encore en brouillon. `--valider` valide TOUS les brouillons à la fois.
+Les quatre pages longues (R471811, ESA métolachlore, ESA métazachlore, CGA 369873 ; dossiers `2026-12-24-3` et `-4`)
+sont relues et EN BROUILLON, à lire par Yannick. Avec elles, la publication ferait 79 pages.
+`--valider` valide TOUS les brouillons à la fois.
 - CGA 369873 : la date du 15/03/2019 est bonne, le numéro d'avis du référentiel est faux : 2018-SA-0228 et non
   2019-SA-0228. À corriger avec la prochaine modification des seuils (un refigeage complet) ;
 - à recontrôler avant publication : PFHxS aux États-Unis (suppression de la limite proposée le 20/05/2026),
   restriction européenne du chrome VI, projet d'interdiction des PFAS (lu chez un cabinet d'avocats),
   projet canadien sur les acides haloacétiques (janvier 2026) ;
 - avis de l'Anses du 22/11/2023 sur les acides haloacétiques : non lu (anti-robot).
+- CGA 369873 : avis de l'Anses non lu (anti-robot). Date lue dans l'instruction du 18/12/2020, numéro dans le nom du
+  fichier seulement. La page ne donne donc ni les motifs de l'Anses ni de valeur sanitaire maximale ;
+- `code_cas` vide au référentiel pour le CGA 369873 : 1418095-08-5 (arrêté du 09/10/2023, listes allemande et autrichienne) ;
+- un avis de l'Anses du 30/01/2026 porterait sur le diméthachlore et son OXA : non lu, à voir pour ces deux pages ;
+- CGA 354742 (page validée) : le fait danois disait seulement que la substance figure dans la liste de contrôle ;
+  corrigé le 24/12, la liste la range parmi les « pertinents ».
