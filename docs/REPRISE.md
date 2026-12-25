@@ -52,7 +52,7 @@
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
-> - **LOT 12 EN BROUILLON (24/12 au soir)** : dix pages à lire par Yannick, détail en fin de fichier. Rien de construit ni publié.
+> - **LOT 12 VALIDÉ par Yannick le 25/12** : dix pages, soit 102 substances validées sur 118. Ni construit ni publié : lui demander son accord. Détail en fin de fichier.
 > - **FAIT le 24/12 : les 92 substances validées sont en ligne** (lots 1 à 11 et quatre pages longues).
 >   Règles recontrôlées le 24/12 par recherche web, rien ne contredit les pages : cadmium (60 mg au 01/01/2027, 40 et 20
 >   seulement annoncés), PFHxS aux États-Unis (toujours une proposition), chrome VI et PFAS (avis final du 19/11/2026,
@@ -5015,7 +5015,7 @@ sont VALIDÉES. Avec elles, la publication fait 79 pages.
 - CGA 354742 (page validée) : le fait danois disait seulement que la substance figure dans la liste de contrôle ;
   corrigé le 24/12, la liste la range parmi les « pertinents ».
 
-### Lot 12 — 24 décembre 2026, EN BROUILLON, à lire par Yannick
+### Lot 12 — 24 décembre 2026, VALIDÉ par Yannick le 25 décembre, ni construit ni publié
 
 Dossier `2026-12-24-5` : PFBA, PFHxA, PFBS, PFHpA, acides trichloroacétique et bromoacétique, cyanures totaux,
 mercure, fluoranthène, naphtalène. Relu fait par fait. Mesuré : 1 854 000 tokens d'agents (relecture non comprise).
