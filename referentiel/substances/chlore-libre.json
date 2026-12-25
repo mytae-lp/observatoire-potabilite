@@ -1,0 +1,490 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Chlore libre"
+ ],
+ "nom": "Chlore libre",
+ "autres_noms": [
+  "Chlore",
+  "Chlore libre résiduel",
+  "Cl2 libre"
+ ],
+ "le": "le chlore libre",
+ "du": "du chlore libre",
+ "question_droit": "Y a-t-il une limite de chlore dans l'eau du robinet ?",
+ "titre": "Chlore libre dans l'eau du robinet : rôle, goût et carte",
+ "accroche": "Désinfection, goût, Vigipirate",
+ "titre_molecule": "Les formes du chlore : libre, combiné, total",
+ "onglet_molecule": "Les formes",
+ "note_seuil": "La France n'a pas de limite chiffrée pour le chlore libre, seulement une référence de qualité sans chiffre : pas d'odeur ni de saveur désagréable, pas de changement anormal.",
+ "note_plus": "Les chiffres de cette page sont ceux du chlore libre seul. Le chlore combiné et le chlore total sont d'autres mesures.",
+ "voisines": [
+  [
+   "chlorate",
+   "Chlorate"
+  ],
+  [
+   "chloroforme",
+   "Chloroforme"
+  ],
+  [
+   "chlorures",
+   "Chlorures"
+  ],
+  [
+   "ammonium-en-nh4",
+   "Ammonium"
+  ],
+  [
+   "acide-dichloroacetique",
+   "Acide dichloroacétique"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est la part du chlore qui reste disponible dans l'eau pour désinfecter, sans être liée à l'ammoniac ni à d'autres composés. Le chlore combiné et le chlore total sont d'autres mesures.",
+   "source": "Santé Canada, document technique « Le chlore », partie II",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-chlore-document-technique/page-3-recommandations-pour-qualite-eau-potable-canada-chlore-document-technique.html",
+   "citation": "qui n'est pas lié à l'ammoniac ni à d'autres composés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient du chlore ajouté pour désinfecter l'eau, sous forme de gaz ou de sels comme l'hypochlorite de sodium (l'eau de Javel). Les deux donnent dans l'eau les mêmes formes de chlore.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé « Hypochlorite salts » (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol52/03-hypochlorite%20salts.html",
+   "citation": "addition of hypochlorite salts and of chlorine gas gives the same chlorine species in solution",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2007-01-11",
+   "date_fin": "",
+   "texte": "Encadré, mais sans limite chiffrée en France. Le texte demande que le chlore libre et le chlore total ne donnent ni odeur ni saveur désagréable, et ne changent pas de façon anormale.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, partie II, références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Chlore libre et total Absence d'odeur ou de saveur désagréable et pas de changement anormal",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le contrôle sanitaire prévoit de mesurer le chlore libre et le chlore total, ou un autre paramètre qui représente la désinfection. Ce sont deux mesures distinctes.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses des eaux fournies par un réseau, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Chlore libre et total (ou tout autre paramètre représentatif du traitement de désinfection)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Eau potable",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon Santé Canada, le chlore est le désinfectant le plus couramment utilisé dans le monde pour traiter l'eau potable.",
+   "source": "Santé Canada, document technique « Le chlore », partie II",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-chlore-document-technique/page-3-recommandations-pour-qualite-eau-potable-canada-chlore-document-technique.html",
+   "citation": "Le chlore est le désinfectant le plus couramment utilisé dans le monde pour traiter l'eau potable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Débuts de l'eau chlorée",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les premières distributions d'eau sont chlorées au tournant du XXe siècle. Dans les vingt ans qui suivent, la pratique gagne la plupart des pays industrialisés, selon le CIRC.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé « Chlorinated drinking-water » (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol52/01-water.html",
+   "citation": "Water supplies were first chlorinated at the turn of the century, and over the following two decades chlorination was introduced",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "En France, pendant la guerre",
+   "date": "1918",
+   "date_fin": "",
+   "texte": "Un manuel de 1918 rapporte que la poudre de blanchiment, un composé du chlore, sert très largement à désinfecter l'eau des troupes alliées en France.",
+   "source": "Joseph Race, Chlorination of Water, 1918 (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/files/37389/37389-h/37389-h.htm",
+   "citation": "Bleach is being very extensively used for the sterilisation of the water used by the allied troops in France",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Arme chimique",
+   "date": "1915-04-22",
+   "date_fin": "",
+   "texte": "La première attaque chimique de grande ampleur a lieu le 22 avril 1915 à Ypres, en Belgique. Le chlore compte parmi les gaz répandus pendant la Première Guerre mondiale.",
+   "source": "Organisation pour l'interdiction des armes chimiques (OPCW), histoire du désarmement chimique",
+   "url": "https://www.opcw.org/about-us/history",
+   "citation": "taking place at Ieper, Belgium, on 22 April 1915. By the war’s end, some 124,200 tonnes of chlorine, mustard and other chemical agents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Eau de Javel",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'eau de Javel est une solution d'hypochlorite de sodium. Elle sert à la maison pour désinfecter, détacher et désodoriser, et aussi au traitement des eaux.",
+   "source": "INRS, fiche toxicologique n° 157, Eaux et extraits de Javel, hypochlorite de sodium en solution, septembre 2017",
+   "url": "https://www.inrs.fr/dms/ficheTox/FicheFicheTox/FICHETOX_157-1/FicheTox_157.pdf",
+   "citation": "usages ménagers (actions désinfectante, détachante et désodorisante) ; […] traitement des eaux ;",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Piscines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les règles françaises demandent de 0,4 à 1,4 mg/L de chlore libre actif quand le bassin contient moins de 15 mg/L de stabilisant (l'acide isocyanurique). Elles visent la baignade, pas l'eau du robinet.",
+   "source": "Arrêté du 26 mai 2021 relatif aux limites et références de qualité des eaux de piscine, modifié le 19 décembre 2025, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/45265",
+   "citation": "Chlore libre actif ≥ 0,4 et ≤ 1,4 mg/L Concerne les bassins dont la concentration en acide isocyanurique est inférieure à 15 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlore sert surtout à fabriquer d'autres produits chimiques, comme le chlorure de vinyle. Il blanchit aussi la pâte à papier et les textiles.",
+   "source": "Santé Canada, document technique « Le chlore », partie II",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-chlore-document-technique/page-3-recommandations-pour-qualite-eau-potable-canada-chlore-document-technique.html",
+   "citation": "Le chlore est principalement utilisé dans la fabrication de produits chimiques organiques chlorés […] comme agent de blanchiment dans la fabrication des pâtes et papiers",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1990-04-10",
+   "date_fin": "",
+   "texte": "Un décret range un « chlore résiduel » de plus de 0,1 mg/L parmi les écarts qui permettent au préfet de faire vérifier l'eau. Il ne précise pas s'il s'agit du chlore libre ou du total.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, annexe I-2 issue du décret n° 90-330 du 10 avril 1990 (AIDA, INERIS ; texte abrogé)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "le préfet peut, après enquête du service chargé du contrôle […] La teneur en chlore résiduel est supérieure à 0,1 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 5 mg/L pour le chlore libre. Elle indique des teneurs de 0,2 à 1 mg/L dans la plupart des eaux désinfectées.",
+   "source": "OMS, Chlorine in Drinking-water, document de base (WHO/SDE/WSH/03.04/45, 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorine.pdf",
+   "citation": "the guideline value is 5 […] Chlorine is present in most disinfected drinking-water at concentrations of 0.2-1 mg/litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-10-11",
+   "date_fin": "",
+   "texte": "Dans le cadre du plan Vigipirate renforcé, une circulaire préconise 0,3 mg/L de chlore à l'entrée du réseau et 0,1 mg/L dans le réseau. C'est une teneur à atteindre, pas une limite à ne pas dépasser.",
+   "source": "Ministère chargé de la santé, réponse à la question écrite n° 1206, Assemblée nationale, 2 décembre 2002",
+   "url": "https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE1206.pdf",
+   "citation": "Le taux de chlore préconisé par la circulaire susmentionnée (0,3 mg/l au point de mise en distribution et 0,1 mg/l en réseau de distribution)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Un nouveau décret donne au chlore libre et au chlore total une référence sans chiffre : pas d'odeur ni de saveur désagréable, pas de changement anormal.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "Chlore libre et total Absence d'odeur ou de saveur désagréable et pas de changement anormal",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2013",
+   "date_fin": "",
+   "texte": "Une note technique de l'OMS pour les situations d'urgence recommande de 0,2 à 0,5 mg/L de chlore résiduel là où les gens prennent l'eau.",
+   "source": "OMS, Technical Notes on Drinking-water, Sanitation and Hygiene in Emergencies, note 11, juillet 2013",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/who-tn-11-measuring-chlorine-levels-in-water-supplies.pdf",
+   "citation": "The optimum chlorine residual in a small, communal water supply is in […] the range of 0.2 to 0.5mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-01-01",
+   "date_fin": "",
+   "texte": "L'Union européenne approuve l'hypochlorite de sodium comme désinfectant, y compris pour l'eau de boisson. L'approbation court jusqu'au 31 décembre 2028.",
+   "source": "Règlement d'exécution (UE) 2017/1273 du 14 juillet 2017, annexe (JO L 184 du 15.7.2017)",
+   "url": "https://publications.europa.eu/resource/celex/32017R1273",
+   "citation": "du type de produits 5 (désinfectants pour eau de boisson) […] 1 er janvier 2019 31 décembre 2028",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-01-01",
+   "date_fin": "",
+   "texte": "Le chlore lui-même est approuvé aux mêmes dates pour les désinfectants, dont ceux de l'eau de boisson.",
+   "source": "Règlement d'exécution (UE) 2017/1275 du 14 juillet 2017, annexe (JO L 184 du 15.7.2017)",
+   "url": "https://publications.europa.eu/resource/celex/32017R1275",
+   "citation": "Pureté minimale du chlore libérateur de chlore actif: ≥ 995 g/kg (soit ≥ 99,5 % p/p) 1 er janvier 2019 31 décembre 2028",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-06",
+   "date_fin": "",
+   "texte": "Un plan de secours de la préfecture des Alpes-de-Haute-Provence cite encore la consigne Vigipirate, à vérifier en cas d'effraction : 0,3 mg/L en sortie de réservoir et 0,1 mg/L en tout point du réseau.",
+   "source": "Préfecture des Alpes-de-Haute-Provence, plan ORSEC « Eau destinée à la consommation humaine », version de juin 2022",
+   "url": "https://www.alpes-de-haute-provence.gouv.fr/contenu/telechargement/37899/225392/file/Plan%20ORSEC%20Eau%20potable%2030%2006%202022%20Vpublic.pdf",
+   "citation": "0,3 mg/l en sortie de réservoir et 0,1 mg/l en tout point du réseau de distribution (consigne vigipirate)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une notice locale de Savoie, consultée en décembre 2026, présente toujours ces deux valeurs comme demandées par les autorités lors de mesures de sécurité renforcées.",
+   "source": "Communauté d'agglomération Arlysère (Savoie), notice « Pourquoi y a-t-il du chlore dans l'eau que je bois ? », mise en ligne par la ville d'Ugine, consultée le 25 décembre 2026",
+   "url": "https://www.ugine.com/wp-content/uploads/2026/07/Pourquoi-y-a-t-il-du-chlore-dans-leau-que-je-bois-4.pdf",
+   "citation": "autorités demandent de maintenir une concentration minimale de chlore de 0,3 mg/L en sortie de traitement et 0,1 mg/L en tout point du réseau",
+   "fiabilite": "a_verifier",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aux États-Unis, l'eau potable ne doit pas contenir plus de 4 mg/L de chlore désinfectant, exprimé en Cl₂. Les chloramines ont leur propre ligne, avec la même valeur.",
+   "source": "EPA (États-Unis), National Primary Drinking Water Regulations, consulté le 25 décembre 2026",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Chloramines (as Cl 2 ) MRDLG =4 1 MRDL =4.0 1 […] Chlorine (as Cl 2 ) MRDLG =4 1 MRDL =4.0 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Australie fixe sa valeur guide de 5 mg/L sur le chlore total, et non sur le chlore libre seul.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Chlorine »",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/chlorine",
+   "citation": "the guideline value for total chlorine in drinking water is 5 mg/L",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le Canada n'a pas fixé de valeur : il juge le chlore peu toxique aux teneurs trouvées dans l'eau potable traitée.",
+   "source": "Santé Canada, document technique « Le chlore », partie I",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-chlore-document-technique/page-2-recommandations-pour-qualite-eau-potable-canada-chlore-document-technique.html",
+   "citation": "On estime qu'il n'est pas nécessaire d'établir une recommandation pour le chlore dans l'eau potable",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Libre, combiné, total",
+   "date": "",
+   "date_fin": "",
+   "texte": "Trois mesures différentes. Le chlore combiné est celui qui a réagi avec l'ammoniac pour former des chloramines. Le chlore total est d'habitude la somme du libre et du combiné.",
+   "source": "Santé Canada, document technique « Le chlore », partie II",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-chlore-document-technique/page-3-recommandations-pour-qualite-eau-potable-canada-chlore-document-technique.html",
+   "citation": "Chlore combiné : somme des espèces chimiques produites par la réaction du chlore libre avec l'ammoniac […] Correspond habituellement à la somme du chlore libre et du chlore combiné",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formules",
+   "date": "",
+   "date_fin": "",
+   "texte": "Trois formes comptées ensemble : l'acide hypochloreux (HOCl), l'ion hypochlorite (ClO⁻) et le chlore dissous (Cl₂)",
+   "source": "Sandre, dictionnaire des paramètres, code 1398 « Chlore libre »",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1398.xml",
+   "citation": "sous la forme d'acide hypochloreux (HOCl) d'ion hypochlorite (CLO-) ou de chlore élémentaire dissous",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Selon le pH",
+   "date": "",
+   "date_fin": "",
+   "texte": "À pH 7,5 et à 25 °C, il y a à peu près autant d'acide hypochloreux que d'ion hypochlorite. Le partage entre les deux change avec le pH.",
+   "source": "OMS, Chlorine in Drinking-water, document de base (WHO/SDE/WSH/03.04/45, 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorine.pdf",
+   "citation": "the relative amounts varying with the pH […] hypochlorous acid and the hypochlorite ion are approximately equal at pH 7.5 and 25",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "7782-50-5 pour le chlore (Cl₂), 7790-92-3 pour l'acide hypochloreux (HOCl). La mesure « chlore libre » réunit plusieurs formes.",
+   "source": "OMS, Chlorine in Drinking-water, document de base (WHO/SDE/WSH/03.04/45, 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorine.pdf",
+   "citation": "7782-50-5 Cl2 […] 7790-92-3 HOCl",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "70,90 g/mol, pour le chlore Cl₂",
+   "source": "PubChem (NIH), fiche Chlorine, CID 24526",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/24526/JSON",
+   "citation": "70.90",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "14,6 g par litre d'eau à 0 °C, pour le chlore gazeux",
+   "source": "Santé Canada, document technique « Le chlore », partie II",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-chlore-document-technique/page-3-recommandations-pour-qualite-eau-potable-canada-chlore-document-technique.html",
+   "citation": "sa solubilité est de 14,6 g/L à 0 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Goût et odeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "La plupart des gens sentent le chlore bien en dessous de 5 mg/L, et certains dès 0,3 mg/L, selon l'OMS.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 3e additif, chapitre sur l'acceptabilité",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_acceptability-aspects.pdf",
+   "citation": "well below 5 mg/l, and some at levels as low as 0.3 mg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Seuil d'odeur",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'agence australienne donne un seuil d'odeur d'environ 0,6 mg/L dans l'eau potable. Des personnes très sensibles le perçoivent dès 0,2 mg/L.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Chlorine »",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/chlorine",
+   "citation": "Chlorine has an odour threshold in drinking water of about 0.6 mg/L, but some people are particularly sensitive and can detect amounts as low as 0.2 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Stabilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlore n'est pas stable dans l'eau : il doit être mesuré juste après le prélèvement. L'aération et la lumière du soleil peuvent l'en faire disparaître.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Chlorine »",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/chlorine",
+   "citation": "by aeration, by exposure to sunlight […] should be determined immediately after sampling as chlorine is not stable in water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Sous-produits",
+   "date": "",
+   "date_fin": "",
+   "texte": "En réagissant avec les matières présentes dans l'eau, le chlore forme surtout des trihalométhanes et des acides acétiques chlorés. Ce sont d'autres substances, distinctes du chlore libre.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé « Chlorinated drinking-water » (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol52/01-water.html",
+   "citation": "The main chlorination by-products are trihalomethanes and chlorinated acetic acids",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Chlorate",
+   "date": "",
+   "date_fin": "",
+   "texte": "La teneur en chlorate, une autre substance, augmente dans les solutions d'hypochlorite stockées au chaud.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Chlorine (évaluation de 1993)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/chlorine-fact-sheet-2022.pdf",
+   "citation": "Concentrations of chlorate and some perchlorates increase in hypochlorite solutions upon storage at high ambient temperatures",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Union européenne classe le chlore gazeux toxique par inhalation. Ce classement vise le gaz pur, pas l'eau du robinet.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "chlorine 231-959-5 7782-50-5 Ox. Gas 1 H270 GHS03 H270 U Press. Gas H331",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'hypochlorite de sodium en solution concentrée, à 5 % de chlore actif ou plus, est classé comme causant de graves brûlures de la peau et des lésions des yeux. Ce n'est pas l'eau du robinet.",
+   "source": "INRS, fiche toxicologique n° 157, Eaux et extraits de Javel, hypochlorite de sodium en solution, septembre 2017",
+   "url": "https://www.inrs.fr/dms/ficheTox/FicheFicheTox/FICHETOX_157-1/FicheTox_157.pdf",
+   "citation": "Hypochlorite de sodium en solution ≥ 5 % Cl actif Danger H314 - Provoque de graves brûlures de la peau et de graves lésions des yeux",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1993",
+   "date_fin": "",
+   "texte": "L'OMS n'a pas relevé d'effet nocif propre au chlore de l'eau de boisson. Sa dose journalière tolérable est de 150 µg par kilo de poids, tirée d'une étude de deux ans sur des rongeurs.",
+   "source": "OMS, Chlorine in Drinking-water, document de base (WHO/SDE/WSH/03.04/45, 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorine.pdf",
+   "citation": "specific adverse treatment- related effects have not been observed […] gives a TDI of 150",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Santé Canada ne relève aucun effet nocif chez des personnes ayant bu pendant une courte période de l'eau très chlorée, jusqu'à 50 mg/L. C'est une observation, pas un repère.",
+   "source": "Santé Canada, document technique « Le chlore », partie I",
+   "url": "https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-chlore-document-technique/page-2-recommandations-pour-qualite-eau-potable-canada-chlore-document-technique.html",
+   "citation": "de l'eau fortement chlorée (jusqu'à 50 mg/L de chlore)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1991",
+   "date_fin": "",
+   "texte": "L'eau de boisson chlorée est « inclassable » pour le cancer (groupe 3) : les preuves étaient insuffisantes chez l'homme et chez l'animal. Les indices étaient les plus forts pour la vessie, mais les études avaient des faiblesses.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé « Chlorinated drinking-water » (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol52/01-water.html",
+   "citation": "the evidence of elevated risk is strongest for cancer of the urinary bladder […] Chlorinated drinking-water is not classifiable as to its carcinogenicity to humans (Group 3)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1991",
+   "date_fin": "",
+   "texte": "Les sels d'hypochlorite, dont celui de l'eau de Javel, sont aussi dans le groupe 3. C'est un classement à part de celui de l'eau chlorée.",
+   "source": "CIRC, monographie vol. 52, 1991, résumé « Hypochlorite salts » (inchem.org)",
+   "url": "https://www.inchem.org/documents/iarc/vol52/03-hypochlorite%20salts.html",
+   "citation": "Hypochlorite salts are not classifiable as to their carcinogenicity",
+   "fiabilite": "verifie"
+  }
+ ]
+}

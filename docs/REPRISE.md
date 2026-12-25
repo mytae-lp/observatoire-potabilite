@@ -52,6 +52,8 @@
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
+> - **LOT 13 EN BROUILLON le 25/12, soir** : les 16 dernières substances, chlore compris. Relues, en attente de la lecture de Yannick.
+>   Une fois validées, les 118 de la liste ont leur page. Détail en fin de fichier.
 > - **LOT 12 VALIDÉ par Yannick le 25/12** : dix pages, soit 102 substances validées sur 118. Ni construit ni publié : lui demander son accord. Détail en fin de fichier.
 > - **FAIT le 24/12 : les 92 substances validées sont en ligne** (lots 1 à 11 et quatre pages longues).
 >   Règles recontrôlées le 24/12 par recherche web, rien ne contredit les pages : cadmium (60 mg au 01/01/2027, 40 et 20
@@ -61,8 +63,7 @@
 >   `robots.txt` ; (2) seulement alors, dire à Yannick d'ajouter
 >   `https://eau.yannick-mytae.fr/sitemap.xml` dans Search Console, propriété
 >   `yannick-mytae.fr`, rubrique Sitemaps ; (3) FAIT le 24/12 : publier les 79
->   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : après le lot 12, 15 à faire et 1 à trancher (chlore),
->   4 à dossier long. Mesuré : 170 000 à 230 000 tokens par substance.
+>   suivantes ; (4) lots suivants avec `/lot-substances`, à sa demande : liste épuisée depuis le lot 13. Mesuré : 170 000 à 230 000 tokens par substance.
 > - **Décisions en attente de Yannick** : lignes baryum et plomb du référentiel, à
 >   grouper car elles forcent un refigeage ; PDF Anses 2021-SA-0020-a (terbuméton
 >   déséthyl) à ouvrir à la main. Détail : fin de ce fichier, « Lots 2 et 3 ».
@@ -5035,3 +5036,33 @@ aucun verdict n'en dépend :
 - PFBS aux États-Unis : retrait de l'indice proposé le 20/05/2026, pas de règle finale trouvée ;
 - non lus (anti-robot ou introuvables) : avis Anses de 2017 sur les PFAS, du 22/11/2023 sur les acides haloacétiques,
   avis Afssa de 2005 sur les HAP.
+
+### Lot 13 — 25 décembre 2026, EN BROUILLON, à lire par Yannick
+
+Dossiers `2026-12-25-1` (silicates, carbonates, trichloroéthylène, bisphénol A, tritium, perchlorate, acide monochloroacétique,
+phénantrène, phosphate de tributyle, monobutylétain), `2026-12-25-2` (radium 226, uranium 234 et 238, tétrachlorure de carbone,
+fluorène) et `2026-12-25-3` (chlore libre). Relu fait par fait. Mesuré : 3 296 000 tokens d'agents, soit 206 000 par
+substance (relecture non comprise). Liste épuisée : 118 sur 118 ont une fiche.
+
+Chlore : libre, combiné et total sont trois mesures. Décision de Yannick le 25/12 : une seule page, sur le chlore libre
+(code 1398). `lot.json` a été restreint à la main à ce seul libellé.
+
+Décision de fond en attente : le phosphate de tributyle (1847) est-il un pesticide au sens de l'eau potable (0,1 µg/L) ?
+Oui selon le tableau DGS/Anses du 22/04/2013, case non cochée dans l'arrêté du 25/01/2010 modifié (tableau 10). La page donne
+les deux sans conclure. Trancher oui créerait des dépassements. Même question pour le monobutylétain (2542) : aucun texte lu ne tranche.
+
+Référentiel, à corriger avec la prochaine modification des seuils (refigeage complet) :
+- 1342 silicates : « support de calcul de l'équilibre calcocarbonique » n'est pas appuyé par la note citée (calcium, magnésium, potassium) ;
+- 1328 carbonates : `code_cas` vide, 3812-32-6 selon le Sandre ;
+- 6219 perchlorate : ajouter le seuil de 4 µg/L pour l'état des nappes (arrêté du 09/10/2023), qui ne vise pas le robinet ;
+- 1286 trichloroéthylène : pas de ligne au référentiel, ni pour la somme 2963. Les mesures sont jugées une à une à 10 µg/L (limite
+  déclarée), alors que la limite porte sur la somme avec le tétrachloroéthylène. La page le dit.
+
+À reprendre :
+- hydrogénocarbonates (page validée) : « programme d'analyses du contrôle sanitaire » à préciser. Tableau officiel lu le 25/12 :
+  colonnes RP et RS seulement, donc eau brute. Correction proposée à Yannick, non faite ;
+- à ouvrir à la main (anti-robot) : avis Anses 2021-SA-0015 du 22/11/2023 (acide monochloroacétique, 57 µg/L d'après GEST-05),
+  2018-SA-0126 (trichlorure de monobutylétain), page Anses sur le chlore (consigne Vigipirate actuelle) ;
+- chlore : la consigne 0,3 / 0,1 mg/L vient de la circulaire DGS 2001/487, lue à travers une réponse ministérielle de 2002 ;
+- à recontrôler : règles américaines (trichloroéthylène, tétrachlorure de carbone, perchlorate avant le 21/05/2027), liste
+  européenne des matériaux au contact de l'eau, applicable le 31/12/2026 (bisphénol A).
