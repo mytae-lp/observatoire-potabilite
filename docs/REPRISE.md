@@ -52,8 +52,8 @@
 >   contrôlées sur le VPS à 12 h 34 (code 7461681). C'est la session « Dossier 01 du
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
-> - **LOT 13 EN BROUILLON le 25/12, soir** : les 16 dernières substances, chlore compris. Relues, en attente de la lecture de Yannick.
->   Une fois validées, les 118 de la liste ont leur page. Détail en fin de fichier.
+> - **LOT 13 VALIDÉ par Yannick le 25/12, soir** : les 16 dernières substances, chlore compris. Les 118 de la liste sont validées.
+>   Lots 12 et 13 (26 pages) ni construits ni publiés : lui demander son accord. Détail en fin de fichier.
 > - **LOT 12 VALIDÉ par Yannick le 25/12** : dix pages, soit 102 substances validées sur 118. Ni construit ni publié : lui demander son accord. Détail en fin de fichier.
 > - **FAIT le 24/12 : les 92 substances validées sont en ligne** (lots 1 à 11 et quatre pages longues).
 >   Règles recontrôlées le 24/12 par recherche web, rien ne contredit les pages : cadmium (60 mg au 01/01/2027, 40 et 20
@@ -5037,7 +5037,7 @@ aucun verdict n'en dépend :
 - non lus (anti-robot ou introuvables) : avis Anses de 2017 sur les PFAS, du 22/11/2023 sur les acides haloacétiques,
   avis Afssa de 2005 sur les HAP.
 
-### Lot 13 — 25 décembre 2026, EN BROUILLON, à lire par Yannick
+### Lot 13 — 25 décembre 2026, VALIDÉ par Yannick le jour même, ni construit ni publié
 
 Dossiers `2026-12-25-1` (silicates, carbonates, trichloroéthylène, bisphénol A, tritium, perchlorate, acide monochloroacétique,
 phénantrène, phosphate de tributyle, monobutylétain), `2026-12-25-2` (radium 226, uranium 234 et 238, tétrachlorure de carbone,
