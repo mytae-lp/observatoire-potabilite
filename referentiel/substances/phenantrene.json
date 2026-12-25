@@ -1,0 +1,444 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Phénantrène"
+ ],
+ "nom": "Phénantrène",
+ "autres_noms": [
+  "Phénanthrène",
+  "Phenanthrene",
+  "Phenantrin"
+ ],
+ "le": "le phénantrène",
+ "du": "du phénantrène",
+ "question_droit": "Y a-t-il une limite pour le phénantrène dans l'eau du robinet ?",
+ "titre": "Phénantrène dans l'eau du robinet : origine, statut",
+ "accroche": "Fumées, goudron, vieilles conduites",
+ "note_seuil": "Aucune limite ne vise le phénantrène dans l'eau du robinet. La limite de 0,10 µg/L des HAP porte sur la somme de quatre autres molécules.",
+ "voisines": [
+  [
+   "fluorene",
+   "Fluorène"
+  ],
+  [
+   "anthracene",
+   "Anthracène"
+  ],
+  [
+   "fluoranthene",
+   "Fluoranthène"
+  ],
+  [
+   "naphtalene",
+   "Naphtalène"
+  ],
+  [
+   "anthraquinone",
+   "Anthraquinone"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le phénantrène, qui s'écrit aussi phénanthrène, est un hydrocarbure aromatique polycyclique, ou HAP : une molécule de carbone et d'hydrogène faite de trois cycles soudés.",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "Le phénanthrène est un HAP à 3 cycles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient le plus souvent d'une combustion incomplète, comme celle du bois ou des combustibles fossiles. On en trouve dans la fumée de cigarette, les gaz d'échappement et les viandes grillées.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du phénanthrène, 18 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/85-01-8%20--%20Ph%C3%A9nanthr%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "provient le plus souvent de la combustion incomplète de certains composés organiques tels que le bois et les combustibles fossiles. Il est détecté dans la fumée de cigarette, les échappements",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Pas de limite à son nom au robinet",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La limite européenne de 0,10 µg/L vise la somme de quatre autres HAP. Le phénantrène n'en fait pas partie : cette limite n'est donc pas la sienne.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Hydrocarbures aromatiques polycycliques 0,10 μg/l Somme des concentrations […] benzo(b)fluoranthène, benzo(k)fluoranthène, benzo(ghi)pérylène, et indéno(1,2,3-cd)pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Classé extrêmement préoccupant",
+   "date": "2019-01-15",
+   "date_fin": "",
+   "texte": "Depuis 2019, il figure sur la liste européenne des substances extrêmement préoccupantes, parce qu'il est très persistant et très bioaccumulable. Cette inscription n'est pas une interdiction.",
+   "source": "INERIS, service national d'assistance REACH-CLP, lettre d'information n° 166, 2019",
+   "url": "https://helpdesk-reach-clp.ineris.fr/sites/snar-portail/files/Lettre_information_helpdesk_166_V2.pdf",
+   "citation": "substances ajoutées le 15 janvier 2019 à la liste des substances candidates à l’autorisation […] Phénanthrène (N° CE : 201-581-5) - [vPvB]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Colorants, explosifs, médicaments",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie l'utilise dans les colorants, les explosifs et les produits pharmaceutiques.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du phénanthrène, 18 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/85-01-8%20--%20Ph%C3%A9nanthr%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "utilisé dans les industries des matières colorantes, dans les explosifs et dans les produits pharmaceutiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Batteries et cellules solaires",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il entre dans la composition de matières conductrices d'électricité, pour les batteries et les cellules solaires.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du phénanthrène, 18 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/85-01-8%20--%20Ph%C3%A9nanthr%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "entre dans la composition de substances conductrices d'électricité utilisées dans les batteries et les cellules solaires",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pesticides et résines",
+   "date": "1998",
+   "date_fin": "",
+   "texte": "Selon l'OMS, il servait surtout à fabriquer un produit intermédiaire des pesticides, et aussi un acide destiné aux résines.",
+   "source": "OMS, Critères d'hygiène de l'environnement n° 202, hydrocarbures aromatiques polycycliques, 1998",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc202.htm",
+   "citation": "phenanthrene: main use, production of phenanthrenequinone (intermediate for pesticides); also, for diphenic acid (intermediate for resins)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Goudron de houille",
+   "date": "",
+   "date_fin": "",
+   "texte": "On le récupère dans l'huile d'anthracène, une fraction obtenue en distillant le goudron de houille.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du phénanthrène, 18 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/85-01-8%20--%20Ph%C3%A9nanthr%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "Le phénanthrène est présent dans l'huile d'anthracène obtenue par distillation du goudron de houille.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Bois traité à la créosote",
+   "date": "2006-04-03",
+   "date_fin": "",
+   "texte": "La créosote est une huile de goudron qui protège le bois. Selon une étude britannique, le phénantrène est l'un des principaux HAP qui s'évaporent de ce bois.",
+   "source": "INERIS, données technico-économiques sur les HAP, mise à jour du 3 avril 2006",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/129-00-0%20--%20HAP%20-%20PYRENE%20--%20FTE.pdf",
+   "citation": "HAP dominants dans la fraction volatile du bois traité à la créosote étaient le phénanthrène, le fluorène et le pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Eau potable : une conduite goudronnée",
+   "date": "1994",
+   "date_fin": "",
+   "texte": "En Allemagne, en 1994, l'eau d'un logement en contenait 2,8 µg/L après la réparation d'une conduite revêtue de goudron. C'est un cas de forte contamination, pas une teneur habituelle.",
+   "source": "OMS, Critères d'hygiène de l'environnement n° 202, hydrocarbures aromatiques polycycliques, 1998",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc202.htm",
+   "citation": "101 German drinking-water samples analysed in 1994 […] Heavy contamination had occurred after repairs to a pipeline coated with tar […] taken in a household […] phenanthrene at 2.8 µg/litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret de 1989 fixait pour l'eau de consommation 0,2 µg/L au total pour six HAP. Le phénantrène n'était pas dans cette liste.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Pour le total des six substances suivantes : 0,2 µg/l. Fluoranthène, Benzo (3,4) fluoranthène, Benzo (11,12) fluoranthène, Benzo (3,4) pyrène, Benzo (1,12) pérylène, Indéno (1,2,3-cd) pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret de 2001 fixe la limite de l'eau de consommation à 0,1 µg/L pour une somme de quatre HAP. Le phénantrène n'y figure pas non plus.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, annexe I-1 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "0,1 µg/l Pour la somme des composés suivants : benzo[ b] fluoranthène, benzo[ k] fluoranthène, benzo[ ghi] pérylène, indéno[ 1,2,3-cd] pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-01-11",
+   "date_fin": "",
+   "texte": "Pour l'eau brute, prélevée avant de devenir potable, l'arrêté de 2007 fixe 1 µg/L pour la somme de six HAP. Le phénantrène n'en fait pas partie.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Somme des composés suivants : fluoranthène, benzo [b] fluoranthène, benzo [k] fluoranthène, benzo [a] pyrène, benzo [g, h, i] pérylène et indéno [1,2,3-cd] pyrène. 1 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2019-01-15",
+   "date_fin": "",
+   "texte": "Il entre dans la liste des substances extrêmement préoccupantes du règlement REACH. Le motif est « vPvB » : très persistant et très bioaccumulable, sans mention de toxicité.",
+   "source": "INERIS, service national d'assistance REACH-CLP, lettre d'information n° 166, 2019",
+   "url": "https://helpdesk-reach-clp.ineris.fr/sites/snar-portail/files/Lettre_information_helpdesk_166_V2.pdf",
+   "citation": "Phénanthrène (N° CE : 201-581-5) - [vPvB]",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-04-26",
+   "date_fin": "",
+   "texte": "Il fait partie des substances à surveiller dans les rivières et les plans d'eau, au titre du programme national.",
+   "source": "Arrêté du 25 janvier 2010 modifié par l'arrêté du 26 avril 2022, programme de surveillance de l'état des eaux (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27585",
+   "citation": "Tableau 10. Substances pertinentes à surveiller dans les eaux de surface continentales […] 1524 Phénanthrène 85-01-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-04-26",
+   "date_fin": "",
+   "texte": "Le programme national de surveillance le fait aussi rechercher dans les nappes de métropole, une fois par cycle de suivi.",
+   "source": "Arrêté du 25 janvier 2010 modifié par l'arrêté du 26 avril 2022, programme de surveillance de l'état des eaux (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27585",
+   "citation": "Réalisée une fois par cycle sur tous les sites […] complémentaires pour la métropole […] 1524 Phénanthrène 85-01-8 HAP",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2022-07-16",
+   "date_fin": "",
+   "texte": "Un compost vendu comme fertilisant UE ne doit pas contenir plus de 6 mg/kg d'une somme de 16 HAP, dont le phénantrène.",
+   "source": "Règlement (UE) 2019/1009 du 5 juin 2019 sur les fertilisants, annexe II",
+   "url": "https://publications.europa.eu/resource/celex/32019R1009",
+   "citation": "Le compost ne contient: a) pas plus de 6 mg/kg de matière sèche de HAP 16 […] acénaphtène, fluorène, phénanthrène, anthracène […] applicable à partir du 16 juillet 2022",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes, un arrêté fixe un seuil de 1 µg/L à une somme de six HAP. Le phénantrène n'est pas dans cette somme.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, annexe II, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "Somme HAP 6 (benzo(a)anthracène, benzo(a)pyrène, benzo(k)fluoranthène, naphtalène, fluoranthène, indéno(1,2,3-cd)pyrène 1 µg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-04-22",
+   "date_fin": "",
+   "texte": "Les cibles d'argile du tir au ball-trap ne peuvent plus être vendues ni utilisées si elles contiennent plus de 50 mg/kg d'une somme de HAP, dont le phénantrène.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 50 bis, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "q) Phénanthrène, n o CAS 85-01-8 […] dans les cibles en argile pour ball-trap à partir du 22 avril 2026 s’ils contiennent plus de 50 mg/kg",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "Aux États-Unis, il figure dans la liste des polluants prioritaires de la loi sur l'eau, qui sert notamment à encadrer les rejets.",
+   "source": "Agence américaine EPA, liste des polluants prioritaires de la loi sur l'eau, décembre 2014",
+   "url": "https://www.epa.gov/sites/default/files/2015-09/documents/priority-pollutant-list-epa.pdf",
+   "citation": "Priority Pollutants are a set of chemical pollutants we regulate […] 81. Phenanthrene",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₄H₁₀",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "Formule chimique brute \\(\\ce{ C14H10 }\\)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "178,23 g/mol",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "Poids moléculaire 178.23 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très faible : 1,2 mg/L à 25 °C.",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "Hydrosolubilité 1.2 mg.L -1 à 25°C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "85-01-8",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "Numero CAS 85-01-8 Nom scientifique (FR) Phénanthrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "À ne pas confondre",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'anthracène a la même formule, C₁₄H₁₀, et trois cycles lui aussi, mais ses atomes sont disposés autrement. C'est une autre substance, au numéro CAS 120-12-7.",
+   "source": "INERIS, données technico-économiques sur l'anthracène",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/120-12-7%20--%20ANTHRACENE%20--%20FTE.pdf",
+   "citation": "(HAP) comprenant trois noyaux benzéniques. Sa formule chimique est C14H10 […] Son numéro CAS est le 120-12-7.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se dégrade lentement : selon les conditions, il faut 64 à 800 jours pour que la moitié disparaisse de l'eau.",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "une demi-vie de 64 à 800 jours en milieu aqueux non adapté",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Un essai plus favorable",
+   "date": "1981",
+   "date_fin": "",
+   "texte": "Un essai de 1981 cité par l'OMS trouve au contraire une dégradation complète en 7 jours, avec des microbes d'eaux usées domestiques.",
+   "source": "OMS, Critères d'hygiène de l'environnement n° 202, hydrocarbures aromatiques polycycliques, 1998",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc202.htm",
+   "citation": "Phenanthrene 100% degradation […] after 7 d static flask screening; settled domestic waste",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est peu mobile dans le sol, où il se fixe. Il migre peu vers les nappes.",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "Il est peu mobile dans le sol, son adsorption est relativement importante, il migre peu vers les eaux souterraines.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'accumule beaucoup dans les organismes aquatiques. L'INERIS retient un facteur de concentration de 5 055, mesuré chez un ver.",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "retenir la valeur de 5 055 obtenue sur l’oligochète. L’accumulation de phénanthrène dans les organismes aquatiques à partir de l’eau est considérée comme importante.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Sa place parmi les HAP du robinet",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Selon l'OMS, il est l'un des quatre HAP trouvés aux concentrations les plus élevées dans l'eau de boisson, avec le fluoranthène, le pyrène et l'anthracène.",
+   "source": "OMS, Polynuclear aromatic hydrocarbons in drinking-water, document de fond, 2003",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/polyaromahydrocarbons.pdf",
+   "citation": "the PAHs detected in the highest concentrations are fluoranthene (FA), phenanthrene, pyrene (PY), and anthracene",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Le CIRC le place dans le groupe 3 : inclassable quant à sa cancérogénicité pour l'homme.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "000085-01-8 Phenanthrene 3 Sup 7, 92 2010",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2021-01-18",
+   "date_fin": "",
+   "texte": "En 2021, l'INERIS notait qu'il n'a pas de classement de danger commun à toute l'Union.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du phénanthrène, 18 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/85-01-8%20--%20Ph%C3%A9nanthr%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "Le phénanthrène ne bénéficie pas d’une classification harmonisée.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez l'animal, les quelques essais sur le cancer se contredisent parfois. L'INERIS estime qu'ils ne permettent pas de conclure.",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "les quelques résultats disponibles, parfois contradictoires, ne permettent pas de conclure sur le caractère cancérogène du phénanthrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2001",
+   "date_fin": "",
+   "texte": "L'institut de santé publique néerlandais, le RIVM, le considère au contraire comme cancérogène, mais avec un potentiel extrêmement bas.",
+   "source": "INERIS, portail Substances chimiques, fiche Phénanthrène, vérifiée le 17 janvier 2022",
+   "url": "https://substances.ineris.fr/substance/85-01-8",
+   "citation": "Selon le RIVM, « le phénanthrène est une exception […] il est considéré comme cancérigène, mais son potentiel cancérigène est extrêmement bas »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2021-01-18",
+   "date_fin": "",
+   "texte": "L'INERIS n'a trouvé aucune donnée sur les effets à long terme du phénantrène seul, ni chez l'homme ni chez l'animal.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du phénanthrène, 18 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/85-01-8%20--%20Ph%C3%A9nanthr%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "Aucune donnée sur la toxicité chronique du phénanthrène seul n’est disponible chez l’homme ou l’animal.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026-03",
+   "date_fin": "",
+   "texte": "Le corps le transforme en hydroxyphénanthrènes, retrouvés dans l'urine. Ils ont été proposés pour suivre les salariés exposés aux HAP, mais le tabac les modifie aussi.",
+   "source": "INRS, base Biotox, Hydrocarbures aromatiques polycycliques, mars 2026",
+   "url": "https://www.inrs.fr/dam/biotox/Substance/HYDROCARBURES-AROMATIQUES-POLYCYCLIQUES-1.pdf",
+   "citation": "proposés pour la surveillance biologique des salariés exposés aux HAP […] influencés par le tabagisme (notamment les hydroxyphénanthrènes)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

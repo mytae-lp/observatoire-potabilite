@@ -1,0 +1,462 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Perchlorate"
+ ],
+ "nom": "Perchlorate",
+ "autres_noms": [
+  "Perchlorates",
+  "Ion perchlorate",
+  "ClO4"
+ ],
+ "le": "le perchlorate",
+ "du": "du perchlorate",
+ "question_droit": "Le perchlorate est-il réglementé dans l'eau ?",
+ "titre": "Perchlorate dans l'eau du robinet : repères et carte",
+ "accroche": "Biberons, thyroïde, munitions",
+ "titre_molecule": "L'ion perchlorate : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "note_seuil": "Aucune limite légale n'existe pour le perchlorate dans l'eau du robinet. Les valeurs de 4 µg/L (biberons des bébés de moins de 6 mois) et de 15 µg/L (femmes enceintes et allaitantes) sont des recommandations du ministère de la santé : les dépasser ne rend pas l'eau non conforme.",
+ "voisines": [
+  [
+   "chlorate",
+   "Chlorate"
+  ],
+  [
+   "nitrates",
+   "Nitrates"
+  ],
+  [
+   "bromates",
+   "Bromates"
+  ],
+  [
+   "chlorures",
+   "Chlorures"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le perchlorate est un ion fait de chlore et d'oxygène, très stable dans l'eau. Ses sels se dissolvent très bien.",
+   "source": "Comité FAO/OMS sur les additifs alimentaires (JECFA), monographie Perchlorate, 2011",
+   "url": "https://www.inchem.org/documents/jecfa/jecmono/v63je01.pdf",
+   "citation": "is very stable in water, and its salts are highly soluble in water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Il vient de sa fabrication et de ses usages, de dépôts naturels et d'engrais tirés de ces dépôts. Il se forme aussi dans l'atmosphère, puis retombe avec la pluie ou la neige.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Perchlorate (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/perchlorate-chemical-fact-sheet.pdf",
+   "citation": "perchlorate manufacturing or use, natural deposits of perchlorate, use of fertilizers containing natural deposits of perchlorate, and natural formation of perchlorate in the atmosphere",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2026-01-07",
+   "date_fin": "",
+   "texte": "Ni l'Europe ni la France ne fixent de limite pour le perchlorate dans l'eau du robinet.",
+   "source": "ARS Île-de-France, page « Perchlorates dans l'eau du robinet », 7 janvier 2026",
+   "url": "https://www.iledefrance.ars.sante.fr/perchlorates-dans-leau-du-robinet-en-ile-de-france",
+   "citation": "au niveau européen ou au niveau national, aucune exigence réglementaire n’est prévue spécifiquement pour les ions perchlorate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le ministère de la santé recommande de limiter l'usage de l'eau au-dessus de 4 µg/L pour les biberons des bébés de moins de 6 mois, et au-dessus de 15 µg/L pour les femmes enceintes et allaitantes. Ce sont des recommandations de précaution, pas des limites légales.",
+   "source": "Ministère chargé de la santé, page « Perchlorates dans l'eau du robinet », consultée le 25 décembre 2026",
+   "url": "https://sante.gouv.fr/perchlorates-dans-leau-du-robinet",
+   "citation": "la DGS recommande, par principe de précaution, de : limiter l’utilisation d’eau dont la teneur en ions perchlorate dépasse 4 µg/L […] dépasse 15 µg/L pour les femmes enceintes et allaitantes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Fusées et munitions",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "Il sert couramment dans le carburant solide des fusées et dans les munitions.",
+   "source": "EPA (États-Unis), questions et réponses sur le projet de règle perchlorate, janvier 2026",
+   "url": "https://www.epa.gov/system/files/documents/2026-01/508_final_external-faq-perchlorate_01.05.25.pdf",
+   "citation": "solid rocket propellants, munitions, fireworks, airbag initiators, matches, and signal flares",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Feux d'artifice, allumettes",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "On le trouve dans les feux d'artifice, les allumettes et les fusées de signalisation.",
+   "source": "EPA (États-Unis), questions et réponses sur le projet de règle perchlorate, janvier 2026",
+   "url": "https://www.epa.gov/system/files/documents/2026-01/508_final_external-faq-perchlorate_01.05.25.pdf",
+   "citation": "solid rocket propellants, munitions, fireworks, airbag initiators, matches, and signal flares",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Automobile",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "Le perchlorate d'ammonium est ou a été utilisé pour déclencher les airbags.",
+   "source": "ARS Grand Est, webinaire « Polluants émergents », 14 octobre 2022",
+   "url": "https://www.eau-rhin-meuse.fr/sites/default/files/2022-10/6_Reynaud_ARS_Modalit%C3%A9s%20de%20gestion%20Perchlorates.pdf",
+   "citation": "systèmes de déclenchement des « airbags »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "La France a importé du Chili, entre 1875 et 1920, de grandes quantités de nitrates naturels pour servir d'engrais. Ils sont particulièrement riches en perchlorate.",
+   "source": "Université de Reims et BRGM, Cao et al., Proceedings of IAHS 379, 5 juin 2018",
+   "url": "https://piahs.copernicus.org/articles/379/113/2018/piahs-379-113-2018.pdf",
+   "citation": "from Chile, which are particularly rich in",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Première Guerre mondiale",
+   "date": "",
+   "date_fin": "",
+   "texte": "Du perchlorate a été trouvé dans quelques captages du Nord-Pas-de-Calais, de Picardie et de Champagne-Ardenne. Le ministère y voit un lien possible avec les zones de combat, une hypothèse qui « reste à confirmer ».",
+   "source": "Ministère chargé de la santé, page « Perchlorates dans l'eau du robinet », consultée le 25 décembre 2026",
+   "url": "https://sante.gouv.fr/perchlorates-dans-leau-du-robinet",
+   "citation": "dont la localisation laisse présager d’un possible lien avec les zones ayant fait l’objet de combats pendant la première guerre mondiale. Cette hypothèse reste cependant à confirmer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médecine",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Le perchlorate de potassium a servi de médicament contre des maladies de la thyroïde.",
+   "source": "Comité FAO/OMS sur les additifs alimentaires (JECFA), monographie Perchlorate, 2011",
+   "url": "https://www.inchem.org/documents/jecfa/jecmono/v63je01.pdf",
+   "citation": "has been used as a human therapeutic medicine to treat thyroid disease",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'agence de sécurité sanitaire retient 15 µg/L pour l'adulte. Le ministère transmet alors deux valeurs aux agences régionales de santé : 15 µg/L pour les adultes et 4 µg/L pour les nourrissons.",
+   "source": "Anses, avis du 26 décembre 2018, saisines n° 2016-SA-0155 et 2017-SA-0170",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2017SA0170.pdf",
+   "citation": "respectivement de 15 μg.L-1 pour les adultes et de 4 μg.L-1 pour les nourrissons",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2014-04-08",
+   "date_fin": "",
+   "texte": "À la suite d'un nouvel avis, les règles sont allégées : 4 µg/L pour les biberons, 15 µg/L pour les femmes enceintes et allaitantes. Pour le reste de la population, aucune restriction n'est demandée.",
+   "source": "ARS Grand Est, webinaire « Polluants émergents », 14 octobre 2022",
+   "url": "https://www.eau-rhin-meuse.fr/sites/default/files/2022-10/6_Reynaud_ARS_Modalit%C3%A9s%20de%20gestion%20Perchlorates.pdf",
+   "citation": "Le 8 avril 2014, nouvel avis de l’ANSES, les modalités de gestion sont allégées et la DGS recommande",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2014-04-08",
+   "date_fin": "",
+   "texte": "L'avis rendu en 2014 par l'agence de sécurité sanitaire calcule qu'avec une eau à plus de 2 µg/L, 5 % des bébés de moins de 6 mois nourris au lait infantile peuvent dépasser la dose de référence. À 1 µg/L, 95 % restent en dessous.",
+   "source": "Anses, avis du 26 décembre 2018, saisines n° 2016-SA-0155 et 2017-SA-0170",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2017SA0170.pdf",
+   "citation": "2 μg.L-1 peut conduire à un dépassement de la VTR de 0,7 μg.kg p.c.-1.j-1 chez 5 % de cette population d’enfants de moins de 6 mois",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-12-26",
+   "date_fin": "",
+   "texte": "L'Anses recommande d'abaisser la valeur des adultes à 5 µg/L. L'eau ne compte plus que pour 20 % de la dose admise, contre 60 % en 2011, le reste venant des aliments.",
+   "source": "Anses, avis du 26 décembre 2018, saisines n° 2016-SA-0155 et 2017-SA-0170",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2017SA0170.pdf",
+   "citation": "Recommandent d’abaisser la valeur de gestion de la teneur en ions perchlorate dans l’EDCH à 5 μg.L-1 pour la population d’âge adulte […] initialement fixée par l’Anses en 2011, à 60 %",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-10-14",
+   "date_fin": "",
+   "texte": "L'agence régionale de santé du Grand Est présente les valeurs de 4 et 15 µg/L comme « toujours en vigueur ». Elle signale aussi que l'Anses a relevé en février 2022 sa dose de référence, de 0,7 à 1,5 µg par kilo de poids.",
+   "source": "ARS Grand Est, webinaire « Polluants émergents », 14 octobre 2022",
+   "url": "https://www.eau-rhin-meuse.fr/sites/default/files/2022-10/6_Reynaud_ARS_Modalit%C3%A9s%20de%20gestion%20Perchlorates.pdf",
+   "citation": "Recommandations du ministère chargé de la Santé (toujours en vigueur) […] Avis ANSES du 3/2/2022 : nouvelle VTR à 1,5 µg.kg p.c.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes souterraines, un arrêté fixe une valeur seuil de 4 µg/L. Elle ne s'applique pas à l'eau du robinet.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "6219 14797-73-0 Perchlorate 4 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "En Seine-et-Marne, 53 communes sont concernées par une recommandation de ne pas donner l'eau du robinet aux bébés de moins de 6 mois.",
+   "source": "ARS Île-de-France, page « Perchlorates dans l'eau du robinet », 7 janvier 2026",
+   "url": "https://www.iledefrance.ars.sante.fr/perchlorates-dans-leau-du-robinet-en-ile-de-france",
+   "citation": "sont concernées en 2025 par une recommandation de non-consommation de l’eau pour les nourrissons de moins de 6 mois",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-07-01",
+   "date_fin": "",
+   "texte": "Des teneurs maximales s'appliquent aux aliments : par exemple 0,05 mg/kg pour la plupart des fruits et légumes, et 0,01 mg/kg pour les préparations pour nourrissons.",
+   "source": "Règlement (UE) 2020/685 de la Commission du 20 mai 2020 (JO L 160 du 25.5.2020)",
+   "url": "https://publications.europa.eu/resource/celex/32020R0685",
+   "citation": "Il est applicable à partir du 1 er juillet 2020 […] Préparations pour nourrissons, préparations de suite et denrées alimentaires destinées à des fins médicales spéciales",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2021-02-01",
+   "date_fin": "",
+   "texte": "Le grand public ne peut plus acheter ni détenir du perchlorate de sodium ou de potassium concentré à plus de 40 %, car il peut servir à fabriquer des explosifs.",
+   "source": "Règlement (UE) 2019/1148 du 20 juin 2019 sur les précurseurs d'explosifs, art. 5 et 23, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/02019R1148-20190711",
+   "citation": "ne doivent pas être mis à la disposition des membres du grand public […] Perchlorate de potassium (n o CAS 7778-74-7) 40 % p/p […] Perchlorate de sodium (n o CAS 7601-89-0) 40 % p/p",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2022-07-16",
+   "date_fin": "",
+   "texte": "Un engrais minéral vendu comme « fertilisant UE » ne doit pas contenir plus de 50 mg de perchlorate par kilo de matière sèche, s'il apporte de l'azote, du phosphore ou un autre élément nutritif majeur.",
+   "source": "Règlement (UE) 2019/1009 du 5 juin 2019 sur les fertilisants UE, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32019R1009",
+   "citation": "Il est applicable à partir du 16 juillet 2022. […] perchlorate (ClO 4 -) : 50 mg/kg de matière sèche",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 70 µg/L dans l'eau de boisson.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Perchlorate (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/perchlorate-chemical-fact-sheet.pdf",
+   "citation": "0.07 mg/l (70 μg/l)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-01-02",
+   "date_fin": "",
+   "texte": "Les États-Unis proposent une limite nationale, à 20, 40 ou 80 µg/L, après une décision de justice de 2023. En octobre 2026, ce n'était encore qu'un projet : la règle finale doit être signée au plus tard le 21 mai 2027.",
+   "source": "EPA (États-Unis), page « Perchlorate in Drinking Water », mise à jour le 15 octobre 2026",
+   "url": "https://www.epa.gov/sdwa/perchlorate-drinking-water",
+   "citation": "The EPA is required to sign a final rule by May 21, 2027 […] enforceable Maximum Contaminant Levels (MCLs) for perchlorate of 20 µg/L, 40 µg/L, or 80 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "ClO₄⁻ (ion perchlorate) : un atome de chlore et quatre d'oxygène",
+   "source": "PubChem (NIH), fiche Perchlorate, CID 123351",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/123351/JSON",
+   "citation": "ClO4-",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "99,45 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Perchlorate, CID 123351",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/123351/JSON",
+   "citation": "\"99.45\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "14797-73-0, pour l'ion perchlorate. Ses sels ont chacun leur propre numéro.",
+   "source": "PubChem (NIH), fiche Perchlorate, CID 123351",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/123351/JSON",
+   "citation": "14797-73-0",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "18 g par litre d'eau à 20 °C pour le perchlorate de potassium, l'un de ses sels",
+   "source": "OMS et OIT, fiche internationale de sécurité chimique ICSC 0714, perchlorate de potassium, novembre 2003 (inchem.org)",
+   "url": "https://inchem.org/documents/icsc/icsc/eics0714.htm",
+   "citation": "Solubility in water, g/100ml at 20°C: 1.8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "À ne pas confondre",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Chlorite, chlorate et perchlorate sont trois ions différents. L'OMS les cite séparément parmi les sous-produits possibles de la fabrication du dioxyde de chlore, un désinfectant de l'eau.",
+   "source": "OMS, Chlorite and Chlorate in Drinking-water, document de base (2005)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/chlorateandchlorite0505.pdf",
+   "citation": "chlorite and other undesirable by-products such as chlorate, hydrogen peroxide, and perchlorate are formed",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "Dans les conditions habituelles des nappes et des rivières, il peut persister pendant des dizaines d'années.",
+   "source": "EPA (États-Unis), projet de règle sur le perchlorate, Federal Register du 6 janvier 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-06/html/2026-00021.htm",
+   "citation": "conditions in ground water and surface water, the ion may persist for decades",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "Il se fixe mal aux minéraux et à la matière organique : il se déplace facilement dans le sol et dans l'eau.",
+   "source": "EPA (États-Unis), projet de règle sur le perchlorate, Federal Register du 6 janvier 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-06/html/2026-00021.htm",
+   "citation": "perchlorate adheres poorly to mineral surfaces and organic material, perchlorate is mobile in soil and aqueous environments",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans la nappe de Reims",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "À l'est de Reims, une étude en a mesuré jusqu'à 33 µg/L dans la nappe de la craie. Deux origines y sont soupçonnées : la Première Guerre mondiale et les anciens engrais du Chili.",
+   "source": "Université de Reims et BRGM, Cao et al., Proceedings of IAHS 379, 5 juin 2018",
+   "url": "https://piahs.copernicus.org/articles/379/113/2018/piahs-379-113-2018.pdf",
+   "citation": "with a max value of 33 […] sources suspected: a military source related to the First World War and an agricultural source related to the past use of Chilean nitrates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans le Grand Est",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "L'agence régionale de santé conclut à une origine surtout historique : zones de combat, sites de destruction des munitions et stocks abandonnés.",
+   "source": "ARS Grand Est, webinaire « Polluants émergents », 14 octobre 2022",
+   "url": "https://www.eau-rhin-meuse.fr/sites/default/files/2022-10/6_Reynaud_ARS_Modalit%C3%A9s%20de%20gestion%20Perchlorates.pdf",
+   "citation": "Une origine principalement historique, liée à une pollution des zones de combat, aux sites de destruction des munitions ou de stocks abandonnés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans le corps",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Le corps le transforme très peu : plus de 90 % ressort tel quel dans l'urine.",
+   "source": "Comité FAO/OMS sur les additifs alimentaires (JECFA), monographie Perchlorate, 2011",
+   "url": "https://www.inchem.org/documents/jecfa/jecmono/v63je01.pdf",
+   "citation": "than 90% is excreted unchanged in the urine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "Un classement comme perturbateur endocrinien pour l'environnement a été proposé pour les perchlorates de sodium et d'ammonium. La liste, dans sa version d'avril 2026, les montre en cours d'évaluation : ce n'est pas une reconnaissance.",
+   "source": "edlists.org, liste II, substances en cours d'évaluation, version d'avril 2026, consultée le 25 décembre 2026",
+   "url": "https://edlists.org/the-ed-lists/list-ii-substances-under-eu-investigation-endocrine-disruption",
+   "citation": "Latest update 2026/04 […] Ammonium perchlorate 7790-98-9 232-235-1 No Yes Classification proposed 2026 CLH […] Sodium perchlorate 7601-89-0 231-511-9 No Yes Classification proposed 2026 CLH",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Il freine l'entrée de l'iode dans la thyroïde, la glande du cou qui en a besoin pour fabriquer ses hormones. Un blocage prolongé peut nuire au développement du cerveau du fœtus et de l'enfant.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Perchlorate (évaluation de 2016)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/perchlorate-chemical-fact-sheet.pdf",
+   "citation": "competitively inhibit uptake of iodide by the thyroid gland",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2014-09-30",
+   "date_fin": "",
+   "texte": "L'agence européenne EFSA fixe une dose journalière tolérable de 0,3 µg par kilo de poids. Elle juge alors l'exposition par les aliments potentiellement préoccupante, surtout chez les plus jeunes qui manquent un peu d'iode.",
+   "source": "Règlement (UE) 2020/685 de la Commission du 20 mai 2020 (JO L 160 du 25.5.2020)",
+   "url": "https://publications.europa.eu/resource/celex/32020R0685",
+   "citation": "une dose journalière tolérable de 0,3 microgramme par kilogramme de poids corporel par jour",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "L'EFSA relève cette dose à 1,4 µg par kilo. Elle estime que l'alimentation reste en dessous à tous les âges, sauf dans l'hypothèse la plus haute pour les nourrissons les plus exposés.",
+   "source": "EFSA, mise à jour de l'avis sur le perchlorate dans les aliments, 2025, résumé (base AGRIS de la FAO)",
+   "url": "https://agris.fao.org/search/en/records/6851519453e52c13fc763611",
+   "citation": "established a tolerable daily intake of 1.4 μg/kg body weight per day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2016",
+   "date_fin": "",
+   "texte": "Dans le Nord-Pas-de-Calais, une étude sur des nouveau-nés trouve une hormone, la TSH, plus haute d'environ 10 % en moyenne quand la teneur de l'eau passe d'un niveau non détecté à 15 µg/L. L'Anses juge cette hausse modeste, mais pas négligeable.",
+   "source": "Anses, avis du 26 décembre 2018, saisines n° 2016-SA-0155 et 2017-SA-0170",
+   "url": "https://www.anses.fr/fr/system/files/EAUX2017SA0170.pdf",
+   "citation": "augmente graduellement d’environ 10 % lorsque la concentration […] ne peut donc pas être considérée comme négligeable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026",
+   "date_fin": "",
+   "texte": "Cancer : l'agence américaine de l'environnement maintient que le perchlorate n'est probablement pas cancérogène pour l'homme.",
+   "source": "EPA (États-Unis), projet de règle sur le perchlorate, Federal Register du 6 janvier 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-06/html/2026-00021.htm",
+   "citation": "perchlorate is Not Likely to Be Carcinogenic to Humans",
+   "fiabilite": "verifie"
+  }
+ ]
+}

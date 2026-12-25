@@ -1,0 +1,426 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Silicates (en mg/L de SiO2)"
+ ],
+ "nom": "Silicates (silice dissoute)",
+ "autres_noms": [
+  "Silice dissoute",
+  "Silice soluble",
+  "Silicates solubles"
+ ],
+ "le": "les silicates",
+ "du": "des silicates",
+ "question_droit": "Y a-t-il une limite de silice dans l'eau du robinet ?",
+ "titre": "Silicates et silice dissoute dans l'eau du robinet",
+ "accroche": "Silice dissoute, roches, dépôts",
+ "titre_molecule": "La silice dissoute : formules, masse, solubilité",
+ "onglet_molecule": "Les formules",
+ "note_seuil": "L'arrêté français des limites et références de qualité ne nomme ni les silicates ni la silice. La valeur s'exprime en équivalent SiO₂, quelle que soit la forme dissoute.",
+ "voisines": [
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "magnesium",
+   "Magnésium"
+  ],
+  [
+   "carbonates",
+   "Carbonates"
+  ],
+  [
+   "hydrogenocarbonates",
+   "Hydrogénocarbonates"
+  ],
+  [
+   "fer-total",
+   "Fer"
+  ],
+  [
+   "aluminium-total-g-l",
+   "Aluminium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ce paramètre mesure la partie de la silice qui est dissoute dans l'eau. La silice est faite de silicium et d'oxygène. Le résultat se donne en milligrammes de SiO₂ par litre.",
+   "source": "Sandre, référentiel des données sur l'eau, paramètre 1342, Silicates",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1342.xml",
+   "citation": "provenant de la fraction soluble de la silice dans l'eau…milligramme de silice par litre",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'essentiel de la silice dissoute dans les eaux naturelles vient probablement des roches : l'eau décompose peu à peu leurs minéraux silicatés.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Silica",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "most of the dissolved silica observed in natural water resultsoriginally from the chemical breakdown of silicate minerals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté français des limites et références de qualité ne nomme ni les silicates ni la silice : aucune valeur ne leur est propre. Il demande une eau à l'équilibre calcocarbonique ou légèrement incrustante, sans parler de silice.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Equilibre calcocarbonique Les eaux doivent être à l'équilibre calcocarbonique ou légèrement incrustantes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "Des silicates solubles peuvent servir à limiter la corrosion des tuyaux ou à garder le fer et le manganèse en suspension. C'est l'usage décrit par l'Australie.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Sodium silicate », 2005",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/treatment-chemicals/sodium-silicate",
+   "citation": "Soluble silicates (waterglass) can also be used to inhibit corrosion or sequester metals",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le silicate de sodium entre dans des lessives, des ciments, des colles et des produits qui protègent du feu.",
+   "source": "PubChem (NIH), fiche Sodium silicate, CID 23266",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/23266/JSON",
+   "citation": "as an adhesive and binder, corrosion inhibitor, penetrating sealant, in cements, drilling fluids, for fireproofing wood, paper, and fabric, as a detergent booster",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "2012-03-09",
+   "date_fin": "",
+   "texte": "Une silice amorphe, donc sans structure de cristal, est un additif alimentaire : le E 551. Le E 552 est un silicate de calcium. Ce sont des poudres, pas la silice dissoute de l'eau.",
+   "source": "Règlement (UE) n° 231/2012 du 9 mars 2012, spécifications des additifs alimentaires",
+   "url": "https://publications.europa.eu/resource/celex/32012R0231",
+   "citation": "E 551 DIOXYDE DE SILICIUM Synonymes Silice Définition Le dioxyde de silicium est une substance amorphe…E 552 SILICATE DE CALCIUM",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "Le trisilicate de magnésium est utilisé contre l'acidité de l'estomac, jusqu'à 4 g par jour.",
+   "source": "EFSA, réévaluation du silicate de calcium (E 552), des silicates de magnésium (E 553a) et du talc (E 553b), EFSA Journal, 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009349/",
+   "citation": "the maximum daily dose of magnesium trisilicate used as an antacid (4 g/person per day)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "2009-09-01",
+   "date_fin": "",
+   "texte": "Le silicate d'aluminium, un silicate solide, est approuvé dans l'Union européenne comme répulsif pour protéger les cultures, jusqu'au 31 mars 2027.",
+   "source": "Règlement d'exécution (UE) n° 540/2011, texte consolidé au 1er octobre 2026",
+   "url": "https://publications.europa.eu/resource/celex/02011R0540-20261001",
+   "citation": "≥ 999,8 g/kg 1er septembre 2009 ►M489 31 mars 2027 ◄ PARTIE A Seules les utilisations en tant que répulsif peuvent être autorisées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1990-04-10",
+   "date_fin": "",
+   "texte": "Un décret, abrogé depuis, fixe un repère pour l'eau traitée avec des produits à base de silicates : l'ajout ne doit pas dépasser 10 mg/L, compté en SiO₂. Il porte sur l'augmentation, pas sur la teneur totale.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Lors de traitement de l'eau avec des produits contenant des silicates, l'augmentation de la teneur en silicates dépasse 10 mg/l (SiO2)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2002-11-20",
+   "date_fin": "",
+   "texte": "Le silicate de sodium figure parmi les substances que l'Union européenne n'inscrit pas sur sa liste des pesticides autorisés. Les autorisations devaient être retirées au plus tard le 25 juillet 2003.",
+   "source": "Règlement (CE) n° 2076/2002 de la Commission, 20 novembre 2002, article 2 et annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32002R2076",
+   "citation": "P-t-amylphénate de sodium Silicate de sodium…soient retirées d'ici au 25 juillet 2003",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret du 20 décembre 2001 inscrit la silice au programme d'analyses de l'eau.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "Manganèse (2) Sodium (1) Sodium Sodium Silice Silice Zinc",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-02-01",
+   "date_fin": "",
+   "texte": "Le projet de nouvelle directive sur l'eau potable prévoyait d'informer le public sur une longue liste d'ions dissous, dont le silicate.",
+   "source": "Commission européenne, COM(2017) 753 final, annexes de la proposition de directive, 1er février 2018",
+   "url": "https://publications.europa.eu/resource/celex/52017PC0753",
+   "citation": "silicate SiO 2",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Dans la directive adoptée, l'information du public sur les minéraux dissous vise le calcium, le magnésium et le potassium. Le silicate n'est pas dans cette liste.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "minéraux, anions/cations dissous dans l’eau: — calcium Ca; — magnésium Mg; — potassium K",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "L'Australie conseille de ne pas dépasser 100 mg/L de silicium, soit 210 mg/L de SiO₂, pour la santé. C'est un repère australien, sans valeur en France.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Silicon and Silica », 2025",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/silica",
+   "citation": "the concentration of silicon in drinking water should not exceed 100 mg Si/L (equivalent to 210 mg SiO₂/L)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "L'Australie donne une seconde valeur, 80 mg/L de SiO₂, pour limiter les dépôts sur les surfaces. Elle ne porte pas sur la santé.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Silicon and Silica », 2025",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/silica",
+   "citation": "To minimise an undesirable scale build up on surfaces, the aesthetic value for silica in drinking water should not exceed 80 mg SiO₂/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "La silice reste au programme français du contrôle sanitaire, dans les analyses de l'eau brute, prise à la ressource avant traitement.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses des eaux fournies par un réseau (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Silice Silice Sodium Sodium…analyses de type RS et RP, en fonction de la qualité de l'eau brute et de la protection naturelle de la ressource",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "SiO₃²⁻ pour l'ion silicate, tel que le définit le référentiel français de l'eau.",
+   "source": "Sandre, référentiel des données sur l'eau, paramètre 1342, Silicates",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1342.xml",
+   "citation": "Teneur en ions Silicates SiO3-- provenant de la fraction soluble de la silice dans l'eau.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Forme dissoute",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau, la silice est surtout sous forme d'acide silicique, H₄SiO₄ : une petite molécule sans charge, et non un ion.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Silica",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "silica in natural water was mostly in the form of monomolecular…it is fully evident that the dissolved silicon does not behave like",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "76,08 g/mol pour l'ion silicate SiO₃²⁻.",
+   "source": "PubChem (NIH), Silicate (SiO32-), CID 115035",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/15593-90-5/property/Title,MolecularFormula,MolecularWeight,IUPACName/JSON",
+   "citation": "\"MolecularWeight\": \"76.083\"",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "15593-90-5, pour l'ion silicate SiO₃²⁻.",
+   "source": "Sandre, référentiel des données sur l'eau, paramètre 1342, Silicates",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1342.xml",
+   "citation": "15593-90-5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Expression en SiO₂",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Pour passer de la silice au silicium, on multiplie par 0,47. Ainsi 10 mg/L de SiO₂ contiennent 4,7 mg/L de silicium.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Silicon and Silica », 2025",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/silica",
+   "citation": "Concentrations of silicon can be calculated by multiplying the concentration of silica by 0.47",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "À 25 °C, le quartz se dissout peu : 6 mg/L. La silice amorphe, sans structure de cristal, se dissout bien davantage : 115 mg/L.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Silica",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "as 6.0 mg/L at 25°C…amorphous silica to be 115 mg/L at 25",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Teneurs naturelles",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les eaux naturelles en contiennent le plus souvent de 1 à 30 mg/L. Dans certaines nappes, on trouve jusqu'à 100 mg/L.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Silica",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "The range of concentrations of silica most commonly observed in natural water is from…to about 30 mg/L. Concentrations up to 100 mg/L, however, are not infrequent in ground water in some areas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Roche et température",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les teneurs plus élevées des nappes dépendent du type de roche et de la température de l'eau.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Silica",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "The higher concentrations found in ground waters are related to rock type and to temperature of the water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dissoute ou colloïdale",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Quand la silice dissoute devient trop concentrée, ses molécules s'assemblent, puis forment de fines particules en suspension : c'est la silice colloïdale.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Silicon and Silica », 2025",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/silica",
+   "citation": "polymerisation of the orthosilicic acid occurs, forming polysilicic acids, followed by the formation of colloidal silica",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dépôts",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "La silice dissoute réagit avec la surface du verre et des métaux. Elle peut y laisser un dépôt blanc.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Silicon and Silica », 2025",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/silica",
+   "citation": "Dissolved silica will react with the surfaces of glass and metals and begin to form a white precipitate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Consommée par le vivant",
+   "date": "",
+   "date_fin": "",
+   "texte": "En mer, des algues microscopiques, les diatomées, puisent la silice pour bâtir leur coque. L'eau de surface en garde souvent moins de 1 mg/L.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Silica",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "commonly less than 1 mg/L), apparently because marine organisms (primarily diatoms) extract and use silica in their shells and skeletons",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "L'agence australienne juge les données limitées. Elle trouve peu d'indices d'effets néfastes du silicium avalé chez l'humain.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche « Silicon and Silica », 2025",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/silica",
+   "citation": "The toxicological database for silicon is limited. There is little evidence of adverse effects from oral exposure to silicon in humans.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "L'agence européenne de sécurité des aliments a examiné des calculs rénaux signalés avec des médicaments à base de silicates. Elle juge le lien « possible », mais pas certain. Il s'agit des médicaments, pas de l'eau du robinet.",
+   "source": "EFSA, réévaluation du silicate de calcium (E 552), des silicates de magnésium (E 553a) et du talc (E 553b), EFSA Journal, 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009349/",
+   "citation": "the association between silicate antacid use and renal calculi was ‘possible’ but not ‘definite’",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2004",
+   "date_fin": "",
+   "texte": "Un cas isolé de calcul urinaire est décrit chez un bébé de 10 mois. Son lait était préparé avec une eau minérale riche en silicates, soit environ 200 mg de silicates par jour.",
+   "source": "EFSA, réévaluation du silicate de calcium (E 552), des silicates de magnésium (E 553a) et du talc (E 553b), EFSA Journal, 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009349/",
+   "citation": "silicate‐rich mineral water (estimated daily intake of about 200 mg silicate) in a 10 month old boy",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2009",
+   "date_fin": "",
+   "texte": "Dans le sud de la France, 1 925 personnes âgées ont été suivies. Celles qui buvaient plus de silice avaient un peu moins de démences, mais la teneur en silice de l'eau du robinet de leur secteur n'était pas liée à la démence. Une telle étude ne prouve pas une cause.",
+   "source": "Rondeau et coll., Aluminum and silica in drinking water and the risk of Alzheimer's disease or cognitive decline, cohorte PAQUID, 2009 (résumé)",
+   "url": "https://europepmc.org/article/MED/19064650",
+   "citation": "an increase of 10 mg/day in silica intake was associated with a reduced risk of dementia…geographic exposure to aluminum or silica from tap water was not associated with dementia",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "À ne pas confondre : le CIRC classe cancérogène certain (groupe 1) la poussière de silice cristalline, comme le quartz. Il s'agit d'une poussière, pas de la silice dissoute que l'on boit.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123, 2 novembre 2018",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Silica dust, crystalline, in the form of quartz or cristobalite 1 Sup 7, 68, 100C 2012",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1997",
+   "date_fin": "",
+   "texte": "La silice amorphe est dans le groupe 3 : le CIRC ne peut pas dire si elle est cancérogène ou non.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123, 2 novembre 2018",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Silica, amorphous 3 Sup 7, 68 1997",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Un silicate pur, le métasilicate de sodium, brûle gravement la peau et les yeux. Ce classement vise le produit chimique, pas l'eau du robinet.",
+   "source": "INRS, fiche toxicologique synthétique n° 259, Métasilicate de disodium, édition 2006",
+   "url": "https://inrs.fr/dam/jcr:36dab55d-67e1-4bd2-9157-fb86a79dcc2f/FicheToxSynthetique_259.pdf",
+   "citation": "H314 - Provoque de graves brûlures de la peau et de graves lésions des yeux",
+   "fiabilite": "verifie"
+  }
+ ]
+}

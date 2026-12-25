@@ -1,0 +1,435 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Bisphénol A"
+ ],
+ "nom": "Bisphénol A",
+ "autres_noms": [
+  "BPA",
+  "4,4'-isopropylidènediphénol",
+  "2,2-bis(4-hydroxyphényl)propane"
+ ],
+ "le": "le bisphénol A",
+ "du": "du bisphénol A",
+ "question_droit": "Le bisphénol A est-il interdit ?",
+ "titre": "Bisphénol A dans l'eau du robinet : limite et origine",
+ "accroche": "Résines époxy, limite, hormones",
+ "note_plus": "Cette limite repose sur un avis européen de 2015, antérieur à la dose bien plus basse proposée en 2023. La Commission européenne surveille s'il faut la modifier.",
+ "voisines": [
+  [
+   "chlorure-de-vinyl-monomere",
+   "Chlorure de vinyle monomère (CVM)"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le bisphénol A (BPA) est une substance fabriquée par l'industrie. Il sert de brique de base à un plastique dur, le polycarbonate, et à des résines dites époxy.",
+   "source": "Ministère de la Transition écologique, page « Bisphénol A », mise à jour le 26 juin 2025",
+   "url": "https://www.ecologie.gouv.fr/bisphenol",
+   "citation": "Le bisphénol A est une substance chimique de synthèse utilisée couramment pour la fabrication industrielle de plastiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il rejoint les eaux surtout par les rejets industriels. Des résines fabriquées avec du bisphénol A recouvrent aussi l'intérieur de certains réservoirs et conduites d'eau potable.",
+   "source": "INERIS, Données technico-économiques sur les substances chimiques en France, Bisphénol A, mise à jour de février 2016",
+   "url": "https://substitution-bp.ineris.fr/sites/substitution-bp/files/documents/bisphenol-fev2016.pdf",
+   "citation": "Ces rejets sont majoritairement de types industriels…utilisées dans les réseaux d'adduction d'eau potable (revêtements de cuves et de canalisations)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Encadré dans l'eau du robinet : le bisphénol A a sa propre limite de qualité en France, en vigueur depuis le 1er janvier 2023.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Bisphénol A 2,5 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2025-01-20",
+   "date_fin": "",
+   "texte": "Interdit par principe dans les matériaux au contact des aliments dans l'Union européenne. Des délais et quelques exceptions existent : certains objets peuvent encore être mis en vente jusqu'au 20 janvier 2028.",
+   "source": "Règlement (UE) 2024/3190 du 19 décembre 2024, texte consolidé au 23 février 2026, art. 3, 11 et 12",
+   "url": "https://publications.europa.eu/resource/celex/02024R3190-20260223",
+   "citation": "fabriqués à l’aide de BPA sont interdites…peuvent être mis sur le marché pour la première fois jusqu’au 20 janvier 2028",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Plastique dur",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon un document de l'INERIS mis à jour en 2016, près de 80 % du bisphénol A utilisé servait à fabriquer du polycarbonate, un plastique dur.",
+   "source": "INERIS, Données technico-économiques sur les substances chimiques en France, Bisphénol A, mise à jour de février 2016",
+   "url": "https://substitution-bp.ineris.fr/sites/substitution-bp/files/documents/bisphenol-fev2016.pdf",
+   "citation": "Le BPA est principalement utilisé (à près de 80 % en masse) comme monomère pour la production des polycarbonates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Boîtes et canettes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des résines époxy faites avec du bisphénol A ont servi à recouvrir l'intérieur des canettes et des boîtes de conserve.",
+   "source": "INERIS, Données technico-économiques sur les substances chimiques en France, Bisphénol A, mise à jour de février 2016",
+   "url": "https://substitution-bp.ineris.fr/sites/substitution-bp/files/documents/bisphenol-fev2016.pdf",
+   "citation": "utilisées comme revêtement intérieur des cannettes et des boîtes de conserves",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Réseaux d'eau potable",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pour rénover une conduite sans la remplacer, on peut appliquer un revêtement à l'intérieur. C'est souvent une résine époxy, qui peut libérer du bisphénol A.",
+   "source": "INERIS, service d'assistance à la substitution du bisphénol A, dossier « Stratégies sans BPA de chemisage des conduites d'eau potable »",
+   "url": "https://substitution-bp.ineris.fr/sites/substitution-bp/files/documents/dossier_technique_relining_v2.pdf",
+   "citation": "utilisent souvent une résine époxy dont le monomère principal est le Bisphénol A Diglycidyl Ether (BADGE), et qui peut libérer du BPA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Papier thermique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi dans ce papier qui s'imprime par la chaleur, employé surtout pour les reçus et les tickets.",
+   "source": "INERIS, Données technico-économiques sur les substances chimiques en France, Bisphénol A, mise à jour de février 2016",
+   "url": "https://substitution-bp.ineris.fr/sites/substitution-bp/files/documents/bisphenol-fev2016.pdf",
+   "citation": "faire appel au BPA en tant qu’additif dans le revêtement agissant sous l’effet de la chaleur…Le papier thermique est principalement utilisé pour les reçus",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Automobile",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert d'antioxydant dans la fabrication de pneus et dans des liquides de freins.",
+   "source": "INRS, fiche toxicologique n° 279, Bisphénol A, édition juin 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_279-1.pdf",
+   "citation": "Il sert d'agent antioxydant dans la fabrication de pneus et la formulation de liquides de freins",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2011-05-01",
+   "date_fin": "",
+   "texte": "Le bisphénol A est interdit dans la fabrication des biberons en polycarbonate. L'interdiction de vente et d'importation suit le 1er juin 2011.",
+   "source": "Règlement d'exécution (UE) n° 321/2011 du 1er avril 2011",
+   "url": "https://publications.europa.eu/resource/celex/32011R0321",
+   "citation": "applicable à compter du 1 er mai 2011 en ce qui concerne la fabrication et à compter du 1 er juin 2011 en ce qui concerne la mise sur le marché",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2015-01-01",
+   "date_fin": "",
+   "texte": "Une loi de 2010, élargie par celle du 24 décembre 2012, suspend à partir de cette date l'importation et la vente de tout contenant alimentaire qui contient du bisphénol A.",
+   "source": "Réponse du ministère du Commerce à la question écrite n° 89015, JO du 8 mars 2016 (Assemblée nationale)",
+   "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE89015.pdf",
+   "citation": "a suspendu l'importation et la mise sur le marché de tout conditionnement, contenant ou ustensile comportant du bisphénol A",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2015-09-17",
+   "date_fin": "",
+   "texte": "Le Conseil constitutionnel annule une partie de la loi sur les contenants alimentaires : l'interdiction de fabriquer ces contenants en France et de les exporter. Le reste, dont la suspension de la vente, est jugé conforme.",
+   "source": "Conseil constitutionnel, décision n° 2015-480 QPC du 17 septembre 2015",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2015/2015480QPC.htm",
+   "citation": "Les mots « La fabrication » et « , l'exportation »…sont contraires à la Constitution. Article 2.- Le surplus…est conforme à la Constitution",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-01-04",
+   "date_fin": "",
+   "texte": "L'agence européenne des produits chimiques (ECHA) l'inscrit sur la liste des substances extrêmement préoccupantes, comme toxique pour la reproduction. Le Tribunal de l'Union rejette le recours d'une association d'industriels le 11 juillet 2019.",
+   "source": "Tribunal de l'Union européenne, arrêt du 11 juillet 2019, T-185/17",
+   "url": "https://publications.europa.eu/resource/celex/62017TJ0185",
+   "citation": "identifiée comme une substance toxique pour la reproduction…Le recours est rejeté",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-07-06",
+   "date_fin": "",
+   "texte": "L'ECHA complète l'inscription de janvier 2017 : le bisphénol A est reconnu perturbateur endocrinien pour la santé humaine, c'est-à-dire qu'il dérègle les hormones. La Cour de justice confirme la décision le 21 décembre 2021.",
+   "source": "Cour de justice de l'Union européenne, arrêt du 21 décembre 2021, C-876/19 P",
+   "url": "https://publications.europa.eu/resource/celex/62019CJ0876",
+   "citation": "propriétés perturbant le système endocrinien et pouvant avoir des effets graves sur la santé humaine…Le pourvoi est rejeté",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-01-03",
+   "date_fin": "",
+   "texte": "L'ECHA le reconnaît aussi perturbateur endocrinien pour l'environnement. La Cour de justice confirme la décision le 9 mars 2023.",
+   "source": "Cour de justice de l'Union européenne, arrêt du 9 mars 2023, C-119/21 P",
+   "url": "https://publications.europa.eu/resource/celex/62021CJ0119",
+   "citation": "propriétés perturbant le système endocrinien et pouvant avoir des effets graves sur l’environnement…Le pourvoi est rejeté",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-01-02",
+   "date_fin": "",
+   "texte": "Papier thermique, comme celui des tickets de caisse : il ne peut plus être vendu s'il contient 0,02 % ou plus de bisphénol A.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 66, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "Ne peut être mis sur le marché dans le papier thermique à une concentration égale ou supérieure à 0,02 % en poids après le 2 janvier 2020",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable crée une limite de 2,5 µg/L, fondée sur un avis de 2015 de l'agence européenne de sécurité des aliments (EFSA). Le texte rappelle que l'OMS citait 0,1 µg/L, comme repère de surveillance des perturbateurs endocriniens.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, considérant 5 et annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "0,1 μg/l pour le bisphénol A…avis rendu en 2015 par l’Autorité européenne de sécurité des aliments…valeur paramétrique sanitaire de 2,5 μg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "Sa recherche dans l'eau distribuée est attendue au plus tard pour cette date. La limite, elle, s'applique depuis le 1er janvier 2023.",
+   "source": "Ministère de la Santé, note d'information n° DGS/EA4/2023/61 du 14 avril 2023",
+   "url": "https://www.normandie.ars.sante.fr/media/113499/download",
+   "citation": "Ces exigences de qualité sont applicables au 1er janvier 2023…Le suivi de ces nouveaux paramètres en eaux distribuées…est attendu au plus tard pour le 1er janvier 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2025-01-20",
+   "date_fin": "",
+   "texte": "Le règlement (UE) 2024/3190 interdit son emploi dans les matériaux au contact des aliments. Les objets conformes aux anciennes règles pouvaient encore être mis en vente jusqu'au 20 juillet 2026, certains jusqu'au 20 janvier 2028.",
+   "source": "Règlement (UE) 2024/3190 du 19 décembre 2024, texte consolidé au 23 février 2026, art. 3, 11 et 12",
+   "url": "https://publications.europa.eu/resource/celex/02024R3190-20260223",
+   "citation": "pour la première fois jusqu’au 20 juillet 2026…pour la première fois jusqu’au 20 janvier 2028",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "Rivières et lacs : le bisphénol A devient une substance dangereuse prioritaire. Des normes sont à atteindre au plus tard le 22 décembre 2039. Elles visent les eaux de surface, pas l'eau du robinet.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026, considérant 16 et annexe",
+   "url": "https://publications.europa.eu/resource/celex/32026L0805",
+   "citation": "désigné comme substance dangereuse prioritaire…bon état chimique des eaux de surface en rapport avec ces substances au plus tard le 22 décembre 2039",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-05-20",
+   "date_fin": "",
+   "texte": "La Commission dit continuer de surveiller s'il faut modifier la limite du bisphénol A dans l'eau potable, au vu des progrès scientifiques.",
+   "source": "Commission européenne, rapport COM(2026) 235 final du 20 mai 2026",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-9510-2026-INIT/fr/pdf",
+   "citation": "la possible nécessité de modifier l’annexe III ou la valeur paramétrique du bisphénol A",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Matériaux au contact de l'eau",
+   "date": "2026-12-31",
+   "date_fin": "",
+   "texte": "Une liste européenne, applicable à partir du 31 décembre 2026, admet le bisphénol A dans les plastiques, résines et autres matériaux organiques au contact de l'eau potable. Ils ne doivent pas en apporter plus de 2,5 µg/L au robinet. Cette inscription expire le 31 décembre 2028.",
+   "source": "Décision d'exécution (UE) 2024/367 du 23 janvier 2024, liste positive européenne, matériaux organiques",
+   "url": "https://publications.europa.eu/resource/celex/32024D0367",
+   "citation": "80-05-7 151 2,2-bis(4-hydroxyphényl)propane monomère ou autre substance réactive additif tous 2,5…le 31 décembre 2028…Elle est applicable à partir du 31 décembre 2026",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₅H₁₆O₂",
+   "source": "INRS, fiche toxicologique n° 279, Bisphénol A, édition juin 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_279-1.pdf",
+   "citation": "C 15H 16O 2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "228,29 g/mol",
+   "source": "INRS, fiche toxicologique n° 279, Bisphénol A, édition juin 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_279-1.pdf",
+   "citation": "Masse molaire 228,29",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "80-05-7",
+   "source": "INRS, fiche toxicologique n° 279, Bisphénol A, édition juin 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_279-1.pdf",
+   "citation": "80-05-7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Peu soluble dans l'eau : 0,12 à 0,30 g/L à 25 °C.",
+   "source": "INRS, fiche toxicologique n° 279, Bisphénol A, édition juin 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_279-1.pdf",
+   "citation": "peu soluble dans l'eau (0,12 à 0,30 g/l à 25 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation avec oxygène",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans une eau de rivière bien aérée, la moitié disparaît en 3 à 5 jours en moyenne.",
+   "source": "INERIS, Données technico-économiques sur les substances chimiques en France, Bisphénol A, mise à jour de février 2016",
+   "url": "https://substitution-bp.ineris.fr/sites/substitution-bp/files/documents/bisphenol-fev2016.pdf",
+   "citation": "Le temps de demi-vie dans l’eau de rivière aérée est, en moyenne, de 3 à 5 jours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance sans oxygène",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans une eau privée d'oxygène, il persiste : il faudrait plus d'un an pour que la moitié disparaisse.",
+   "source": "INERIS, Données technico-économiques sur les substances chimiques en France, Bisphénol A, mise à jour de février 2016",
+   "url": "https://substitution-bp.ineris.fr/sites/substitution-bp/files/documents/bisphenol-fev2016.pdf",
+   "citation": "forte persistance dans les milieux aquatiques anoxiques (demi-vie supposée supérieure à une année)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Répartition",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon une estimation européenne de 2003, l'essentiel du bisphénol A présent dans l'environnement se trouverait dans l'eau (73,7 %), puis dans le sol (22,3 %).",
+   "source": "INERIS, Données technico-économiques sur les substances chimiques en France, Bisphénol A, mise à jour de février 2016",
+   "url": "https://substitution-bp.ineris.fr/sites/substitution-bp/files/documents/bisphenol-fev2016.pdf",
+   "citation": "distribué à 73,7 % dans les eaux, 22,3 % dans le sol et 4 % dans les sédiments",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Passage depuis les résines",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans une étude de 2011, l'eau de 27 réservoirs rénovés de la région parisienne n'en montrait pas. Mais environ un quart des canalisations rénovées en libérait, parfois plus de 1 µg/L.",
+   "source": "INERIS, service d'assistance à la substitution du bisphénol A, dossier « Stratégies sans BPA de chemisage des conduites d'eau potable »",
+   "url": "https://substitution-bp.ineris.fr/sites/substitution-bp/files/documents/dossier_technique_relining_v2.pdf",
+   "citation": "n'a pas révélé la présence de bisphénol A…environ un quart relargue du bisphénol A à des teneurs pouvant dépasser 1 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "Lors d'une campagne nationale en 2011, il a été mesuré dans 8,0 % des 953 analyses d'eau souterraine. La valeur la plus haute approchait 12 µg/L.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des substances présentes dans les eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "2766 80-05-7 953 8,0% 0,1 11,985",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2018-03-01",
+   "date_fin": "",
+   "texte": "L'Union européenne le classe toxique pour la reproduction de catégorie 1B : il peut nuire à la fertilité. Ce classement, appliqué depuis le 1er mars 2018, vise la substance pure, pas l'eau.",
+   "source": "Règlement (UE) 2016/1179 du 19 juillet 2016, annexe VI du règlement (CE) n° 1272/2008",
+   "url": "https://publications.europa.eu/resource/celex/32016R1179",
+   "citation": "bisphénol A; 4,4′-isopropylidènediphénol 201-245-8 80-05-7 Repr. 1 B…applicable à partir du 1 er mars 2018",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-04-19",
+   "date_fin": "",
+   "texte": "L'agence européenne de sécurité des aliments (EFSA) abaisse la dose tolérable chaque jour : de 4 microgrammes par kilo de poids, elle passe à 0,2 nanogramme, soit 20 000 fois moins. Elle se fonde sur un effet immunitaire chez la souris.",
+   "source": "EFSA, Re-evaluation of the risks to public health related to the presence of bisphenol A (BPA) in foodstuffs, EFSA Journal 2023;21(4):6857 (PubMed Central)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10113887/",
+   "citation": "(t-TDI) for BPA of 4 μg/kg…An effect on Th17 cells in mice was identified as the critical effect…a TDI of 0.2 ng BPA/kg bw per day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "L'Agence européenne des médicaments (EMA) n'accepte pas ce nouveau calcul. Les deux agences constatent qu'elles ne peuvent pas s'accorder, car leurs méthodes et leurs missions diffèrent.",
+   "source": "EMA et EFSA, rapport sur leurs avis divergents au sujet du bisphénol A, 2023",
+   "url": "https://www.ema.europa.eu/en/documents/report/report-divergent-opinion-between-efsa-and-ema-bisphenol_en.pdf",
+   "citation": "EMA is not in agreement with the change of the temporary TDI to the currently revised TDI",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-04-19",
+   "date_fin": "",
+   "texte": "L'institut allemand d'évaluation des risques (BfR) retient une dose tolérable mille fois plus haute que celle de l'EFSA : 200 nanogrammes par kilo et par jour. Il se fonde sur des effets observés chez l'animal, sur la reproduction des mâles.",
+   "source": "Institut fédéral allemand d'évaluation des risques (BfR), avis n° 018/2023 sur le bisphénol A",
+   "url": "https://www.bfr.bund.de/cm/349/bisphenol-a-bfr-proposes-health-based-guidance-value-current-exposure-data-are-needed-for-a-full-risk-assessment.pdf",
+   "citation": "the BfR has derived a TDI value of 0.2 micrograms (which corresponds to 200 nanograms)…effects on the male reproductive system",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "Chez les rongeurs, il imite une hormone féminine, l'œstrogène. Les études y rapportent des effets sur la reproduction, la glande mammaire, les fonctions du cerveau et le métabolisme.",
+   "source": "INRS, fiche toxicologique n° 279, Bisphénol A, édition juin 2022",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_279-1.pdf",
+   "citation": "altérations de la fonction reproductive, du développement de la glande mammaire, des fonctions cognitives et du métabolisme…activité œstrogèno-mimétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "En mars 2024, le CIRC ne l'avait pas encore évalué pour le cancer. Son groupe d'experts juge cette évaluation prioritaire.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "Bisphenol A (BPA) has not previously been evaluated by the IARC Monographs programme…Recommendation: High priority (and ready for evaluation within 2.5 years)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

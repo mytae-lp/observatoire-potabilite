@@ -1,0 +1,449 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Activité Radium 226"
+ ],
+ "nom": "Radium 226",
+ "autres_noms": [
+  "Radium-226",
+  "Ra 226"
+ ],
+ "le": "le radium 226",
+ "du": "du radium 226",
+ "question_droit": "Y a-t-il une limite de radium dans l'eau ?",
+ "titre": "Radium 226 dans l'eau du robinet : origine, repère, santé",
+ "accroche": "Origine, santé, dose",
+ "titre_molecule": "Le radium 226 : période, unité, origine",
+ "onglet_molecule": "L'élément",
+ "note_seuil": "Le radium 226 n'a pas de limite propre : 0,5 Bq/L est un repère de calcul, et la référence de qualité porte sur la dose totale, 0,1 mSv par an.",
+ "voisines": [
+  [
+   "activite-radon-222",
+   "Radon"
+  ],
+  [
+   "activite-uranium-238",
+   "Uranium 238"
+  ],
+  [
+   "activite-uranium-234",
+   "Uranium 234"
+  ],
+  [
+   "activite-tritium-3h",
+   "Tritium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le radium 226 est un métal radioactif naturel. Il apparaît au fil de la désintégration de l'uranium 238 et donne à son tour du radon, un gaz.",
+   "source": "IRSN, fiche n° 1, Le radium et ses utilisations, 23 août 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-locales/sites-radiocontamines/Documents/1-radium-et-utilisations.pdf",
+   "citation": "Il appartient à la chaîne de … l'uranium 238 (figure 1) et sa période radioactive",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient surtout des roches et du sol, et il est plus abondant là où il y a de l'uranium. Les eaux souterraines des régions granitiques en portent parfois davantage.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique de l'eau du robinet en France 2008-2009, février 2011",
+   "url": "https://reseau-eau.educagri.fr/files/fichierRessource1_radioactivite_eau_0809_bilan.pdf",
+   "citation": "les eaux souterraines des régions granitiques présentent parfois une radioactivité naturelle élevée due à la présence de radium 226 et de radon 222",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aucune limite propre dans l'eau du robinet en France. Le radium 226 est compté avec d'autres éléments radioactifs dans une dose totale, la « dose indicative », dont la référence de qualité est de 0,1 mSv par an.",
+   "source": "Arrêté du 12 mai 2004 modifié, contrôle radiologique des eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-120504-fixant-modalites-controle-qualite-radiologique-eaux-destinees-a",
+   "citation": "la DI est considérée être inférieure à la référence de qualité de 0,1 mSv/ an",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Horlogerie et aviation (passé)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Mélangé à des peintures, il faisait briller dans le noir les cadrans de montres, de réveils et d'instruments d'avion dans les années 1920.",
+   "source": "ASNR, exposition Radioactivité, panneaux 6 à 8, 2025",
+   "url": "https://expo-radioactivite.asnr.fr/app/uploads/2026/02/expo-v2025-6-8.pdf",
+   "citation": "on utilisait le radium dans les peintures luminescentes de montres, de réveils et d’instruments d’avion",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical (passé)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des sels de radium enfermés dans des tubes ou des aiguilles en platine ont servi à soigner, notamment certains cancers.",
+   "source": "IRSN, fiche n° 1, Le radium et ses utilisations, 23 août 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-locales/sites-radiocontamines/Documents/1-radium-et-utilisations.pdf",
+   "citation": "ces sels de radium étaient principalement conditionnés dans des tubes ou aiguilles en platine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Cosmétique et boissons (passé)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les années 1920 et 1930, des carafes à capsules de radium promettaient une eau « revigorante ».",
+   "source": "ASNR, exposition Radioactivité, panneaux 6 à 8, 2025",
+   "url": "https://expo-radioactivite.asnr.fr/app/uploads/2026/02/expo-v2025-6-8.pdf",
+   "citation": "des carafes dans lesquelles on insérait des capsules de sels de radium étaient censées délivrer « une eau revigorante »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie et recherche",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi à radiographier des métaux et, mêlé à d'autres métaux, à produire des neutrons pour la recherche.",
+   "source": "ATSDR (États-Unis), fiche ToxFAQs sur le radium",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=790&toxid=154",
+   "citation": "in radiography of metals, and combined with other metals as a neutron source for research",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Aujourd'hui",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2014, l'INRS indique qu'il n'est plus utilisé en France, sauf éventuellement en recherche. Restent des objets anciens et des sites pollués à gérer.",
+   "source": "INRS, fiche ED 4318, Radium-226, mars 2014",
+   "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4318.pdf",
+   "citation": "Le radium n’étant plus utilisé aujourd’hui en France",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1898-12-26",
+   "date_fin": "",
+   "texte": "Pierre et Marie Curie et Gustave Bémont annoncent la découverte du radium à l'Académie des sciences.",
+   "source": "Académie des sciences, R. Guillaumont, La découverte de la matière radioactive par Marie Curie, juin 2012",
+   "url": "https://www.academie-sciences.fr/pdf/hse/tsf_Guillaumont1.pdf",
+   "citation": "Pierre et Marie Curie et Gustave Bémont publient deux notes aux Comptes Rendus de l'Académie des sciences",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1937",
+   "date_fin": "",
+   "texte": "Le radium est classé parmi les substances vénéneuses, ce qui met fin à des produits de beauté qui en contenaient.",
+   "source": "ASNR, exposition Radioactivité, panneaux 6 à 8, 2025",
+   "url": "https://expo-radioactivite.asnr.fr/app/uploads/2026/02/expo-v2025-6-8.pdf",
+   "citation": "En 1937, le radium et le thorium sont classés comme substances vénéneuses",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2000-12-07",
+   "date_fin": "",
+   "texte": "Aux États-Unis, la règle publiée en décembre 2000 garde une limite de 5 pCi/L, soit environ 0,19 Bq/L. Elle porte sur la somme du radium 226 et du radium 228, pas sur le radium 226 seul.",
+   "source": "EPA (États-Unis), Radionuclides Rule",
+   "url": "https://www.epa.gov/dwreginfo/radionuclides-rule",
+   "citation": "Combined radium 226/228 of 5 pCi/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-22",
+   "date_fin": "",
+   "texte": "La directive 2013/51/Euratom retient 0,1 mSv par an pour la dose indicative. Elle donne au radium 226 une « concentration dérivée » de 0,5 Bq/L : un repère de calcul, pas une limite.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "Ra-226 0,5 Bq/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-22",
+   "date_fin": "",
+   "texte": "Ces concentrations dérivées correspondent à une dose de 0,1 mSv pour une personne qui boirait 730 litres d'eau dans l'année.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "calculated for a dose of 0,1 mSv, an annual intake of 730 litre",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-22",
+   "date_fin": "",
+   "texte": "Les laboratoires doivent pouvoir détecter le radium 226 à partir de 0,04 Bq/L.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "Ra-226 0,04 Bq/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2015-12-19",
+   "date_fin": "",
+   "texte": "La France reprend la même concentration dérivée, 0,5 Bq/L. On divise chaque mesure par sa concentration dérivée, puis on additionne les résultats de tous les éléments trouvés.",
+   "source": "Arrêté du 12 mai 2004 modifié, contrôle radiologique des eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-120504-fixant-modalites-controle-qualite-radiologique-eaux-destinees-a",
+   "citation": "Radium (Ra) 226 0,5 Bq/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2015-12-19",
+   "date_fin": "",
+   "texte": "Le radium 226 est recherché quand la radioactivité alpha globale de l'eau dépasse 0,1 Bq/L, ou la radioactivité bêta globale résiduelle 1 Bq/L. Ce sont des seuils d'alerte, pas des limites.",
+   "source": "Arrêté du 12 mai 2004 modifié, contrôle radiologique des eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-120504-fixant-modalites-controle-qualite-radiologique-eaux-destinees-a",
+   "citation": "il est procédé à l'identification et à la quantification des radionucléides naturels puis artificiels mentionnés à l'article 5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "L'OMS donne un niveau indicatif de 1 Bq/L pour le radium 226. Le dépasser appelle un examen plus poussé.",
+   "source": "OMS, Management of Radioactivity in Drinking-water, 2018",
+   "url": "https://www.pseau.org/outils/ouvrages/oms_management_of_radioactivity_in_drinking_water_2018.pdf",
+   "citation": "226Ra, 228Th, 230Th, 232Th, 234U*, 239Pu, 241Am 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-12-31",
+   "date_fin": "",
+   "texte": "L'arrêté qui fixe les valeurs de l'eau potable, dans sa version modifiée fin 2022, cite la dose indicative et ne donne aucune valeur pour le radium 226 seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Le calcul de la DI est effectué selon les modalités définies à l'article R. 1321-20",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "Ra, et ²²⁶Ra pour le radium 226",
+   "source": "Los Alamos National Laboratory, tableau périodique, Radium",
+   "url": "https://www.lanl.gov/science-engineering/periodic-table/element/radium",
+   "citation": "Radium 88 226 Ra",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "88",
+   "source": "Los Alamos National Laboratory, tableau périodique, Radium",
+   "url": "https://www.lanl.gov/science-engineering/periodic-table/element/radium",
+   "citation": "Atomic Number 88",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "13982-63-3",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "013982-63-3 Radium-226 and its decay products",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Période",
+   "date": "",
+   "date_fin": "",
+   "texte": "1 600 ans : au bout de ce temps, la moitié du radium 226 s'est transformée en d'autres éléments.",
+   "source": "INRS, fiche ED 4318, Radium-226, mars 2014",
+   "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4318.pdf",
+   "citation": "La période radioactive du radium-226 (1 600 ans)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Unité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le becquerel (Bq). Un becquerel correspond à une désintégration par seconde. Dans l'eau, on compte en becquerels par litre.",
+   "source": "IRSN, Radon dans l'eau : caractéristiques physiques, mai 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-caracteristiques.pdf",
+   "citation": "1 Bq représente 1 désintégration nucléaire spontanée par seconde.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Famille chimique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un métal alcalino-terreux, comme le calcium et le magnésium.",
+   "source": "IRSN, fiche n° 1, Le radium et ses utilisations, 23 août 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-locales/sites-radiocontamines/Documents/1-radium-et-utilisations.pdf",
+   "citation": "exemple le calcium et le magnésium) dont tous les isotopes (25 au total) sont radioactifs",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il bouge peu dans les sols, car il se fixe sur les argiles et la matière organique.",
+   "source": "IRSN, fiche n° 1, Le radium et ses utilisations, 23 août 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-locales/sites-radiocontamines/Documents/1-radium-et-utilisations.pdf",
+   "citation": "le radium 226 est peu mobile dans les sols car fixé sur les minéraux argileux et la matière organique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les eaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les eaux de surface en portent de 0,001 à 0,01 Bq/L. Certaines eaux minérales, et les eaux qui s'infiltrent dans les mines d'uranium, peuvent atteindre 1 à 2 Bq/L.",
+   "source": "IRSN, fiche n° 1, Le radium et ses utilisations, 23 août 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-locales/sites-radiocontamines/Documents/1-radium-et-utilisations.pdf",
+   "citation": "comprise entre 0,001 et 0,01 Bq/L dans les eaux de surface et pouvant atteindre 1 à 2 Bq/L dans certaines eaux minérales",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2008 et 2009, le radium 226 et l'uranium expliquaient l'essentiel de la radioactivité alpha quand elle dépassait 0,1 Bq/L, selon les analyses de l'IRSN.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique de l'eau du robinet en France 2008-2009, février 2011",
+   "url": "https://reseau-eau.educagri.fr/files/fichierRessource1_radioactivite_eau_0809_bilan.pdf",
+   "citation": "le radium 226 et les isotopes de l’uranium (234 et 238) sont les principaux contributeurs à une activité alpha globale supérieure à 0,1 Bq/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux minérales en bouteille",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le bilan de 2012, 20 eaux minérales sur 67 dépassaient 0,1 Bq/L de radioactivité alpha et ont été analysées en détail. Toutes contenaient du radium 226, 0,45 Bq/L au plus.",
+   "source": "ASN, DGS et IRSN, Bilan de la qualité radiologique des eaux conditionnées, 2012",
+   "url": "https://www.irsn.fr/FR/expertise/rapports_expertise/Documents/environnement/ASN_DGS_IRSN_Bilan-qualite-radiologique-eaux-conditionnees-2012.pdf",
+   "citation": "L’ensemble de ces 20 eaux minérales naturelles présentent des activités en radium 226 significatives. L’activité maximale mesurée est de 0,45 Bq/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Résidus de traitement",
+   "date": "",
+   "date_fin": "",
+   "texte": "Quand on retire le fer et le manganèse d'une eau, du radium part avec eux dans les boues. L'IRSN l'a mesuré dans une usine d'eau minérale.",
+   "source": "IRSN, Exposition à la radioactivité naturelle du fait des activités humaines, 23 septembre 2004",
+   "url": "https://sfrp.asso.fr/wp-content/uploads/2021/11/12_-_DOREMUS-PIERRE.pdf",
+   "citation": "Boues de U 0,2 g Déferrisation Ra6 192 kBq",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Résidus miniers",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les résidus du traitement du minerai d'uranium gardent le radium 226 : en général quelques dizaines de milliers de becquerels par kilo.",
+   "source": "IRSN, fiche n° 1, L'extraction de l'uranium en France, février 2017",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-locales/sites-miniers-uranium/Documents/irsn_mines-uranium_extraction-uranium_2017.pdf",
+   "citation": "L’activité en radium 226 est classiquement de l’ordre de quelques dizaines de milliers de Bq/kg",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "La valeur européenne porte sur la dose totale reçue en un an, tous éléments comptés ensemble. En dessous de 0,1 mSv, aucune recherche supplémentaire n'est demandée.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "the ID is less than the parametric value of 0,1 mSv and no further investigation shall be required",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une fois avalé, la plus grande partie est éliminée dans les selles. Le reste se fixe surtout dans les os, d'où il part très lentement.",
+   "source": "INRS, fiche ED 4318, Radium-226, mars 2014",
+   "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4318.pdf",
+   "citation": "la majeure partie est éliminée dans les … une partie est retenue principalement dans le squelette … La quantité retenue par l’os … diminue très lentement avec le temps",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les ouvrières qui peignaient les cadrans lumineux affinaient leur pinceau entre leurs lèvres. Elles ont eu des cancers et des nécroses de la mâchoire.",
+   "source": "ASNR, exposition Radioactivité, panneaux 6 à 8, 2025",
+   "url": "https://expo-radioactivite.asnr.fr/app/uploads/2026/02/expo-v2025-6-8.pdf",
+   "citation": "ont développé des cancers et des nécroses de la mâchoire",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les effets observés, surtout des cancers des os, concernent des quantités très fortes : plusieurs millions de becquerels entrés dans le corps.",
+   "source": "IRSN, fiche n° 5, Effets sanitaires liés à une exposition aux rayonnements ionisants, sites pollués au radium",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-locales/sites-radiocontamines/Documents/5-Effets-sanitaires.pdf",
+   "citation": "observé est le développement de cancers de l'os de type sarcome",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'agence sanitaire américaine ATSDR ne voit pas de preuve claire d'un effet nocif aux niveaux habituels de l'environnement.",
+   "source": "ATSDR (États-Unis), déclaration de santé publique sur le radium",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=789&toxid=154",
+   "citation": "There is no clear evidence that long-term exposure to radium at the levels that are normally present in the environment",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le radium 226 et les éléments qu'il produit sont classés cancérogènes certains pour l'homme (groupe 1).",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "Radium-226 and its decay products 1 78, 100D 2012",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "La liste de décembre 2026 les range parmi les causes établies de cancer des os et de cancer du nez et des sinus.",
+   "source": "CIRC, classifications par localisation de cancer, volumes 1 à 143, version du 14 décembre 2026",
+   "url": "https://mondo.iarc.who.int/dash/assets/Classifications_by_cancer_site.pdf",
+   "citation": "Radium−226 and its decay products",
+   "fiabilite": "verifie"
+  }
+ ]
+}

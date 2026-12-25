@@ -1,0 +1,455 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Trichloroéthylène"
+ ],
+ "nom": "Trichloroéthylène",
+ "autres_noms": [
+  "Trichloréthylène",
+  "Trichloroéthène",
+  "TCE"
+ ],
+ "le": "le trichloroéthylène",
+ "du": "du trichloroéthylène",
+ "question_droit": "Le trichloroéthylène est-il interdit ?",
+ "titre": "Trichloroéthylène dans l'eau : limite, origine, carte",
+ "accroche": "Solvant, dégraissage, limite",
+ "note_plus": "Cette limite de 10 µg/L vaut pour le trichloroéthylène et le tétrachloroéthylène additionnés, pas pour chacun séparément.",
+ "voisines": [
+  [
+   "tetrachloroethylene-1-1-2-2",
+   "Tétrachloroéthylène"
+  ],
+  [
+   "chlorure-de-vinyl-monomere",
+   "Chlorure de vinyle monomère (CVM)"
+  ],
+  [
+   "tetrachlorure-de-carbone",
+   "Tétrachlorure de carbone"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le trichloroéthylène, parfois abrégé TCE, est un solvant : un liquide incolore, à l'odeur douce, qui dissout très bien les graisses.",
+   "source": "INRS, fiche toxicologique n° 22, Trichloroéthylène, édition juin 2026",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_22-1.pdf",
+   "citation": "le trichloroéthylène est un liquide incolore, d'odeur douce rappelant celle du chloroforme",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon l'INERIS, sa présence dans l'environnement vient uniquement d'activités humaines.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Trichloroéthylène, version 4.2, septembre 2017",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/79-01-6%20--%20Trichloro%C3%A9thyl%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "Le trichloroéthylène dans l’environnement est uniquement d’origine anthropique.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Encadré dans l'eau : la limite de qualité porte sur la somme du trichloroéthylène et du tétrachloroéthylène, 10 µg/L pour les deux ensemble. Aucun des deux n'a de limite à lui seul dans ce texte.",
+   "source": "Arrêté du 30 décembre 2022, JO du 31 décembre 2022 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/40771",
+   "citation": "Tétrachloroéthylène et trichloroéthylène 10 µg/ L Somme des concentrations des paramètres spécifiés.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2016-04-21",
+   "date_fin": "",
+   "texte": "Dans l'Union européenne, il est en règle générale interdit de le vendre ou de l'utiliser sans autorisation. La règle s'applique depuis le 21 avril 2016 et figure toujours dans le texte à jour en juin 2026.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), article 58 et annexe XIV, entrée 15, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "Trichloroéthylène N o CE: 201-167-4 […] 21 octobre 2014 ►M43 ( *1 ) ◄ 21 avril 2016 […] interdites, sauf si une autorisation est octroyée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Métaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à dégraisser des pièces métalliques. L'INERIS y voit sa principale utilisation, avec 95 % de la production en Europe de l'Ouest.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Trichloroéthylène, version 4.2, septembre 2017",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/79-01-6%20--%20Trichloro%C3%A9thyl%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "La principale utilisation du trichloroéthylène est le dégraissage des pièces métalliques qui représente en Europe de l’ouest 95 % de la production.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est un intermédiaire : l'industrie le transforme en d'autres produits, comme des hydrocarbures et des polymères fluorés. Le CIRC y voyait en 2014 son principal emploi.",
+   "source": "CIRC, monographie vol. 106, Trichloroethylene, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-001_new.pdf",
+   "citation": "Currently the main use of trichloroethylene is as a feedstock material to produce other chemicals, such as fluorinated hydrocarbons and fluorinated polymers",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Textile",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'industrie textile, il sert surtout à nettoyer le coton, la laine et d'autres tissus.",
+   "source": "CIRC, monographie vol. 106, Trichloroethylene, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-001_new.pdf",
+   "citation": "The main use of trichloroethylene in the textile industry is to clean cotton, wool and other fabrics.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Nettoyage à sec",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il entre dans les pressings dans les années 1930. Le tétrachloroéthylène l'y remplace dans les années 1950.",
+   "source": "CIRC, monographie vol. 106, Trichloroethylene, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-001_new.pdf",
+   "citation": "In the 1930s, it was introduced in the dry-cleaning industry, but was replaced by […] in the 1950s.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médecine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au XXe siècle, il a servi d'anesthésique, chez le dentiste, en chirurgie et en médecine vétérinaire.",
+   "source": "CIRC, monographie vol. 106, Trichloroethylene, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-001_new.pdf",
+   "citation": "During the 20th century, trichloroethylene was used as an anaesthetic for dental and surgical procedures and in veterinary medicine",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi à extraire des huiles, à traiter les épices et le houblon, et à décaféiner le café. Selon le CIRC, les États-Unis ont interdit ces emplois à cause de sa toxicité.",
+   "source": "CIRC, monographie vol. 106, Trichloroethylene, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-001_new.pdf",
+   "citation": "for spices, hops, and the decaffeination of coffee […] banned these uses of trichloroethylene because of its toxicity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Produits courants",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des produits du commerce en ont contenu : correcteurs pour machine à écrire, produits pour l'automobile, vernis à bois, colles, nettoyants.",
+   "source": "CIRC, monographie vol. 106, Trichloroethylene, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-001_new.pdf",
+   "citation": "Some consumer products that have contained trichloroethylene include automotive products, wood finishes, typewriter correction fluids, cleaners and polishes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "Eau potable : la directive 98/83/CE fixe 10 µg/L pour la somme du trichloroéthylène et du tétrachloroéthylène.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, partie B (legislation.gov.uk)",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Tetrachloroethene and Trichloroethene 10 μg/l Sum of concentrations of specified parameters",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret n° 2001-1220 reprend cette limite : 10 µg/L pour les deux substances additionnées.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, annexe I-1 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "Tétrachloroéthylène et trichloroéthylène 10 µg/l Somme des concentrations des paramètres spécifiés",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 garde 10 µg/L pour la somme des deux substances.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Tétrachloroéthylène et trichloroéthylène 10 μg/l La somme des concentrations de ces deux paramètres",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-11-30",
+   "date_fin": "",
+   "texte": "Il figure sur la liste des substances interdites dans les cosmétiques.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe II, entrée 645, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "645 Trichloroéthylène 79-01-6 201-167-4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-04-17",
+   "date_fin": "",
+   "texte": "Il entre dans la liste REACH des substances soumises à autorisation, parce qu'il est classé cancérogène. Le texte fixe le 21 avril 2016 comme date d'expiration : ensuite, il faut une autorisation.",
+   "source": "Règlement (UE) n° 348/2013 du 17 avril 2013, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32013R0348",
+   "citation": "Trichloroéthylène N o CE: 201-167-4 N o CAS: 79-01-6 Cancérogène (de catégorie 1B) 21 octobre 2014 21 avril 2016",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1984",
+   "date_fin": "",
+   "texte": "L'OMS propose une première valeur guide de 0,03 mg/L (30 µg/L). Elle passe à 0,07 mg/L en 1993, puis à 0,02 mg/L en 2006, chaque fois à titre provisoire.",
+   "source": "OMS, History of guideline development, Trichloroethene, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trichloroethene-history-2022.pdf",
+   "citation": "a tentative guideline value of 0.03 mg/L was recommended",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022-03",
+   "date_fin": "",
+   "texte": "L'OMS abaisse sa valeur guide à 0,008 mg/L (8 µg/L), pour le trichloroéthylène seul. Elle juge que l'étude retenue auparavant avait des limites de méthode importantes.",
+   "source": "OMS, History of guideline development, Trichloroethene, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trichloroethene-history-2022.pdf",
+   "citation": "resulting in the amendment of the health-based guideline value to 0.008 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : la limite dans l'eau potable est de 0,005 mg/L (5 µg/L) pour le trichloroéthylène seul. L'objectif visé est zéro.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Trichloroethylene zero 0.005",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2024-12-17",
+   "date_fin": "",
+   "texte": "États-Unis : une règle de l'EPA interdit sa fabrication, son importation, sa transformation et sa vente pour tous les usages, avec des délais plus longs pour certains usages industriels.",
+   "source": "EPA, règle finale sur le trichloroéthylène, Federal Register du 17 décembre 2024",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-17/html/2024-29274.htm",
+   "citation": "Prohibit the manufacture (including import), processing, and distribution in commerce of TCE for all uses",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-05",
+   "date_fin": "",
+   "texte": "États-Unis : l'EPA suspend les conditions imposées aux usages exemptés par la règle de 2024, jusqu'à la fin des recours devant la justice.",
+   "source": "EPA, page « Risk Management for Trichloroethylene (TCE) », lue le 25 décembre 2026",
+   "url": "https://www.epa.gov/assessing-and-managing-chemicals-under-tsca/risk-management-trichloroethylene-tce",
+   "citation": "In May 2026, EPA postponed the effective date of the conditions imposed on the uses with TSCA section 6(g) exemptions in the 2024 rule until the conclusion of judicial review",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-12-23",
+   "date_fin": "",
+   "texte": "États-Unis : l'EPA repousse certaines échéances du 18 décembre 2026 au 31 décembre 2027, notamment pour son emploi comme intermédiaire chimique. L'agence a aussi annoncé vouloir réexaminer la règle de 2024.",
+   "source": "EPA, règle finale reportant des échéances, Federal Register du 23 décembre 2026 (91 FR 85221)",
+   "url": "https://www.federalregister.gov/d/2026-26112",
+   "citation": "from December 18, 2026 to December 31, 2027 […] EPA has since announced its intention to reconsider the 2024 TCE Final Rule",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₂HCl₃",
+   "source": "INRS, fiche toxicologique n° 22, Trichloroéthylène, édition juin 2026",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_22-1.pdf",
+   "citation": "Formule C 2HCl 3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "131,38 g/mol",
+   "source": "INRS, fiche toxicologique n° 22, Trichloroéthylène, édition juin 2026",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_22-1.pdf",
+   "citation": "131,38 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "79-01-6",
+   "source": "INRS, fiche toxicologique n° 22, Trichloroéthylène, édition juin 2026",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_22-1.pdf",
+   "citation": "N° CAS 79-01-6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très peu soluble dans l'eau : 0,1 g dans 100 mL d'eau à 20 °C.",
+   "source": "INRS, fiche toxicologique n° 22, Trichloroéthylène, édition juin 2026",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_22-1.pdf",
+   "citation": "pratiquement insoluble dans l'eau (0,1 g/100 mL d'eau à 20 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Densité",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,46 à 20 °C : le liquide est plus lourd que l'eau.",
+   "source": "INRS, fiche toxicologique n° 22, Trichloroéthylène, édition juin 2026",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_22-1.pdf",
+   "citation": "Densité 1,46 à 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se déplace facilement dans les sols. C'est ce qui explique sa présence dans des eaux souterraines.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Trichloroéthylène, version 4.2, septembre 2017",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/79-01-6%20--%20Trichloro%C3%A9thyl%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "La grande mobilité dans les sols se traduit par la présence de trichloroéthylène dans les eaux souterraines.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Évaporation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'échappe vite des eaux de surface : la moitié s'évapore en 3 à 18 heures dans une eau profonde de 1 mètre.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Trichloroéthylène, version 4.2, septembre 2017",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/79-01-6%20--%20Trichloro%C3%A9thyl%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "demi-vie s’échelonnant de 3 heures à 18 heures pour des eaux ayant une profondeur de 1 m",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "À l'abri de la lumière, il se dégrade plus lentement. L'OMS cite, pour les eaux souterraines, un exemple où la moitié disparaît en 2 ans et demi.",
+   "source": "OMS (IPCS), Environmental Health Criteria 50, Trichloroethylene, 1985 (inchem.org)",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc50.htm",
+   "citation": "the rate of degradation is slower, and trichloroethylene contamination may be relatively prolonged (e.g., half-life of 2 1/2 years)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sans oxygène, il peut se transformer en dichloroéthylènes, puis en chlorure de vinyle, une autre substance suivie dans l'eau potable.",
+   "source": "OMS (IPCS), Environmental Health Criteria 215, Vinyl chloride, 1999 (inchem.org)",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc215.htm",
+   "citation": "from the reductive halogenation of the more highly chlorinated chloroethenes: tetrachloroethylene (PCE), trichloroethene (TCE), and the dichloroethene isomers",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Source naturelle signalée",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le CIRC rapporte sa présence dans des algues de mers tempérées à tropicales, alors que l'INERIS lui donne une origine uniquement humaine.",
+   "source": "CIRC, monographie vol. 106, Trichloroethylene, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-001_new.pdf",
+   "citation": "Trichloroethylene has been reported in temperate, subtropical and tropical algae, and in one red microalga",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "L'Union européenne le classe cancérogène de catégorie 1B (« peut provoquer le cancer ») et suspecté d'induire des anomalies génétiques. Ce classement vise le produit pur, pas l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "602-027-00-9 trichloroethylene; 201-167-4 79-01-6 Carc. 1B H350 GHS08 H350 trichloroethene Muta. 2 H341",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2025-09-01",
+   "date_fin": "",
+   "texte": "La version du règlement à jour en septembre 2025 garde ce classement européen.",
+   "source": "Règlement (CE) n° 1272/2008, annexe VI, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20250901",
+   "citation": "602-027-00-9 trichloroéthylène; trichloroéthène 201-167-4 79-01-6 Carc. 1B Muta. 2",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2014",
+   "date_fin": "",
+   "texte": "Le CIRC le classe « cancérogène pour l'homme » (groupe 1), pour le cancer du rein. Un lien a aussi été observé avec le lymphome non hodgkinien et le cancer du foie, sans que le CIRC conclue à une cause.",
+   "source": "CIRC, monographie vol. 106, Trichloroethylene, 2014",
+   "url": "https://publications.iarc.who.int/download/mono106-001_new.pdf",
+   "citation": "Trichloroethylene causes cancer of the kidney. A positive association has been observed between exposure to trichloroethylene and non-Hodgkin lymphoma and liver cancer.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-03",
+   "date_fin": "",
+   "texte": "L'OMS fonde sa valeur guide sur trois études chez le rat et la souris : malformations du cœur, thymus plus léger et effets sur le système immunitaire en développement. Elle juge que cette valeur protège aussi du cancer.",
+   "source": "OMS, History of guideline development, Trichloroethene, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/trichloroethene-history-2022.pdf",
+   "citation": "this guideline value is considered protective of both cancer and non-cancer effects",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023",
+   "date_fin": "",
+   "texte": "Une étude a comparé des militaires américains de deux bases. À Camp Lejeune, l'eau était polluée par le trichloroéthylène et d'autres solvants : la maladie de Parkinson y était plus fréquente (0,33 % contre 0,21 %). Ce résultat suggère un lien, sans isoler l'effet du seul trichloroéthylène.",
+   "source": "Goldman et al., JAMA Neurology, vol. 80, 2023, résumé (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37184848/",
+   "citation": "The study's findings suggest that the risk of PD is higher in persons exposed to TCE and other VOCs in water 4 decades ago.",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon l'INRS, des études suggèrent aussi un lien entre l'exposition au travail et la maladie de Parkinson.",
+   "source": "INRS, fiche toxicologique n° 22, Trichloroéthylène, édition juin 2026",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_22-1.pdf",
+   "citation": "Des études suggèrent un lien entre l’exposition professionnelle au trichloroéthylène et la survenue de la maladie de Parkinson",
+   "fiabilite": "verifie"
+  }
+ ]
+}

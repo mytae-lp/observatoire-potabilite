@@ -1,0 +1,421 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Phosphate de tributyle"
+ ],
+ "nom": "Phosphate de tributyle",
+ "autres_noms": [
+  "TBP",
+  "Phosphate de tri-n-butyle",
+  "Tributylphosphate"
+ ],
+ "le": "le phosphate de tributyle",
+ "du": "du phosphate de tributyle",
+ "question_droit": "Le phosphate de tributyle est-il interdit en France ?",
+ "titre": "Phosphate de tributyle dans l'eau du robinet",
+ "accroche": "Avions, nucléaire, plastiques",
+ "note_seuil": "Aucun texte lu pour cette page ne fixe au phosphate de tributyle une limite à son nom dans l'eau du robinet. Les textes français ne s'accordent pas : l'un le range parmi les pesticides, l'autre ne coche pas cette case.",
+ "voisines": [
+  [
+   "bisphenol-a",
+   "Bisphénol A"
+  ],
+  [
+   "biphenyle",
+   "Biphényle"
+  ],
+  [
+   "uranium-en-g-l",
+   "Uranium"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le phosphate de tributyle est un liquide visqueux, presque sans couleur ni odeur. Il appartient à la famille des composés organophosphorés.",
+   "source": "INERIS, données technico-économiques sur le phosphate de tributyle, version de décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20TRIBUTYPHOSPHATE%20--%20FTE.pdf",
+   "citation": "composé organophosphoré (estherphosphorique) toxique […] liquide visqueux, pratiquement incolore et inodore",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est fabriqué par l'homme et n'existe pas à l'état naturel dans l'environnement.",
+   "source": "INERIS, données technico-économiques sur le phosphate de tributyle, version de décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20TRIBUTYPHOSPHATE%20--%20FTE.pdf",
+   "citation": "Le TBP est une substance anthropogénique et n’existe pas à l’état naturel dans",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'Union européenne, il est interdit dans les cosmétiques.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe II, entrée 1166, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "LISTE DES SUBSTANCES INTERDITES DANS LES PRODUITS COSMÉTIQUES […] 1166 Phosphate de tributyle 126-73-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie l'emploie. En 2016, l'INERIS citait surtout les fluides hydrauliques, notamment pour l'aviation, les lubrifiants et l'extraction de métaux.",
+   "source": "INERIS, données technico-économiques sur le phosphate de tributyle, version de décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20TRIBUTYPHOSPHATE%20--%20FTE.pdf",
+   "citation": "dans des fluides hydrauliques (notamment pour l’aviation), dans des lubrifiants, et comme solvant d’extraction et de purification de terres rares",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Aviation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il entre dans les fluides hydrauliques des avions, où il sert à freiner les flammes.",
+   "source": "INERIS, données technico-économiques sur le phosphate de tributyle, version de décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20TRIBUTYPHOSPHATE%20--%20FTE.pdf",
+   "citation": "utilisé au niveau global comme retardateur de flamme dans des fluides hydrauliques utilisés dans l’industrie aéronautique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Nucléaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, il sert à séparer l'uranium et le plutonium des combustibles nucléaires usés. Ce procédé s'appelle PUREX.",
+   "source": "INERIS, données technico-économiques sur le phosphate de tributyle, version de décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20TRIBUTYPHOSPHATE%20--%20FTE.pdf",
+   "citation": "en France les combustibles nucléaires usés sont traités par le procédé PUREX […] propriétés extractives du TBP […] l’uranium et le plutonium contenus",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Métaux",
+   "date": "",
+   "date_fin": "",
+   "texte": "C'est un solvant qui aide à extraire et à purifier des métaux : terres rares, uranium, nickel.",
+   "source": "INRS, fiche toxicologique n° 231, Phosphate de tributyle, édition 2008",
+   "url": "https://inrs.fr/dam/jcr:3245e962-c4c5-4af4-aa8f-975828526578/FicheTox_231.pdf",
+   "citation": "Solvant d’extraction et de purification des terres rares, de l’uranium, du plutonium et de certains minerais (nickel)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Plastiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il assouplit des plastiques et des résines, et les rend moins inflammables.",
+   "source": "INRS, fiche toxicologique n° 231, Phosphate de tributyle, édition 2008",
+   "url": "https://inrs.fr/dam/jcr:3245e962-c4c5-4af4-aa8f-975828526578/FicheTox_231.pdf",
+   "citation": "Plastifiant et retardateur de flamme pour résines vinyliques et résines cellulosiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Antimousse",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il empêche la mousse de se former, par exemple dans des détergents, des papeteries ou du béton.",
+   "source": "INERIS, données technico-économiques sur le phosphate de tributyle, version de décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20TRIBUTYPHOSPHATE%20--%20FTE.pdf",
+   "citation": "Pour sa fonction d’agent anti-mousse, le TBP est utilisé dans […] des détergents […] des installations de fabrication du papier […] du béton",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi de solvant pour préparer des herbicides et des fongicides, selon une étude canadienne de 2009 citée par l'INERIS. Il est aussi entré dans des produits qui font tomber les feuilles du coton.",
+   "source": "INERIS, données technico-économiques sur le phosphate de tributyle, version de décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20TRIBUTYPHOSPHATE%20--%20FTE.pdf",
+   "citation": "comme solvant dans la préparation d’herbicides et de fongicides agricoles […] Dans le passé du moins il servait de composant de défoliants pour coton",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-04-22",
+   "date_fin": "",
+   "texte": "Dans un tableau officiel de 2013 sur l'eau potable, il est rangé parmi les pesticides. Aucune valeur sanitaire ne lui est donnée, faute de données de toxicité retenues.",
+   "source": "Direction générale de la santé, tableau des valeurs de l'Anses au 22 avril 2013, joint au bilan 2011-2012 de l'ARS de Basse-Normandie",
+   "url": "https://www.normandie.ars.sante.fr/media/4416/download?inline",
+   "citation": "Valeurs sanitaires maximales pour des pesticides1 établies par l’Anses à la date du 22 avril 2013 […] Phosphate de tributyle PHTB 126-73-8 Absence de VTR",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-04-26",
+   "date_fin": "",
+   "texte": "Un autre texte officiel, sur la surveillance des rivières et des lacs, le fait rechercher sans cocher pour lui la case « pesticide ».",
+   "source": "Arrêté du 25 janvier 2010 modifié par l'arrêté du 26 avril 2022, programme de surveillance de l'état des eaux, tableau 10 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27585",
+   "citation": "Usage Pesticide ou métabolite de pesticide […] 1847 Phosphate de tributyle 126-73-8 X X X",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2018-07-27",
+   "date_fin": "",
+   "texte": "Pour juger l'état écologique des cours d'eau, la norme est de 82 µg/L en moyenne annuelle, dans certains bassins. Elle ne concerne pas l'eau du robinet.",
+   "source": "Arrêté du 27 juillet 2018 sur l'état écologique des eaux de surface, tableau 44 (JO du 30 août 2018)",
+   "url": "https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/am_27_07_18_methodes.pdf",
+   "citation": "1847 Phosphate de tributyle X X X 82",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2013-03-27",
+   "date_fin": "",
+   "texte": "L'INERIS propose une valeur guide plus basse pour les eaux douces : 37 µg/L en moyenne annuelle. Elle protège les personnes qui mangent du poisson.",
+   "source": "INERIS, valeur guide environnementale du phosphate de tributyle, 27 mars 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20Phosphate%20de%20tributyle%20--%20NQE.pdf",
+   "citation": "la valeur pour la protection de la santé humaine via la consommation des produits de la pêche est la plus faible […] 37 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2017-08-24",
+   "date_fin": "",
+   "texte": "Les rejets d'eaux usées de certaines usines sont limités à 82 µg/L, dès que l'usine rejette plus de 2 grammes par jour.",
+   "source": "Arrêté du 24 août 2017 modifiant l'arrêté du 2 février 1998, annexe I, JO du 6 octobre 2017 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-240817-modifiant-serie-darretes-ministeriels-dispositions-relatives-rejets",
+   "citation": "Tributylphosphate (Phosphate de tributyle) 126-73-8 1847 82µg/l si le rejet dépasse 2g/j",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une évaluation menée dans le cadre du règlement européen REACH a conclu qu'aucune mesure nouvelle n'était nécessaire, rapporte l'INERIS en 2016.",
+   "source": "INERIS, données technico-économiques sur le phosphate de tributyle, version de décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20TRIBUTYPHOSPHATE%20--%20FTE.pdf",
+   "citation": "L’évaluation a conclu qu’aucune action réglementaire ou mesure de gestion de risques n’étaient nécessaires",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2025-02",
+   "date_fin": "",
+   "texte": "L'État américain du Minnesota retient un repère de santé de 4 µg/L pour l'eau de boisson. Ce n'est pas une limite légale, et il ne s'applique pas en France.",
+   "source": "Département de la santé du Minnesota (États-Unis), fiche d'information sur le phosphate de tributyle, février 2025",
+   "url": "https://www.health.mn.gov/communities/environment/risk/docs/guidance/gw/tbpinfo.pdf",
+   "citation": "MDH developed a guidance value of 4 μg/L (or ppb) for TBP in drinking water. MDH does not use health-based guidance values to regulate water quality",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2013, l'INERIS relevait deux repères étrangers très éloignés : 10 µg/L en Allemagne pour les eaux captées pour la boisson, 315 µg/L aux Pays-Bas pour l'eau potable.",
+   "source": "INERIS, valeur guide environnementale du phosphate de tributyle, 27 mars 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20Phosphate%20de%20tributyle%20--%20NQE.pdf",
+   "citation": "norme de qualité pour les eaux prélevées destinées à la consommation humaine = 10 µg/L […] norme de qualité eau potable (MPCdw, hh) = 315 µg/L",
+   "fiabilite": "a_verifier"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₂H₂₇O₄P",
+   "source": "INERIS, valeur guide environnementale du phosphate de tributyle, 27 mars 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20Phosphate%20de%20tributyle%20--%20NQE.pdf",
+   "citation": "C12H27O4P",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "266,3 g/mol",
+   "source": "INERIS, valeur guide environnementale du phosphate de tributyle, 27 mars 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20Phosphate%20de%20tributyle%20--%20NQE.pdf",
+   "citation": "Poids moléculaire [g/mol] 266.32",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "0,4 g/L à 20 °C : il se dissout peu.",
+   "source": "INRS, fiche toxicologique n° 231, Phosphate de tributyle, édition 2008",
+   "url": "https://inrs.fr/dam/jcr:3245e962-c4c5-4af4-aa8f-975828526578/FicheTox_231.pdf",
+   "citation": "Il est peu soluble dans l’eau (0,4 g/L à 20 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Coefficient de partage octanol-eau (log P)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Entre 3,99 et 4,01. Ce nombre dit si une substance préfère les graisses à l'eau : ici, nettement les graisses.",
+   "source": "Organisation mondiale de la santé (IPCS), Environmental Health Criteria 112, Tri-n-butyl phosphate, 1991",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc112.htm",
+   "citation": "(log Pow) is 3.99-4.01",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "126-73-8",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, texte consolidé au 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "phosphate de tributyle 204-800-2 126-73-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des microbes le dégradent. Dans de l'eau du Mississippi, il avait disparu en 7 jours. Dans une eau de rivière stérile, il ne s'est pas dégradé.",
+   "source": "Organisation mondiale de la santé (IPCS), Environmental Health Criteria 112, Tri-n-butyl phosphate, 1991",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc112.htm",
+   "citation": "degradation of TBP (1 mg/litre) started after 2 days and was complete within 7 days […] No degradation was observed in sterile river water",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les eaux souterraines, il est moyennement mobile. Il peut être emporté loin de son point de départ.",
+   "source": "Département de la santé du Minnesota (États-Unis), fiche d'information sur le phosphate de tributyle, février 2025",
+   "url": "https://www.health.mn.gov/communities/environment/risk/docs/guidance/gw/tbpinfo.pdf",
+   "citation": "In groundwater, TBP is moderately mobile, and may be transported away from its original location",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il ne s'accumule pas de façon notable dans les êtres vivants, selon l'INERIS.",
+   "source": "INERIS, valeur guide environnementale du phosphate de tributyle, 27 mars 2013",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20Phosphate%20de%20tributyle%20--%20NQE.pdf",
+   "citation": "La substance n’est pas considérée comme bioaccumulable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Rivières et lacs en France",
+   "date": "",
+   "date_fin": "",
+   "texte": "De 2014 à 2016, 33 des 1 947 mesures en ont trouvé assez pour le chiffrer. Ces 33 mesures donnent 0,23 µg/L en moyenne et 2,6 µg/L au plus.",
+   "source": "INERIS, données technico-économiques sur le phosphate de tributyle, version de décembre 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/126-73-8%20--%20TRIBUTYPHOSPHATE%20--%20FTE.pdf",
+   "citation": "1947 mesures du TBP dans les eaux de surfaces en France entre janvier 2014 et décembre 2016 […] 0,23 µg/l, avec un minimum de 0,005 µg/l et un maximum de 2,6 µg/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines en France",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une grande campagne publiée en 2013 ne l'a jamais trouvé en quantité mesurable. Le laboratoire pouvait le chiffrer à partir de 0,1 µg/L.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des substances présentes dans les eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "231 substances n’ont jamais été quantifiées lors de la campagne exceptionnelle […] Phosphate de tributyle 1847 126-73-8 0,1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eau potable au Canada",
+   "date": "1979",
+   "date_fin": "",
+   "texte": "En 1979, on en a trouvé dans 57 des 60 échantillons d'eau potable analysés au Canada : de 0,2 à 62 nanogrammes par litre, soit 0,062 µg/L au plus.",
+   "source": "Organisation mondiale de la santé (IPCS), Environmental Health Criteria 112, Tri-n-butyl phosphate, 1991",
+   "url": "https://inchem.org/documents/ehc/ehc/ehc112.htm",
+   "citation": "1979 Canada (Various locations) drinking-water 0.2-62.0 ng/litre 57/60",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "Classé « susceptible de provoquer le cancer » (catégorie 2), nocif si on l'avale et irritant pour la peau. Ce classement décrit un danger du produit, pas l'effet d'une dose dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, texte consolidé au 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "phosphate de tributyle 204-800-2 126-73-8 Carc. 2 Acute Tox. 4 * Skin Irrit. 2 H351 H302 H315",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "À fortes doses, il provoque des tumeurs de la vessie chez le rat et du foie chez la souris. Selon l'INRS, il n'agit sans doute pas en abîmant l'ADN.",
+   "source": "INRS, fiche toxicologique n° 231, Phosphate de tributyle, édition 2008",
+   "url": "https://inrs.fr/dam/jcr:3245e962-c4c5-4af4-aa8f-975828526578/FicheTox_231.pdf",
+   "citation": "induit des tumeurs vésicales chez le rat et hépatiques chez la souris. Le mécanisme de ces tumeurs survenant à fortes doses est vraisemblablement non génotoxique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2010-11-08",
+   "date_fin": "",
+   "texte": "L'agence américaine de l'environnement le juge « probablement cancérogène pour l'être humain » par voie orale, d'après des études sur l'animal.",
+   "source": "Agence américaine de l'environnement (EPA), valeurs toxicologiques provisoires du phosphate de tributyle, 8 novembre 2010",
+   "url": "https://cfpub.epa.gov/ncea/pprtv/documents/TributylPhosphate.pdf",
+   "citation": "phosphate is considered “Likely to be Carcinogenic to Humans,” by the oral route of exposure",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2010-11-08",
+   "date_fin": "",
+   "texte": "En 2010, l'agence américaine de l'environnement propose un repère de santé provisoire de 0,01 mg par kilo de poids corporel et par jour.",
+   "source": "Agence américaine de l'environnement (EPA), valeurs toxicologiques provisoires du phosphate de tributyle, 8 novembre 2010",
+   "url": "https://cfpub.epa.gov/ncea/pprtv/documents/TributylPhosphate.pdf",
+   "citation": "= 0.011 mg/kg-day or 1 × 10-2 mg/kg-day",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-03",
+   "date_fin": "",
+   "texte": "Le Minnesota retient un repère plus bas, 0,0059 mg par kilo et par jour. Il part d'un poids réduit chez les petits de rates exposées.",
+   "source": "Département de la santé du Minnesota (États-Unis), résumé toxicologique du phosphate de tributyle, mars 2025",
+   "url": "https://www.health.mn.gov/communities/environment/risk/docs/guidance/gw/tbp.pdf",
+   "citation": "0.593/100 = 0.0059 mg/kg-d […] Reduced pup body weight",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2025-02",
+   "date_fin": "",
+   "texte": "On ne dispose d'aucune donnée chez l'être humain sur ses effets quand on l'avale, selon le Minnesota.",
+   "source": "Département de la santé du Minnesota (États-Unis), fiche d'information sur le phosphate de tributyle, février 2025",
+   "url": "https://www.health.mn.gov/communities/environment/risk/docs/guidance/gw/tbpinfo.pdf",
+   "citation": "No human- based data are available on the effects of TBP following ingestion",
+   "fiabilite": "verifie"
+  }
+ ]
+}

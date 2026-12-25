@@ -1,0 +1,444 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Tétrachlorure de carbone"
+ ],
+ "nom": "Tétrachlorure de carbone",
+ "autres_noms": [
+  "Tétrachlorométhane",
+  "Perchlorométhane",
+  "CCl₄"
+ ],
+ "le": "le tétrachlorure de carbone",
+ "du": "du tétrachlorure de carbone",
+ "question_droit": "Le tétrachlorure de carbone est-il interdit ?",
+ "titre": "Tétrachlorure de carbone dans l'eau : origine, carte",
+ "accroche": "Solvant, ozone, foie",
+ "note_seuil": "Aucune limite de qualité ne vise le tétrachlorure de carbone dans l'eau du robinet. Les 10 µg/L du texte français portent sur le tétrachloroéthylène et le trichloroéthylène, deux autres solvants.",
+ "voisines": [
+  [
+   "tetrachloroethylene-1-1-2-2",
+   "Tétrachloroéthylène"
+  ],
+  [
+   "trichloroethylene",
+   "Trichloroéthylène"
+  ],
+  [
+   "chloroforme",
+   "Chloroforme"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le tétrachlorure de carbone est un solvant chloré : un liquide incolore, à l'odeur d'éther, qui dissout les graisses.",
+   "source": "INRS, fiche toxicologique n° 8, Tétrachlorométhane, édition janvier 2023",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_8-1.pdf",
+   "citation": "Le tétrachlorométhane est un liquide incolore, d’odeur caractéristique éthérée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sa présence dans l'environnement vient pour l'essentiel d'activités humaines.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Tétrachlorure de carbone, version 2-1, juin 2005",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/56-23-5%20--%20T%C3%A9trachlorure%20de%20carbone%20--%20FDTE.pdf",
+   "citation": "La présence de tétrachlorure de carbone dans l'environnement est essentiellement anthropique.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aucune limite de qualité ne le vise dans l'eau du robinet en France. Celle de 10 µg/L porte sur deux autres solvants, aux noms proches : le tétrachloroéthylène et le trichloroéthylène.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Tétrachloroéthylène et trichloroéthylène 10 µg/ L Somme des concentrations des paramètres spécifiés.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2024-02-07",
+   "date_fin": "",
+   "texte": "Interdit dans l'Union européenne, sauf exceptions : analyses de laboratoire, fabrication d'autres produits chimiques et quelques procédés industriels.",
+   "source": "Règlement (UE) 2024/590 du 7 février 2024 sur les substances qui appauvrissent la couche d'ozone",
+   "url": "https://publications.europa.eu/resource/celex/32024R0590",
+   "citation": "l’utilisation des substances appauvrissant la couche d’ozone inscrites à l’annexe I sont interdites […] CTC Tétrachlorométhane (tétrachlorure de carbone)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Froid et mousses",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a surtout servi à fabriquer des gaz réfrigérants, les chlorofluorocarbures (CFC), et des agents pour gonfler les mousses.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Carbon tetrachloride, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/carbon-tetrachloride-fact-sheet-2022.pdf",
+   "citation": "used mainly in the production of chlorofluorocarbon refrigerants, foam-blowing agents and solvents",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Nettoyage à sec",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a été très employé comme solvant de nettoyage à sec, surtout des années 1930 aux années 1960. D'autres solvants l'ont ensuite remplacé peu à peu.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "used widely as a solvent in dry cleaning, primarily from the 1930s until the 1960s",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans le passé, il a servi d'insecticide pour traiter les grains par fumigation, c'est-à-dire avec un gaz.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Tétrachlorure de carbone, version 2-1, juin 2005",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/56-23-5%20--%20T%C3%A9trachlorure%20de%20carbone%20--%20FDTE.pdf",
+   "citation": "agricoles (insecticide utilisé en fumigation pour le grain)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Extincteurs",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'OMS cite aussi des emplois dans les extincteurs et pour ralentir le feu.",
+   "source": "OMS, Carbon tetrachloride in drinking-water, document de fond, 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/carbontetrachloride.pdf",
+   "citation": "as a grain fumigant, pesticide, fire extinguisher and flame retardant",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médecine et maison",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a été employé autrefois comme vermifuge, comme anesthésique et comme nettoyant domestique.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Tétrachlorure de carbone, version 2-1, juin 2005",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/56-23-5%20--%20T%C3%A9trachlorure%20de%20carbone%20--%20FDTE.pdf",
+   "citation": "il fut employé en médecine (vermifuge, anesthésique), et comme nettoyant domestique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie en France",
+   "date": "2005",
+   "date_fin": "",
+   "texte": "En 2005, la France en consommait 10 000 tonnes, surtout pour fabriquer des produits chimiques organiques de base.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques en France, Tétrachlorure de carbone, août 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/56-23-5%20--%20TETRACHLORURE%20DE%20CARBONE%20--%20FTE.pdf",
+   "citation": "fabrication de produits chimiques organiques de base et représente une consommation de 10 000 tonnes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret de 2001 sur l'eau de consommation ne le vise pas, pas plus que la directive européenne de 1998.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales Tétrachlorure de carbone, version 2-1, juin 2005",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/56-23-5%20--%20T%C3%A9trachlorure%20de%20carbone%20--%20FDTE.pdf",
+   "citation": "France : Décret n° 2001 - 1220 du 20 décembre 2001 […] Non concerné UE : Directive 98/83/CE […] Non concerné",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive en vigueur sur l'eau potable ne lui fixe pas de valeur. Il ne compte pas non plus dans le total des trihalométhanes, qui réunit quatre autres substances.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Il s’agit de la somme des concentrations des composés spécifiés suivants: le chloroforme, le bromoforme, le dibromochlorométhane et le bromodichlorométhane.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 0,004 mg/L (4 µg/L), issue d'une évaluation de 2003. Elle figure toujours dans son édition de 2022.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Carbon tetrachloride, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/carbon-tetrachloride-fact-sheet-2022.pdf",
+   "citation": "Guideline value 0.004 mg/l (4 µg/l) […] Assessment date 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "La valeur guide de l'OMS était auparavant de 0,002 mg/L (2 µg/L). L'Australie retient 0,003 mg/L (3 µg/L).",
+   "source": "NHMRC, Australian Drinking Water Guidelines, fiche Carbon tetrachloride (1996)",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/carbon-tetrachloride",
+   "citation": "should not exceed 0.003 mg/L […] The World Health Organization guideline value of 0.002 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : la limite dans l'eau potable est de 0,005 mg/L (5 µg/L). L'objectif visé est zéro.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "Carbon tetrachloride zero 0.005",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Protocole de Montréal : sa production est interdite depuis 2010 pour les usages qui le dispersent dans l'air. Elle reste permise pour fabriquer d'autres produits et pour certaines exceptions.",
+   "source": "Lunt et al., Geophysical Research Letters, 2018, émissions de tétrachlorure de carbone en Asie de l'Est",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526663/",
+   "citation": "production and consumption for dispersive applications has been banned under the Montreal Protocol since 2010, it continues to be produced for certain permitted exemptions",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Rivières, lacs et mers : la norme de qualité est de 12 µg/L en moyenne annuelle. Elle protège les milieux aquatiques et ne s'applique pas à l'eau du robinet.",
+   "source": "Directive 2008/105/CE du 16 décembre 2008, annexe I",
+   "url": "https://publications.europa.eu/resource/celex/32008L0105",
+   "citation": "Tétrachlorure de carbone ( 7 ) 56-23-5 12 12 sans objet sans objet",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-03-30",
+   "date_fin": "",
+   "texte": "La directive (UE) 2026/805 le retire de la liste commune à toutes les eaux de surface et le place parmi les polluants suivis par bassin. La norme reste de 12 µg/L.",
+   "source": "Directive (UE) 2026/805 du 30 mars 2026 (JO L, 20.4.2026), normes de qualité environnementale",
+   "url": "https://publications.europa.eu/resource/celex/32026L0805",
+   "citation": "La substance tétrachlorure de carbone a été déplacée dans la partie C de l’annexe II […] Tétrachlorure de carbone ( 7 ) Substances industrielles 56-23-5 200-262-8 12 12",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2017-01-31",
+   "date_fin": "",
+   "texte": "Travail : la directive (UE) 2017/164 fixe une limite indicative dans l'air de 6,4 mg/m³ sur huit heures, et de 32 mg/m³ sur une courte durée.",
+   "source": "Directive (UE) 2017/164 du 31 janvier 2017, annexe",
+   "url": "https://publications.europa.eu/resource/celex/32017L0164",
+   "citation": "56-23-5 Tétrachlorure de carbone; Tétrachlorométhane 6,4 1 32 5 Peau",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2009-11-30",
+   "date_fin": "",
+   "texte": "Il figure sur la liste des substances interdites dans les cosmétiques.",
+   "source": "Règlement (CE) n° 1223/2009 sur les produits cosmétiques, annexe II, entrée 315, version consolidée du 1er septembre 2025",
+   "url": "https://publications.europa.eu/resource/celex/02009R1223-20250901",
+   "citation": "315 Tétrachlorure de carbone 56-23-5 200-262-8",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2024-12-18",
+   "date_fin": "",
+   "texte": "États-Unis : une règle de l'EPA impose des protections au travail et interdit certains usages industriels après le 16 juin 2025. L'emploi pour fabriquer des réfrigérants reste permis.",
+   "source": "EPA, règle finale sur le tétrachlorure de carbone, Federal Register du 18 décembre 2024",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29517.htm",
+   "citation": "After June 16, 2025, all persons are prohibited from manufacturing, processing, distributing in commerce […] permit the continued use of CTC with appropriate controls",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-07-23",
+   "date_fin": "",
+   "texte": "États-Unis : l'EPA repousse certaines dates d'application de sa règle de 2024. Elle poursuit son réexamen et annonce des propositions de règles pour la fin de 2026.",
+   "source": "EPA, annonce du 23 juillet 2026 sur le perchloroéthylène et le tétrachlorure de carbone",
+   "url": "https://www.epa.gov/chemicals-under-tsca/epa-extends-compliance-dates-perchloroethylene-and-carbon-tetrachloride-tsca-0",
+   "citation": "This rule revises only certain compliance dates; EPA's substantive reconsideration of the rules is ongoing.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "CCl₄ : un atome de carbone et quatre de chlore.",
+   "source": "INRS, fiche toxicologique n° 8, Tétrachlorométhane, édition janvier 2023",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_8-1.pdf",
+   "citation": "Formule CCl 4",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "153,82 g/mol",
+   "source": "INRS, fiche toxicologique n° 8, Tétrachlorométhane, édition janvier 2023",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_8-1.pdf",
+   "citation": "Masse molaire 153,82 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "56-23-5",
+   "source": "INRS, fiche toxicologique n° 8, Tétrachlorométhane, édition janvier 2023",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_8-1.pdf",
+   "citation": "N° CAS 56-23-5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très peu soluble dans l'eau : 0,8 g par litre à 25 °C.",
+   "source": "INRS, fiche toxicologique n° 8, Tétrachlorométhane, édition janvier 2023",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_8-1.pdf",
+   "citation": "Il est très peu soluble dans l’eau (0,8 g/L à 25 °C)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Densité",
+   "date": "",
+   "date_fin": "",
+   "texte": "1,59 à 20 °C : le liquide est plus lourd que l'eau.",
+   "source": "INRS, fiche toxicologique n° 8, Tétrachlorométhane, édition janvier 2023",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_8-1.pdf",
+   "citation": "Densité 1,59 à 20 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il s'échappe des eaux de surface vers l'air en quelques jours ou quelques semaines. Dans une nappe sans oxygène, il peut rester des mois, voire des années.",
+   "source": "OMS, Carbon tetrachloride in drinking-water, document de fond, 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/carbontetrachloride.pdf",
+   "citation": "in a matter of days or weeks. However, levels in anaerobic groundwater may remain elevated for months or even years.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est très mobile dans les sols.",
+   "source": "INERIS, données technico-économiques sur les substances chimiques en France, Tétrachlorure de carbone, août 2007",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/56-23-5%20--%20TETRACHLORURE%20DE%20CARBONE%20--%20FTE.pdf",
+   "citation": "Dans les sols, il est très mobile",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Couche d'ozone",
+   "date": "2022",
+   "date_fin": "",
+   "texte": "Il abîme la couche d'ozone. Sa quantité dans l'air baisse moins vite que prévu, peut-être parce que les émissions liées à sa production et à son emploi en usine sont sous-estimées.",
+   "source": "Organisation météorologique mondiale et PNUE, Scientific Assessment of Ozone Depletion: 2022, résumé",
+   "url": "https://csl.noaa.gov/assessments/ozone/2022/downloads/FrontMatter-ExecutiveSummary_2022OzoneAssessment.pdf",
+   "citation": "abundance of CCl4 continued to de- […] crease at slower rates than expected, which could be […] due to underestimated emissions from feedstock pro-",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Nappe d'Alsace",
+   "date": "1970",
+   "date_fin": "",
+   "texte": "Un camion-citerne qui en transportait s'est renversé à Benfeld (Bas-Rhin), ce qui a pollué la nappe d'Alsace. En 1992, on en mesurait 60 µg/L dans des puits qui alimentaient la population, à Erstein.",
+   "source": "Thèse de T. Salman Aswed, université Louis Pasteur de Strasbourg, 2008, modélisation de la pollution de la nappe d'Alsace",
+   "url": "https://publication-theses.unistra.fr/public/theses_doctorat/2008/SALMAN_ASWED_Taef_2008.pdf",
+   "citation": "L’état de pollution sérieuse est affirmé en 1992 avec des teneurs en CCl4 de 60 µg/l dans les puits qui alimentent la population.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Traces dans le chlore",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le chlore qui sert à désinfecter l'eau potable en contient parfois, comme impureté.",
+   "source": "OMS, Carbon tetrachloride in drinking-water, document de fond, 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/carbontetrachloride.pdf",
+   "citation": "Carbon tetrachloride is an occasional contaminant of the chlorine used for drinking-water disinfection",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2026-07-01",
+   "date_fin": "",
+   "texte": "L'Union européenne le classe cancérogène de catégorie 2 (« susceptible de provoquer le cancer »), toxique s'il est avalé, respiré ou au contact de la peau, et dangereux pour la couche d'ozone. Ce classement vise le produit pur, pas l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), annexe VI, version consolidée du 1er juillet 2026",
+   "url": "https://publications.europa.eu/resource/celex/02008R1272-20260701",
+   "citation": "tétrachlorure de carbone; tétrachlorométhane 200-262-8 56-23-5 Carc. 2 Acute Tox. 3 * Acute Tox. 3 * Acute Tox. 3 * STOT RE 1 Aquatic Chronic 3 Ozone 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "1999",
+   "date_fin": "",
+   "texte": "Le CIRC le classe « peut-être cancérogène pour l'homme » (groupe 2B, volume 71). Les preuves sont insuffisantes chez l'homme et suffisantes chez l'animal.",
+   "source": "CIRC, monographies, volume 71, 1999, résumé et évaluation (inchem.org)",
+   "url": "https://inchem.org/documents/iarc/vol71/011-carbontetrac.html",
+   "citation": "Carbon tetrachloride is possibly carcinogenic to humans (Group 2B)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2024-03",
+   "date_fin": "",
+   "texte": "Un groupe consultatif du CIRC juge une nouvelle évaluation justifiée et la place en priorité haute.",
+   "source": "CIRC, rapport du groupe consultatif sur les priorités 2025-2029 (réunion de mars 2024)",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf",
+   "citation": "evaluation of carbon tetrachloride to be warranted. […] Recommendation: High priority (and ready for evaluation within 5 years)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Selon l'OMS, le foie et les reins sont les premiers organes touchés. Sa valeur guide part d'une étude de 12 semaines sur les effets sur le foie chez le rat.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, 4e édition avec 1er et 2e additifs, fiche Carbon tetrachloride, 2022",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/carbon-tetrachloride-fact-sheet-2022.pdf",
+   "citation": "The primary targets for carbon tetrachloride toxicity are liver and kidney.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-01",
+   "date_fin": "",
+   "texte": "Chez des travailleurs exposés longtemps à ses vapeurs, les études retrouvent surtout des atteintes du foie. Il s'agit d'expositions par l'air, au travail.",
+   "source": "INRS, fiche toxicologique n° 8, Tétrachlorométhane, édition janvier 2023",
+   "url": "https://www.inrs.fr/dam/ficheTox/FicheFicheTox/FICHETOX_8-1.pdf",
+   "citation": "travailleurs exposés de façon chronique à des vapeurs et aérosols de tétrachlorométhane retrouvent principalement des effets hépatotoxiques",
+   "fiabilite": "verifie"
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Fluorène"
+ ],
+ "nom": "Fluorène",
+ "autres_noms": [
+  "9H-fluorène",
+  "2,2'-méthylènebiphényle",
+  "Diphénylèneméthane"
+ ],
+ "le": "le fluorène",
+ "du": "du fluorène",
+ "question_droit": "Y a-t-il une limite pour le fluorène dans l'eau du robinet ?",
+ "titre": "Fluorène dans l'eau du robinet : origine, statut",
+ "accroche": "Fumées, goudron, teintures",
+ "note_seuil": "Aucune limite ne vise le fluorène dans l'eau du robinet. La limite de 0,10 µg/L des HAP porte sur la somme de quatre autres molécules, dont deux ont un nom voisin : le benzo(b)fluoranthène et le benzo(k)fluoranthène.",
+ "voisines": [
+  [
+   "phenantrene",
+   "Phénantrène"
+  ],
+  [
+   "fluoranthene",
+   "Fluoranthène"
+  ],
+  [
+   "naphtalene",
+   "Naphtalène"
+  ],
+  [
+   "anthracene",
+   "Anthracène"
+  ],
+  [
+   "biphenyle",
+   "Biphényle"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fluorène est un hydrocarbure aromatique polycyclique, ou HAP : une molécule de carbone et d'hydrogène faite de plusieurs cycles soudés. C'est un solide qui cristallise en aiguilles.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du fluorène, 28 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/86-73-7%20--%20fluor%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "solide cristallisé Dibenzocyclopentadiène C13H10 sous forme Diphenylènemethane d'aiguilles […] Le fluorène fait partie des hydrocarbures aromatiques polycycliques (HAP)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est présent dans le charbon et le pétrole, et se libère quand on brûle de l'essence, du fioul, du charbon de bois ou une cigarette. Il y en a aussi dans les goudrons des routes.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du fluorène, 28 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/86-73-7%20--%20fluor%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "présent dans les combustibles fossiles et est libéré lors de combustion (huile, essence, fioul, charbon de bois, cigarette) […] Il est présent dans les goudrons des routes.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Pas de limite à son nom au robinet",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La limite européenne de 0,10 µg/L vise la somme de quatre autres HAP. Le fluorène n'en fait pas partie : cette limite n'est donc pas la sienne.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Hydrocarbures aromatiques polycycliques 0,10 μg/l Somme des concentrations […] benzo(b)fluoranthène, benzo(k)fluoranthène, benzo(ghi)pérylène, et indéno(1,2,3-cd)pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "Fabriqué en petites quantités",
+   "date": "2021-01-28",
+   "date_fin": "",
+   "texte": "Selon l'INERIS, en 2021, il fait partie des HAP produits pour être vendus, mais en faibles quantités.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du fluorène, 28 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/86-73-7%20--%20fluor%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "fait partie des hydrocarbures aromatiques polycycliques (HAP) produits commercialement, mais en faibles quantités",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Résines et teintures",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie s'en sert comme produit de départ pour fabriquer des résines et des teintures.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du fluorène, 28 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/86-73-7%20--%20fluor%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "utilisé comme intermédiaire chimique dans divers procédés de fabrication (résines, teintures)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médicaments",
+   "date": "",
+   "date_fin": "",
+   "texte": "Transformé en fluorénone et en un acide dérivé, il sert à fabriquer des médicaments contre le diabète et contre les troubles du rythme du cœur.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du fluorène, 28 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/86-73-7%20--%20fluor%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "production de fluorénone et de fluoréne-9-acide carboxylique servant à fabriquer des médicaments antidiabétiques et antiarythmiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pesticides",
+   "date": "2023-09",
+   "date_fin": "",
+   "texte": "L'agence américaine EPA indique qu'il sert aussi d'intermédiaire pour fabriquer des pesticides.",
+   "source": "Agence américaine EPA, valeurs toxicologiques provisoires pour le fluorène, septembre 2023",
+   "url": "https://hhpprtv.ornl.gov/issue_papers/Fluorene.pdf",
+   "citation": "is used as an intermediate for pesticides and dyes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Goudron de houille",
+   "date": "",
+   "date_fin": "",
+   "texte": "On l'obtient notamment en distillant du goudron de charbon, qui en contient en moyenne 2 %.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du fluorène, 28 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/86-73-7%20--%20fluor%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "distillation de goudron de charbon (la teneur en fluorène dans ces goudrons est en moyenne de 2 %)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Créosote du bois",
+   "date": "2006-04-03",
+   "date_fin": "",
+   "texte": "La créosote, une huile de goudron qui protège le bois, est riche en HAP, dont le fluorène.",
+   "source": "INERIS, données technico-économiques sur les HAP, mise à jour du 3 avril 2006",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/129-00-0%20--%20HAP%20-%20PYRENE%20--%20FTE.pdf",
+   "citation": "riche notamment en hydrocarbures aromatiques polycycliques (naphtalène, fluorène, anthracène notamment)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Eau potable : cuves et conduites",
+   "date": "1980",
+   "date_fin": "",
+   "texte": "Des revêtements au goudron de houille ou à l'asphalte peuvent laisser passer des HAP dans l'eau. Aux États-Unis, l'eau d'une cuve revêtue cinq ans plus tôt contenait 0,021 µg/L de fluorène.",
+   "source": "OMS, Critères d'hygiène de l'environnement n° 202, hydrocarbures aromatiques polycycliques, 1998",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc202.htm",
+   "citation": "PAH may also leach into drinking-water from coal-tar or asphalt coatings […] five-year-old coal-tar-coated water tank in the USA […] 0.021 µg/litre fluorene (Alben, 1980)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret de 1989 fixait pour l'eau de consommation 0,2 µg/L au total pour six HAP. Le fluorène n'était pas dans cette liste.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée (AIDA, INERIS ; texte abrogé en 2001)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "Pour le total des six substances suivantes : 0,2 µg/l. Fluoranthène, Benzo (3,4) fluoranthène, Benzo (11,12) fluoranthène, Benzo (3,4) pyrène, Benzo (1,12) pérylène, Indéno (1,2,3-cd) pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret de 2001 fixe la limite de l'eau de consommation à 0,1 µg/L pour une somme de quatre HAP. Le fluorène n'y figure pas non plus.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, annexe I-1 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "0,1 µg/l Pour la somme des composés suivants : benzo[ b] fluoranthène, benzo[ k] fluoranthène, benzo[ ghi] pérylène, indéno[ 1,2,3-cd] pyrène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2007-01-11",
+   "date_fin": "",
+   "texte": "Pour l'eau brute, prélevée avant de devenir potable, l'arrêté de 2007 fixe 1 µg/L pour la somme de six HAP. Le fluorène n'en fait pas partie.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Somme des composés suivants : fluoranthène, benzo [b] fluoranthène, benzo [k] fluoranthène, benzo [a] pyrène, benzo [g, h, i] pérylène et indéno [1,2,3-cd] pyrène. 1 µg/ L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-04-26",
+   "date_fin": "",
+   "texte": "Il est recherché dans les nappes de métropole, au titre du programme national de surveillance, une fois par cycle de suivi.",
+   "source": "Arrêté du 25 janvier 2010 modifié par l'arrêté du 26 avril 2022, programme de surveillance de l'état des eaux (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27585",
+   "citation": "Réalisée une fois par cycle sur tous les sites […] complémentaires pour la métropole […] 1623 Fluorène (*) 86-73-7",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2022-07-16",
+   "date_fin": "",
+   "texte": "Un compost vendu comme fertilisant UE ne doit pas contenir plus de 6 mg/kg d'une somme de 16 HAP, dont le fluorène.",
+   "source": "Règlement (UE) 2019/1009 du 5 juin 2019 sur les fertilisants, annexe II",
+   "url": "https://publications.europa.eu/resource/celex/32019R1009",
+   "citation": "Le compost ne contient: a) pas plus de 6 mg/kg de matière sèche de HAP 16 […] Somme de naphthalène, acénaphtylène, acénaphtène, fluorène […] applicable à partir du 16 juillet 2022",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-10-09",
+   "date_fin": "",
+   "texte": "Pour juger l'état des nappes, un arrêté fixe un seuil de 1 µg/L à une somme de six HAP. Le fluorène n'est pas dans cette somme.",
+   "source": "Arrêté du 9 octobre 2023 modifiant l'arrêté du 17 décembre 2008, annexe II, JO du 4 novembre 2023 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/41688",
+   "citation": "Somme HAP 6 (benzo(a)anthracène, benzo(a)pyrène, benzo(k)fluoranthène, naphtalène, fluoranthène, indéno(1,2,3-cd)pyrène 1 µg/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-04-22",
+   "date_fin": "",
+   "texte": "Les cibles d'argile du tir au ball-trap ne peuvent plus être vendues ni utilisées si elles contiennent plus de 50 mg/kg d'une somme de HAP, dont le fluorène.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 50 bis, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "n) Fluorène, n o CAS 86-73-7 […] dans les cibles en argile pour ball-trap à partir du 22 avril 2026 s’ils contiennent plus de 50 mg/kg",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2014-12",
+   "date_fin": "",
+   "texte": "Aux États-Unis, il figure dans la liste des polluants prioritaires de la loi sur l'eau, qui sert notamment à encadrer les rejets.",
+   "source": "Agence américaine EPA, liste des polluants prioritaires de la loi sur l'eau, décembre 2014",
+   "url": "https://www.epa.gov/sites/default/files/2015-09/documents/priority-pollutant-list-epa.pdf",
+   "citation": "Priority Pollutants are a set of chemical pollutants we regulate […] 80. Fluorene",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₁₃H₁₀",
+   "source": "INERIS, portail Substances chimiques, fiche Fluorène, vérifiée le 29 janvier 2021",
+   "url": "https://substances.ineris.fr/substance/86-73-7",
+   "citation": "Formule chimique brute \\(\\ce{ C13H10 }\\)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "166,20 g/mol",
+   "source": "INERIS, portail Substances chimiques, fiche Fluorène, vérifiée le 29 janvier 2021",
+   "url": "https://substances.ineris.fr/substance/86-73-7",
+   "citation": "Poids moléculaire 166.20 g/mol",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très faible : 1,98 mg/L à 25 °C.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluorène, vérifiée le 29 janvier 2021",
+   "url": "https://substances.ineris.fr/substance/86-73-7",
+   "citation": "Hydrosolubilité 1.98 mg.L -1 à 25°C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "86-73-7",
+   "source": "INERIS, portail Substances chimiques, fiche Fluorène, vérifiée le 29 janvier 2021",
+   "url": "https://substances.ineris.fr/substance/86-73-7",
+   "citation": "Numero CAS 86-73-7 Nom scientifique (FR) Fluorène",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "À ne pas confondre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le fluoranthène est une autre molécule, plus grosse : sa formule est C₁₆H₁₀. Un fait établi sur l'un ne vaut pas pour l'autre.",
+   "source": "INERIS, données technico-économiques sur les HAP, mise à jour du 3 avril 2006",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/129-00-0%20--%20HAP%20-%20PYRENE%20--%20FTE.pdf",
+   "citation": "Fluoranthène C16H10 Oui Fluorène C13H10",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Persistance dans l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se dégrade mal dans les eaux de surface : aucune dégradation n'a été observée après 28 jours lors d'un essai.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluorène, vérifiée le 29 janvier 2021",
+   "url": "https://substances.ineris.fr/substance/86-73-7",
+   "citation": "Le fluorène ne se dégrade pas facilement dans les eaux de surface : 0 % de dégradation a été observé après 28 jours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Un essai plus favorable",
+   "date": "1981",
+   "date_fin": "",
+   "texte": "Un essai de 1981 cité par l'OMS trouve au contraire 45 à 77 % de dégradation en 7 jours, avec des microbes d'eaux usées domestiques.",
+   "source": "OMS, Critères d'hygiène de l'environnement n° 202, hydrocarbures aromatiques polycycliques, 1998",
+   "url": "https://www.inchem.org/documents/ehc/ehc/ehc202.htm",
+   "citation": "Fluorene 45-77% degradation […] after 7 d static flask screening; settled domestic waste as inoculum",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les nappes",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans une eau souterraine sans oxygène, il faudrait 128 à 240 jours pour que la moitié disparaisse, selon une estimation.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluorène, vérifiée le 29 janvier 2021",
+   "url": "https://substances.ineris.fr/substance/86-73-7",
+   "citation": "Dans les eaux souterraines, considérées comme anoxiques, des demi-vies de 128 à 240 jours ont été estimées",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est extrêmement peu mobile dans les sols. Dans l'eau, il tend fortement à se fixer sur les sédiments.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du fluorène, 28 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/86-73-7%20--%20fluor%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "Dans l’eau, le fluorène a fortement tendance à s’adsorber sur les sédiments. […] Le fluorène est extrêmement peu mobile dans les sols.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se concentre dans les poissons : de 396 à 830 fois sa teneur dans l'eau après 28 jours chez une espèce, 2 230 fois après 7 jours chez une autre.",
+   "source": "INERIS, portail Substances chimiques, fiche Fluorène, vérifiée le 29 janvier 2021",
+   "url": "https://substances.ineris.fr/substance/86-73-7",
+   "citation": "Poecilia reticulata : BCF (7 jours) : 2 230 […] Oryzias latipes : BCF (28 jours) : 396-830",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2010",
+   "date_fin": "",
+   "texte": "Le CIRC le place dans le groupe 3 : inclassable quant à sa cancérogénicité pour l'homme.",
+   "source": "CIRC, liste des agents classés, monographies volumes 1 à 123",
+   "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf",
+   "citation": "000086-73-7 Fluorene 3 Sup 7, 92 2010",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2021-01-28",
+   "date_fin": "",
+   "texte": "En 2021, l'INERIS notait qu'il n'a pas de classement de danger commun à toute l'Union.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du fluorène, 28 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/86-73-7%20--%20fluor%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "Il n’existe pas de classification harmonisée pour le fluorène.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Avalé à fortes doses par l'animal, il abîme le foie et modifie le sang. L'INERIS n'a trouvé aucune donnée sur l'effet à long terme du fluorène seul chez l'homme.",
+   "source": "INERIS, fiche de données toxicologiques et environnementales du fluorène, 28 janvier 2021",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/86-73-7%20--%20fluor%C3%A8ne%20--%20FDTE.pdf",
+   "citation": "l’exposition chronique au fluorène seul n’est disponible chez l’homme. Chez l’animal, le fluorène administré par voie orale entraîne une toxicité hépatique et hématologique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1990-11-01",
+   "date_fin": "",
+   "texte": "L'agence américaine EPA a fixé en 1990 une dose de référence de 0,04 mg par kilo de poids et par jour, pour une exposition à long terme. C'est un repère de santé, auquel l'agence n'accorde qu'une confiance faible.",
+   "source": "Agence américaine EPA, base IRIS, fiche Fluorene, 1990",
+   "url": "https://iris.epa.gov/static/pdfs/0435_summary.pdf",
+   "citation": "NOAEL: 125 mg/kg/day 3000 1 4E-2 […] Confidence in the RfD is accordingly low",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-09",
+   "date_fin": "",
+   "texte": "En 2023, l'agence américaine EPA a calculé pour une exposition plus courte un repère provisoire cinquante fois plus bas : 0,0008 mg par kilo et par jour, d'après une étude chez le rat.",
+   "source": "Agence américaine EPA, valeurs toxicologiques provisoires pour le fluorène, septembre 2023",
+   "url": "https://hhpprtv.ornl.gov/issue_papers/Fluorene.pdf",
+   "citation": "The subchronic p-RfD of 8 × 10−4 mg/kg-day for fluorene is derived",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2026-03",
+   "date_fin": "",
+   "texte": "Le corps le transforme en hydroxyfluorènes, éliminés dans l'urine. Ces produits ont été proposés pour suivre les salariés exposés aux HAP.",
+   "source": "INRS, base Biotox, Hydrocarbures aromatiques polycycliques, mars 2026",
+   "url": "https://www.inrs.fr/dam/biotox/Substance/HYDROCARBURES-AROMATIQUES-POLYCYCLIQUES-1.pdf",
+   "citation": "les hydroxyfluorènes (fluorénols) urinaires en fin de poste ont également été proposés pour la surveillance biologique des salariés exposés aux HAP",
+   "fiabilite": "verifie"
+  }
+ ]
+}

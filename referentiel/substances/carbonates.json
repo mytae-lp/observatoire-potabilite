@@ -1,0 +1,375 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Carbonates"
+ ],
+ "nom": "Carbonates",
+ "autres_noms": [
+  "Ion carbonate",
+  "CO₃²⁻"
+ ],
+ "le": "les carbonates",
+ "du": "des carbonates",
+ "question_droit": "Y a-t-il une limite de carbonates dans l'eau ?",
+ "titre": "Carbonates dans l'eau du robinet : ion et calcaire",
+ "accroche": "Carbonates, calcaire, pH",
+ "titre_molecule": "L'ion carbonate : formule, masse, solubilité",
+ "onglet_molecule": "L'ion",
+ "note_seuil": "L'arrêté français des limites et références de qualité ne nomme pas les carbonates. Il demande une eau à l'équilibre calcocarbonique ou légèrement incrustante, sans fixer de teneur en carbonates.",
+ "voisines": [
+  [
+   "hydrogenocarbonates",
+   "Hydrogénocarbonates"
+  ],
+  [
+   "calcium",
+   "Calcium"
+  ],
+  [
+   "magnesium",
+   "Magnésium"
+  ],
+  [
+   "sodium",
+   "Sodium"
+  ],
+  [
+   "silicates-en-mg-l-de-sio2",
+   "Silicates"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le carbonate est un ion : une particule chargée, dissoute dans l'eau. C'est ce qui reste de l'hydrogénocarbonate quand il a perdu son proton.",
+   "source": "PubChem (NIH), fiche Carbonate Ion, CID 19660",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/19660/JSON",
+   "citation": "Carbonate is a carbon oxoanion. It is a conjugate base of a hydrogencarbonate.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le plus grand réservoir de carbone de la planète est la roche, surtout les roches sédimentaires carbonatées, comme le calcaire.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Alkalinity",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "by far the largest reservoirs are the carbonate sedimentary rocks",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "À ne pas confondre : le calcaire",
+   "date": "2012-03-09",
+   "date_fin": "",
+   "texte": "Le calcaire est un solide, le carbonate de calcium (CaCO₃). Il se forme quand des ions calcium et des ions carbonate s'assemblent. L'analyse « carbonates » compte seulement l'ion dissous.",
+   "source": "Règlement (UE) n° 231/2012 du 9 mars 2012, spécifications des additifs alimentaires",
+   "url": "https://publications.europa.eu/resource/celex/32012R0231",
+   "citation": "par précipitation d’ions calcium avec des ions de carbonate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté français des limites et références de qualité ne nomme pas les carbonates. Il demande une eau « à l'équilibre calcocarbonique ou légèrement incrustante » : elle ne dissout pas le calcaire, ou en dépose un peu.",
+   "source": "Arrêté du 11 janvier 2007 modifié, limites et références de qualité (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "Equilibre calcocarbonique Les eaux doivent être à l'équilibre calcocarbonique ou légèrement incrustantes",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "2025",
+   "date_fin": "",
+   "texte": "Le carbonate de sodium sert d'abord à faire du verre : 45 % des emplois aux États-Unis en 2025. Il sert aussi à la chimie et aux savons et lessives.",
+   "source": "USGS (États-Unis), Mineral Commodity Summaries 2026, Soda Ash",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf",
+   "citation": "glass, 45%; chemicals, 28%; miscellaneous uses, 9%; distributors, 7%; soap and detergents, 5%",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "2012-03-09",
+   "date_fin": "",
+   "texte": "Le carbonate de calcium est un additif alimentaire, le E 170. Le carbonate de sodium en est un autre, le E 500(i).",
+   "source": "Règlement (UE) n° 231/2012 du 9 mars 2012, spécifications des additifs alimentaires",
+   "url": "https://publications.europa.eu/resource/celex/32012R0231",
+   "citation": "E 170 CARBONATE DE CALCIUM…E 500(i) CARBONATE DE SODIUM",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le carbonate de lithium est un médicament. Il sert à prévenir les rechutes des troubles bipolaires.",
+   "source": "Base de données publique des médicaments, carbonate de lithium 250 mg, comprimé",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62124478/extrait",
+   "citation": "Carbonate de lithium…Prévention des rechutes des troubles bipolaires",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "2021-07-15",
+   "date_fin": "",
+   "texte": "Le carbonate de calcium d'origine naturelle, comme la craie ou la marne, est admis pour amender les sols en agriculture biologique.",
+   "source": "Règlement d'exécution (UE) 2021/1165 du 15 juillet 2021 (agriculture biologique)",
+   "url": "https://publications.europa.eu/resource/celex/32021R1165",
+   "citation": "Carbonate de calcium, par exemple: craie, marne, roche calcique moulue",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Traitement de l'eau",
+   "date": "2011",
+   "date_fin": "",
+   "texte": "L'OMS décrit un procédé d'usine qui adoucit l'eau avec de la chaux, parfois avec du carbonate de sodium. Le calcium se dépose alors sous forme de carbonate.",
+   "source": "OMS, Hardness in Drinking-water, document de base, 2011",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/hardness-bd.pdf",
+   "citation": "lime soda (lime plus sodium carbonate) softening and is commonly practised. These chemicals increase the precipitation of the calcium and magnesium carbonate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1989-01-03",
+   "date_fin": "",
+   "texte": "Le décret de 1989 sur l'eau potable, abrogé depuis, cite les carbonates parmi les analyses de l'eau.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "calcul de l'équilibre calcocar- bonique. Carbonates Hydrogé- nocarbonates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1990-04-10",
+   "date_fin": "",
+   "texte": "Le décret de 1989 sur l'eau potable, modifié en 1990, permet au préfet de demander des vérifications, notamment quand l'eau dissout le carbonate de calcium.",
+   "source": "Décret n° 89-3 du 3 janvier 1989, version modifiée, abrogée (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27118",
+   "citation": "le préfet peut…faire procéder aux vérifications…la rend agressive au carbonate de calcium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2001-12-20",
+   "date_fin": "",
+   "texte": "Le décret du 20 décembre 2001 inscrit les carbonates au programme d'analyses, avec les paramètres de l'équilibre calcocarbonique.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "calcul de l'équilibre calcocarbonique Carbonates (1) Carbonates",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2018-02-01",
+   "date_fin": "",
+   "texte": "Le projet de nouvelle directive sur l'eau potable prévoyait d'informer le public sur une longue liste d'ions dissous, dont le carbonate.",
+   "source": "Commission européenne, COM(2017) 753 final, annexes de la proposition de directive, 1er février 2018",
+   "url": "https://publications.europa.eu/resource/celex/52017PC0753",
+   "citation": "carbonate CO 3 2-",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "Dans la directive adoptée, l'information du public sur les minéraux dissous vise le calcium, le magnésium et le potassium. Le carbonate n'est pas dans cette liste.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "minéraux, anions/cations dissous dans l’eau: — calcium Ca; — magnésium Mg; — potassium K",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2026-01-01",
+   "date_fin": "",
+   "texte": "Les carbonates restent au programme français du contrôle sanitaire, dans les analyses de l'eau brute, prise à la ressource. Le titre alcalimétrique complet (TAC) y figure aussi.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses des eaux fournies par un réseau (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Carbonates Carbonates Titre alcalimétrique complet…analyses de type RS et RP, en fonction de la qualité de l'eau brute",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1965",
+   "date_fin": "",
+   "texte": "Pour le carbonate de sodium utilisé comme additif, les experts FAO/OMS n'ont pas fixé de limite à la dose journalière admissible, un repère de santé.",
+   "source": "Comité mixte FAO/OMS (JECFA), Sodium carbonate, INS 500i (inchem.org)",
+   "url": "https://www.inchem.org/documents/jecfa/jeceval/jec_2137.htm",
+   "citation": "Latest evaluation: 1965 ADI: NOT LIMITED",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "CO₃²⁻",
+   "source": "PubChem (NIH), fiche Carbonate Ion, CID 19660",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/19660/JSON",
+   "citation": "Carbonate Ion is a polyatomic ion with formula of CO3(2-).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "60,01 g/mol, pour l'ion seul",
+   "source": "PubChem (NIH), fiche Carbonate Ion, CID 19660",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/19660/JSON",
+   "citation": "60.009",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "3812-32-6, pour l'ion. Ses sels ont chacun leur propre numéro.",
+   "source": "Sandre, référentiel des données sur l'eau, paramètre 1328, Carbonates",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1328.xml",
+   "citation": "3812-32-6",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité : carbonate de sodium",
+   "date": "2012-03-09",
+   "date_fin": "",
+   "texte": "Il se dissout facilement dans l'eau.",
+   "source": "Règlement (UE) n° 231/2012 du 9 mars 2012, spécifications des additifs alimentaires",
+   "url": "https://publications.europa.eu/resource/celex/32012R0231",
+   "citation": "Satisfait à l’essai Épreuve de recherche de carbonate Satisfait à l’essai Solubilité Facilement soluble dans l’eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité : carbonate de calcium",
+   "date": "2012-03-09",
+   "date_fin": "",
+   "texte": "Il ne se dissout presque pas dans l'eau pure. Un acide le dissout, avec des bulles.",
+   "source": "Règlement (UE) n° 231/2012 du 9 mars 2012, spécifications des additifs alimentaires",
+   "url": "https://publications.europa.eu/resource/celex/32012R0231",
+   "citation": "Pratiquement insoluble dans l’eau et dans l’alcool. Il se dissout avec effervescence dans l’acide acétique dilué",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Une question de pH",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'ion carbonate n'apparaît vraiment que dans une eau basique. À un pH d'environ 8,3, il ne représente que 1 % du gaz carbonique dissous sous toutes ses formes.",
+   "source": "USGS (États-Unis), Water-Supply Paper 2254, étude des caractéristiques chimiques des eaux naturelles, 3e édition, section Alkalinity",
+   "url": "https://pubs.usgs.gov/wsp/wsp2254/pdf/wsp2254a.pdf",
+   "citation": "The pH at which carbonate constitutes 1 percent of the total dissolved carbon dioxide species,about 8.3",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Souvent zéro",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le référentiel français de l'eau compte zéro carbonate quand le pH est sous 8,3. Il précise que c'est un des rares paramètres qui peuvent être réellement nuls.",
+   "source": "Sandre, référentiel des données sur l'eau, paramètre 1328, Carbonates",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1328.xml",
+   "citation": "est nul si pH &lt; 8,3. C'est l'un des seuls paramètres pouvant être réellement nul.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "TA et TAC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les carbonates ne sont pas mesurés seuls. On les calcule à partir de deux mesures : le titre alcalimétrique (TA) et le titre alcalimétrique complet (TAC).",
+   "source": "Sandre, référentiel des données sur l'eau, paramètre 1328, Carbonates",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1328.xml",
+   "citation": "Les carbonates sont connus à partir des mesures du titre alcalimétrique (TA) et du titre alcalimétrique complet (TAC).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Tartre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Quand on chauffe une eau dure, du carbonate de calcium solide peut se déposer : c'est le tartre.",
+   "source": "USGS (États-Unis), Hardness of Water",
+   "url": "https://www.usgs.gov/water-science-school/science/hardness-water",
+   "citation": "When hard water is heated, such as in a home water heater, solid deposits of calcium carbonate can form.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Décarbonatation",
+   "date": "1995",
+   "date_fin": "",
+   "texte": "Décarbonater une eau, c'est y réduire le gaz carbonique, les bicarbonates ou les carbonates.",
+   "source": "Office québécois de la langue française, Grand dictionnaire terminologique, « décarbonatation », 1995",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/2071375/decarbonatation",
+   "citation": "Réduction de la concentration du CO 2 , des bicarbonates ou des carbonates contenus dans l'eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Tartre et santé",
+   "date": "2012-05-08",
+   "date_fin": "",
+   "texte": "Le ministère de la santé indique que les dépôts de calcaire laissés par une eau dure chauffée sont sans conséquence sur la santé.",
+   "source": "Assemblée nationale, réponse du ministère chargé de la santé à la question écrite n° 121870, 8 mai 2012",
+   "url": "https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE121870",
+   "citation": "dépôts de calcaire sur les robinetteries, les pommes de douches...), qui sont sans conséquence sur la santé",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Le carbonate de sodium donne un goût à l'eau dès 20 mg/L de sodium environ, à température ambiante. C'est un repère de goût, pas de santé.",
+   "source": "OMS, Sodium in Drinking-water, document de base (évaluation de 1993, édition de 2003)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/sodium.pdf",
+   "citation": "the threshold values are about 20 mg/litre for sodium carbonate",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2023-07",
+   "date_fin": "",
+   "texte": "De grandes quantités de carbonate de calcium, prises comme médicament avec beaucoup de lait ou de crème, peuvent donner trop de calcium dans le sang et le rendre trop basique. Ce cas ne porte pas sur l'eau.",
+   "source": "EFSA, réévaluation du carbonate de calcium (E 170), EFSA Journal 2023;21(7):8106",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373136/",
+   "citation": "hypercalcaemia and alkalosis can occur in humans taking calcium carbonate with large amounts of milk or cream",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "2008-12-16",
+   "date_fin": "",
+   "texte": "Le carbonate de sodium pur est classé irritant pour les yeux. Ce classement vise le produit chimique, pas l'eau du robinet.",
+   "source": "Règlement (CE) n° 1272/2008 du 16 décembre 2008, annexe VI, JO L 353 du 31.12.2008 (version espagnole, BOE)",
+   "url": "https://www.boe.es/doue/2008/353/L00001-01355.pdf",
+   "citation": "011-005-00-2 sodium carbonate 497-19-8 Xi; R36",
+   "fiabilite": "verifie"
+  }
+ ]
+}

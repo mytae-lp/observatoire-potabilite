@@ -1,0 +1,395 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Activité Uranium 238"
+ ],
+ "nom": "Uranium 238",
+ "autres_noms": [
+  "U 238",
+  "²³⁸U"
+ ],
+ "le": "l'uranium 238",
+ "du": "de l'uranium 238",
+ "question_droit": "Y a-t-il une limite d'uranium 238 dans l'eau ?",
+ "titre": "Uranium 238 dans l'eau du robinet : radioactivité et carte",
+ "accroche": "Origine, dose, valeur de calcul",
+ "titre_molecule": "L'uranium 238 : période, unité, masse",
+ "onglet_molecule": "L'élément",
+ "note_seuil": "3,0 Bq/L n'est pas une limite : c'est la valeur de l'uranium 238 dans le calcul de la dose indicative, dont la référence de qualité est de 0,1 mSv par an.",
+ "voisines": [
+  [
+   "uranium-en-g-l",
+   "Uranium"
+  ],
+  [
+   "activite-uranium-234",
+   "Uranium 234"
+  ],
+  [
+   "activite-radium-226",
+   "Radium 226"
+  ],
+  [
+   "activite-radon-222",
+   "Radon"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'uranium 238 est la forme la plus courante de l'uranium : plus de 99 % de l'uranium présent dans l'environnement. Cette page compte sa radioactivité, pas son poids.",
+   "source": "EPA (États-Unis), Radionuclide Basics: Uranium, page mise à jour le 2 décembre 2026",
+   "url": "https://www.epa.gov/radiation/radionuclide-basics-uranium",
+   "citation": "More than 99 percent of the uranium found in the environment is in the form of U-238.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est dans l'écorce terrestre depuis la formation de la Terre. Il s'y trouve encore parce qu'il disparaît très lentement.",
+   "source": "ASNR, Guide pratique de la mesure de la radioactivité par les citoyens, juillet 2026",
+   "url": "https://reglementation-controle.asnr.fr/content/download/200461/file/Guide%20pratique%20de%20la%20mesure%20de%20la%20radioactivit%C3%A9%20par%20les%20citoyens%20-%20Juillet%202026.pdf",
+   "citation": "Présents dans l’écorce terrestre, ces quatre radionucléides persistent encore aujourd’hui en raison de leurs très longues périodes radioactives.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Encadré sans limite propre. Sa mesure entre dans le calcul de la dose indicative, la dose de radioactivité reçue en buvant l'eau pendant un an. La référence de qualité porte sur cette dose : 0,1 mSv par an.",
+   "source": "Arrêté du 12 mai 2004 modifié, contrôle radiologique des eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-120504-fixant-modalites-controle-qualite-radiologique-eaux-destinees-a",
+   "citation": "Lorsque la formule figurant en annexe I est respectée, il est considéré que la DI est inférieure à la référence de qualité de 0,1 mSv/an.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Énergie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il ne sert pas directement de combustible nucléaire. Dans un réacteur, il peut être transformé en plutonium 239, un élément capable de produire de l'énergie.",
+   "source": "CEA, rapport sur la gestion durable des matières nucléaires, version anglaise, décembre 2012",
+   "url": "https://www.cea.fr/multimedia/Documents/publications/rapports/rapport-gestion-durable-matieres-nucleaires/CEA-report-sustainable-radioactive-waste-management-18092013.pdf",
+   "citation": "not directly fissionable, but can be transformed by neutron irradiation in a nuclear reactor into fissile plutonium-239",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Aviation et armement",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'uranium appauvri, qui ne garde que très peu d'uranium 234 et 235, sert de contrepoids sur des avions et des hélicoptères. Il entre aussi dans des munitions et des blindages.",
+   "source": "ATSDR (États-Unis), déclaration de santé publique Uranium",
+   "url": "https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=438&toxid=77",
+   "citation": "it has very little 234 U and 235 U […] as a counterbalance on helicopter rotors and airplane control surfaces […] as a component of munitions […] as armor in some parts of military vehicles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des engrais phosphatés sont tirés de phosphates naturels particulièrement riches en uranium 238.",
+   "source": "IRSN, fiche radionucléide « Uranium naturel et environnement »",
+   "url": "https://laradioactivite.r.in2p3.fr/wp-content/uploads/2022/04/Uranium_Unat_v1.pdf",
+   "citation": "issus de phosphates naturels particulièrement riches en uranium 238",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Datation",
+   "date": "",
+   "date_fin": "",
+   "texte": "La chaîne d'éléments qui part de l'uranium 238 a beaucoup servi à dater des roches.",
+   "source": "USGS (États-Unis), Isotope Tracers, Uranium, janvier 2004",
+   "url": "https://wwwrcamnl.wr.usgs.gov/isoig/period/u_iig.html",
+   "citation": "While this decay series has been used extensively for dating rocks",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-06-18",
+   "date_fin": "",
+   "texte": "L'arrêté sur le contrôle radiologique cite l'uranium 238 parmi les éléments radioactifs naturels à rechercher, selon les caractéristiques naturelles de la ressource en eau.",
+   "source": "Arrêté du 12 mai 2004 modifié, contrôle radiologique des eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-120504-fixant-modalites-controle-qualite-radiologique-eaux-destinees-a",
+   "citation": "Selon les caractéristiques naturelles de la ressource exploitée […] a) Pour la radioactivité naturelle : l'uranium 234, l'uranium 238",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-06-18",
+   "date_fin": "",
+   "texte": "On le recherche quand une première mesure globale, l'activité alpha, dépasse 0,1 Bq/L. Cette valeur déclenche des analyses, ce n'est pas une limite.",
+   "source": "Arrêté du 12 mai 2004 modifié, contrôle radiologique des eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-120504-fixant-modalites-controle-qualite-radiologique-eaux-destinees-a",
+   "citation": "Lorsque l'activité alpha globale ou bêta globale résiduelle dépasse respectivement les valeurs guides de 0,1 […] il est procédé à l'identification et à la quantification des radionucléides naturels",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-22",
+   "date_fin": "",
+   "texte": "La directive donne 3,0 Bq/L pour l'uranium 238. C'est une « concentration dérivée », un nombre qui sert au calcul de la dose, pas une limite.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "these are precise values, calculated for a dose of 0,1 mSv, an annual intake of 730 litre […] U-238 b 3,0 Bq/l",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-22",
+   "date_fin": "",
+   "texte": "Les laboratoires doivent pouvoir détecter l'uranium 238 à partir de 0,02 Bq/L.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "capable of measuring activity concentrations with a limit of detection specified below […] U-238 0,02 Bq/l",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2015-12-19",
+   "date_fin": "",
+   "texte": "La France reprend la valeur de calcul européenne : 3,0 Bq/L pour l'uranium 238. Elle ne tient pas compte de la toxicité chimique du métal.",
+   "source": "Arrêté du 9 décembre 2015 modifiant plusieurs arrêtés relatifs aux eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-091215-modifiant-plusieurs-arretes-relatifs-eaux-destinees-a-consommation",
+   "citation": "le texte entre en vigueur le lendemain de sa publication […] Uranium (U) 238 (2) 3,0 Bq/ L […] Ce tableau ne tient compte que des propriétés radiologiques de l'uranium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté sur la qualité de l'eau potable garde la référence de 0,1 mSv par an pour la dose indicative.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, article 2 et annexe I, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "entrent en vigueur au 1er janvier 2023. […] Dose indicative (DI) 0,1 mSv/an",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Une limite de 30 µg/L est créée pour l'uranium. Elle porte sur le poids du métal dans l'eau, et non sur l'activité de l'uranium 238 en becquerels.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007, article 2 et annexe I, JO du 31 décembre 2022",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "entrent en vigueur au 1er janvier 2023. […] Uranium 30 µg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "L'OMS donne un niveau indicatif de 10 Bq/L pour l'uranium 238.",
+   "source": "OMS, Management of Radioactivity in Drinking-water, 2018",
+   "url": "https://www.pseau.org/outils/ouvrages/oms_management_of_radioactivity_in_drinking_water_2018.pdf",
+   "citation": "90Sr, 131I, 134Cs, 137Cs, 238U* 10",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "L'OMS prévient que ce niveau de 10 Bq/L est un arrondi. Il est au moins deux fois plus haut que l'activité qui donnerait une dose de 0,1 mSv par an.",
+   "source": "OMS, Management of Radioactivity in Drinking-water, 2018",
+   "url": "https://www.pseau.org/outils/ouvrages/oms_management_of_radioactivity_in_drinking_water_2018.pdf",
+   "citation": "uranium-238, radium-226 or strontium-90 […] are higher than the activity concentrations that would lead to a dose of 0.1 mSv y-1 by a factor of two or more",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2018",
+   "date_fin": "",
+   "texte": "L'OMS précise que l'uranium se contrôle d'habitude sur sa toxicité chimique. Sa valeur de 30 µg/L d'uranium total correspond à 0,37 Bq/L d'uranium 238.",
+   "source": "OMS, Management of Radioactivity in Drinking-water, 2018",
+   "url": "https://www.pseau.org/outils/ouvrages/oms_management_of_radioactivity_in_drinking_water_2018.pdf",
+   "citation": "Uranium is normally controlled on the basis of its chemical toxicity […] 30 µg L-1, which is equivalent to 0.37 Bq L-1 of 238U or 234U",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "²³⁸U, ou U 238",
+   "source": "USGS (États-Unis), Isotope Tracers, Uranium, janvier 2004",
+   "url": "https://wwwrcamnl.wr.usgs.gov/isoig/period/u_iig.html",
+   "citation": "and 238 U (99.27%). All three isotopes are radioactive",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse atomique",
+   "date": "",
+   "date_fin": "",
+   "texte": "238,05079 u",
+   "source": "PubChem (NIH), uranium 238",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9964722",
+   "citation": "238.0507876",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Période",
+   "date": "",
+   "date_fin": "",
+   "texte": "4,468 milliards d'années : au bout de ce temps, la moitié de l'uranium 238 s'est transformée en d'autres éléments.",
+   "source": "OMS, Management of Radioactivity in Drinking-water, 2018",
+   "url": "https://www.pseau.org/outils/ouvrages/oms_management_of_radioactivity_in_drinking_water_2018.pdf",
+   "citation": "Uranium-238 4.468 x 109 y",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Part dans l'uranium naturel",
+   "date": "",
+   "date_fin": "",
+   "texte": "99,275 % du poids. Dans un gramme d'uranium naturel, l'IRSN compte 12 346 Bq d'uranium 238, un peu moins que les 13 110 Bq d'uranium 234.",
+   "source": "IRSN, fiche radionucléide « Uranium naturel et environnement »",
+   "url": "https://laradioactivite.r.in2p3.fr/wp-content/uploads/2022/04/Uranium_Unat_v1.pdf",
+   "citation": "238U=0,99275 g soit 12346 Bq ; 9 235U=0,00719 g soit 575 Bq ; 9 234U=0,000057 g soit 13110 Bq",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Activité et masse",
+   "date": "",
+   "date_fin": "",
+   "texte": "1 Bq/L d'uranium 238 représente environ 80 µg/L de ce métal.",
+   "source": "EFSA, avis sur l'uranium dans les aliments, en particulier l'eau minérale, EFSA Journal 2009, 1018 (texte lu dans une copie intégrale)",
+   "url": "https://doi.org/10.2903/j.efsa.2009.1018",
+   "citation": "a specific activity of 1 Bq/L represents […] 80.37",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Unité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le becquerel (Bq) : une désintégration par seconde. Dans l'eau, on compte en becquerels par litre.",
+   "source": "IRSN, Radon dans l'eau : caractéristiques physiques, mai 2010",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-caracteristiques.pdf",
+   "citation": "1 Bq représente 1 désintégration nucléaire spontanée par seconde.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se transforme peu à peu. Sa chaîne compte 14 descendants avant d'arriver au plomb 206, qui n'est plus radioactif.",
+   "source": "ASNR, Guide pratique de la mesure de la radioactivité par les citoyens, juillet 2026",
+   "url": "https://reglementation-controle.asnr.fr/content/download/200461/file/Guide%20pratique%20de%20la%20mesure%20de%20la%20radioactivit%C3%A9%20par%20les%20citoyens%20-%20Juillet%202026.pdf",
+   "citation": "La chaîne de filiation de l’uranium 238 comporte 14 descendants avant d’arriver au plomb 206, stable.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Écart avec l'uranium 234",
+   "date": "2014-12-04",
+   "date_fin": "",
+   "texte": "Les activités des deux formes sont souvent différentes dans l'eau, et c'est souvent l'uranium 238 qui est le moins actif des deux.",
+   "source": "DGS, ASN et IRSN, bilan sur la radioactivité des eaux destinées à la consommation, journées de la SFRP, 4 décembre 2014",
+   "url": "https://sfrp.asso.fr/wp-content/uploads/2021/11/27-LOYEN_Jeanne_Bilan_sur_la_radioactivite_des_EDCH_et_perspectives_SFRP-1.pdf",
+   "citation": "des déséquilibres souvent observés entre les activités en uranium 234 et en uranium 238 au bénéfice de l'uranium 234",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux en bouteille",
+   "date": "2012",
+   "date_fin": "",
+   "texte": "En 2012, l'IRSN a mesuré jusqu'à 0,23 Bq/L d'uranium 238 dans des eaux minérales françaises. Elles avaient été choisies pour cette analyse parce qu'une première mesure dépassait 0,1 Bq/L.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique des eaux conditionnées produites en France, analyses de 2012",
+   "url": "https://www.irsn.fr/FR/expertise/rapports_expertise/Documents/environnement/ASN_DGS_IRSN_Bilan-qualite-radiologique-eaux-conditionnees-2012.pdf",
+   "citation": "L’activité maximale mesurée est de 1,0 Bq/l en uranium 234 et de 0,23 Bq/l en uranium 238 pour l’eau minérale naturelle M41",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans l'eau du robinet française",
+   "date": "2008",
+   "date_fin": "2009",
+   "texte": "En 2008 et 2009, dans les échantillons analysés par l'IRSN, l'uranium 234, l'uranium 238 et le radium 226 étaient les principaux responsables des activités alpha supérieures à 0,1 Bq/L.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique de l'eau du robinet en France 2008-2009, février 2011",
+   "url": "https://reseau-eau.educagri.fr/files/fichierRessource1_radioactivite_eau_0809_bilan.pdf",
+   "citation": "le radium 226 et les isotopes de l’uranium (234 et 238) sont les principaux contributeurs à une activité alpha globale supérieure à 0,1 Bq/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "La valeur de 3,0 Bq/L est calculée pour une dose de 0,1 mSv, en buvant 730 litres dans l'année. Elle ne tient compte que de la radioactivité, pas de la toxicité chimique.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "calculated for a dose of 0,1 mSv, an annual intake of 730 litre […] allows only for the radiological properties of uranium, not for its chemical toxicity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les uraniums 234 et 238 contribuent relativement peu à la dose de radioactivité reçue en buvant l'eau, selon le bilan national de 2011.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique de l'eau du robinet en France 2008-2009, février 2011",
+   "url": "https://reseau-eau.educagri.fr/files/fichierRessource1_radioactivite_eau_0809_bilan.pdf",
+   "citation": "ils contribuent relativement peu à la dose induite par la consommation d’eau contenant des radionucléides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Toutes les formes de l'uranium ont la même action chimique, quelle que soit leur radioactivité.",
+   "source": "EFSA, avis sur l'uranium dans les aliments, en particulier l'eau minérale, EFSA Journal 2009, 1018 (texte lu dans une copie intégrale)",
+   "url": "https://doi.org/10.2903/j.efsa.2009.1018",
+   "citation": "The chemical action of all isotopes and isotopic mixtures of uranium is identical, regardless of the specific activity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Pour l'OMS, dépasser le critère de 0,1 mSv par an ne signifie pas que l'eau est impropre à la consommation.",
+   "source": "OMS, Management of Radioactivity in Drinking-water, 2018",
+   "url": "https://www.pseau.org/outils/ouvrages/oms_management_of_radioactivity_in_drinking_water_2018.pdf",
+   "citation": "Exceeding the individual dose criterion (IDC) is not an indication that the drinking-water is unsafe for",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2023-07",
+   "date_fin": "",
+   "texte": "L'uranium est nommé dans le groupe 1, cancérogène pour l'homme, au titre des éléments déposés dans le corps qui émettent des rayonnements alpha. La note parle de l'uranium en général : elle ne cite pas l'uranium 238 et ne dit rien d'une dose bue dans l'eau.",
+   "source": "CIRC, agents classés par les Monographies, page mise à jour le 4 décembre 2026",
+   "url": "https://monographs.iarc.who.int/agents-classified-by-the-iarc/",
+   "citation": "creating an individual listing for uranium […] a member of the family, Radionuclides, alpha-particle-emitting, internally deposited (Group 1)",
+   "fiabilite": "verifie"
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Acide monochloroacétique"
+ ],
+ "nom": "Acide monochloroacétique",
+ "autres_noms": [
+  "Acide chloroacétique",
+  "AMCA",
+  "MCA"
+ ],
+ "le": "l'acide monochloroacétique",
+ "du": "de l'acide monochloroacétique",
+ "question_droit": "L'acide monochloroacétique est-il réglementé dans l'eau ?",
+ "titre": "Acide monochloroacétique dans l'eau : origine, norme",
+ "accroche": "Chloration, chimie, norme",
+ "note_seuil": "L'acide monochloroacétique n'a pas de limite à lui seul : les 60 µg/L du texte portent sur la somme de cinq acides haloacétiques.",
+ "voisines": [
+  [
+   "acide-dichloroacetique",
+   "Acide dichloroacétique"
+  ],
+  [
+   "acide-trichloroacetique",
+   "Acide trichloroacétique"
+  ],
+  [
+   "acide-bromoacetique",
+   "Acide bromoacétique"
+  ],
+  [
+   "acide-dibromoacetique",
+   "Acide dibromoacétique"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'acide monochloroacétique est un acide qui contient du chlore. Pur, il forme des cristaux incolores à l'odeur piquante, qui attirent l'humidité.",
+   "source": "OIT et OMS, fiche internationale de sécurité chimique ICSC 0235, Chloroacetic acid, novembre 2016",
+   "url": "https://www.inchem.org/documents/icsc/icsc/eics0235.htm",
+   "citation": "COLOURLESS HYGROSCOPIC CRYSTALS WITH PUNGENT ODOUR",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il vient de la chloration : le chlore réagit avec les matières organiques présentes dans l'eau.",
+   "source": "INERIS, Portail substances chimiques, fiche Acide chloroacétique, mise à jour du 23 juin 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "sous-produit issu de la désinfection des eaux par chloration : l'acide chloroacétique provient de la chloration de matières organiques présentes dans l'eau",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "Dans l'eau du robinet, il est encadré avec quatre acides voisins : la limite de 60 µg/L porte sur leur somme. Il n'a pas de limite à lui seul.",
+   "source": "Arrêté du 11 janvier 2007 modifié, annexe I, partie II (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-limites-references-qualite-eaux-brutes-eaux-destinees-a",
+   "citation": "somme des 5 paramètres suivants : acides chloroacétique, dichloroacétique, trichloroacétique, bromoacétique et dibromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie l'emploie comme matière première. Elle en tire la carboxyméthylcellulose, un dérivé de la cellulose utilisé dans l'alimentation, la pharmacie, les colles et les peintures.",
+   "source": "INERIS, Portail substances chimiques, fiche Acide chloroacétique, mise à jour du 23 juin 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "Production de carboxyméthylcellulose (n°CAS 9004-32-4) (éther de cellulose utilisé dans les industries alimentaires, pharmaceutiques, et pour la production de colles, peintures et cosmétiques)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Fabrication de désherbants",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à fabriquer des désherbants comme le 2,4-D et le MCPA, qui sont d'autres substances que lui.",
+   "source": "INERIS, Portail substances chimiques, fiche Acide chloroacétique, mise à jour du 23 juin 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "Production d'herbicides de type acide phenoxyacétique (ex : 2,4-D, MCPA)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Produits de nettoyage et de beauté",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'industrie s'en sert pour fabriquer des bétaïnes, des tensioactifs qui entrent dans des produits de nettoyage et de beauté.",
+   "source": "INERIS, Portail substances chimiques, fiche Acide chloroacétique, mise à jour du 23 juin 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "Production de bétaïnes à longues chaînes (surfactants entrant dans la composition de produits de nettoyage et de beauté",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Plastiques",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il sert à produire l'acide thioglycolique, employé surtout pour fabriquer des stabilisants du PVC, un plastique.",
+   "source": "INERIS, Portail substances chimiques, fiche Acide chloroacétique, mise à jour du 23 juin 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "Production d'acide thioglycolique (n°CAS 68-11-1) (substance employée principalement pour la production de stabilisants pour PVC)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Agriculture",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a lui-même servi de désherbant : il agissait par contact, sur des plantes déjà levées.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "MCA was used as a post-emergence contact herbicide",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Alimentaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a été utilisé autrefois comme conservateur dans des boissons, car il agit contre les champignons et les bactéries.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "It was once used as a food stabilizer and preservative for beverages because of its fungicidal and bactericidal properties",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médecine",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi à enlever des verrues. Des complications graves, parfois mortelles, ont été rapportées.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "Medicinal applications of MCA include use as a wart remover … despite reports of serious complications and fatality",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2020-12-16",
+   "date_fin": "",
+   "texte": "La directive (UE) 2020/2184 fixe 60 µg/L pour la somme de cinq acides haloacétiques. Cette valeur n'est pas celle de l'acide monochloroacétique pris seul.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, annexe I, partie B",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Il est constitué de la somme des cinq substances représentatives suivantes: acide chloroacétique, dichloroacétique et trichloroacétique, et acide bromoacétique et dibromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "La France applique la limite de 60 µg/L à la somme des cinq acides, à partir du 1er janvier 2023. Elle ne porte pas sur chaque acide pris seul.",
+   "source": "Arrêté du 30 décembre 2022 modifiant l'arrêté du 11 janvier 2007 (JO du 31 décembre 2022), art. 2 et annexe",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046849403",
+   "citation": "Acides haloacétiques 60 µg/L On entend la somme des 5 paramètres suivants : acides chloroacétique, dichloroacétique, trichloroacétique, bromoacétique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2026-01-12",
+   "date_fin": "",
+   "texte": "Date limite donnée aux États membres pour que l'eau du robinet respecte la valeur fixée pour la somme des acides haloacétiques.",
+   "source": "Directive (UE) 2020/2184 du 16 décembre 2020, art. 25",
+   "url": "https://publications.europa.eu/resource/celex/32020L2184",
+   "citation": "Au plus tard le 12 janvier 2026, les États membres prennent les mesures nécessaires … les chlorites, les acides haloacétiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le programme de contrôle demande de mesurer les cinq acides un par un, dans le cas où un traitement susceptible de les former est utilisé.",
+   "source": "Arrêté du 11 janvier 2007 modifié, programme de prélèvements et d'analyses, annexe I (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/reglementation/arrete-110107-relatif-programme-prelevements-danalyses-controle-sanitaire-eaux",
+   "citation": "Acides haloacétiques (par substance individuelle) … Ce paramètre n'est mesuré que dans le cas où une technique de traitement susceptible de le générer est utilisée",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "",
+   "date_fin": "",
+   "texte": "Selon l'INERIS en 2020, il faisait aussi partie des substances à surveiller dans les eaux de surface de métropole.",
+   "source": "INERIS, Portail substances chimiques, fiche Acide chloroacétique, mise à jour du 23 juin 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "L'acide chloracétique fait partie des substances pertinentes complémentaires pour la métropole à surveiller dans les eaux de surface",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "L'OMS retient une valeur guide de 20 µg/L pour cet acide seul. Elle se fonde sur une étude de deux ans chez le rat, avec une marge de sécurité de 1000.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Acide monochloroacétique (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/monochloroacetic-acid-chemical-fact-sheet.pdf",
+   "citation": "Guideline value 0.02 mg/l (20 … water for 2 years, using an uncertainty factor of 1000",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2002-01-01",
+   "date_fin": "",
+   "texte": "États-Unis : la limite est de 60 µg/L pour la somme des cinq acides. Elle s'applique depuis 2002 aux grands réseaux alimentés par des eaux de surface, et depuis 2004 aux autres.",
+   "source": "Code of Federal Regulations, titre 40, § 141.64 (eCFR, version au 1er décembre 2026)",
+   "url": "https://www.ecfr.gov/current/title-40/section-141.64",
+   "citation": "must comply with this paragraph (b)(1) beginning January 1, 2002 … Haloacetic acids (five) (HAA5) 0.060",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "",
+   "date_fin": "",
+   "texte": "États-Unis : pour cet acide seul, l'agence fédérale fixe un objectif de santé de 70 µg/L. C'est un but, pas une limite à respecter.",
+   "source": "EPA, National Primary Drinking Water Regulations (États-Unis)",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+   "citation": "monochloroacetic acid (0.07 mg/L",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2022-12",
+   "date_fin": "",
+   "texte": "Californie : l'objectif de santé est de 53 µg/L pour cet acide seul, d'après une baisse de poids et des changements du foie chez le rat. Ce n'est pas une limite à respecter.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "NOAEL for decreased body weight and changes in relative liver weight … PHG of 53 ppb … PHGs are not regulatory requirements",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "1996",
+   "date_fin": "",
+   "texte": "Australie : la valeur guide est de 150 µg/L pour l'acide monochloroacétique seul.",
+   "source": "NHMRC (Australie), Australian Drinking Water Guidelines, fiche Chloroacetic acids",
+   "url": "https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/chloroacetic-acids--chloroacetic-acid--dichloroacetic-acid-dca--trichloroacetic-acid-tca",
+   "citation": "(endorsed 1996) … should not exceed the following values: chloroacetic acid 0.15 mg/L",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2026-01",
+   "date_fin": "",
+   "texte": "Canada : un projet mis en consultation propose 80 µg/L pour la somme de six acides haloacétiques. Pour l'acide monochloroacétique seul, il calcule une valeur fondée sur la santé de 120 µg/L.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "propose une CMA de 0,08 mg/L (80 μg/L) pour les AHA6 … AHA AMCA … 0,12 = (0,003 × 74 × 0,8)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₂H₃ClO₂",
+   "source": "Sandre (OFB), paramètre 1465, Acide monochloroacétique",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1465.xml",
+   "citation": "Substance chimique de formule brute C2H3ClO2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire",
+   "date": "",
+   "date_fin": "",
+   "texte": "94,5 g/mol",
+   "source": "OIT et OMS, fiche internationale de sécurité chimique ICSC 0235, Chloroacetic acid, novembre 2016",
+   "url": "https://www.inchem.org/documents/icsc/icsc/eics0235.htm",
+   "citation": "Molecular mass: 94.5",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "79-11-8",
+   "source": "Sandre (OFB), paramètre 1465, Acide monochloroacétique",
+   "url": "https://api.sandre.eaufrance.fr/referentiels/v1/par/1465.xml",
+   "citation": "79-11-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Très soluble dans l'eau : 858 g/L à 25 °C",
+   "source": "PubChem (NIH), fiche Chloroacetic acid, CID 300, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/300",
+   "citation": "858 mg/mL at 25",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Point de fusion",
+   "date": "",
+   "date_fin": "",
+   "texte": "50 à 63 °C, selon la forme des cristaux",
+   "source": "PubChem (NIH), fiche Chloroacetic acid, CID 300, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/300",
+   "citation": "Exists in alpha, beta, and gamma forms having mp 63",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Biodégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les microbes le décomposent facilement, d'après les études retenues par l'INERIS.",
+   "source": "INERIS, Portail substances chimiques, fiche Acide chloroacétique, mise à jour du 23 juin 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "D'après les études réalisées, l'acide chloroacétique peut être considéré comme facilement biodégradable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Réaction avec l'eau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Par simple réaction chimique avec l'eau, il se défait très lentement : il faudrait 15 ans à 15 °C pour que la moitié disparaisse, selon une étude citée par Santé Canada.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "Les AHA comme l’AMBA, l’ADBA, l’AMCA et l’ADCA se dégradent par hydrolyse et ont des demi-vies respectives de 2, 12, 15 et 68 ans à 15 °C",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans un sol, il devrait se déplacer très facilement avec l'eau. C'est une estimation.",
+   "source": "PubChem (NIH), fiche Chloroacetic acid, CID 300, données HSDB",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/300",
+   "citation": "chloroacetic acid is expected to have very high mobility in soil",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'INERIS estime qu'il ne s'accumule pas dans les êtres vivants, d'après une valeur calculée.",
+   "source": "INERIS, Portail substances chimiques, fiche Acide chloroacétique, mise à jour du 23 juin 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "La faible valeur disponible (BCF calculé à 3,162, selon BCFBAF v3.01, US-EPA, 2010) de l'acide chloroacétique indique que cette substance n'est pas bioaccumulable",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines",
+   "date": "",
+   "date_fin": "",
+   "texte": "En France, entre 2008 et 2018, il a pu être chiffré dans 1,2 % des 6 376 analyses d'eaux souterraines. Il s'agit de nappes, pas d'eau du robinet.",
+   "source": "INERIS, Portail substances chimiques, fiche Acide chloroacétique, mise à jour du 23 juin 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "6 376 mesures d'acide chloroacétique dans les eaux souterraines en France entre 2008 et 2018. Parmi ces mesures, 76 (soit 1,2% des mesures)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Union européenne classe le produit pur comme toxique s'il est avalé, respiré ou s'il touche la peau, et comme provoquant de graves brûlures. Ce classement ne vise pas les traces dans l'eau.",
+   "source": "Règlement (CE) n° 1272/2008 (CLP), classement harmonisé repris par l'INERIS, fiche Acide chloroacétique, 2020",
+   "url": "https://substances.ineris.fr/substance/79-11-8",
+   "citation": "Provoque de graves brûlures de la peau … Toxique en cas d'ingestion … Toxique par contact cutané … Toxique par inhalation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des personnes éclaboussées par du produit fondu ou concentré ont été intoxiquées, parfois mortellement. Ce sont des accidents avec le produit concentré, pas avec l'eau du robinet.",
+   "source": "OMS, Monochloroacetic Acid in Drinking-water, document de base, 2004",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-chemicals/monochloroaceticacid.pdf",
+   "citation": "Cases of human systemic poisoning and/or lethality following acute dermal exposure to monochloroacetic acid via accidental splashing with molten or concentrated",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2022-12",
+   "date_fin": "",
+   "texte": "L'agence californienne ne s'attend pas à ces effets irritants aux concentrations trouvées dans l'environnement.",
+   "source": "OEHHA (Californie), Public Health Goals, Haloacetic Acids in Drinking Water, décembre 2022",
+   "url": "https://oehha.ca.gov/media/downloads/crnr/haaphg123022.pdf",
+   "citation": "Such irritant acute effects of concentrated MCA are not expected to occur when individuals are exposed to environmentally relevant concentrations of MCA",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "1992",
+   "date_fin": "",
+   "texte": "Donné par la bouche pendant deux ans à des rats et à des souris, il n'a montré aucun signe d'effet cancérogène.",
+   "source": "National Toxicology Program (États-Unis), rapport technique TR 396, Monochloroacetic acid, 1992",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/lt_rpts/tr396.pdf",
+   "citation": "there was no evidence of carcinogenicactivity … rats given 15 or 30 mg/kg. There was no evidence of … carcinogenic activity for monochloroacetic acid in",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2003",
+   "date_fin": "",
+   "texte": "Des rats mâles en ont bu pendant deux ans. Leur rate a grossi dès 3,5 mg par kilo de poids et par jour ; l'OMS en a tiré sa valeur guide.",
+   "source": "OMS, Directives de qualité pour l'eau de boisson, fiche Acide monochloroacétique (évaluation de 2003)",
+   "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/monochloroacetic-acid-chemical-fact-sheet.pdf",
+   "citation": "based on a LOAEL of 3.5 mg/kg body weight … increased absolute and relative spleen weights",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "2026-01",
+   "date_fin": "",
+   "texte": "Le CIRC, l'agence de l'OMS sur le cancer, ne l'a pas évalué, selon Santé Canada en janvier 2026. Il n'a donc pas de classement.",
+   "source": "Santé Canada, Ébauche des recommandations pour la qualité de l'eau potable, Acides haloacétiques, janvier 2026",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/publications/healthy-living/guidelines-drinking-water-quality-haloacetic-acids/recommandations-qualite-eau-potable-acides-haloacetiques.pdf",
+   "citation": "Le CIRC n’a pas examiné l’AMCA",
+   "fiabilite": "verifie"
+  }
+ ]
+}

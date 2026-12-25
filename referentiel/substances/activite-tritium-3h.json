@@ -1,0 +1,450 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Activité Tritium (3H)"
+ ],
+ "nom": "Tritium",
+ "autres_noms": [
+  "Hydrogène 3",
+  "³H",
+  "Eau tritiée (HTO)"
+ ],
+ "le": "le tritium",
+ "du": "du tritium",
+ "question_droit": "Y a-t-il une limite de tritium dans l'eau ?",
+ "titre": "Tritium dans l'eau du robinet : référence, origine, carte",
+ "accroche": "Origine, santé, référence",
+ "titre_molecule": "Le tritium : période, unité, rayonnement",
+ "onglet_molecule": "L'élément",
+ "note_plus": "100 Bq/L est une référence de qualité, pas une limite : la dépasser oblige à rechercher d'autres éléments radioactifs artificiels.",
+ "voisines": [
+  [
+   "activite-radon-222",
+   "Radon"
+  ],
+  [
+   "activite-radium-226",
+   "Radium 226"
+  ],
+  [
+   "activite-uranium-234",
+   "Uranium 234"
+  ],
+  [
+   "activite-uranium-238",
+   "Uranium 238"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le tritium est une forme radioactive de l'hydrogène. Il prend facilement la place de l'hydrogène dans l'eau, ce qui donne de l'« eau tritiée ».",
+   "source": "IRSN, infographie sur le tritium, 2022",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/radioactivite-environnement/Tritium/Documents/infographie_Tritium_2022.pdf",
+   "citation": "Le tritium s’y substitue très facilement, donnant de l’eau tritiée.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les rayons venus de l'espace en produisent en permanence dans l'atmosphère. Les réacteurs nucléaires en produisent aussi, et les essais d'armes dans l'atmosphère en ont dispersé.",
+   "source": "IRSN, infographie sur le tritium, 2022",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/radioactivite-environnement/Tritium/Documents/infographie_Tritium_2022.pdf",
+   "citation": "produit naturellement par l’interaction permanente entre les rayonnements cosmiques et l’atmosphère. Il est également produit artificiellement par les réactions de fission",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Encadré par une référence de qualité de 100 Bq/L, et non par une limite. La dépasser oblige à rechercher d'autres éléments radioactifs artificiels.",
+   "source": "Arrêté du 30 décembre 2022, JO du 31 décembre 2022, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/node/40771",
+   "citation": "En cas de dépassement de la référence de qualité, il est procédé à l'analyse des radionucléides spécifiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans son rapport sur l'année 2025, l'autorité de sûreté nucléaire (ASNR) indique qu'aucune mesure dans les eaux de consommation n'a montré de dépassement de cette référence.",
+   "source": "ASNR, rapport sur l'état de la sûreté nucléaire et de la radioprotection en France en 2025, chapitre 3",
+   "url": "https://www.asnr.fr/sites/asnr/files/2026-05/Chapitre-03_Rapport-ASNR-2025.pdf",
+   "citation": "aucune de ces mesures n’a mis en évidence de dépassement de la référence de qualité en vigueur pour ce radionucléide (100 Bq/L)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Recherche",
+   "date": "",
+   "date_fin": "",
+   "texte": "En biologie, il sert de marqueur : fixé sur une molécule, il permet de la suivre dans l'organisme.",
+   "source": "INRS, fiche ED 4303 Tritium, 4e édition, décembre 2024",
+   "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4303.pdf",
+   "citation": "Il peut être employé en tant que marqueur pour pratiquer des autoradiographies, pour du suivi d’activité biologique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Hydrologie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il aide à dater les eaux souterraines récentes : celles qui se sont infiltrées après les essais nucléaires des années 1960 en gardent la trace.",
+   "source": "BRGM, rapport RP-68860-FR",
+   "url": "https://infoterre.brgm.fr/rapports/RP-68860-FR.pdf",
+   "citation": "cible une tranche d’âge nettement plus récente, postérieure à la production massive de cet isotope de l’hydrogène durant les essais nucléaires des années 1960",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Médical",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il est utilisé dans des hôpitaux, pour des diagnostics ou des traitements.",
+   "source": "IRSN, Actualisation des connaissances acquises sur le tritium dans l'environnement, 2017",
+   "url": "https://recherche-expertise.asnr.fr/FR/expertise/rapports_expertise/surveillance-environnement/Documents/IRSN_Rapport-Tritium-2017_PRP-ENV-SERIS-2017-00004.pdf",
+   "citation": "Le tritium est aussi utilisé dans les hôpitaux à des fins diagnostiques ou thérapeutiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Industrie et forages",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des cibles de tritium servent à produire des neutrons, pour analyser des matériaux ou étudier le sous-sol pendant un forage.",
+   "source": "INRS, fiche ED 4303 Tritium, 4e édition, décembre 2024",
+   "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4303.pdf",
+   "citation": "Ces générateurs sont employés pour des analyses de matériaux ou des diagraphies",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Horlogerie (passé)",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il a servi à fabriquer des peintures lumineuses pour les montres et les instruments de bord.",
+   "source": "INRS, fiche ED 4303 Tritium, 4e édition, décembre 2024",
+   "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4303.pdf",
+   "citation": "celui de la luminescence avec des peintures pour horlogerie, instrumentation de bord",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Objets courants",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son emploi dans les biens de consommation est aujourd'hui interdit.",
+   "source": "INRS, fiche ED 4303 Tritium, 4e édition, décembre 2024",
+   "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4303.pdf",
+   "citation": "Aujourd’hui, son utilisation dans les biens de consommation est interdite.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "1998-11-03",
+   "date_fin": "",
+   "texte": "La directive sur l'eau potable fixe 100 Bq/L pour le tritium, dans sa partie sur la radioactivité.",
+   "source": "Directive 98/83/CE du 3 novembre 1998, annexe I, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/1998/83/data.html",
+   "citation": "Tritium 100 Bq/l Notes 8 and 10",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2003-12-25",
+   "date_fin": "",
+   "texte": "La France applique une référence de qualité de 100 Bq/L. Au-dessus, il faut chercher d'autres éléments radioactifs artificiels.",
+   "source": "Décret n° 2001-1220 du 20 décembre 2001, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2001-1220-201201-relatif-eaux-destinees-a-consommation-humaine-a",
+   "citation": "La présence de concentrations élevées de tritium dans l'eau peut être le témoin de la présence d'autres radionucléides artificiels. … sont applicables à compter du 25 décembre 2003",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2004-05-12",
+   "date_fin": "",
+   "texte": "L'arrêté du 12 mai 2004 inclut la mesure du tritium dans l'analyse radiologique de base de l'eau.",
+   "source": "Arrêté du 12 mai 2004 modifié, contrôle de la qualité radiologique des eaux, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/reglementation/arrete-120504-fixant-modalites-controle-qualite-radiologique-eaux-destinees-a",
+   "citation": "la mesure de l'activité du tritium",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-22",
+   "date_fin": "",
+   "texte": "La directive 2013/51/Euratom reprend 100 Bq/L comme valeur « paramétrique ». Au-dessus, une recherche d'autres éléments radioactifs artificiels est obligatoire.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "If the tritium concentration exceeds its parametric value, an analysis of the presence of other artificial radionuclides shall be required.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2013-10-22",
+   "date_fin": "",
+   "texte": "La directive 2013/51/Euratom demande aussi de surveiller le tritium là où une source liée à l'activité humaine existe dans le bassin de captage, sauf si d'autres contrôles montrent qu'il reste sous 100 Bq/L.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "where an anthropogenic source of tritium or other artificial radionuclides is present within the catchment area",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2023-01-01",
+   "date_fin": "",
+   "texte": "L'arrêté qui met à jour les valeurs de l'eau potable garde 100 Bq/L pour le tritium. Il s'applique au 1er janvier 2023.",
+   "source": "Arrêté du 30 décembre 2022, JO du 31 décembre 2022, texte AIDA/INERIS",
+   "url": "https://aida.ineris.fr/node/40771",
+   "citation": "Tritium 100 Bq/ L La présence de concentrations élevées de tritium dans l'eau … le texte entre en vigueur le 1er janvier 2023",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date_fin": "",
+   "texte": "L'OMS publie, rapporte l'IRSN en 2020, une valeur guide de 10 000 Bq/L. Elle correspond à la dose de 0,1 mSv par an pour une eau bue régulièrement. Ce n'est pas une limite de potabilité.",
+   "source": "IRSN, rapport d'expertise sur la référence de qualité du tritium, avis du 16 janvier 2020",
+   "url": "https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/IRSN_Rapport-Tritium-2020_PSE-ENV-2020-00002.pdf",
+   "citation": "Pour le tritium, cette valeur est de 10 000 Bq/L. La référence dosimétrique de 0,1 mSv/an ne constitue pas une limite de potabilité",
+   "fiabilite": "verifie",
+   "date": ""
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020-01-16",
+   "date_fin": "",
+   "texte": "Les pays n'ont pas tous le même repère : 740 Bq/L aux États-Unis, de l'ordre de 7 000 à 10 000 Bq/L au Canada, en Russie ou en Argentine.",
+   "source": "IRSN, rapport d'expertise sur la référence de qualité du tritium, avis du 16 janvier 2020",
+   "url": "https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/IRSN_Rapport-Tritium-2020_PSE-ENV-2020-00002.pdf",
+   "citation": "7 000-10 000 Bq/L (Canada, Russie, Argentine…) et d’autres en dessous (USA : 740 Bq/L, pays de l’UE : 100 Bq/L)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-01-16",
+   "date_fin": "",
+   "texte": "Selon l'IRSN, 100 Bq/L n'a pas été choisi d'après une dose reçue, mais pour repérer une éventuelle pollution d'origine humaine.",
+   "source": "IRSN, rapport d'expertise sur la référence de qualité du tritium, avis du 16 janvier 2020",
+   "url": "https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/IRSN_Rapport-Tritium-2020_PSE-ENV-2020-00002.pdf",
+   "citation": "n’est pas choisie au regard d’un objectif dosimétrique, mais pour identifier la présence éventuelle d’une pollution liée aux activités humaines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2020-01-16",
+   "date_fin": "",
+   "texte": "La valeur est discutée : l'association CRIIRAD demande de l'abaisser, à 10 Bq/L, voire 3 ou 2 Bq/L. L'IRSN a examiné ses arguments à la demande des autorités.",
+   "source": "IRSN, rapport d'expertise sur la référence de qualité du tritium, avis du 16 janvier 2020",
+   "url": "https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/IRSN_Rapport-Tritium-2020_PSE-ENV-2020-00002.pdf",
+   "citation": "propose de nouvelles valeurs (10 Bq/L voire, 3 ou 2 Bq/L). Réalisé à la demande du Directeur général de la santé",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Symbole",
+   "date": "",
+   "date_fin": "",
+   "texte": "³H, parfois noté T",
+   "source": "IRSN, fiche radionucléide « Tritium et environnement », révisée le 18 décembre 2010",
+   "url": "https://www.irsn.fr/sites/default/files/2023-07/Tritium_environnement.pdf",
+   "citation": "Le tritium est l'isotope radioactif de l'hydrogène figuré par 3H ou T.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Noyau",
+   "date": "",
+   "date_fin": "",
+   "texte": "Un proton et deux neutrons. L'hydrogène ordinaire n'a qu'un proton.",
+   "source": "IRSN, infographie sur le tritium, 2022",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/radioactivite-environnement/Tritium/Documents/infographie_Tritium_2022.pdf",
+   "citation": "LE TRITIUM dont le noyau est composé d’un proton et de deux neutrons, qui est radioactif",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "10028-17-8",
+   "source": "PubChem, fiche Tritium (CID 24824)",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/24824",
+   "citation": "10028-17-8",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Période",
+   "date": "",
+   "date_fin": "",
+   "texte": "12,3 ans : au bout de ce temps, la moitié du tritium a disparu en se transformant en hélium 3.",
+   "source": "IRSN, infographie sur le tritium, 2022",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/radioactivite-environnement/Tritium/Documents/infographie_Tritium_2022.pdf",
+   "citation": "désintègre en produisant des atomes de 3He … 12,3 ans de demi-vie",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Unité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le becquerel (Bq). Un becquerel correspond à une désintégration par seconde. Dans l'eau, on compte en becquerels par litre.",
+   "source": "IRSN, Radon dans l'eau : caractéristiques physiques, mai 2010 (définition générale de l'unité)",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-radioactivite-naturelle/radon/Documents/irsn_radon-eau-caracteristiques.pdf",
+   "citation": "1 Bq représente 1 désintégration nucléaire spontanée par seconde.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Rayonnement",
+   "date": "",
+   "date_fin": "",
+   "texte": "Bêta, de très faible énergie : 18,6 keV au maximum.",
+   "source": "INRS, fiche ED 4303 Tritium, 4e édition, décembre 2024",
+   "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4303.pdf",
+   "citation": "Le tritium est un émetteur β- de très faible énergie, dont le spectre continu a une énergie maximale de 18,6 keV",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Sous forme d'eau tritiée, il se déplace avec l'eau et passe vite d'un milieu à l'autre.",
+   "source": "IRSN, fiche radionucléide « Tritium et environnement », révisée le 18 décembre 2010",
+   "url": "https://www.irsn.fr/sites/default/files/2023-07/Tritium_environnement.pdf",
+   "citation": "ce radionucléide est extrêmement mobile dans l’environnement et dans tous les systèmes biologiques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Accumulation",
+   "date": "",
+   "date_fin": "",
+   "texte": "À l'équilibre, l'eau tritiée ne semble pas s'accumuler dans un milieu ou un être vivant plutôt qu'un autre. Une partie du tritium peut se fixer à la matière organique : on parle de tritium organiquement lié.",
+   "source": "IRSN, fiche radionucléide « Tritium et environnement », révisée le 18 décembre 2010",
+   "url": "https://www.irsn.fr/sites/default/files/2023-07/Tritium_environnement.pdf",
+   "citation": "En situation d’équilibre, il ne semble pas s’accumuler préférentiellement dans tel ou tel composant environnemental ou biologique. … tritium lié à la matière organique",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dans les fleuves",
+   "date": "",
+   "date_fin": "",
+   "texte": "En aval proche des sites nucléaires, la moyenne annuelle est d'environ 10 Bq/L dans le Rhône ou la Garonne, 20 Bq/L dans la Loire, et de 20 à 60 Bq/L dans la Seine, la Meuse ou la Moselle.",
+   "source": "IRSN, rapport d'expertise sur la référence de qualité du tritium, avis du 16 janvier 2020",
+   "url": "https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/IRSN_Rapport-Tritium-2020_PSE-ENV-2020-00002.pdf",
+   "citation": "de l’ordre de 20 Bq/L dans la Loire et compris entre 20 et 60 Bq/L dans la Seine, La Meuse ou la Moselle",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Séparation",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2010, selon le Livre blanc de l'ASN, les techniques disponibles peinaient à le séparer et à le piéger. Les installations nucléaires le rejetaient donc en général en totalité.",
+   "source": "Livre blanc du tritium, groupe de travail réuni par l’ASN, 2010, réédité en ligne par l’ASNR",
+   "url": "https://reglementation-controle.asnr.fr/sites/tritium/14/",
+   "citation": "pour séparer et piéger le tritium, celui-ci est généralement rejeté en totalité",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "La Loire à Saumur",
+   "date": "2019-01-21",
+   "date_fin": "",
+   "texte": "Une campagne citoyenne a trouvé 310 Bq/L dans une eau de la Loire prélevée le 21 janvier 2019 à Saumur. C'est l'eau du fleuve, pas celle du robinet. Les calculs de l'IRSN n'ont pas retrouvé ce niveau.",
+   "source": "IRSN, Étude du tritium dans la Loire au pont Cessart à Saumur, rapport 2022-00034",
+   "url": "https://www.irsn.fr/FR/connaissances/Environnement/expertises-locales/Etude-Tritium-Loire/Documents/2022-00034-Rapport-final-etude-3H-Loire.pdf",
+   "citation": "Ces modélisations n’ont donc pas permis, même dans des conditions majorantes, de retrouver le niveau de la mesure atypique (310 Bq/L).",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "La directive laisse le tritium hors du calcul de la dose reçue en buvant l'eau, la « dose indicative ». Elle le traite à part, avec sa propre valeur.",
+   "source": "Directive 2013/51/Euratom du 22 octobre 2013, version anglaise",
+   "url": "https://www.legislation.gov.uk/eudr/2013/51/adopted",
+   "citation": "but excluding tritium, potassium-40, radon and short-lived radon decay products",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Boire chaque jour 2 litres d'une eau à 10 000 Bq/L donne une dose d'environ 0,1 mSv par an. À 100 Bq/L, elle est de 1,3 µSv par an, soit bien moins.",
+   "source": "ASN, DGS et IRSN, La qualité radiologique de l'eau du robinet en France 2008-2009, février 2011",
+   "url": "https://reseau-eau.educagri.fr/files/fichierRessource1_radioactivite_eau_0809_bilan.pdf",
+   "citation": "L’activité de 100 Bq/L en tritium conduirait quant à elle à une exposition de 1,3 µSv/an.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2017, le comité scientifique de l'ONU (UNSCEAR) conclut que les études menées sur des personnes ne montrent pas de lien entre tritium et cancer. Il souligne aussi leurs limites importantes.",
+   "source": "IRSN, Actualisation des connaissances sur les effets biologiques du tritium, 2021",
+   "url": "https://recherche-expertise.asnr.fr/FR/Actualites_presse/Actualites/Documents/20210506_IRSN-rapport-2021-00206-TRITIUM.pdf",
+   "citation": "ne permettait pas de montrer une relation entre l’exposition au tritium et un risque accru de cancer",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "À dose égale, son rayonnement est-il plus nocif que les rayons gamma ? Le groupe britannique AGIR propose en 2007 de le compter deux fois plus, par une valeur provisoire de 2.",
+   "source": "AGIR, Review of Risks from Tritium, Health Protection Agency, novembre 2007 (en anglais)",
+   "url": "https://assets.publishing.service.gov.uk/media/5a7da092e5274a6b89a512ed/RCE-4_Advice_on_tritium.pdf",
+   "citation": "Until such time as an internationally agreed RBE is available we propose that a provisional value of two be used.",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "La commission internationale de radioprotection (CIPR) garde la valeur 1. L'IRSN estime en 2021 qu'une valeur de 2 peut être utilisée pour évaluer un cas individuel.",
+   "source": "IRSN, Actualisation des connaissances sur les effets biologiques du tritium, 2021",
+   "url": "https://recherche-expertise.asnr.fr/FR/Actualites_presse/Actualites/Documents/20210506_IRSN-rapport-2021-00206-TRITIUM.pdf",
+   "citation": "l’IRSN estime que l’usage d’une EBR de 2 peut être considéré … Le facteur de pondération du rayonnement beta retenu par la CIPR pour l’homme est de 1",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Les émetteurs bêta entrés dans le corps, dont le tritium fait partie, sont classés cancérogènes certains (groupe 1). Pour le tritium seul, les preuves sont insuffisantes chez l'homme et suffisantes chez l'animal.",
+   "source": "CIRC, monographie vol. 100D, radionucléides émetteurs bêta, 2012",
+   "url": "https://publications.iarc.who.int/121",
+   "citation": "Internalized radionuclides that emit β particles are carcinogenic to humans (Group 1). … There is inadequate evidence in humans for the carcinogenicity of hydrogen-3.",
+   "fiabilite": "verifie"
+  }
+ ]
+}

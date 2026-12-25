@@ -1,0 +1,383 @@
+{
+ "brouillon": true,
+ "libelles": [
+  "Monobutylétain cation"
+ ],
+ "nom": "Monobutylétain",
+ "autres_noms": [
+  "MBT",
+  "Monobutylétain cation"
+ ],
+ "le": "le monobutylétain",
+ "du": "du monobutylétain",
+ "question_droit": "Le monobutylétain est-il interdit en France ?",
+ "titre": "Monobutylétain dans l'eau du robinet : origine, statut",
+ "accroche": "PVC, verre, organoétain",
+ "note_seuil": "Aucun texte lu pour cette page ne fixe au monobutylétain une limite à son nom dans l'eau du robinet. L'OMS juge les données insuffisantes pour les organoétains qu'elle n'a pas chiffrés.",
+ "voisines": [
+  [
+   "chlorure-de-vinyl-monomere",
+   "Chlorure de vinyle monomère (CVM)"
+  ],
+  [
+   "bisphenol-a",
+   "Bisphénol A"
+  ]
+ ],
+ "mis_a_jour": "2026-12-25",
+ "faits": [
+  {
+   "rubrique": "bref",
+   "cle": "Ce que c'est",
+   "date": "",
+   "date_fin": "",
+   "texte": "Le monobutylétain est un organoétain : un atome d'étain lié à une chaîne de carbone.",
+   "source": "INERIS, données technico-économiques sur les mono et dibutylétain cation, version de juin 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/14488-53-0%20--%20Dibutyl%C3%A9tain%20cation%20--%20FTE.pdf",
+   "citation": "C4H9Sn […] appartiennent à la famille des organoétains ou organostanniques",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "bref",
+   "cle": "D'où ça vient",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il vient de l'industrie, et aussi de la dégradation du tributylétain, l'ancien produit des peintures de bateaux.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "The monobutyltin found in the effluent was believed to have originated from its use as PVC stabilizer as well as from the degradation of tributyltin",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "aujourdhui",
+   "cle": "",
+   "date": "",
+   "date_fin": "",
+   "texte": "L'Union européenne interdit les organoétains comme biocides dans les peintures de bateaux et dans le traitement des eaux industrielles. Le texte vise toute la famille, sans nommer le monobutylétain.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 20, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "en tant que biocides pour empêcher la salissure par micro-organismes, plantes ou animaux […] utilisés pour le traitement des eaux industrielles",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Plastique PVC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des organoétains à un ou deux groupes, dont des butylétains, protègent le PVC de la chaleur pendant sa fabrication, puis de la lumière.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "Stabilizers are used in all PVC products in order to avoid decomposition while heating […] The substances concerned include methyl-, butyl-, and octyltins",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Verre",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son trichlorure sert à renforcer les bouteilles en verre : il dépose sur le verre chaud une fine couche d'oxyde d'étain.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "monobutyltin trichloride are used in hot-end coating of glass bottles […] react to form tin oxide, which strengthens the glass",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Chimie",
+   "date": "",
+   "date_fin": "",
+   "texte": "Son oxyde accélère des réactions chimiques. Il aide à fabriquer des polyesters, des résines et des plastifiants.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "Organotin compounds such as monobutyltin oxide, the main substance used, accounting for 70% of consumption […] production of substances such as phthalates, polyesters, alkyd resins",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Mousse de matelas",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il peut se trouver dans des mousses de matelas, selon une source suédoise de 2013 citée par l'INERIS.",
+   "source": "INERIS, données technico-économiques sur les mono et dibutylétain cation, version de juin 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/14488-53-0%20--%20Dibutyl%C3%A9tain%20cation%20--%20FTE.pdf",
+   "citation": "le monobutylétain peut être utilisé dans les mousses de matelas",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "usage",
+   "cle": "Pas un biocide, selon l'OMS",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2006, des experts réunis par l'OMS écrivent que les organoétains à un ou deux groupes ne conviennent pas comme biocides. Ce rôle revient à d'autres, comme le tributylétain.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "monoand disubstituted compounds are not suitable for use as biocides",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2022-04-26",
+   "date_fin": "",
+   "texte": "Il est recherché dans les sédiments des rivières et des lacs. Dans ce texte officiel, la case « pesticide ou métabolite de pesticide » n'est pas cochée pour lui.",
+   "source": "Arrêté du 25 janvier 2010 modifié par l'arrêté du 26 avril 2022, programme de surveillance de l'état des eaux, tableau 10 (AIDA, INERIS)",
+   "url": "https://aida.ineris.fr/node/27585",
+   "citation": "Usage Pesticide ou métabolite de pesticide […] 2542 Monobutylétain cation 78763-54-9 X X X",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "2009-07-17",
+   "date_fin": "",
+   "texte": "Pour les eaux souterraines, un arrêté de 2009 range les organoétains parmi les « substances dangereuses ».",
+   "source": "BRGM, campagne exceptionnelle d'analyse des substances présentes dans les eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "organoétains. Ces composés sont listés dans l’arrêté du 17 juillet 2009 comme « substances dangereuses »",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "France",
+   "date": "1982",
+   "date_fin": "",
+   "texte": "La France interdit les peintures au tributylétain sur les bateaux de moins de 25 mètres.",
+   "source": "Santé publique France, Imprégnation de la population française par les organoétains, étude Esteban 2014-2016, juin 2023",
+   "url": "https://invs.santepubliquefrance.fr/sites/default/files/rdd/document/653608_spf00004628.pdf",
+   "citation": "la France a interdit, dès 1982, l'utilisation des peintures antisalissures à base de tributylétain (TBT) sur les bateaux de moins de 25 m",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2003-07-01",
+   "date_fin": "",
+   "texte": "Les organoétains qui agissent comme biocides ne doivent plus être appliqués sur les navires.",
+   "source": "Règlement (CE) n° 782/2003 du 14 avril 2003 interdisant les composés organostanniques sur les navires",
+   "url": "https://publications.europa.eu/resource/celex/32003R0782",
+   "citation": "À compter du 1er juillet 2003, les composés organostanniques qui agissent comme biocides dans les systèmes antisalissure ne sont plus appliqués ni réappliqués sur les navires",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2008-01-01",
+   "date_fin": "",
+   "texte": "Les navires dont la coque porte encore une peinture au tributylétain actif ne sont plus admis dans les ports européens.",
+   "source": "Règlement (CE) n° 782/2003 du 14 avril 2003 interdisant les composés organostanniques sur les navires",
+   "url": "https://publications.europa.eu/resource/celex/32003R0782",
+   "citation": "à compter du 1er janvier 2008, les navires dont la coque est enduite d'un revêtement contenant du TBT actif ne seront plus autorisés dans les ports communautaires",
+   "fiabilite": "verifie",
+   "secondaire": true
+  },
+  {
+   "rubrique": "statut",
+   "cle": "Union européenne",
+   "date": "2010-07-01",
+   "date_fin": "",
+   "texte": "Dans les objets, une limite de 0,1 % d'étain s'applique aux organoétains à trois groupes, comme le tributylétain. Deux autres familles suivent en 2012 : le dibutylétain et le dioctylétain. Le monobutylétain n'est pas nommé.",
+   "source": "Règlement (CE) n° 1907/2006 (REACH), annexe XVII, entrée 20, texte consolidé au 22 juin 2026",
+   "url": "https://publications.europa.eu/resource/celex/02006R1907-20260622",
+   "citation": "Les composés organostanniques trisubstitués […] ne sont plus utilisés après le 1 er juillet 2010 […] Composés du dibutylétain (DBT) […] Composés du dioctylétain (DOT)",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2008-09-17",
+   "date_fin": "",
+   "texte": "Une convention mondiale contre les peintures de bateaux nocives entre en vigueur. Elle vise les organoétains.",
+   "source": "Organisation maritime internationale, page sur la convention AFS (systèmes antisalissure)",
+   "url": "https://www.imo.org/en/about/conventions/pages/international-convention-on-the-control-of-harmful-anti-fouling-systems-on-ships-(afs).aspx",
+   "citation": "Entry into force: 17 September 2008 […] prohibits the use of harmful organotins in anti-fouling paints used on ships",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "statut",
+   "cle": "International",
+   "date": "2020",
+   "date_fin": "",
+   "texte": "Pour l'eau de boisson, l'OMS ne propose aucune valeur pour les organoétains qu'elle n'a pas pu évaluer, faute de données. Le monobutylétain n'est pas nommé dans sa fiche.",
+   "source": "Organisation mondiale de la santé, Directives de qualité pour l'eau de boisson, 4e édition avec ses trois addenda, fiche Organotins (évaluation de 2020)",
+   "url": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_chemical-fact-sheets.pdf",
+   "citation": "For other organotins, available data inadequate to permit derivation of health-based guideline values",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Formule",
+   "date": "",
+   "date_fin": "",
+   "texte": "C₄H₉Sn",
+   "source": "INERIS, données technico-économiques sur les mono et dibutylétain cation, version de juin 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/14488-53-0%20--%20Dibutyl%C3%A9tain%20cation%20--%20FTE.pdf",
+   "citation": "C4H9Sn",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Numéro CAS",
+   "date": "",
+   "date_fin": "",
+   "texte": "78763-54-9",
+   "source": "INERIS, données technico-économiques sur les mono et dibutylétain cation, version de juin 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/14488-53-0%20--%20Dibutyl%C3%A9tain%20cation%20--%20FTE.pdf",
+   "citation": "78763-54-9",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Masse molaire du trichlorure",
+   "date": "",
+   "date_fin": "",
+   "texte": "282,2 g/mol. C'est la masse du trichlorure de monobutylétain (n° CAS 1118-46-3), une forme vendue à l'industrie.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "993-16-8 753-73-1 1118-46-3 […] Molecular weight 240.8 219.7 282.2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "molecule",
+   "cle": "Solubilité du trichlorure",
+   "date": "",
+   "date_fin": "",
+   "texte": "8,2 g/L dans l'eau, pour le trichlorure de monobutylétain.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "Monomethyltin Dimethyltin Monobutyltin […] Solubility (g/l) 33.3 1 × 105 8.2",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Dégradation",
+   "date": "",
+   "date_fin": "",
+   "texte": "Il se dégrade facilement : 69 % en 28 jours dans un essai.",
+   "source": "INERIS, données technico-économiques sur les mono et dibutylétain cation, version de juin 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/14488-53-0%20--%20Dibutyl%C3%A9tain%20cation%20--%20FTE.pdf",
+   "citation": "Le monobutylétain est considéré comme facilement biodégradable, avec 69 % de dégradation au bout de 28 jours",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Mobilité",
+   "date": "",
+   "date_fin": "",
+   "texte": "Dans les sols, il se fixe et ne se relâche pas.",
+   "source": "INERIS, données technico-économiques sur les mono et dibutylétain cation, version de juin 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/14488-53-0%20--%20Dibutyl%C3%A9tain%20cation%20--%20FTE.pdf",
+   "citation": "l’adsorption des monobutylétains est irréversible dans tous les sols",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Tuyaux en PVC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des organoétains à un ou deux groupes peuvent passer des tuyaux en PVC dans l'eau, pendant une courte période après la pose, selon l'OMS en 2004.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "The mono- and disubstituted compounds that may leach from PVC water pipes for a short time after installation",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux souterraines en France",
+   "date": "",
+   "date_fin": "",
+   "texte": "Une grande campagne publiée en 2013 l'a trouvé dans 1,1 % des 948 analyses, avec 0,022 µg/L au plus. Le tributylétain, lui, n'a jamais été trouvé.",
+   "source": "BRGM, campagne exceptionnelle d'analyse des substances présentes dans les eaux souterraines de métropole, rapport RP-61853-FR, juin 2013",
+   "url": "https://www.eaufrance.fr/sites/default/files/2018-09/campex_eso_2011_201306.pdf",
+   "citation": "Monobutyletain 2542 78763-54-9 948 1,1% 0,002 0,022 […] Le tributylétain (TBT), agent biocide présent dans les peintures antisalissure, n’a jamais été retrouvé dans les eaux souterraines",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "nature",
+   "cle": "Eaux usées",
+   "date": "",
+   "date_fin": "",
+   "texte": "Des mesures françaises l'ont trouvé dans 30 à 70 % des eaux usées, entre 0,01 et 0,1 µg/L. La station d'épuration classique ne semble pas l'éliminer.",
+   "source": "INERIS, données technico-économiques sur les mono et dibutylétain cation, version de juin 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/14488-53-0%20--%20Dibutyl%C3%A9tain%20cation%20--%20FTE.pdf",
+   "citation": "Le monobutylétain a été quantifié à des concentrations comprises entre 0,01 et 0,1 µg/L dans 30 à 70 % des eaux usées brutes […] Une STEU classique ne semble donc pas éliminer le monobutylétain",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Droit européen",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2016, l'INERIS notait que le monobutylétain ne figurait pas dans le règlement européen qui classe les dangers des produits chimiques.",
+   "source": "INERIS, données technico-économiques sur les mono et dibutylétain cation, version de juin 2016",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/14488-53-0%20--%20Dibutyl%C3%A9tain%20cation%20--%20FTE.pdf",
+   "citation": "Les mono et dibutylétain cation ne sont pas cités dans le règlement 2008/1272, dit CLP",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "CIRC",
+   "date": "",
+   "date_fin": "",
+   "texte": "Aucun organoétain n'a été classé cancérogène par le CIRC, selon Santé publique France en 2023.",
+   "source": "Santé publique France, Imprégnation de la population française par les organoétains, étude Esteban 2014-2016, juin 2023",
+   "url": "https://invs.santepubliquefrance.fr/sites/default/files/rdd/document/653608_spf00004628.pdf",
+   "citation": "Aucun OTC n'a été classé comme cancérogène par le Circ",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2006",
+   "date_fin": "",
+   "texte": "Des experts réunis par l'OMS n'ont pas pu fixer de repère de santé fiable pour lui. Ils n'avaient aucune donnée sur le système nerveux ni sur les défenses immunitaires.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "No reliable TDI could be derived for monobutyltin […] no information is available for monobutyltin",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "En 2004, l'OMS écrivait que les organoétains à un ou deux groupes qui peuvent passer des tuyaux dans l'eau agissent surtout sur les défenses immunitaires. Leur toxicité générale paraît faible. Elle parle de la famille, sans donner de résultat propre au monobutylétain.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "are primarily immunotoxins; although they appear to be of low general toxicity",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Chez des rates enceintes, son trichlorure n'a pas causé de malformation visible chez les petits. Des effets n'apparaissent qu'à des doses toxiques pour la mère.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "The authors concluded that monobutyltin is not a developmental toxicant, since effects were seen only at maternally toxic doses",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "",
+   "date_fin": "",
+   "texte": "Au laboratoire, il ne bloque pas l'aromatase, une enzyme qui fabrique des hormones. Le tributylétain, lui, la bloque.",
+   "source": "Organisation mondiale de la santé (IPCS), évaluation chimique CICAD n° 73, Mono- and disubstituted methyltin, butyltin, and octyltin compounds, 2006",
+   "url": "https://inchem.org/documents/cicads/cicads/cicad73.pdf",
+   "citation": "Tributyltin is well established as an aromatase inhibitor […] Monobutyltin and mono- and dioctyltins have no aromatase inhibiting capacity in in vitro tests",
+   "fiabilite": "verifie"
+  },
+  {
+   "rubrique": "sante",
+   "cle": "Littérature scientifique",
+   "date": "2005-05",
+   "date_fin": "",
+   "texte": "L'INERIS le dit toxique, mais moins que le tributylétain dont il provient.",
+   "source": "INERIS, données technico-économiques sur le tributylétain, version de mai 2005",
+   "url": "https://substances.ineris.fr/sites/default/files/archives/688-73-3%20--%20TRIBUTYLETAIN%20--%20FTE.pdf",
+   "citation": "le monobutylétain (MBT). Ces deux substances sont elles aussi toxiques mais leur toxicité est moindre que celle du TBT",
+   "fiabilite": "verifie"
+  }
+ ]
+}
