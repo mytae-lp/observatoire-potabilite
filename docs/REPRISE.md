@@ -53,8 +53,9 @@
 >   site eau » qui contrôle et publie, elle était en simulation à 12 h 50. À cette
 >   heure `sitemap.xml` répond 404 en ligne.
 > - **LOT 13 VALIDÉ par Yannick le 25/12, soir** : les 16 dernières substances, chlore compris. Les 118 de la liste sont validées.
->   Lots 12 et 13 (26 pages) ni construits ni publiés : lui demander son accord. Détail en fin de fichier.
-> - **LOT 12 VALIDÉ par Yannick le 25/12** : dix pages, soit 102 substances validées sur 118. Ni construit ni publié : lui demander son accord. Détail en fin de fichier.
+>   **EN LIGNE** : lot 12 le 25/12 à 22 h 14, lot 13 le 26/12 à 0 h 08 (code 64df6b1, 122 fichiers envoyés, 0 retiré). Contrôles
+>   complets passés sur le VPS. Vérifié le 26/12 : les 26 pages sont identiques octet par octet au serveur et dans `sitemap.xml`.
+> - **LOT 12 VALIDÉ par Yannick le 25/12** : dix pages. En ligne depuis le 25/12 à 22 h 14. Détail en fin de fichier.
 > - **FAIT le 24/12 : les 92 substances validées sont en ligne** (lots 1 à 11 et quatre pages longues).
 >   Règles recontrôlées le 24/12 par recherche web, rien ne contredit les pages : cadmium (60 mg au 01/01/2027, 40 et 20
 >   seulement annoncés), PFHxS aux États-Unis (toujours une proposition), chrome VI et PFAS (avis final du 19/11/2026,
@@ -5016,7 +5017,7 @@ sont VALIDÉES. Avec elles, la publication fait 79 pages.
 - CGA 354742 (page validée) : le fait danois disait seulement que la substance figure dans la liste de contrôle ;
   corrigé le 24/12, la liste la range parmi les « pertinents ».
 
-### Lot 12 — 24 décembre 2026, VALIDÉ par Yannick le 25 décembre, ni construit ni publié
+### Lot 12 — 24 décembre 2026, VALIDÉ par Yannick le 25 décembre, en ligne le jour même
 
 Dossier `2026-12-24-5` : PFBA, PFHxA, PFBS, PFHpA, acides trichloroacétique et bromoacétique, cyanures totaux,
 mercure, fluoranthène, naphtalène. Relu fait par fait. Mesuré : 1 854 000 tokens d'agents (relecture non comprise).
@@ -5037,7 +5038,7 @@ aucun verdict n'en dépend :
 - non lus (anti-robot ou introuvables) : avis Anses de 2017 sur les PFAS, du 22/11/2023 sur les acides haloacétiques,
   avis Afssa de 2005 sur les HAP.
 
-### Lot 13 — 25 décembre 2026, VALIDÉ par Yannick le jour même, ni construit ni publié
+### Lot 13 — 25 décembre 2026, VALIDÉ par Yannick le jour même, en ligne le 26 décembre
 
 Dossiers `2026-12-25-1` (silicates, carbonates, trichloroéthylène, bisphénol A, tritium, perchlorate, acide monochloroacétique,
 phénantrène, phosphate de tributyle, monobutylétain), `2026-12-25-2` (radium 226, uranium 234 et 238, tétrachlorure de carbone,
